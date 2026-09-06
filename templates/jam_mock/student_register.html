@@ -1,0 +1,104 @@
+{% extends 'jam_mock/student_portal_base.html' %}
+{% block title %}Create Student Account | Mercury{% endblock %}
+{% block content %}
+  <section class="auth-layout">
+    <aside class="auth-aside">
+      <div>
+        <p class="eyebrow">Student account</p>
+        <h1>One profile.<br>Every test.</h1>
+        <p>Your assigned papers, saved attempts, and submitted reviews stay together under one verified email.</p>
+      </div>
+      <span class="aside-mark">Mercury Mock Test Series</span>
+    </aside>
+    <div class="auth-panel">
+      <h2>Create account</h2>
+      <p class="subtext">Verify your email before creating your student profile.</p>
+      <div id="formMessage" class="form-message{% if error %} show error{% endif %}" role="status">{{ error or '' }}</div>
+      <form id="registerForm" method="POST" action="{{ url_for('jam_student_register') }}">
+        <div class="field-grid">
+          <div class="field full">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="full_name" type="text" value="{{ form_data.get('full_name', '') if form_data else '' }}" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="mobile">Mobile number</label>
+            <input id="mobile" name="mobile" type="tel" value="{{ form_data.get('mobile', '') if form_data else '' }}" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="gradYear">Graduation year</label>
+            <input id="gradYear" name="grad_year" type="number" min="1900" max="2200" value="{{ form_data.get('grad_year', '') if form_data else '' }}" required>
+          </div>
+          <div class="field full">
+            <label for="email">Email address</label>
+            <div class="email-control">
+              <input id="email" name="email" type="email" value="{{ form_data.get('email', '') if form_data else '' }}" autocomplete="email" required>
+              <button id="sendOtpButton" class="verify-button" type="button"><i class="fa-solid fa-envelope-circle-check"></i> Verify email</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="6" maxlength="255" autocomplete="new-password" required>
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label>
+            <input id="confirmPassword" name="confirm_password" type="password" minlength="6" maxlength="255" autocomplete="new-password" required>
+          </div>
+          <div id="otpField" class="field full otp-field" {% if not otp_sent %}hidden{% endif %}>
+            <label for="otp">6-digit OTP</label>
+            <input id="otp" name="otp" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" {% if otp_sent %}required{% endif %}>
+          </div>
+        </div>
+        <button id="createButton" class="primary-button" type="submit" {% if not otp_sent %}disabled{% endif %}>Create account <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <div class="auth-links">
+        <span>Already registered?</span>
+        <a href="{{ url_for('jam_student_login') }}">Log in to your profile</a>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+<script>
+  const registerForm = document.getElementById('registerForm');
+  const sendOtpButton = document.getElementById('sendOtpButton');
+  const createButton = document.getElementById('createButton');
+  const otpField = document.getElementById('otpField');
+  const otpInput = document.getElementById('otp');
+  const formMessage = document.getElementById('formMessage');
+
+  function showMessage(message, isError) {
+    formMessage.textContent = message;
+    formMessage.className = `form-message show${isError ? ' error' : ''}`;
+  }
+
+  sendOtpButton.addEventListener('click', async () => {
+    const requiredFields = Array.from(registerForm.querySelectorAll('input:not(#otp)'));
+    if (!requiredFields.every((field) => field.reportValidity())) return;
+    if (document.getElementById('password').value !== document.getElementById('confirmPassword').value) {
+      showMessage('Password and confirm password do not match.', true);
+      return;
+    }
+
+    sendOtpButton.disabled = true;
+    try {
+      const payload = Object.fromEntries(new FormData(registerForm).entries());
+      const response = await fetch('{{ url_for('jam_student_registration_otp') }}', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json();
+      if (!response.ok || result.status !== 'success') throw new Error(result.message || 'OTP could not be sent.');
+      otpField.hidden = false;
+      otpInput.required = true;
+      createButton.disabled = false;
+      showMessage(result.message, false);
+      otpInput.focus();
+    } catch (error) {
+      showMessage(error.message, true);
+    } finally {
+      sendOtpButton.disabled = false;
+    }
+  });
+</script>
+{% endblock %}

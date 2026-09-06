@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "text": "Which is not a step in Box Jenkins Method for ARIMA?",
+      "options": [
+        "Diagnostic check",
+        "Model identification",
+        "Parameter estimation",
+        "Structural break adjustment"
+      ]
+    },
+    {
+      "text": "Which statement is true about Heteroscedasticity in Regression?",
+      "options": [
+        "Heteroscedasticity ensures all residuals are positive",
+        "Heteroscedasticity guarantees the model fits perfectly",
+        "OLS estimators remain unbiased but no more efficient",
+        "OLS estimators become biased"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d random variables from \\( N(\\mu,\\sigma^{2}) \\) and let \\( \\overline{X} \\) denote the sample mean. What is the asymptotic variance of \\( \\sqrt{n}(\\overline{X}^{4}) \\)?",
+      "options": [
+        "\\( 4~\\mu^{2}\\sigma^{2} \\)",
+        "\\( 8\\mu^{4}\\sigma^{2} \\)",
+        "\\( \\epsilon\\mu\\sigma^2 \\)",
+        "\\( 16\\mu^{6}\\sigma^{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{n} \\) be i.i.d random variables with probability density function \\( f(x)=e^{-(x-\\theta)} \\) \\( x>0 \\) where is an unknown real parameter. Which of the following is an unbiased estimator for 0?",
+      "options": [
+        "\\( 2\\overline{X}-1 \\)",
+        "\\( \\overline{X}-1 \\)",
+        "\\( \\overline{X}+1 \\)",
+        "\\( \\overline{X}-2 \\)"
+      ]
+    },
+    {
+      "text": "Consider a Markov Chain with three states \\( (s=1,2,3) \\). The one-step transition probability matrix is given by \\( P=\\begin{matrix}0.1&0.3&0.6\\\\ 0.0&0.4&0.6\\\\ 0.3&0.2&0.5\\end{matrix} \\) The initial state probabilities are \\( P(X_{0}=1)=0.2 \\) \\( P(X_{0}=2)=0.3, \\) \\( P(X_{0}=3)=0.5 \\) Find the conditional probability \\( P(X_{0}=3|X_{1}=1) \\).",
+      "options": [
+        "5/6",
+        "15/17",
+        "9/11",
+        "2/2"
+      ]
+    },
+    {
+      "text": "Let \\( Y\\sim N_{p}(0,I_{p}) \\) be a p-dimensional standard multivariate normal vector, and let \\( M\\sim W_{p}(n,I_{p}) \\) be a Wishart random matrix with n degrees of freedom and scale matrix \\( I_{p} \\) independent of Y. Then the distribution of \\( Y^{\\top}M^{-1}Y \\) is",
+      "options": [
+        "\\( t^{2}(p-1,n) \\)",
+        "\\( t^{2}(n,p) \\)",
+        "\\( t^{2}(n-1,p) \\)",
+        "\\( t^{2}(n-1,p-1) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{t}\\} \\) be a stationary time series process of \\( AR(1) \\) Model: \\( X_{t}=\\frac{1}{2}X_{t-1}+Z_{t}, \\) \\( Z_{t}\\sim IID~N(0,1) \\) then \\( Cov(X_{1},X_{3}) \\) is",
+      "options": [
+        "2/3",
+        "1/2",
+        "1/3",
+        "5/9"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable with probability density function then the MLE of is \\( f(x|\\theta)=\\frac{1}{\\theta} \\) \\( -\\theta<x<\\theta \\)",
+      "options": [
+        "\\( \\frac{1}{2}max[-X_{(1)},X_{(n)}] \\)",
+        "\\( X_{(1)} \\)",
+        "\\( X_{(n)} \\)",
+        "\\( max[-X_{(1)},X_{(n)}] \\)"
+      ]
+    },
+    {
+      "text": "For a column with very low cardinality, which index structure is usually most efficient for executing range queries?",
+      "options": [
+        "B- tree",
+        "Bitmap",
+        "Clustering",
+        "Hash"
+      ]
+    },
+    {
+      "text": "Which of the following is not always true about OLS residuals in regression with intercept?",
+      "options": [
+        "Residuals are independent random variables",
+        "Residuals' sum is zero",
+        "Residuals have mean zero",
+        "Residuals are uncorrelated with regressors"
+      ]
+    },
+    {
+      "text": "When implementing grid search for hyperparameter tuning, the inclusion of nested cross-validation primarily serves to maintain which critical measure?",
+      "options": [
+        "Pick largest hyperparameter",
+        "Guarantee perfect model",
+        "Avoid overfitting",
+        "Generalization error estimation"
+      ]
+    },
+    {
+      "text": "Lorenz curve of a population shows the cumulative proportion of total income received by the bottom x of the population. Which of the following is always true?",
+      "options": [
+        "Lorenz curve is linear for any income distribution",
+        "Lorenz curve intersects the 45 line at \\( (0.5,0.5) \\)",
+        "Lorenz curve can lie above the equality line for proportion of population",
+        "Lorenz curve of a perfectly equal distribution is a 45 line from origin to \\( (1,1) \\)"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 2\\times2 \\) matrix with trace \\( (A)=3 \\) and determinant of A is 2. Then by Cayley-Hamilton theorem, which equation is true?",
+      "options": [
+        "\\( A^{2}-2A+3I=0 \\)",
+        "\\( A^{2}+3A+2I=0 \\)",
+        "\\( A^{2}-3A+2I=0 \\)",
+        "\\( A^{2}+3A-2I=0 \\)"
+      ]
+    },
+    {
+      "text": "In multiple linear regression model, the variance inflation factor (VIF) signals multicollinearity is severe/problematic when",
+      "options": [
+        "\\( VIF=1 \\)",
+        "\\( VIF<5 \\)",
+        "\\( VIF=0 \\)",
+        "VIF >10"
+      ]
+    },
+    {
+      "text": "A researcher compares use of chain index number vs. fixed base index numbers over 10 years period. When is chain index likely to produce a significantly different result than the fixed base index?",
+      "options": [
+        "Inflation is stable and linear",
+        "Structural shifts in consumption occur frequently",
+        "Basket of goods has 0 weight revaluation",
+        "Prices and quantities are invariant"
+      ]
+    },
+    {
+      "text": "Which statement is always true about convex functions of linear programming and general convex optimisation problem?",
+      "options": [
+        "Convex function always has unique optimizer",
+        "The Hessian must always be strictly positive definite",
+        "Every local minima is global minima",
+        "Gradient at minimum is positive"
+      ]
+    },
+    {
+      "text": "In General Linear Regression Model: Regressor X satisfies the standard full rank condition and \\( u\\sim N(0,\\sigma^{2}I) \\), which of the following is incorrect about OLS \\( \\hat{\\beta}? \\)",
+      "options": [
+        "Variance-covariance matrix of \\( \\hat{\\beta} \\) is \\( \\sigma^{2}(X^{\\prime}X)^{-1} \\)",
+        "For heteroscedasticity, \\( \\hat{\\beta} \\) is biased",
+        "\\( \\hat{\\beta} \\) is asymptotically normal even without normality of u",
+        "\\( \\hat{\\beta} \\) is Not BLUE"
+      ]
+    },
+    {
+      "text": "If X has distribution function \\( F(x) \\) and \\( \\hat{F} \\) is the empirical CDF of X, \\( \\hat{T} \\) estimate parameter and \\( T_{F} \\) is plug-in parameter of \\( \\hat{F}_{.} \\) Which is bootstrap estimate of bias of \\( \\overline{T} \\)?",
+      "options": [
+        "\\( BF(\\hat{T},T_{F})=var(T^{*}) \\)",
+        "\\( BF(\\hat{T},T_{F})=T_{F}-E_{F}(\\hat{T}) \\)",
+        "\\( BF(\\hat{T},T_{F})=E_{F}(\\hat{T})-T_{F} \\)",
+        "\\( \\hat{B}_{F}(\\hat{T},T_{F})=\\frac{1}{B}\\sum(\\hat{T}^{*}-T_{F})^{2} \\)"
+      ]
+    },
+    {
+      "text": "In convolution layer, what's the key benefit of using dilated (atrous) convolutions?",
+      "options": [
+        "Significantly reduce kernel size",
+        "Drastically decrease receptive field",
+        "Increase receptive field gradually",
+        "Reduce parameters"
+      ]
+    },
+    {
+      "text": "In an examination with multiple choice question: P(known) = 0.7, P(guess) = 0.3, P(correct guess) \\( =0.2, \\) by using Bayes theorem, find P(known|correct).",
+      "options": [
+        "7/10",
+        "35/38",
+        "9/10",
+        "18/19"
+      ]
+    }
+  ],
+  "answers": [
+    "D",
+    "C",
+    "D",
+    "B",
+    "B",
+    "X",
+    "C",
+    "D",
+    "B",
+    "A",
+    "D",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B"
+  ]
+}

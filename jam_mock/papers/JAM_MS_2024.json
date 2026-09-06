@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( a_{n}=1+\\frac{1}{2}+\\cdot\\cdot\\cdot+\\frac{1}{n} \\) and \\( b_{n}=\\frac{n^{2}}{2^{n}} \\) for all \\( n\\in\\mathbb{N} \\) Then",
+      "options": [
+        "\\( \\{a_{n}\\} \\) is a Cauchy sequence but \\( \\{b_{n}\\} \\) is NOT a Cauchy sequence",
+        "\\( \\{a_{n}\\} \\) is NOT a Cauchy sequence but \\( \\{b_{n}\\} \\) is a Cauchy sequence",
+        "both \\( \\{a_{n}\\} \\) and \\( \\{b_{n}\\} \\) are Cauchy sequences",
+        "neither \\( \\{a_{n}\\} \\) nor \\( \\{b_{n}\\} \\) is a Cauchy sequence"
+      ]
+    },
+    {
+      "text": "Let \\( f(x,y)=2x^{4}-3y^{2} \\) \\( (x,y)\\in\\mathbb{R}^{2}. \\) Then",
+      "options": [
+        "f has a point of local minimum",
+        "f has a point of local maximum",
+        "f has a saddle point",
+        "f has no point of local minimum, no point of local maximum, and no saddle point"
+      ]
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}a&0\\\\ c&d\\end{pmatrix} \\) be a real matrix, where \\( ad=1 \\) and \\( c\\ne0 \\) If \\( A^{-1}+(adj~A)^{-1}=\\begin{pmatrix}\\alpha&\\beta\\\\ \\gamma&\\delta\\end{pmatrix}, \\) then \\( (\\alpha, \\beta, \\gamma, \\delta) \\) is equal to",
+      "options": [
+        "\\( (a+d,0,0,a+d) \\)",
+        "\\( (a+d,0,c,a+d) \\)",
+        "\\( (a,0,0,d) \\)",
+        "\\( (a,0,c,d) \\)"
+      ]
+    },
+    {
+      "text": "A bag has 5 blue balls and 15 red balls. Three balls are drawn at random from the bag simultaneously. Then the probability that none of the chosen balls is blue equals",
+      "options": [
+        "\\( \\frac{75}{152} \\)",
+        "\\( \\frac{91}{228} \\)",
+        "\\( \\frac{27}{64} \\)",
+        "\\( \\frac{273}{800} \\)"
+      ]
+    },
+    {
+      "text": "Let Y be a continuous random variable such that \\( P(Y > 0)=1 \\) and \\( E(Y)=1. \\) For \\( p\\in(0,1) \\), let \\( \\xi_{p} \\) denote the \\( p^{th} \\) quantile of the probability distribution of the random variable Y. Then which of the following statements is always correct?",
+      "options": [
+        "\\( \\xi_{0.75}\\ge5 \\)",
+        "\\( \\xi_{0.75}\\le4 \\)",
+        "\\( \\xi_{0.25}\\ge4 \\)",
+        "\\( \\xi_{0.25}=2 \\)"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable having the \\( U(-2,3) \\) distribution. Then which of the following statements is correct?",
+      "options": [
+        "\\( 2X+5 \\) has the \\( U(1,10) \\) distribution",
+        "\\( 7-6X \\) has the \\( U(-11,19) \\) distribution",
+        "\\( 3X^{2}+5 \\) has the \\( U(5,32) \\) distribution",
+        "\\( |X| \\) has the \\( U(0,3) \\) distribution"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having the Poisson distribution with mean 1. Let \\( g:\\mathbb{N}\\cup\\{0\\}\\rightarrow\\mathbb{R} \\) be \\( g(x)=\\begin{cases}1,&if~x\\in\\{0,2\\}\\\\ 0,&if~x\\notin\\{0,2\\}\\end{cases}. \\) \\( E(g(X)) \\) is equal to",
+      "options": [
+        "\\( e^{-1} \\)",
+        "\\( 2e^{-1} \\)",
+        "\\( \\frac{5}{2}e^{-1} \\)",
+        "\\( \\frac{3}{2}e^{-1} \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\), let \\( Z_{n} \\) be the smallest order statistic based on a random sample of size n from the \\( U(0,1) \\) distribution. Let \\( nZ_{n}\\xrightarrow{d}Z \\), as \\( n\\rightarrow\\infty \\) for some random variable Z. Then \\( P(Z\\le \\ln 3) \\) is equal to",
+      "options": [
+        "\\( \\frac{3}{4} \\)",
+        "\\( \\frac{2}{3} \\)",
+        "\\( \\frac{1}{3} \\)",
+        "\\( \\frac{1}{4} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{20} \\) be a random sample from the \\( N(5,2) \\) distribution and let \\( Y_{i}=X_{2i}-X_{2i-1} \\) \\( i=1,2,...,10 \\) Then \\( W=\\frac{1}{4}\\Sigma_{i=1}^{10}Y_{i}^{2} \\) has the",
+      "options": [
+        "\\( t_{20} \\) distribution",
+        "\\( \\chi_{20}^{2} \\) distribution",
+        "\\( \\chi_{10}^{2} \\) distribution",
+        "\\( N(250,20) \\) distribution"
+      ]
+    },
+    {
+      "text": "Let \\( x_{1} \\), \\( x_{2} \\), \\( x_{3} \\), \\( x_{4} \\) be the observed values of a random sample from a \\( N(\\mu,\\sigma^{2}) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) and \\( \\sigma\\in(0,\\infty) \\) are unknown parameters. Let \\( \\overline{x} \\) and \\( s=\\sqrt{\\frac{1}{3}\\Sigma_{i=1}^{4}(x_{i}-\\overline{x})^{2}} \\) be the observed sample mean and the sample standard deviation, respectively. For testing \\( H_{0}:\\mu=0 \\) against \\( H_{1}:\\mu\\ne0, \\) the likelihood ratio test of size \\( \\alpha=0.05 \\) rejects \\( H_{0} \\) if and only if \\( \\frac{|\\overline{x}|}{s} > k \\) Then the value of k is",
+      "options": [
+        "\\( \\frac{1}{2}t_{3,0.025} \\)",
+        "\\( t_{3,0.025} \\)",
+        "\\( 2t_{3,0.05} \\)",
+        "\\( \\frac{1}{2}t_{3,0.05} \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\) let \\( a_{n}=\\sqrt{n}\\sin^{2}(\\frac{1}{n})\\cos n \\), and \\( b_{n}=\\sqrt{n}\\sin(\\frac{1}{n^{2}})\\cos n \\). Then",
+      "options": [
+        "the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) converges but the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) does NOT converge",
+        "the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) does NOT converge but the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converges",
+        "both the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) and \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converge",
+        "neither the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) nor the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converges"
+      ]
+    },
+    {
+      "text": "Let \\( f_{i}:\\mathbb{R}\\rightarrow\\mathbb{R} \\) \\( i=1,2 \\), be defined by \\( f_{1}(x)=\\begin{cases}\\sin(\\frac{1}{x})+\\cos(\\frac{1}{x}),&if~x\\ne0\\\\ 0,&if~x=0\\end{cases} \\) and \\( f_{2}(x)=\\begin{cases}x(\\sin(\\frac{1}{x})+\\cos(\\frac{1}{x})),&if~x\\ne0\\\\ 0,&if~x=0\\end{cases} \\) Then",
+      "options": [
+        "\\( f_{1} \\) is continuous at 0 but \\( f_{2} \\) is NOT continuous at 0",
+        "\\( f_{1} \\) is NOT continuous at 0 but \\( f_{2} \\) is continuous at 0",
+        "both \\( f_{1} \\) and \\( f_{2} \\) are continuous at 0",
+        "neither \\( f_{1} \\) nor \\( f_{2} \\) is continuous at 0"
+      ]
+    },
+    {
+      "text": "Let \\( f(x,y)=|xy|+x \\) for all \\( (x,y)\\in\\mathbb{R}^{2} \\) Then the partial derivative of f with respect to x exists",
+      "options": [
+        "at (0,0) but NOT at (0,1)",
+        "at (0,1) but NOT at (0,0)",
+        "at (0,0) and (0,1), both",
+        "neither at (0,0) nor at (0,1)"
+      ]
+    },
+    {
+      "text": "Let \\( f(x)=4x^{2}-\\sin x+\\cos 2x \\) for all \\( x\\in\\mathbb{R} \\). Then f has",
+      "options": [
+        "a point of local maximum",
+        "no point of local minimum",
+        "exactly one point of local minimum",
+        "at least two points of local minima"
+      ]
+    },
+    {
+      "text": "Consider the improper integrals \\( I_{1}=\\int_{1}^{\\infty}\\frac{\\sin t}{t}dt \\) and \\( I_{2}=\\int_{0}^{\\infty}\\frac{\\ln(1+t)}{e^{t}}dt. \\) Then",
+      "options": [
+        "\\( I_{1} \\) converges but \\( I_{2} \\) does NOT converge",
+        "\\( I_{1} \\) does NOT converge but \\( I_{2} \\) converges",
+        "both \\( I_{1} \\) and \\( I_{2} \\) converge",
+        "neither \\( I_{1} \\) nor \\( I_{2} \\) converges"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 3\\times5 \\) matrix defined by \\( A=\\begin{pmatrix}0&1&3&1&2\\\\ 1&6&2&3&4\\\\ 1&8&8&5&8\\end{pmatrix}. \\) Consider the system of linear equations given by \\( A\\begin{pmatrix}x_{1}\\\\ x_{2}\\\\ x_{3}\\\\ x_{4}\\\\ x_{5}\\end{pmatrix}=\\begin{pmatrix}3\\\\ 1\\\\ 1\\\\ 10\\end{pmatrix}, \\) where \\( x_{1} \\), \\( x_{2} \\), \\( x_{3} \\), \\( x_{4} \\), \\( x_{5} \\) are real variables. Then",
+      "options": [
+        "the rank of A is 2 and the given system has a solution",
+        "the rank of A is 2 and the given system does NOT have a solution",
+        "the rank of A is 3 and the given system has a solution",
+        "the rank of A is 3 and the given system does NOT have a solution"
+      ]
+    },
+    {
+      "text": "Let \\( \\Omega=\\{1,2,3,4,5,6\\} \\). Then which of the following classes of sets is an algebra?",
+      "options": [
+        "\\( \\mathcal{F}_{1}=\\{\\emptyset,\\Omega,\\{1,2\\},\\{3,4\\},\\{3,6\\}\\} \\)",
+        "\\( \\mathcal{F}_{2}=\\{\\emptyset,\\Omega,\\{1,2,3\\},\\{4,5,6\\}\\} \\)",
+        "\\( \\mathcal{F}_{3}=\\{\\emptyset,\\Omega,\\{1,2\\},\\{4,5\\},\\{1,2,4,5\\},\\{3,4,5,6\\},\\{1,2,3,6\\}\\} \\)",
+        "\\( \\mathcal{F}_{4}=\\{\\emptyset,\\{4,5\\},\\{1,2,3,6\\}\\} \\)"
+      ]
+    },
+    {
+      "text": "Two fair coins \\( S_{1} \\) and \\( S_{2} \\) are tossed independently once. Let the events E, F and G be defined as follows: E: Head appears on \\( S_{1} \\), F: Head appears on \\( S_{2} \\), G: The same outcome (head or tail) appears on both \\( S_{1} \\) and \\( S_{2} \\). Then which of the following statements is NOT correct?",
+      "options": [
+        "E and F are independent",
+        "F and G are independent",
+        "E and \\( G^{C} \\) are independent",
+        "E, F, and G are mutually independent"
+      ]
+    },
+    {
+      "text": "Let \\( f_{1}(x) \\) be the probability density function of the \\( N(0,1) \\) distribution and \\( f_{2}(x) \\) be the probability density function of the \\( N(0,6) \\) distribution. Let Y be a random variable with probability density function \\( f(x)=0.6~f_{1}(x)+0.4~f_{2}(x),-\\infty < x < \\infty \\) Then \\( Var(Y) \\) is equal to",
+      "options": [
+        "7",
+        "3",
+        "3.5",
+        "1"
+      ]
+    },
+    {
+      "text": "Which of the following functions represents a cumulative distribution function?",
+      "options": [
+        "\\( F_{1}(x)=\\begin{cases}0,&if~x < \\frac{\\pi}{4}\\\\ \\sin x,&if\\frac{\\pi}{4}\\le x < \\frac{3\\pi}{4}\\\\ 1,&if~x\\ge\\frac{3\\pi}{4}\\end{cases} \\)",
+        "\\( F_{2}(x)=\\begin{cases}0,&if~x < 0\\\\ 2~\\sin x,&if~0\\le x < \\frac{\\pi}{4}\\\\ 1,&if~x\\ge\\frac{\\pi}{4}\\end{cases} \\)",
+        "\\( F_{3}(x)=\\begin{cases}0,&if~x < 0\\\\ x,&if~0\\le x < \\frac{1}{3}\\\\ x+\\frac{1}{3},&if\\frac{1}{3}\\le x\\le\\frac{1}{2}\\\\ 1,&if~x > \\frac{1}{2}\\end{cases} \\)",
+        "\\( F_{4}(x)=\\begin{cases}0,&if~x < 0\\\\ \\sqrt{2}\\sin x,&if~0\\le x < \\frac{\\pi}{4}\\\\ 1,&if~x\\ge\\frac{\\pi}{4}\\end{cases} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable such that X and -X have the same distribution. Let \\( Y=X^{2} \\) be a continuous random variable with the probability density function \\( g(y)=\\begin{cases}\\frac{e^{-\\frac{y}{2}}}{\\sqrt{2\\pi y}},&if~y > 0\\\\ 0,&if~y\\le0\\end{cases}. \\) Then \\( E((X-1)^{4}) \\) is equal to",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "text": "Suppose that random variable X has \\( Exp() \\) distribution and, for any \\( x > 0 \\), the conditional distribution of random variable Y, given \\( X=x \\), is \\( N(x,2) \\). Then \\( Var(X+Y) \\) is equal to",
+      "options": [
+        "52",
+        "50",
+        "2",
+        "102"
+      ]
+    },
+    {
+      "text": "Let the random vector (X, Y) have the joint probability density function \\( f(x,y)=\\begin{cases}\\frac{1}{x},&if~0 < y < x < 1\\\\ 0,&otherwise\\end{cases}. \\) Then \\( Cov(X,Y) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{6} \\)",
+        "\\( \\frac{1}{12} \\)",
+        "\\( \\frac{1}{18} \\)",
+        "\\( \\frac{1}{24} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X_{1},Y_{1}),(X_{2},Y_{2}),...,(X_{20},Y_{20}) \\) be a random sample from the \\( N_{2}(0,0,1,1,\\frac{3}{4}) \\) distribution. Define \\( \\overline{X}=\\frac{1}{20}\\Sigma_{i=1}^{20}X_{i} \\) and \\( \\overline{Y}=\\frac{1}{20}\\Sigma_{i=1}^{20}Y_{i} \\). Then \\( Var(\\overline{X}-\\overline{Y}) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{16} \\)",
+        "\\( \\frac{1}{40} \\)",
+        "\\( \\frac{1}{10} \\)",
+        "\\( \\frac{3}{40} \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\) let \\( X_{n} \\) be a random variable having the \\( Bin(n,\\frac{1}{4}) \\) distribution. Then \\( \\lim_{n\\rightarrow\\infty}[P(X_{n}\\le\\frac{2n-\\sqrt{3n}}{8})+P(\\frac{n}{6}\\le X_{n}\\le\\frac{n}{3})] \\) is equal to (You may use \\( \\Phi(0.5)=0.6915 \\), \\( \\Phi(1)=0.8413 \\), \\( \\Phi(1.5)=0.9332 \\), \\( \\Phi(2)=0.9772 \\))",
+      "options": [
+        "1.6915",
+        "1.3085",
+        "1.1587",
+        "0.6915"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be a random sample from the \\( N(3,4) \\) distribution and let \\( Y_{1},Y_{2},...,Y_{15} \\) be a random sample from the \\( N(-3,6) \\) distribution. Assume that the two samples are drawn independently. Define \\( \\overline{X}=\\frac{1}{10}\\Sigma_{i=1}^{10}X_{i} \\) , \\( \\overline{Y}=\\frac{1}{15}\\Sigma_{j=1}^{15}Y_{j} \\) , and \\( S=\\sqrt{\\frac{1}{9}\\Sigma_{i=1}^{10}(X_{i}-\\overline{X})^{2}}. \\) Then the distribution of \\( U=\\frac{\\sqrt{5}(\\overline{X}+\\overline{Y})}{S} \\) is",
+      "options": [
+        "\\( N(0,\\frac{4}{5}) \\)",
+        "\\( \\chi_{9}^{2} \\)",
+        "\\( t_{9} \\)",
+        "\\( t_{23} \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\ge2, \\) let \\( \\epsilon_{1},\\epsilon_{2},...,\\epsilon_{n} \\) be i.i.d. random variables having the \\( N(0,1) \\) distribution. Consider n independent random variables \\( Y_{1},Y_{2},...,Y_{n} \\) defined by \\( Y_{i}=\\beta i+\\epsilon_{i} \\), \\( i=1,2,...,n \\), where \\( \\beta\\in\\mathbb{R} \\) Define \\( \\overline{Y}=\\frac{1}{n}\\sum_{i=1}^{n}Y_{i}, \\) \\( T_{1}=\\frac{2\\overline{Y}}{n+1} \\) , and \\( T_{2}=\\frac{1}{n}\\sum_{i=1}^{n}\\frac{Y_{i}}{i}. \\) Then which of the following statements is NOT correct?",
+      "options": [
+        "\\( T_{1} \\) is an unbiased estimator of \\( \\beta \\)",
+        "\\( T_{2} \\) is an unbiased estimator of \\( \\beta \\)",
+        "\\( Var(T_{1}) < Var(T_{2}) \\)",
+        "\\( Var(T_{1})=Var(T_{2}) \\)"
+      ]
+    },
+    {
+      "text": "A biased coin, with probability of head as p, is tossed m times independently. It is known that \\( p\\in\\{\\frac{1}{4},\\frac{3}{4}\\} \\) and \\( m\\in\\{3,5\\} \\). If 3 heads are observed in these m tosses, then which of the following statements is correct?",
+      "options": [
+        "\\( (3,\\frac{3}{4}) \\) is a maximum likelihood estimator of \\( (m,p) \\)",
+        "\\( (5,\\frac{1}{4}) \\) is a maximum likelihood estimator of \\( (m,p) \\)",
+        "\\( (5,\\frac{3}{4}) \\) is a maximum likelihood estimator of \\( (m,p) \\)",
+        "Maximum likelihood estimator of \\( (m,p) \\) is NOT unique"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from an \\( Exp(\\lambda) \\) distribution, where \\( \\lambda\\in\\{1,2\\} \\). For testing \\( H_{0}:\\lambda=1 \\) against \\( H_{1}:\\lambda=2 \\), the most powerful test of size \\( \\alpha \\), \\( \\alpha\\in(0,1) \\), will reject \\( H_{0} \\) if and only if",
+      "options": [
+        "\\( \\Sigma_{i=1}^{n}X_{i}\\le\\frac{1}{2}\\chi_{2n,1-\\alpha}^{2} \\)",
+        "\\( \\Sigma_{i=1}^{n}X_{i}\\ge2~\\chi_{2n,1-\\alpha}^{2} \\)",
+        "\\( \\Sigma_{i=1}^{n}X_{i}\\le\\frac{1}{2}\\chi_{n,1-\\alpha}^{2} \\)",
+        "\\( \\Sigma_{i=1}^{n}X_{i}\\ge2~\\chi_{n,1-\\alpha}^{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be a random sample from a \\( N(0,\\sigma^{2}) \\) distribution, where \\( \\sigma > 0 \\) is unknown. For testing \\( H_{0}:\\sigma^{2}\\le1 \\) against \\( H_{1}:\\sigma^{2} > 1 \\), a test of size \\( \\alpha=0.05 \\) rejects \\( H_{0} \\) if and only if \\( \\Sigma_{i=1}^{10}X_{i}^{2} > 18.307 \\). Let \\( \\gamma \\) be the power of this test, at \\( \\sigma^{2}=2 \\) Then \\( \\gamma \\) lies in the interval (You may use \\( \\chi_{10,0.05}^{2}=18.307 \\), \\( \\chi_{10,0.1}^{2}=15.9872, \\) \\( \\chi_{10,0.25}^{2}=12.5489 \\), \\( \\chi_{10,0.5}^{2}=9.3418 \\) \\( \\chi_{10,0.75}^{2}=6.7372 \\), \\( \\chi_{10,0.9}^{2}=4.8652 \\), \\( \\chi_{10,0.95}^{2}=3.9403, \\) \\( \\chi_{10,0.975}^{2}=3.247) \\)",
+      "options": [
+        "(0.50, 0.75)",
+        "(0.75, 0.90)",
+        "(0.90, 0.95)",
+        "(0.95, 0.975)"
+      ]
+    },
+    {
+      "text": "Let \\( a_{1}=1 \\), \\( a_{n+1}=a_{n}(\\frac{\\sqrt{n}+\\sin n}{n}) \\) and \\( b_{n}=a_{n}^{2} \\) for all \\( n\\in\\mathbb{N}. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) converges",
+        "the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converges",
+        "the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) converges but the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) does NOT converge",
+        "neither the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) nor the series \\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converges"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a twice differentiable function such that \\( f(0)=0 \\), \\( f(2)=4, \\) \\( f(4)=4 \\) and \\( f(8)=12. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( f^{\\prime}(x)\\le1 \\) for all \\( x\\in[0,2] \\)",
+        "\\( f^{\\prime}(x_{1}) > 1 \\) for some \\( x_{1}\\in[0,2] \\)",
+        "\\( f^{\\prime}(x_{2}) > 1 \\) for some \\( x_{2}\\in[4,8] \\)",
+        "\\( f^{\\prime\\prime}(x_{3})=0 \\) for some \\( x_{3}\\in[0,8] \\)"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 3\\times3 \\) real matrix. Suppose that 1 and 2 are characteristic roots of A, and 12 is a characteristic root of \\( A+A^{2}. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( det(A)\\ne0 \\)",
+        "\\( det(A+A^{2})\\ne0 \\)",
+        "\\( det(A)=0 \\)",
+        "trace of \\( (A+A^{2}) \\) is 20"
+      ]
+    },
+    {
+      "text": "Consider four dice \\( D_{1} \\), \\( D_{2} \\) \\( D_{3} \\), and \\( D_{4} \\), each having six faces marked as follows:\n\nDie Marks on faces\n\\( D_{1} \\) 4, 4, 4, 4, 0, 0\n\\( D_{2} \\) 3, 3, 3, 3, 3, 3\n\\( D_{3} \\) 6, 6, 2, 2, 2, 2\n\\( D_{4} \\) 5, 5, 5, 1, 1, 1\n\nIn each roll of a die, each of its six faces is equally likely to occur. Suppose that each of these four dice is rolled once, and the marks on their upper faces are noted. Let the four rolls be independent. If \\( X_{i} \\) denotes the mark on the upper face of the die \\( D_{i} \\), \\( i=1,2,3,4 \\) , then which of the following statements is/are correct?",
+      "options": [
+        "\\( P(X_{1} > X_{2})=\\frac{2}{3} \\)",
+        "\\( P(X_{3} > X_{4})=\\frac{2}{3} \\)",
+        "\\( P(X_{2} > X_{3})=\\frac{1}{3} \\)",
+        "The events \\( \\{X_{1} > X_{2}\\} \\) and \\( \\{X_{2} > X_{3}\\} \\) are independent"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable with a probability density function f and the moment generating function \\( M(t) \\) Suppose that \\( f(x)=f(-x) \\) for all \\( x\\in\\mathbb{R} \\) and the moment generating function \\( M(t) \\) exists for \\( t\\in(-1,1) \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( P(X=-X)=1 \\)",
+        "0 is the median of X",
+        "\\( M(t)=M(-t) \\) for all \\( t\\in(-1,1) \\)",
+        "\\( E(X)=1 \\)"
+      ]
+    },
+    {
+      "text": "Let X and Y be independent random variables having \\( Bin(18,0.5) \\) and \\( Bin(20,0.5) \\) distributions, respectively. Further, let \\( U=\\min\\{X,Y\\} \\) and \\( V=\\max\\{X,Y\\} \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( E(U+V)=19 \\)",
+        "\\( E(|X-Y|)=E(V-U) \\)",
+        "\\( Var(U+V)=16 \\)",
+        "\\( 38-(X+Y) \\) has \\( Bin(38,0.5) \\) distribution"
+      ]
+    },
+    {
+      "text": "Let X and Y be continuous random variables having the joint probability density function \\( f(x,y)=\\begin{cases}e^{-x},&if~0\\le y < x < \\infty\\\\ 0,&otherwise\\end{cases}. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( P(Y^{2}=3X)=0 \\)",
+        "\\( P(X > 2Y)=\\frac{1}{2} \\)",
+        "\\( P(X-Y\\ge1)=e^{-1} \\)",
+        "\\( P(X > \\ln 2|Y > \\ln 3)=0 \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\ge2 \\), let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from a distribution with \\( E(X_{1})=0 \\), \\( Var(X_{1})=1 \\) and \\( E(X_{1}^{4}) < \\infty. \\) Let \\( \\overline{X}_{n}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i} \\) and \\( S_{n}^{2}=\\frac{1}{n-1}\\sum_{i=1}^{n}(X_{i}-\\overline{X}_{n})^{2}. \\) Then which of the following statements is/are always correct?",
+      "options": [
+        "\\( E(S_{n}^{2})=1 \\) for all \\( n\\ge2 \\)",
+        "\\( \\sqrt{n}\\overline{X}_{n}\\rightarrow Z \\) as \\( n\\rightarrow\\infty \\), where Z has the \\( N(0,1) \\) distribution",
+        "\\( \\overline{X}_{n} \\) and \\( S_{n}^{2} \\) are independently distributed for all \\( n\\ge2 \\)",
+        "\\( \\frac{1}{n}\\sum_{i=1}^{n}X_{i}^{2}\\rightarrow2 \\) as \\( n\\rightarrow\\infty \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{50} \\) be a random sample from a \\( N(0,\\sigma^{2}) \\) distribution, where \\( \\sigma > 0 \\) Define \\( \\overline{X}_{e}=\\frac{1}{25}\\sum_{i=1}^{25}X_{2i} \\) , \\( \\overline{X}_{o}=\\frac{1}{25}\\sum_{i=1}^{25}X_{2i-1}, \\) \\( S_{e}=\\sqrt{\\frac{1}{24}\\sum_{i=1}^{25}(X_{2i}-\\overline{X}_{e})^{2}} \\) and \\( S_{o}=\\sqrt{\\frac{1}{24}\\sum_{i=1}^{25}(X_{2i-1}-\\overline{X}_{o})^{2}}. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( \\frac{5\\overline{X}_{e}}{S_{e}} \\) has \\( t_{24} \\) distribution",
+        "\\( \\frac{5(\\overline{X}_{e}+\\overline{X}_{0})}{\\sqrt{S_{e}^{2}+S_{0}^{2}}} \\) has \\( t_{49} \\) distribution",
+        "\\( \\frac{49S_{0}^{2}}{\\sigma^{2}} \\) has \\( \\chi_{49}^{2} \\) distribution",
+        "\\( \\frac{S_{e}^{2}}{S_{o}^{2}} \\) has \\( F_{24,24} \\) distribution"
+      ]
+    },
+    {
+      "text": "Let \\( \\theta_{0} \\) and \\( \\theta_{1} \\) be real constants such that \\( \\theta_{1} > \\theta_{0} \\) Suppose that a random sample is taken from a \\( N(\\theta,1) \\) distribution, \\( \\theta\\in\\mathbb{R}. \\) For testing \\( H_{0}:\\theta=\\theta_{0} \\) against \\( H_{1}:\\theta=\\theta_{1} \\) at level 0.05, let \\( \\alpha \\) and \\( \\beta \\) denote the size and the power, respectively, of the most powerful test, \\( \\psi_{0} \\). Then which of the following statements is/are correct?",
+      "options": [
+        "\\( \\beta < \\alpha \\)",
+        "The test \\( \\psi_{0} \\) is the uniformly most powerful test of level \\( \\alpha \\) for testing \\( H_{0}: \\theta=\\theta_{0} \\) against \\( H_{1}:\\theta > \\theta_{0} \\)",
+        "\\( \\alpha < \\beta \\)",
+        "The test \\( \\psi_{0} \\) is the uniformly most powerful test of level \\( \\alpha \\) for testing \\( H_{0}: \\theta=\\theta_{0} \\) against \\( H_{1}:\\theta < \\theta_{0} \\)"
+      ]
+    },
+    {
+      "text": "The radius of convergence of the power series \\( \\Sigma_{n=0}^{\\infty}\\frac{2n(x+3)^{n}}{5^{n}} \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( f(x)=\\int_{-1}^{x^{2}-2x}e^{t^{2}-t}dt \\) for all \\( x\\in\\mathbb{R} \\). If f is decreasing on (0, m) and increasing on (m, \\( \\infty \\)), then the value of m is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( V=\\{(x_{1},x_{2},x_{3},x_{4})\\in\\mathbb{R}^{4}:x_{1}=x_{2}\\}. \\) Consider V as a subspace of \\( \\mathbb{R}^{4} \\) over the real field. Then the dimension of V is equal to (answer in integer)"
+    },
+    {
+      "text": "If 12 fair dice are independently rolled, then the probability of obtaining at least two sixes is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let X be a random variable with the moment generating function \\( M(t)=\\frac{(1+3e^{t})^{2}}{16} \\) \\( -\\infty < t < \\infty \\) Let \\( \\alpha=E(X)-Var(X) \\). Then the value of \\( 8\\alpha \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N}, \\) let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from the Cauchy distribution with probability density function \\( f(x)=\\frac{1}{\\pi(1+x^{2})},-\\infty < x < \\infty. \\) Let \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be defined by \\( g(x)=\\begin{cases}x,&if-1000\\le x\\le1000\\\\ 0,&otherwise\\end{cases} \\) Let \\( \\alpha=\\lim_{n\\rightarrow\\infty}P(\\frac{1}{n^{\\frac{3}{4}}}\\sum_{i=1}^{n}g(X_{i}) > \\frac{1}{2}). \\) Then \\( 100\\alpha \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N}, \\) let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from the \\( F_{20,40} \\) distribution. Then, as \\( n\\rightarrow\\infty \\), \\( \\frac{1}{n}\\sum_{i=1}^{n}\\frac{1}{X_{i}} \\) converges in probability to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be a random sample from the \\( Exp(1) \\) distribution. Define \\( W=\\max\\{e^{-X_{1}},e^{-X_{2}},...,e^{-X_{10}}\\}. \\) \\( 22E(W) \\) is equal to"
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\) be i.i.d. random variables from a continuous distribution having probability density function \\( f(x)=\\begin{cases}\\frac{1}{2x^{3}},&if~x > \\frac{1}{2}\\\\ 0,&if~x\\le\\frac{1}{2}\\end{cases} \\) Let \\( X_{(1)}=\\min\\{X_{1},X_{2},X_{3}\\} \\). Then the value of \\( 10E(X_{(1)}) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Suppose that the lifetimes (in months) of bulbs manufactured by a company have an \\( Exp(\\lambda) \\) distribution, where \\( \\lambda > 0 \\) A random sample of size 10 taken from the bulbs manufactured by the company yields the sample mean lifetime \\( \\overline{x}=3.52 \\) months. Then the uniformly minimum variance unbiased estimate of \\( \\frac{1}{\\lambda} \\) based on this sample is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "The value of \\( \\lim_{n\\rightarrow\\infty}n(\\sin\\frac{1}{2n}-\\frac{1}{2}e^{-\\frac{1}{n}}+\\frac{1}{2}) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "The value of the integral \\( \\int_{0}^{2}\\int_{x}^{\\sqrt{8-x^{2}}}\\frac{3\\sqrt{x^{2}+y^{2}}}{\\sqrt{8}\\pi}dy~dx \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "For some \\( a\\le0 \\) and \\( b\\in\\mathbb{R} \\), let \\( A=\\begin{pmatrix}0&a&b\\\\ -\\frac{1}{\\sqrt{2}}&\\frac{1}{\\sqrt{6}}&\\frac{1}{\\sqrt{3}}\\\\ \\frac{1}{\\sqrt{2}}&\\frac{1}{\\sqrt{6}}&\\frac{1}{\\sqrt{3}}\\end{pmatrix}. \\) If A is an orthogonal matrix, then the value of \\( a\\sqrt{6}+4b\\sqrt{3} \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Two factories \\( F_{1} \\) and \\( F_{2} \\) produce cricket bats that are labelled. Any randomly chosen bat produced by factory \\( F_{1} \\) is defective with probability 0.5 and any randomly chosen bat produced by factory \\( F_{2} \\) is defective with probability 0.1. One of the factories is chosen at random, and two bats are randomly purchased from the chosen factory. Let the labels on these purchased bats be \\( B_{1} \\) and \\( B_{2} \\). If \\( B_{1} \\) is found to be defective, then the conditional probability that \\( B_{2} \\) is also defective is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let X be a discrete random variable with \\( P(X\\in\\{-5,-3,0,3,5\\})=1 \\) Suppose that \\( P(X=-3)=P(X=-5) \\), \\( P(X=3)=P(X=5) \\) and \\( P(X > 0)=P(X=0)=P(X < 0) \\). Then the value of \\( 12P(X=3) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Consider a coin for which the probability of obtaining head in a single toss is \\( \\frac{1}{3} \\) Sunita tosses the coin once. If head appears, she receives a random amount of X rupees, where X has the \\( Exp(\\frac{1}{9}) \\) distribution. If tail appears, she loses a random amount of Y rupees, where Y has the \\( Exp(\\frac{1}{3}) \\) distribution. Her expected gain (in rupees) is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( \\Theta \\) be a random variable having \\( U(0,2\\pi) \\) distribution. Let \\( X=\\cos\\Theta \\) and \\( Y=\\sin~\\Theta \\) Let p be the correlation coefficient between X and Y. Then 100p is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be a random sample from a \\( U(-\\theta,\\theta) \\) distribution, where \\( \\theta\\in(0,\\infty) \\). Let \\( X_{(10)}=\\max\\{X_{1},X_{2},...,X_{10}\\} \\) and \\( X_{(1)}=\\min\\{X_{1},X_{2},...,X_{10}\\} \\) If the observed values of \\( X_{(10)} \\) and \\( X_{(1)} \\) are 8 and 10, respectively, then the maximum likelihood estimate of \\( \\theta \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Suppose that the weights (in kgs) of six months old babies, monitored at a healthcare facility, have \\( N(\\mu,\\sigma^{2}) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are unknown parameters. Let \\( X_{1},X_{2},...,X_{9} \\) be a random sample of the weights of such babies. Let \\( \\overline{X}=\\frac{1}{9}\\Sigma_{i=1}^{9}X_{i} \\) and \\( S=\\sqrt{\\frac{1}{8}\\Sigma_{i=1}^{9}(X_{i}-\\overline{X})^{2}} \\) and let a 95% confidence interval for \\( \\mu \\) based on t-distribution be of the form \\( (\\overline{X}-h(S),\\overline{X}+h(S)), \\) for an appropriate function h of random variable S. If the observed values of X and \\( S^{2} \\) are 9 and 9.5, respectively, then the width of the confidence interval is equal to (round off to 2 decimal places) (You may use \\( t_{9,0.025}=2.262, \\) \\( t_{8,0.025}=2.306, \\) \\( t_{9,0.05}=1.833 \\) , \\( t_{8,0.05}=1.86) \\)"
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\) be a random sample from a Poisson distribution with mean \\( \\lambda, \\lambda > 0 \\) For testing \\( H_{0}:\\lambda=\\frac{1}{8} \\) against \\( H_{1} \\): \\( \\lambda=1 \\), a test rejects \\( H_{0} \\) if and only if \\( X_{1}+X_{2}+X_{3} > 1 \\) The power of this test is equal to (round off to 2 decimal places)"
+    }
+  ],
+  "answers": [
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "B",
+    "D",
+    "B",
+    "D",
+    "B",
+    "D",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "A",
+    "A",
+    "A,B",
+    "B,C,D",
+    "A,B,D",
+    "A,B,D",
+    "B,C",
+    "A,B,D",
+    "A,B,C",
+    "A,B",
+    "A,D",
+    "B,C",
+    [
+      5,
+      5
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      0.6,
+      0.65
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1.0,
+      1.2
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      3.5,
+      3.55
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0.42,
+      0.44
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      4.7,
+      4.8
+    ],
+    [
+      0.79,
+      0.81
+    ]
+  ]
+}

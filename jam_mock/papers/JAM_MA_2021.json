@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( 0 < \\alpha < 1 \\) be a real number. The number of differentiable functions \\( y:[0,1] \\) having continuous derivative on [0, 1] and satisfying \\( y'(t)=(y(t))^{\\alpha}. \\) \\( t\\in[0,1], \\) \\( y(0)=0 \\) is",
+      "options": [
+        "exactly one.",
+        "exactly two.",
+        "finite but more than two.",
+        "infinite"
+      ]
+    },
+    {
+      "text": "Let \\( P:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a continuous function such that \\( P(x) > 0 \\) for all \\( x\\in\\mathbb{R}. \\) Let y be a twice differentiable function on \\( \\mathbb{R} \\) satisfying \\( y''(x)+P(x)y'(x)-y(x)=0 \\) for all \\( x\\in\\mathbb{R} \\) Suppose that there exist two real numbers a, \\( b(a < b) \\) such that \\( y(a)=y(b)=0. \\) Then",
+      "options": [
+        "\\( y(x)=0 \\) for all \\( x\\in[a,b] \\)",
+        "\\( y(x) > 0 \\) for all \\( x\\in(a,b). \\)",
+        "\\( y(x) < 0 \\) for all \\( x\\in(a,b) \\)",
+        "\\( y(x) \\) changes sign on (a, b)."
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a continuous function satisfying \\( f(x)=f(x+1) \\) for all \\( x\\in\\mathbb{R} \\) Then",
+      "options": [
+        "f is not necessarily bounded above.",
+        "there exists a unique \\( x_{0}\\in\\mathbb{R} \\) such that \\( f(x_{0}+\\pi)=f(x_{0}). \\)",
+        "there is no \\( x_{0}\\in\\mathbb{R} \\) such that \\( f(x_{0}+\\pi)=f(x_{0}). \\)",
+        "there exist infinitely many \\( x_{0}\\in\\mathbb{R} \\) such that \\( f(x_{0}+\\pi)=f(x_{0}). \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a continuous function such that for all \\( x\\in\\mathbb{R} \\) \\( \\int_{0}^{1}f(xt)dt=0. \\) (*) Then",
+      "options": [
+        "f must be identically 0 on the whole of \\( \\mathbb{R}. \\)",
+        "there is an f satisfying (*) that is identically 0 on (0, 1) but not identically zero on the whole of \\( \\mathbb{R}. \\)",
+        "there is an f satisfying (*) that takes both positive and negative values.",
+        "there is an f satisfying (*) that is 0 at infinitely many points, but is not identically zero."
+      ]
+    },
+    {
+      "text": "Let p and t be positive real numbers. Let \\( D_{t} \\) be the closed disc of radius t centered at (0,0), i.e., \\( D_{t}=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2}\\le t^{2}\\} \\) Define \\( I(p,t)=\\iint_{D_{t}}\\frac{dxdy}{(p^{2}+x^{2}+y^{2})^{p}}. \\) Then \\( \\lim_{t\\rightarrow\\infty}I(p,t) \\) is finite",
+      "options": [
+        "only if \\( p > 1 \\)",
+        "only if \\( p=1. \\)",
+        "only if \\( p < 1. \\)",
+        "for no value of p."
+      ]
+    },
+    {
+      "text": "How many elements of the group \\( \\mathbb{Z}_{50} \\) have order 10?",
+      "options": [
+        "10",
+        "4",
+        "5",
+        "8"
+      ]
+    },
+    {
+      "text": "For every \\( n\\in\\mathbb{N} \\) let \\( f_{n}:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a function. From the given choices, pick the statement that is the negation of \"For every \\( x\\in\\mathbb{R} \\) and for every real number \\( \\epsilon > 0 \\), there exists an integer \\( N > 0 \\) such that \\( \\sum_{i=1}^{p}|f_{N+i}(x)| < \\epsilon \\) for every integer \\( p > 0. \\)\"",
+      "options": [
+        "For every \\( x\\in\\mathbb{R} \\) and for every real number \\( \\epsilon > 0 \\) there does not exist any integer \\( N > 0 \\) such that \\( \\sum_{i=1}^{p}|f_{N+i}(x)| < \\epsilon \\) for every integer \\( p > 0. \\)",
+        "For every \\( x\\in\\mathbb{R} \\) and for every real number \\( \\epsilon > 0 \\) there exists an integer \\( N > 0 \\) such that \\( \\sum_{i=1}^{p}|f_{N+i}(x)|\\ge\\epsilon \\) for some integer \\( p > 0. \\)",
+        "There exists \\( x\\in\\mathbb{R} \\) and there exists a real number \\( \\epsilon > 0 \\) such that for every integer \\( N > 0, \\) there exists an integer \\( p > 0 \\) for which the inequality \\( \\sum_{i=1}^{p}|f_{N+i}(x)|\\ge\\epsilon \\) holds.",
+        "There exists \\( x\\in\\mathbb{R} \\) and there exists a real number \\( \\epsilon > 0 \\) such that for every integer \\( N > 0 \\) and for every integer \\( p > 0 \\) the inequality \\( \\sum_{i=1}^{p}|f_{N+i}(x)|\\ge\\epsilon \\) holds."
+      ]
+    },
+    {
+      "text": "Which one of the following subsets of \\( \\mathbb{R} \\) has a non-empty interior?",
+      "options": [
+        "The set of all irrational numbers in \\( \\mathbb{R}. \\)",
+        "The set \\( \\{a\\in\\mathbb{R}:sin(a)=1\\}. \\)",
+        "The set \\( \\{b\\in\\mathbb{R}:x^{2}+bx+1=0 \\) has distinct roots\\}.",
+        "The set of all rational numbers in \\( \\mathbb{R}. \\)"
+      ]
+    },
+    {
+      "text": "For an integer \\( k\\ge0, \\) let \\( P_{k} \\) denote the vector space of all real polynomials in one variable of degree less than or equal to k. Define a linear transformation \\( T:P_{2}\\longrightarrow P_{3} \\) by \\( Tf(x)=f''(x)+xf(x). \\) Which one of the following polynomials is not in the range of T?",
+      "options": [
+        "\\( x+x^{2} \\)",
+        "\\( x^{2}+x^{3}+2 \\)",
+        "\\( x+x^{3}+2 \\)",
+        "\\( x+1 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( n > 1 \\) be an integer. Consider the following two statements for an arbitrary \\( n\\times n \\) matrix A with complex entries. I. If \\( A^{k}=I_{n} \\) for some integer \\( k\\ge1 \\) then all the eigenvalues of A are \\( k^{th} \\) roots of unity. II. If, for some integer \\( k\\ge1, \\) all the eigenvalues of A are \\( k^{th} \\) roots of unity, then \\( A^{k}=I_{n}. \\) Then",
+      "options": [
+        "both I and II are TRUE.",
+        "I is TRUE but II is FALSE.",
+        "I is FALSE but II is TRUE.",
+        "neither I nor II is TRUE."
+      ]
+    },
+    {
+      "text": "Let \\( M_{n}(\\mathbb{R}) \\) be the real vector space of all \\( n\\times n \\) matrices with real entries, \\( n\\ge2. \\) Let \\( A\\in M_{n}(\\mathbb{R}) \\) Consider the subspace W of \\( M_{n}(\\mathbb{R}) \\) spanned by \\( \\{I_{n},A,A^{2},...\\}. \\) Then dimension of W over \\( \\mathbb{R} \\) is necessarily",
+      "options": [
+        "\\( \\infty. \\)",
+        "\\( n^{2}. \\)",
+        "n.",
+        "at most n."
+      ]
+    },
+    {
+      "text": "Let y be the solution of \\( (1+x)y''(x)+y'(x)-\\frac{1}{1+x}y(x)=0, \\) \\( x\\in(-1,\\infty), \\) \\( y(0)=1 \\), \\( y'(0)=0. \\) Then",
+      "options": [
+        "y is bounded on \\( (0,\\infty). \\)",
+        "y is bounded on \\( (-1,0]. \\)",
+        "\\( y(x)\\ge2 \\) on \\( (-1,\\infty). \\)",
+        "y attains its minimum at \\( x=0. \\)"
+      ]
+    },
+    {
+      "text": "Consider the surface \\( S=\\{(x,y,xy)\\in\\mathbb{R}^{3}:x^{2}+y^{2}\\le1\\} \\). Let \\( \\vec{F}=y\\hat{i}+x\\hat{j}+\\hat{k}. \\) If \\( \\hat{n} \\) is the continuous unit normal field to the surface S with positive z-component, then \\( \\iint_{S}\\vec{F}\\cdot\\hat{n}dS \\) equals",
+      "options": [
+        "\\( \\frac{\\pi}{4}. \\)",
+        "\\( \\frac{\\pi}{2}. \\)",
+        "\\( \\pi. \\)",
+        "\\( 2\\pi. \\)"
+      ]
+    },
+    {
+      "text": "I. The group \\( (\\mathbb{Q},+) \\) has no proper subgroup of finite index. II. The group \\( (\\mathbb{C}\\backslash\\{0\\},\\cdot) \\) has no proper subgroup of finite index. Which one of the following statements is true?",
+      "options": [
+        "Both I and II are TRUE.",
+        "I is TRUE but II is FALSE.",
+        "II is TRUE but I is FALSE.",
+        "Neither I nor II is TRUE."
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{N}\\rightarrow\\mathbb{N} \\) be a bijective map such that \\( \\sum_{n=1}^{\\infty}\\frac{f(n)}{n^{2}} < +\\infty. \\) The number of such bijective maps is",
+      "options": [
+        "exactly one.",
+        "zero.",
+        "finite but more than one.",
+        "infinite."
+      ]
+    },
+    {
+      "text": "Define \\( S=\\lim_{n\\rightarrow\\infty}(1-\\frac{1}{2^{2}})(1-\\frac{1}{3^{2}})\\cdot\\cdot\\cdot(1-\\frac{1}{n^{2}}) \\) Then",
+      "options": [
+        "\\( S=1/2. \\)",
+        "\\( S=1/4. \\)",
+        "\\( S=1. \\)",
+        "\\( S=3/4. \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be an infinitely differentiable function such that for all a, \\( b\\in\\mathbb{R} \\) with \\( a < b \\), \\( \\frac{f(b)-f(a)}{b-a}=f'(\\frac{a+b}{2}) \\) . Then",
+      "options": [
+        "f must be a polynomial of degree less than or equal to 2.",
+        "f must be a polynomial of degree greater than 2.",
+        "f is not a polynomial.",
+        "f must be a linear polynomial."
+      ]
+    },
+    {
+      "text": "Consider the function \\( f(x)=\\begin{cases}1&ifx\\in(\\mathbb{R}\\backslash\\mathbb{Q})\\cup\\{0\\},\\\\ 1-\\frac{1}{p}&if~x=\\frac{n}{p},n\\in\\mathbb{Z}\\backslash\\{0\\},~p\\in\\mathbb{N}~and~gcd(n,p)=1.\\end{cases} \\) Then",
+      "options": [
+        "all \\( x\\in\\mathbb{Q}\\backslash\\{0\\} \\) are strict local minima for f.",
+        "f is continuous at all \\( x\\in\\mathbb{Q} \\)",
+        "f is not continuous at all \\( x\\in\\mathbb{R}\\backslash\\mathbb{Q}. \\)",
+        "f is not continuous at \\( x=0 \\)"
+      ]
+    },
+    {
+      "text": "Consider the family of curves \\( x^{2}-y^{2}=ky \\) with parameter \\( k\\in\\mathbb{R}. \\) The equation of the orthogonal trajectory to this family passing through \\( (1,1) \\) is given by",
+      "options": [
+        "\\( x^{3}+3xy^{2}=4. \\)",
+        "\\( x^{2}+2xy=3. \\)",
+        "\\( y^{2}+2x^{2}y=3 \\)",
+        "\\( x^{3}+2xy^{2}=3 \\) ."
+      ]
+    },
+    {
+      "text": "Which one of the following statements is true?",
+      "options": [
+        "Exactly half of the elements in any even order subgroup of \\( S_{5} \\) must be even permutations.",
+        "Any abelian subgroup of \\( S_{5} \\) is trivial.",
+        "There exists a cyclic subgroup of \\( S_{5} \\) of order 6.",
+        "There exists a normal subgroup of \\( S_{5} \\) of index 7."
+      ]
+    },
+    {
+      "text": "Let \\( f:[0,1]\\rightarrow[0,\\infty) \\) be a continuous function such that \\( (f(t))^{2} < 1+2\\int_{0}^{t}f(s)ds, \\) for all \\( t\\in[0,1]. \\) Then",
+      "options": [
+        "\\( f(t) < 1+t \\) for all \\( t\\in[0,1]. \\)",
+        "\\( f(t) > 1+t \\) for all \\( t\\in[0,1]. \\)",
+        "\\( f(t)=1+t \\) for all \\( t\\in[0,1]. \\)",
+        "\\( f(t) < 1+\\frac{t}{2} \\) for all \\( t\\in[0,1]. \\)"
+      ]
+    },
+    {
+      "text": "Let A be an \\( n\\times n \\) invertible matrix and C be an \\( n\\times n \\) nilpotent matrix. If \\( X=\\begin{pmatrix}X_{11}&X_{12}\\\\ X_{21}&X_{22}\\end{pmatrix} \\) is a \\( 2n\\times2n \\) matrix (each \\( X_{ij} \\) being \\( n\\times n \\)) that commutes with the \\( 2n\\times2n \\) matrix B defined by \\( \\begin{pmatrix}A&0\\\\ 0&C\\end{pmatrix}, \\) then",
+      "options": [
+        "\\( X_{11} \\) and \\( X_{22} \\) are necessarily zero matrices.",
+        "\\( X_{12} \\) and \\( X_{21} \\) are necessarily zero matrices.",
+        "\\( X_{11} \\) and \\( X_{21} \\) are necessarily zero matrices.",
+        "\\( X_{12} \\) and \\( X_{22} \\) are necessarily zero matrices."
+      ]
+    },
+    {
+      "text": "Let \\( D\\subseteq\\mathbb{R}^{2} \\) be defined by \\( D=\\mathbb{R}^{2}\\backslash\\{(x,0):x\\in\\mathbb{R}\\} \\). Consider the function \\( f:D\\rightarrow\\mathbb{R} \\) defined by \\( f(x,y)=x~sin(\\frac{1}{y}). \\) Then",
+      "options": [
+        "f is a discontinuous function on D.",
+        "f is a continuous function on D and cannot be extended continuously to any point outside D.",
+        "f is a continuous function on D and can be extended continuously to \\( D\\cup\\{(0,0)\\} \\)",
+        "f is a continuous function on D and can be extended continuously to the whole of \\( \\mathbb{R}^{2}. \\)"
+      ]
+    },
+    {
+      "text": "Which one of the following statements is true?",
+      "options": [
+        "\\( (\\mathbb{Z}, +) \\) is isomorphic to \\( (\\mathbb{R},+). \\)",
+        "\\( (\\mathbb{Z}, +) \\) is isomorphic to \\( (\\mathbb{Q},+). \\)",
+        "\\( (\\mathbb{Q}\\times\\mathbb{Z},+) \\) is isomorphic to \\( (\\mathbb{Q}/2\\mathbb{Z},+) \\)",
+        "\\( (\\mathbb{Q}/\\mathbb{Z},+) \\) is isomorphic to \\( (\\mathbb{Q},+). \\)"
+      ]
+    },
+    {
+      "text": "Let y be a twice differentiable function on \\( \\mathbb{R} \\) satisfying \\( y''(x)=2+e^{-|x|}, \\) \\( x\\in\\mathbb{R} \\) \\( y(0)=-1 \\) \\( y'(0)=0 \\) Then",
+      "options": [
+        "\\( y=0 \\) has exactly one root.",
+        "\\( y=0 \\) has exactly two roots.",
+        "\\( y=0 \\) has more than two roots.",
+        "there exists an \\( x_{0}\\in\\mathbb{R} \\) such that \\( y(x_{0})\\ge y(x) \\) for all \\( x\\in\\mathbb{R}. \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:[0,1]\\rightarrow[0,1] \\) be a non-constant continuous function such that \\( f\\circ f=f. \\) Define \\( E_{f}=\\{x\\in[0,1]:f(x)=x\\} \\) Then",
+      "options": [
+        "\\( E_{f} \\) is neither open nor closed.",
+        "\\( E_{f} \\) is an interval.",
+        "\\( E_{f} \\) is empty.",
+        "\\( E_{f} \\) need not be an interval."
+      ]
+    },
+    {
+      "text": "Let g be an element of \\( S_{7} \\) such that g commutes with the element (2, 6, 4, 3). The number of such g is",
+      "options": [
+        "6.",
+        "12.",
+        "24.",
+        "48."
+      ]
+    },
+    {
+      "text": "Let G be a finite abelian group of odd order. Consider the following two statements: I. The map \\( f:G\\rightarrow G \\) defined by \\( f(g)=g^{2} \\) is a group isomorphism. II. The product \\( \\prod_{g\\in G}g=e. \\) Then",
+      "options": [
+        "Both I and II are TRUE.",
+        "I is TRUE but II is FALSE.",
+        "II is TRUE but I is FALSE.",
+        "Neither I nor II is TRUE."
+      ]
+    },
+    {
+      "text": "Let \\( n\\ge2 \\) be an integer. Let \\( A:\\mathbb{C}^{n}\\longrightarrow\\mathbb{C}^{n} \\) be the linear transformation defined by \\( A(z_{1},z_{2},...,z_{n})=(z_{n},z_{1},z_{2},...,z_{n-1}). \\) Which one of the following statements is true for every \\( n\\ge2 \\)?",
+      "options": [
+        "A is nilpotent.",
+        "All eigenvalues of A are of modulus 1.",
+        "Every eigenvalue of A is either 0 or 1.",
+        "A is singular."
+      ]
+    },
+    {
+      "text": "Consider the two series I. \\( \\sum_{n=1}^{\\infty}\\frac{1}{n^{1+(1/n)}} \\) and II. \\( \\sum_{n=1}^{\\infty}\\frac{1}{n^{2-sin(1/n)}} \\) Which one of the following holds?",
+      "options": [
+        "Both I and II converge.",
+        "Both I and II diverge.",
+        "I converges and II diverges.",
+        "I diverges and II converges."
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a function with the property that for every \\( y\\in\\mathbb{R} \\), the value of the expression \\( \\sup_{x\\in\\mathbb{R}}[xy-f(x)] \\) is finite. Define \\( g(y)=\\sup_{x\\in\\mathbb{R}}[xy-f(x)] \\) for \\( y\\in\\mathbb{R}. \\) Then",
+      "options": [
+        "g is even if f is even.",
+        "g is convex.",
+        "g is odd if f is even.",
+        "\\( g(y)\\ge yx-f(x) \\) for all \\( x,y\\in\\mathbb{R}. \\)"
+      ]
+    },
+    {
+      "text": "Consider the equation \\( x^{2021}+x^{2020}+\\cdot\\cdot\\cdot+x-1=0. \\) Then",
+      "options": [
+        "all real roots are positive.",
+        "exactly one real root is positive.",
+        "exactly one real root is negative.",
+        "no real root is positive."
+      ]
+    },
+    {
+      "text": "Let \\( D=\\mathbb{R}^{2}\\backslash\\{(0,0)\\} \\) . Consider the two functions \\( u,v:D\\rightarrow\\mathbb{R} \\) defined by \\( u(x,y)=x^{2}-y^{2} \\) and \\( v(x,y)=xy. \\) Consider the gradients \\( \\nabla u \\) and \\( \\nabla v \\) of the functions u and v, respectively. Then",
+      "options": [
+        "\\( \\nabla u \\) and \\( \\nabla v \\) are parallel at each point (x, y) of D.",
+        "\\( \\nabla u \\) and \\( \\nabla v \\) are perpendicular at each point (x, y) of D.",
+        "\\( \\nabla u \\) and \\( \\nabla v \\) do not exist at some points (x, y) of D.",
+        "\\( \\nabla u \\) and \\( \\nabla v \\) at each point (x, y) of D span \\( \\mathbb{R}^{2} \\)"
+      ]
+    },
+    {
+      "text": "Consider the two functions \\( f(x,y)=x+y \\) and \\( g(x,y)=xy-16 \\) defined on \\( \\mathbb{R}^{2} \\). Then",
+      "options": [
+        "the function f has no global extreme value subject to the condition \\( g=0. \\)",
+        "the function f attains global extreme values at (4, 4) and \\( (-4,-4) \\) subject to the condition \\( g=0 \\)",
+        "the function g has no global extreme value subject to the condition \\( f=0 \\)",
+        "the function g has a global extreme value at \\( f=0. \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:(a,b)\\rightarrow\\mathbb{R} \\) be a differentiable function on (a, b). Which of the following statements is/are true?",
+      "options": [
+        "\\( f' > 0 \\) in (a, b) implies that f is increasing in (a, b).",
+        "f is increasing in (a, b) implies that \\( f' > 0 \\) in (a, b).",
+        "If \\( f'(x_{0}) > 0 \\) for some \\( x_{0}\\in(a,b) \\), then there exists a \\( \\delta > 0 \\) such that \\( f(x) > f(x_{0}) \\) for all \\( x\\in(x_{0},x_{0}+\\delta). \\)",
+        "If \\( f'(x_{0}) > 0 \\) for some \\( x_{0}\\in(a,b) \\), then f is increasing in a neighbourhood of \\( x_{0}. \\)"
+      ]
+    },
+    {
+      "text": "Let G be a finite group of order 28. Assume that G contains a subgroup of order 7. Which of the following statements is/are true?",
+      "options": [
+        "G contains a unique subgroup of order 7.",
+        "G contains a normal subgroup of order 7.",
+        "G contains no normal subgroup of order 7.",
+        "G contains at least two subgroups of order 7."
+      ]
+    },
+    {
+      "text": "Which of the following subsets of \\( \\mathbb{R} \\) is/are connected?",
+      "options": [
+        "The set \\( \\{x\\in\\mathbb{R}:x \\) is irrational}.",
+        "The set \\( \\{x\\in\\mathbb{R}:x^{3}-1\\ge0\\}. \\)",
+        "The set \\( \\{x\\in\\mathbb{R}:x^{3}+x+1\\ge0\\}. \\)",
+        "The set \\( \\{x\\in\\mathbb{R}:x^{3}-2x+1\\ge0\\}. \\)"
+      ]
+    },
+    {
+      "text": "Consider the four functions from \\( \\mathbb{R} \\) to \\( \\mathbb{R}: \\) \\( f_{1}(x)=x^{4}+3x^{3}+7x+1, \\) \\( f_{2}(x)=x^{3}+3x^{2}+4x, \\) \\( f_{3}(x)=arctan(x) \\) and \\( f_{4}(x)=\\begin{cases}x&if~x\\notin\\mathbb{Z},\\\\ 0&if~x\\in\\mathbb{Z}.\\end{cases} \\) Which of the following subsets of \\( \\mathbb{R} \\) are open?",
+      "options": [
+        "The range of \\( f_{1} \\)",
+        "The range of \\( f_{2}. \\)",
+        "The range of \\( f_{3}. \\)",
+        "The range of \\( f_{4} \\)"
+      ]
+    },
+    {
+      "text": "Let V be a finite dimensional vector space and \\( T:V\\rightarrow V \\) be a linear transformation. Let \\( \\mathcal{R}(T) \\) denote the range of T and \\( \\mathcal{N}(T) \\) denote the null space \\( \\{v\\in V:Tv=0\\} \\) of T. If \\( rank(T)=rank(T^{2}) \\) then which of the following is/are necessarily true?",
+      "options": [
+        "\\( \\mathcal{N}(T)=\\mathcal{N}(T^{2}). \\)",
+        "\\( \\mathcal{R}(T)=\\mathcal{R}(T^{2}) \\)",
+        "\\( \\mathcal{N}(T)\\cap\\mathcal{R}(T)=\\{0\\}. \\)",
+        "\\( \\mathcal{N}(T)=\\{0\\} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( m > 1 \\) and \\( n > 1 \\) be integers. Let A be an \\( m\\times n \\) matrix such that for some \\( m\\times1 \\) matrix \\( b_{1} \\), \\( Ax=b_{1} \\) has infinitely many solutions. Let \\( b_{2} \\) denote an \\( m\\times1 \\) matrix different from \\( b_{1} \\) Then \\( Ax=b_{2} \\) has",
+      "options": [
+        "infinitely many solutions for some \\( b_{2}. \\)",
+        "a unique solution for some \\( b_{2}. \\)",
+        "no solution for some \\( b_{2}. \\)",
+        "finitely many solutions for some \\( b_{2}. \\)"
+      ]
+    },
+    {
+      "text": "The number of cycles of length 4 in \\( S_{6} \\) is"
+    },
+    {
+      "text": "The value of \\( \\lim_{n\\rightarrow\\infty}(3^{n}+5^{n}+7^{n})^{\\frac{1}{n}} \\) is"
+    },
+    {
+      "text": "Let \\( B=\\{(x,y,z)\\in\\mathbb{R}^{3}:x^{2}+y^{2}+z^{2}\\le1\\} \\) and define \\( u(x,y,z)=sin((1-x^{2}-y^{2}-z^{2})^{2}) \\) for \\( (x,y,z)\\in B \\) Then the value of \\( \\iint_{B}(\\frac{\\partial^{2}u}{\\partial x^{2}}+\\frac{\\partial^{2}u}{\\partial y^{2}}+\\frac{\\partial^{2}u}{\\partial z^{2}})dxdydz \\) is"
+    },
+    {
+      "text": "Consider the subset \\( S=\\{(x,y):x^{2}+y^{2} > 0\\} \\) of \\( \\mathbb{R}^{2} \\) . Let \\( P(x,y)=\\frac{y}{x^{2}+y^{2}} \\) and \\( Q(x,y)=-\\frac{x}{x^{2}+y^{2}} \\) for \\( (x,y)\\in S. \\) If C denotes the unit circle traversed in the counter-clockwise direction, then the value of \\( \\frac{1}{\\pi}\\int_{C}(Pdx+Qdy) \\) is"
+    },
+    {
+      "text": "Consider the set \\( A=\\{a\\in\\mathbb{R}:x^{2}=a(a+1)(a+2) \\) has a real root \\}. The number of connected components of A is"
+    },
+    {
+      "text": "Let V be the real vector space of all continuous functions \\( f:[0,2]\\rightarrow\\mathbb{R} \\) such that the restriction of f to the interval [0, 1] is a polynomial of degree less than or equal to 2, the restriction of f to the interval [1, 2] is a polynomial of degree less than or equal to 3 and \\( f(0)=0 \\) Then the dimension of V is equal to"
+    },
+    {
+      "text": "The number of group homomorphisms from the group \\( \\mathbb{Z}_{4} \\) to the group \\( S_{3} \\) is"
+    },
+    {
+      "text": "Let \\( y:(\\frac{9}{10},3)\\rightarrow\\mathbb{R} \\) be a differentiable function satisfying \\( (x-2y)\\frac{dy}{dx}+(2x+y)=0, \\) \\( x\\in(\\frac{9}{10},3) \\) and \\( y(1)=1. \\) Then \\( y(2) \\) equals"
+    },
+    {
+      "text": "Let \\( \\vec{F}=(y+1)e^{y}cos(x)\\hat{i}+(y+2)e^{y}sin(x)\\hat{j} \\) be a vector field in \\( \\mathbb{R}^{2} \\) and \\( C \\) be a continuously differentiable path with the starting point (0, 1) and the end point \\( (0, 2). \\) Then the value of \\( \\int_{C}\\vec{F}\\cdot d\\vec{r} \\) equals"
+    },
+    {
+      "text": "The value of \\( \\frac{\\pi}{2}\\lim_{n\\rightarrow\\infty}cos(\\frac{\\pi}{4})cos(\\frac{\\pi}{8})\\cdot\\cdot\\cdot cos(\\frac{\\pi}{2^{n+1}}) \\) is"
+    },
+    {
+      "text": "The number of elements of order two in the group \\( S_{4} \\) is equal to"
+    },
+    {
+      "text": "The least possible value of k, accurate up to two decimal places, for which the following problem \\( y''(t)+2y'(t)+ky(t)=0,t\\in\\mathbb{R}. \\) \\( y(0)=0 \\) \\( y(1)=0 \\) \\( y(1/2)=1, \\) has a solution is"
+    },
+    {
+      "text": "Consider those continuous functions \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) that have the property that given any \\( x\\in\\mathbb{R}, \\) \\( f(x)\\in\\mathbb{Q} \\) implies \\( f(x+1)\\in\\mathbb{R}\\backslash\\mathbb{Q}. \\) The number of such functions is"
+    },
+    {
+      "text": "The largest positive number a such that \\( \\int_{0}^{5}f(x)dx+\\int_{0}^{3}f^{-1}(x)dx\\ge a \\) for every strictly increasing surjective continuous function \\( f:[0,\\infty)\\rightarrow[0,\\infty) \\) is"
+    },
+    {
+      "text": "Define the sequence \\( x_{n}=\\begin{cases}\\frac{1}{2}\\sum_{j=0}^{k-1}2^{-2j}&if~n=2k, k\\ge1,\\\\ \\frac{1}{2}\\sum_{j=0}^{k}2^{-2j}&if~n=2k+1, k\\ge0.\\end{cases} \\) Define \\( \\sigma_{m}=\\frac{1}{m}\\sum_{n=1}^{m}x_{n}. \\) The number of limit points of the sequence \\( \\{\\sigma_{m}\\} \\) is"
+    },
+    {
+      "text": "The determinant of the matrix \\( \\begin{pmatrix}2021&2020&2020&2020\\\\ 2021&2021&2020&2020\\\\ 2021&2021&2021&2020\\\\ 2021&2021&2021&2021\\end{pmatrix} \\) is"
+    },
+    {
+      "text": "The value of \\( \\lim_{n\\rightarrow\\infty}\\int_{0}^{1}e^{x^{2}}sin(nx)dx \\) is"
+    },
+    {
+      "text": "Let S be the surface defined by \\( \\{(x,y,z)\\in\\mathbb{R}^{3}:z=1-x^{2}-y^{2},z\\ge0\\}. \\) Let \\( \\vec{F}=-y\\hat{i}+(x-1)\\hat{j}+z^{2}\\hat{k} \\) and \\( \\hat{n} \\) be the continuous unit normal field to the surface S with positive z-component. Then the value of \\( \\frac{1}{\\pi}\\iint_{S}(\\nabla\\times\\vec{F})\\cdot\\hat{n}dS \\) is"
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}2&-1&3\\\\ 2&-1&3\\\\ 3&2&-1\\end{pmatrix}. \\) Then the largest eigenvalue of A is"
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}1&0&0&0\\\\ 0&1&0&0\\\\ 0&0&-1&0\\\\ 0&0&0&-1\\end{pmatrix}. \\) Consider the linear map \\( T_{A} \\) from the real vector space \\( M_{4}(\\mathbb{R}) \\) to itself defined by \\( T_{A}(X)=AX-XA \\) for all \\( X\\in M_{4}(\\mathbb{R}) \\) The dimension of the range of \\( T_{A} \\) is"
+    }
+  ],
+  "answers": [
+    "D",
+    "A",
+    "D",
+    "A",
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "B",
+    "D",
+    "D",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A, B",
+    "A, B",
+    "B, D",
+    "A, D",
+    "A, C",
+    "A, B",
+    "B, C",
+    "B, C, D",
+    "A, B, C",
+    "X",
+    [
+      90,
+      90
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      -2,
+      -2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10.8,
+      10.9
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2021,
+      2021
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ]
+  ]
+}

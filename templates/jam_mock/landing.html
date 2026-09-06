@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercury | IIT JAM Mock Tests</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" sizes="192x192" href="https://raunak1089.github.io/Required-files/Mercury/only_logo_mercury.png">
+
+    <script src="https://raunak1089.github.io/all_scripts/fontawesome.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <style>
+        /* --- THEME VARIABLES --- */
+        :root {
+            --primary: #6C5CE7;    /* Creative Wisdom (Purple) */
+            --secondary: #2D3436;  /* Trust (Dark Grey) */
+            --accent: #00CEC9;     /* Highlights (Mint) */
+            --bg: #F9F9F9;         /* Background */
+            --white: #ffffff;
+            --swiper-theme-color: var(--primary); /* Set Swiper dots color */
+        }
+
+        /* --- GLOBAL RESET --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Open Sans', sans-serif; /* Body text */
+            background-color: var(--bg);
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, .btn, .brand-font {
+            font-family: 'Comfortaa', cursive; /* Headings */
+        }
+
+        /* --- HEADER & NAV --- */
+        header {
+            background-color: #f5f8fb;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 0 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 90px;
+            transition: all 0.3s ease;
+        }
+
+        /* Style for the logo container */
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+
+        /* Style for the actual Logo Image */
+        .brand-logo img {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+            transition: height 0.3s ease;
+        }
+
+        /* Tagline Styling */
+        .tagline-nav {
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 600;
+            font-family: 'Comfortaa', cursive;
+            display: block; /* Ensure it's visible by default */
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .account-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-height: 40px;
+            padding: 9px 14px;
+            color: var(--primary);
+            background: var(--white);
+            border: 1px solid #d9d5f5;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        .account-link.primary {
+            color: var(--white);
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .student-navigation { display: flex; align-items: center; gap: 10px; }
+        .student-greeting { color: var(--primary); font-size: 0.9rem; font-weight: 700; font-family: 'Comfortaa', cursive; }
+        .student-options { position: relative; }
+        .student-options summary {
+            width: 40px;
+            height: 40px;
+            color: var(--white);
+            background: var(--primary);
+            border: 1px solid var(--primary);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            list-style: none;
+            cursor: pointer;
+        }
+        .student-options summary::-webkit-details-marker { display: none; }
+        .student-options-menu {
+            position: absolute;
+            top: calc(100% + 9px);
+            right: 0;
+            z-index: 1200;
+            width: 190px;
+            padding: 7px;
+            background: var(--white);
+            border: 1px solid #ddd9f5;
+            box-shadow: 0 14px 34px rgba(45, 52, 54, 0.18);
+        }
+        .student-options-menu a {
+            min-height: 40px;
+            padding: 9px 10px;
+            color: var(--secondary);
+            display: grid;
+            grid-template-columns: 22px 1fr;
+            align-items: center;
+            gap: 7px;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        .student-options-menu a:hover { color: var(--primary); background: #f2f0ff; }
+        .student-options-menu i { color: var(--primary); text-align: center; }
+        .student-options-divider { height: 1px; margin: 6px 4px; background: #e6e3f3; }
+
+        /* --- MOBILE RESPONSIVENESS FOR HEADER --- */
+        @media (max-width: 600px) {
+            header {
+                /* Stack Logo and Tagline vertically */
+                flex-direction: column;
+                justify-content: center;
+                gap: 8px;
+                height: auto;
+                min-height: 150px;
+                padding: 10px 12px 14px;
+            }
+
+            .brand-logo { height: auto; }
+
+            .brand-logo img {
+                height: 88px;
+            }
+
+            .tagline-nav {
+                display: none;
+            }
+
+            .header-actions { width: 100%; justify-content: center; }
+            .account-link { min-height: 36px; padding: 7px 10px; font-size: 0.75rem; }
+            .student-greeting { font-size: 0.8rem; }
+            .student-options summary { width: 38px; height: 38px; }
+        }
+
+        /* --- HERO SECTION (HOARDING) --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #a29bfe 100%);
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .hero-tagline {
+            background: rgba(255,255,255,0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-family: 'Comfortaa', cursive;
+        }
+
+        .hero-btn {
+            background-color: var(--accent);
+            color: var(--secondary);
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(0, 206, 201, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: inline-block;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 206, 201, 0.6);
+            color: var(--white);
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features-container {
+            max-width: 1100px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary);
+            font-size: 2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        /* --- FADED WATERMARK LOGO IN BOXES (Updated URL) --- */
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: 80%;
+            background-image: url('https://raunak1089.github.io/Required-files/Mercury/mercury_logo.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.05;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #636e72;
+        }
+
+        /* --- SCREENSHOTS SECTION (UPDATED WITH CAPTIONS) --- */
+        .screenshots-section {
+            padding: 60px 0 40px 0;
+            background-color: var(--white);
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .swiper {
+            width: 100%;
+            padding-top: 20px;
+            padding-bottom: 50px; /* Space for pagination dots */
+        }
+
+        .swiper-slide {
+            /* Removed fixed height from container */
+            width: auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background-color: #ffffff; /* White background for caption area */
+            display: flex;
+            flex-direction: column; /* Stack image and caption */
+        }
+
+        /* Container for the image to give it a fixed height */
+        .slide-image-container {
+            height: 300px; /* Fixed height for desktop images */
+            width: 100%;
+            background-color: #f4f4f4;
+            overflow: hidden;
+        }
+
+        .slide-image-container img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* New Style for Caption */
+        .slide-caption {
+            padding: 12px;
+            font-size: 0.9rem;
+            color: var(--secondary);
+            font-weight: 600;
+            background-color: var(--white);
+            border-top: 1px solid #f0f0f0;
+            font-family: 'Comfortaa', cursive;
+        }
+
+        /* Styling the pagination dots to match theme */
+        .swiper-pagination-bullet-active {
+            background: var(--primary) !important;
+        }
+
+
+        /* --- REGISTRATION FORM SECTION --- */
+        .reg-wrapper {
+            background-color: var(--bg);
+            padding: 60px 20px;
+            position: relative;
+        }
+
+        .form-container {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(108, 92, 231, 0.15); /* Purple shadow */
+            width: 100%;
+            max-width: 450px;
+            margin: 0 auto;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+
+        .form-container h2 {
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            font-family: 'Open Sans', sans-serif;
+            transition: border-color 0.3s;
+            background: #FAFAFA;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: var(--white);
+        }
+
+        .submit-btn {
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            width: 100%;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            margin-top: 15px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #5849be; /* Darker Purple */
+        }
+
+        .checkbox-container {
+            text-align: left;
+            font-size: 12px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .checkbox-container input { width: auto; margin: 0; }
+
+        .account-gateway {
+            display: grid;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .account-gateway .submit-btn {
+            display: block;
+            margin-top: 0;
+            text-decoration: none;
+        }
+
+        .account-gateway .secondary-action {
+            color: var(--primary);
+            background: var(--white);
+            border: 2px solid var(--primary);
+        }
+
+        .signed-in-profile {
+            margin-bottom: 18px;
+            padding: 13px 15px;
+            color: #3f3c55;
+            background: #f2f0ff;
+            border-left: 4px solid var(--primary);
+            text-align: left;
+            font-size: 0.88rem;
+        }
+
+        .success-box {
+            background: #e8f7f6; /* Light Mint */
+            color: #00b894;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid var(--accent);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            font-family: 'Comfortaa', cursive;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .social-link {
+            color: var(--white);
+            font-size: 1.4rem;
+            transition: color 0.3s;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .social-link:hover {
+            color: var(--white);
+            background: var(--primary);
+        }
+
+        /* Specific hover colors */
+        .social-link.whatsapp:hover { background: #25D366; }
+        .social-link.linkedin:hover { background: #0077b5; }
+        .social-link.telegram:hover { background: #0088cc; }
+        .social-link:hover { background: var(--accent); }
+
+
+        .copyright {
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .form-container { padding: 25px; }
+            .features-container { padding: 0 15px; }
+            /* Smaller height for mobile screenshot images */
+            .slide-image-container { height: 200px; }
+            .slide-caption { font-size: 0.8rem; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="brand-logo">
+            <img src="https://raunak1089.github.io/Required-files/Mercury/mercury_logo.png" alt="Mercury Logo">
+        </a>
+
+        <div class="header-actions">
+            {% if student_account %}
+                {% include 'jam_mock/_student_navigation.html' %}
+            {% else %}
+                <a class="account-link" href="{{ url_for('jam_student_login') }}"><i class="fa-solid fa-right-to-bracket"></i> Student login</a>
+                <a class="account-link primary" href="{{ url_for('jam_student_register') }}"><i class="fa-solid fa-user-plus"></i> Create account</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-tagline"><i class="fa-notdog fa-solid fa-droplet"></i> Premium IIT JAM Mock Series</div>
+        <h1>Ace IIT JAM MS & MA</h1>
+        <p>Experience the real exam environment before the D-Day.</p>
+        <a href="{{ '#registration-section' if student_account else url_for('jam_student_register') }}" class="hero-btn">{{ 'Choose a Test' if student_account else 'Create Student Account' }} <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <section class="features-container">
+        <h2 class="section-title">Why Choose Mercury?</h2>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
+                <h3>TCS iON Interface</h3>
+                <p>Stop being shocked by the UI. Our interface is a clone of the actual exam platform. Use exam day to crush questions, not to figure out buttons.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <h3>Bulletproof AutoSave</h3>
+                <p>Internet died? Laptop crashed? Relax. Your progress is saved in real-time. Resume exactly where you left off.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-square-poll-vertical"></i></div>
+                <h3>Instant Reality Check</h3>
+                <p>Get your score, accuracy %, and a full "Solution Mode" instantly. Correct your mistakes now, not after the exam.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+                <h3>Virtual Calculator Bootcamp</h3>
+                <p>Ditch the Casio. Our platform embeds the exact virtual scientific calculator you'll face in JAM.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <h3>No-Nonsense Analytics</h3>
+                <p>We don't just give you a number. See a visual breakdown of your Correct, Wrong, and Unattempted questions.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                <h3>LaTeX Precision</h3>
+                <p>No blurry screenshots. We use professional LaTeX rendering for every formula. Crystal clear equations.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="screenshots-section">
+        <h2 class="section-title">A Glimpse of the Interface</h2>
+
+        <div class="swiper screenshotSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss1.png" alt="TCS iON interface">
+                    </div>
+                    <div class="slide-caption">TCS iON interface</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss2.png" alt="Full question paper view">
+                    </div>
+                    <div class="slide-caption">Full question paper view</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss3.png" alt="On screen calculator">
+                    </div>
+                    <div class="slide-caption">On screen calculator</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss4.png" alt="Result analysis">
+                    </div>
+                    <div class="slide-caption">Result analysis</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss5.png" alt="Check answers one by one">
+                    </div>
+                    <div class="slide-caption">Check answers one by one</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-image-container">
+                        <img src="https://raunak1089.github.io/Required-files/Mercury/ss6.png" alt="Navigate wrong questions">
+                    </div>
+                    <div class="slide-caption">Easily navigate wrong questions</div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section id="registration-section" class="reg-wrapper">
+        <div class="form-container">
+            {% if success %}
+                <div id="registration-success-box">
+                    <div class="success-box" style="text-align: center; padding: 30px 20px;">
+                        <h3 style="margin-bottom: 20px; color: #00b894;">
+                            <i class="fa-solid fa-check-circle"></i> Registration submitted successfully
+                        </h3>
+                        <p style="font-size: 1.05em; color: #2D3436;">
+                            {{ registration_result.paper_title }} has been assigned to you.
+                        </p>
+                        {% if registration_result.email_sent %}
+                            <p style="color: #555;">Your login credentials were sent by email.</p>
+                        {% else %}
+                            <p style="color: #b45309;">The test was assigned, but the email could not be sent. Please contact the administrator for your credentials.</p>
+                        {% endif %}
+                    </div>
+                </div>
+
+            {% elif student_account %}
+                <h2>Choose a Mock Test</h2>
+                <div class="signed-in-profile">
+                    Assigning to <strong>{{ student_account.full_name }}</strong><br>{{ student_account.email }}
+                </div>
+                {% if form_error %}
+                    <div style="margin-bottom: 18px; padding: 12px 14px; border-left: 4px solid #dc3545; background: #fff1f2; color: #8b1d2c;">
+                        {{ form_error }}
+                    </div>
+                {% endif %}
+                {% if paper_error %}
+                    <div style="margin-bottom: 18px; padding: 12px 14px; border-left: 4px solid #dc3545; background: #fff1f2; color: #8b1d2c;">
+                        Papers could not be loaded: {{ paper_error }}
+                    </div>
+                {% endif %}
+                <form method="POST" action="/jam_register" id="regForm">
+                    <select name="paper_selection" id="paperSelection" required {% if not paper_groups %}disabled{% endif %}>
+                        <option value="" selected>Select Paper</option>
+                        {% for group in paper_groups %}
+                            <optgroup label="{{ group.name }}">
+                                {% for paper in group.papers %}
+                                    <option value="{{ paper.id }}">{{ paper.title }}</option>
+                                {% endfor %}
+                            </optgroup>
+                        {% endfor %}
+                    </select>
+
+                    <div class="checkbox-container">
+                        <input type="checkbox" required>
+                        <span>I agree to the <a href="{{ url_for('jam_terms') }}" target="_blank" style="color:var(--primary); font-weight:bold; text-decoration:none;">Terms & Conditions</a></span>
+                    </div>
+
+                    <button type="submit" class="submit-btn" {% if not paper_groups %}disabled{% endif %}>
+                        Register <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                </form>
+            {% else %}
+                <h2>Your Tests, One Profile</h2>
+                <p style="color:#636078; line-height:1.7;">Create a verified student account to receive test assignments, resume attempts, and review submitted answers.</p>
+                <div class="account-gateway">
+                    <a class="submit-btn" href="{{ url_for('jam_student_register') }}"><i class="fa-solid fa-user-plus"></i> Create account</a>
+                    <a class="submit-btn secondary-action" href="{{ url_for('jam_student_login') }}"><i class="fa-solid fa-right-to-bracket"></i> Log in</a>
+                </div>
+            {% endif %}
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <i class="fa-notdog fa-solid fa-droplet" style="color:var(--accent);"></i> Mercury
+        </div>
+
+        <div class="social-icons">
+            <a href="https://wa.me/916290414495" class="social-link whatsapp" title="WhatsApp Us" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:m.ost1001wante.d@gmail.com" class="social-link" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://t.me/rau1089" class="social-link telegram" title="Telegram">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/raunak-ray-a355a5220" class="social-link linkedin" target="_blank" title="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 Mercury - The Sufficient Statistic for Success. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".screenshotSwiper", {
+            slidesPerView: 1.2, /* Show a bit of the next slide on mobile */
+            spaceBetween: 20, /* Gap between slides */
+            centeredSlides: true,
+            loop: true, /* Infinite loop */
+            autoplay: {
+                delay: 2000, /* 2 seconds delay */
+                disableOnInteraction: false, /* Continue auto-playing after manual swipe */
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            // Responsive breakpoints
+            breakpoints: {
+                // when window width is >= 640px (Tablet)
+                640: {
+                    slidesPerView: 2.5,
+                    centeredSlides: false,
+                },
+                // when window width is >= 1024px (Desktop)
+                1024: {
+                    slidesPerView: 3.5,
+                    centeredSlides: false,
+                }
+            }
+        });
+
+        document.addEventListener("DOMContentLoaded", function() {
+            // Check if the success box exists on the page
+            const successElement = document.getElementById("registration-success-box");
+
+            // If it exists, scroll to it
+            if (successElement) {
+                // Small delay to ensure page layout is settled
+                setTimeout(function() {
+                     successElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 100);
+            }
+        });
+
+    </script>
+</body>
+</html>

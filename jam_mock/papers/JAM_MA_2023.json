@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let G be a finite group. Then G is necessarily a cyclic group if the order of G is",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "10"
+      ]
+    },
+    {
+      "text": "Let \\( v_{1},...,v_{9} \\) be the column vectors of a non-zero \\( 9\\times9 \\) real matrix A. Let \\( a_{1},...,a_{9} \\) not all zero, be such that \\( \\sum_{i=1}^{9}a_{i}v_{i}=0 \\). Then the system \\( Ax=\\sum_{i=1}^{9}v_{i} \\) has",
+      "options": [
+        "no solution",
+        "a unique solution",
+        "infinitely many solutions",
+        "more than one but only finitely many solutions"
+      ]
+    },
+    {
+      "text": "Which of the following is a subspace of the real vector space \\( \\mathbb{R}^{3} \\)?",
+      "options": [
+        "\\( \\{(x,y,z)\\in\\mathbb{R}^{3}:(y+z)^{2}+(2x-3y)^{2}=0\\} \\)",
+        "\\( \\{(x,y,z)\\in\\mathbb{R}^{3}:y\\in\\mathbb{Q}\\} \\)",
+        "\\( \\{(x,y,z)\\in\\mathbb{R}^{3}:yz=0\\} \\)",
+        "\\( \\{(x,y,z)\\in\\mathbb{R}^{3}:x+2y-3z+1=0\\} \\)"
+      ]
+    },
+    {
+      "text": "Consider the initial value problem \\( \\frac{dy}{dx}+\\alpha y=0, \\) \\( y(0)=1 \\) where \\( \\alpha\\in\\mathbb{R}. \\) Then",
+      "options": [
+        "there is an \\( \\alpha \\) such that \\( y(1)=0 \\)",
+        "there is a unique \\( \\alpha \\) such that \\( lim_{x\\rightarrow\\infty} y(x)=0 \\)",
+        "there is NO \\( \\alpha \\) such that \\( y(2)=1 \\)",
+        "there is a unique \\( \\alpha \\) such that \\( y(1)=2 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( p(x)=x^{57}+3x^{10}-21x^{3}+x^{2}+21 \\) and \\( q(x)=p(x)+\\sum_{j=1}^{57}p^{(j)}(x) \\) for all \\( x\\in\\mathbb{R} \\), where \\( p^{(j)}(x) \\) denotes the \\( j^{th} \\) derivative of \\( p(x) \\). Then the function q admits",
+      "options": [
+        "NEITHER a global maximum NOR a global minimum on R",
+        "a global maximum but NOT a global minimum on R",
+        "a global minimum and a global maximum on R",
+        "a global minimum but NOT a global maximum on R"
+      ]
+    },
+    {
+      "text": "The limit \\( lim_{n\\rightarrow\\infty}(\\frac{1}{n}\\int_{0}^{n}sin(x^{2})dx) \\) is",
+      "options": [
+        "0",
+        "1",
+        "\\( \\frac{\\pi}{e} \\)",
+        "non-existent"
+      ]
+    },
+    {
+      "text": "The value of \\( \\int_{0}^{1}\\int_{0}^{1-x}cos(x^{3}+y^{2})dy~dx-\\int_{0}^{1}\\int_{0}^{1-y}cos(x^{3}+y^{2})dx~dy \\) is",
+      "options": [
+        "0",
+        "\\( \\frac{cos(1)}{2} \\)",
+        "\\( \\frac{sin(1)}{2} \\)",
+        "cos(1)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R}^{2} \\) be defined by \\( f(x,y)=(e^{x}cos(y), e^{x}sin(y)) \\). Then the number of points in \\( \\mathbb{R}^{2} \\) that do NOT lie in the range of f is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "infinite"
+      ]
+    },
+    {
+      "text": "Let \\( a_{n}=(1+\\frac{1}{n})^{n} \\) and for \\( n\\in\\mathbb{N} \\), \\( b_{n}=n~cos(\\frac{n!\\pi}{2^{10}}) \\). Then",
+      "options": [
+        "\\( (a_{n}) \\) is convergent and \\( (b_{n}) \\) is bounded",
+        "\\( (a_{n}) \\) is NOT convergent and \\( (b_{n}) \\) is bounded",
+        "\\( (a_{n}) \\) is convergent and \\( (b_{n}) \\) is unbounded",
+        "\\( (a_{n}) \\) is NOT convergent and \\( (b_{n}) \\) is unbounded"
+      ]
+    },
+    {
+      "text": "Let \\( (a_{n}) \\) be a sequence of real numbers defined by \\( a_{n}=\\begin{cases}1&if~n~is~prime\\\\ -1&if~n~is~not~prime.\\end{cases} \\) Let \\( b_{n}=\\frac{a_{n}}{n} \\) for \\( n\\in\\mathbb{N}. \\) Then",
+      "options": [
+        "both \\( (a_{n}) \\) and \\( (b_{n}) \\) are convergent",
+        "\\( (a_{n}) \\) is convergent but \\( (b_{n}) \\) is NOT convergent",
+        "\\( (a_{n}) \\) is NOT convergent but \\( (b_{n}) \\) is convergent",
+        "both \\( (a_{n}) \\) and \\( (b_{n}) \\) are NOT convergent"
+      ]
+    },
+    {
+      "text": "Let \\( a_{n}=sin(\\frac{1}{n^{3}}) \\) and \\( b_{n}=sin(\\frac{1}{n}) \\) for \\( n\\in\\mathbb{N} \\). Then",
+      "options": [
+        "\\( \\sum_{n=1}^{\\infty}a_{n} \\) is convergent but \\( \\sum_{n=1}^{\\infty}b_{n} \\) is NOT convergent",
+        "\\( \\sum_{n=1}^{\\infty}a_{n} \\) is NOT convergent but \\( \\sum_{n=1}^{\\infty}b_{n} \\) is convergent",
+        "both \\( \\sum_{n=1}^{\\infty}a_{n} \\) and \\( \\sum_{n=1}^{\\infty}b_{n} \\) are convergent",
+        "both \\( \\sum_{n=1}^{\\infty}a_{n} \\) and \\( \\sum_{n=1}^{\\infty}b_{n} \\) are NOT convergent"
+      ]
+    },
+    {
+      "text": "Consider the following statements: I. There exists a linear transformation from \\( \\mathbb{R}^{3} \\) to \\( \\mathbb{R}^{3} \\) such that its range space and null space are the same. II. There exists a linear transformation from \\( \\mathbb{R}^{2} \\) to itself such that its range space and null space are the same. Then",
+      "options": [
+        "both I and II are TRUE",
+        "I is TRUE but II is FALSE",
+        "II is TRUE but I is FALSE",
+        "both I and II are FALSE"
+      ]
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}1&-1&0\\\\ 0&0&0\\\\ -2&2&2\\end{pmatrix} \\) and \\( B=A^{5}+A^{4}+I_{3} \\). Which of the following is NOT an eigenvalue of B?",
+      "options": [
+        "1",
+        "2",
+        "49",
+        "3"
+      ]
+    },
+    {
+      "text": "The system of linear equations in \\( x_{1} \\), \\( x_{2} \\), \\( x_{3} \\) \\( \\begin{pmatrix}1&1&1\\\\ 0&-1&\\alpha\\\\ 2&6&3\\end{pmatrix}\\begin{pmatrix}x_{1}\\\\ x_{2}\\\\ x_{3}\\end{pmatrix}=\\begin{pmatrix}3\\\\ 1\\\\ \\beta\\end{pmatrix} \\) where \\( \\alpha, \\beta\\in\\mathbb{R} \\) has",
+      "options": [
+        "at least one solution for any \\( \\alpha \\) and \\( \\beta \\)",
+        "a unique solution for any \\( \\beta \\) when \\( \\alpha\\ne5 \\)",
+        "infinitely many solutions for any \\( \\alpha \\) when \\( \\beta\\ne5 \\)",
+        "no solution for any \\( \\alpha \\) when \\( \\beta=5 \\)"
+      ]
+    },
+    {
+      "text": "Let S and T be non-empty subsets of \\( \\mathbb{R}^{2} \\), and W be a non-zero proper subspace of \\( \\mathbb{R}^{2} \\). Consider the following statements: I. If \\( span(S)=\\mathbb{R}^{2}, \\) then \\( span(S\\cap W)=W. \\) II. \\( span(S\\cup T)=span(S)\\cup span(T) \\). Then",
+      "options": [
+        "both I and II are TRUE",
+        "I is TRUE but II is FALSE",
+        "II is TRUE but I is FALSE",
+        "both I and II are FALSE"
+      ]
+    },
+    {
+      "text": "Let \\( f(x,y)=e^{x^{2}+y^{2}} \\) for \\( (x,y)\\in\\mathbb{R}^{2} \\) and \\( a_{n} \\) be the determinant of the matrix \\( \\begin{pmatrix}\\frac{\\partial^{2}f}{\\partial x^{2}}&\\frac{\\partial^{2}f}{\\partial x\\partial y}\\\\ \\frac{\\partial^{2}f}{\\partial y\\partial x}&\\frac{\\partial^{2}f}{\\partial y^{2}}\\end{pmatrix} \\) evaluated at the point \\( (cos(n), sin(n)) \\). Then the limit \\( lim_{n\\rightarrow\\infty}a_{n} \\) is",
+      "options": [
+        "non-existent",
+        "0",
+        "\\( 6e^{2} \\)",
+        "\\( 12e^{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f(x,y)=ln(1+x^{2}+y^{2}) \\) for \\( (x,y)\\in\\mathbb{R}^{2}. \\) Define \\( P=\\frac{\\partial^{2}f}{\\partial x^{2}}(0,0) \\) \\( Q=\\frac{\\partial^{2}f}{\\partial x\\partial y}(0,0) \\) \\( R=\\frac{\\partial^{2}f}{\\partial y\\partial x}(0,0) \\) \\( S=\\frac{\\partial^{2}f}{\\partial y^{2}}(0,0) \\) Then",
+      "options": [
+        "\\( PS-QR > 0 \\) and \\( P < 0 \\)",
+        "\\( PS-QR > 0 \\) and \\( P > 0 \\)",
+        "\\( PS-QR < 0 \\) and \\( P > 0 \\)",
+        "\\( PS-QR < 0 \\) and \\( P < 0 \\)"
+      ]
+    },
+    {
+      "text": "The area of the curved surface \\( S=\\{(x,y,z)\\in\\mathbb{R}^{3}:z^{2}=(x-1)^{2}+(y-2)^{2}\\} \\) lying between the planes \\( z=2 \\) and \\( z=3 \\) is",
+      "options": [
+        "\\( 4\\pi\\sqrt{2} \\)",
+        "\\( 5\\pi\\sqrt{2} \\)",
+        "\\( 9\\pi \\)",
+        "\\( 9\\pi\\sqrt{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( a_{n}=\\frac{1+2^{-2}+\\cdot\\cdot\\cdot+n^{-2}}{n} \\) for \\( n\\in\\mathbb{N} \\) Then",
+      "options": [
+        "both the sequence \\( (a_{n}) \\) and the series \\( \\sum_{n=1}^{\\infty}a_{n} \\) are convergent",
+        "the sequence \\( (a_{n}) \\) is convergent but the series \\( \\sum_{n=1}^{\\infty}a_{n} \\) is NOT convergent",
+        "both the sequence \\( (a_{n}) \\) and the series \\( \\sum_{n=1}^{\\infty}a_{n} \\) are NOT convergent",
+        "the sequence \\( (a_{n}) \\) is NOT convergent but the series \\( \\sum_{n=1}^{\\infty}a_{n} \\) is convergent"
+      ]
+    },
+    {
+      "text": "Let \\( (a_{n}) \\) be a sequence of real numbers such that the series \\( \\sum_{n=0}^{\\infty}a_{n}(x-2)^{n} \\) converges at \\( x=-5. \\) Then this series also converges at",
+      "options": [
+        "\\( x=9 \\)",
+        "\\( x=12 \\)",
+        "\\( x=5 \\)",
+        "\\( x=-6 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (a_{n}) \\) and \\( (b_{n}) \\) be sequences of real numbers such that \\( |a_{n}-a_{n+1}|=\\frac{1}{2^{n}} \\) and \\( |b_{n}-b_{n+1}|=\\frac{1}{\\sqrt{n}} \\) for \\( n\\in\\mathbb{N} \\) Then",
+      "options": [
+        "both \\( (a_{n}) \\) and \\( (b_{n}) \\) are Cauchy sequences",
+        "\\( (a_{n}) \\) is a Cauchy sequence but \\( (b_{n}) \\) need NOT be a Cauchy sequence",
+        "\\( (a_{n}) \\) need NOT be a Cauchy sequence but \\( (b_{n}) \\) is a Cauchy sequence",
+        "both \\( (a_{n}) \\) and \\( (b_{n}) \\) need NOT be Cauchy sequences"
+      ]
+    },
+    {
+      "text": "Consider the family of curves \\( x^{2}+y^{2}=2x+4y+k \\) with a real parameter \\( k > -5. \\) Then the orthogonal trajectory to this family of curves passing through (2, 3) also passes through",
+      "options": [
+        "\\( (3,4) \\)",
+        "\\( (-1,1) \\)",
+        "\\( (1,0) \\)",
+        "\\( (3,5) \\)"
+      ]
+    },
+    {
+      "text": "Consider the following statements: I. Every infinite group has infinitely many subgroups. II. There are only finitely many non-isomorphic groups of a given finite order. Then",
+      "options": [
+        "both I and II are TRUE",
+        "I is TRUE but II is FALSE",
+        "I is FALSE but II is TRUE",
+        "both I and II are FALSE"
+      ]
+    },
+    {
+      "text": "Suppose \\( f:(-1,1)\\rightarrow\\mathbb{R} \\) is an infinitely differentiable function such that the series \\( \\sum_{j=0}^{\\infty}a_{j}\\frac{x^{j}}{j!} \\) converges to \\( f(x) \\) for each \\( x\\in(-1,1) \\) , where, \\( a_{j}=\\int_{0}^{\\pi/2}\\theta^{j}cos^{j}(tan~\\theta)d\\theta+\\int_{\\pi/2}^{\\pi}(\\theta-\\pi)^{j}cos^{j}(tan~\\theta)d\\theta \\) for \\( j\\ge0. \\) Then",
+      "options": [
+        "\\( f(x)=0 \\) for all \\( x\\in(-1,1) \\)",
+        "f is a non-constant even function on \\( (-1,1) \\)",
+        "f is a non-constant odd function on \\( (-1,1) \\)",
+        "f is NEITHER an odd NOR an even function on \\( (-1,1) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f(x)=cos(x) \\) and \\( g(x)=1-\\frac{x^{2}}{2} \\) for \\( x\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\) Then",
+      "options": [
+        "\\( f(x)\\ge g(x) \\) for all \\( x\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\)",
+        "\\( f(x)\\le g(x) \\) for all \\( x\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\)",
+        "\\( f(x)-g(x) \\) changes sign exactly once on \\( (-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\)",
+        "\\( f(x)-g(x) \\) changes sign more than once on \\( (-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f(x,y) = \\iint_{(u-x)^{2}+(v-y)^{2}\\le 1} e^{-\\sqrt{(u-x)^{2}+(v-y)^{2}}} du~dv \\). Then \\( \\lim_{n\\to\\infty} f(n, n^{2}) \\) is",
+      "options": [
+        "non-existent",
+        "0",
+        "\\( \\pi(1-e^{-1}) \\)",
+        "\\( 2\\pi(1-2e^{-1}) \\)"
+      ]
+    },
+    {
+      "text": "How many group homomorphisms are there from \\( \\mathbb{Z}_{2} \\) to \\( S_{5} \\)?",
+      "options": [
+        "40",
+        "41",
+        "26",
+        "25"
+      ]
+    },
+    {
+      "text": "Let \\( y:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a twice differentiable function such that \\( y^{\\prime\\prime} \\) is continuous on [0, 1] and \\( y(0)=y(1)=0 \\) Suppose \\( y^{\\prime\\prime}(x)+x^{2} < 0 \\) for all \\( x\\in[0,1] \\) Then",
+      "options": [
+        "\\( y(x) > 0~for \\) all \\( x\\in(0,1) \\)",
+        "\\( y(x) < 0 \\) for all \\( x\\in(0,1) \\)",
+        "\\( y(x)=0 \\) has exactly one solution in (0, 1)",
+        "\\( y(x)=0 \\) has more than one solution in (0, 1)"
+      ]
+    },
+    {
+      "text": "From the additive group \\( \\mathbb{Q} \\) to which one of the following groups does there exist a non-trivial group homomorphism?",
+      "options": [
+        "\\( \\mathbb{R}^{\\times} \\) the multiplicative group of non-zero real numbers",
+        "\\( \\mathbb{Z} \\) the additive group of integers",
+        "\\( \\mathbb{Z}_{2} \\) the additive group of integers modulo 2",
+        "\\( \\mathbb{Q}^{\\times} \\) the multiplicative group of non-zero rational numbers"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be an infinitely differentiable function such that \\( f^{\\prime\\prime} \\) has exactly two distinct zeroes. Then",
+      "options": [
+        "\\( f^{\\prime} \\) has at most 3 distinct zeroes",
+        "\\( f^{\\prime} \\) has at least 1 zero",
+        "f has at most 3 distinct zeroes",
+        "f has at least 2 distinct zeroes"
+      ]
+    },
+    {
+      "text": "For each \\( t\\in(0,1) \\), the surface \\( P_{t} \\) in \\( \\mathbb{R}^{3} \\) is defined by \\( P_{t}=\\{(x,y,z):(x^{2}+y^{2})z=1, t^{2}\\le x^{2}+y^{2}\\le1\\} \\). Let \\( a_{t}\\in\\mathbb{R} \\) be the surface area of \\( P_{t} \\). Then",
+      "options": [
+        "\\( a_{t}=\\iint_{t^{2}\\le x^{2}+y^{2}\\le1}\\sqrt{1+\\frac{4x^{2}}{(x^{2}+y^{2})^{4}}+\\frac{4y^{2}}{(x^{2}+y^{2})^{4}}}dx~dy \\)",
+        "\\( a_{t}=\\iint_{t^{2}\\le x^{2}+y^{2}\\le1}\\sqrt{1+\\frac{4x^{2}}{(x^{2}+y^{2})^{2}}+\\frac{4y^{2}}{(x^{2}+y^{2})^{2}}}dx~dy \\)",
+        "the limit \\( lim_{t\\rightarrow0^{+}}a_{t} \\) does NOT exist",
+        "the limit \\( lim_{t\\rightarrow0^{+}}a_{t} \\) exists"
+      ]
+    },
+    {
+      "text": "Let \\( A\\subseteq\\mathbb{Z} \\) with \\( 0\\in A. \\) For \\( r,s\\in\\mathbb{Z} \\) define \\( rA=\\{ra:a\\in A\\} \\) , \\( A+A=\\{a+b:a,b\\in A\\} \\) and \\( rA+sA=\\{ra+sb:a,b\\in A\\}. \\) Which of the following conditions imply that A is a subgroup of the additive group \\( \\mathbb{Z} \\)?",
+      "options": [
+        "\\( -2A\\subseteq A, A+A=A \\)",
+        "\\( A=-A, A+A=A \\)",
+        "\\( A=-A, A+2A=A \\)",
+        "\\( 2A\\subseteq A, A+A=A \\)"
+      ]
+    },
+    {
+      "text": "Let \\( y:(\\sqrt{2/3},\\infty)\\rightarrow\\mathbb{R} \\) be the solution of \\( (2x-y)y^{\\prime}+(2y-x)=0 \\) \\( y(1)=3. \\) Then",
+      "options": [
+        "\\( y(3)=1 \\)",
+        "\\( y(3)=9 \\)",
+        "\\( y(2)=4+\\sqrt{10} \\)",
+        "\\( y^{\\prime} \\) is bounded on \\( (\\sqrt{2/3},1) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:(-1,1)\\rightarrow\\mathbb{R} \\) be a differentiable function satisfying \\( f(0)=0 \\) Suppose there exists an \\( M > 0 \\) such that \\( |f^{\\prime}(x)|\\le M|x|for \\) all \\( x\\in(-1,1). \\) Then",
+      "options": [
+        "\\( f^{\\prime} \\) is continuous at \\( x=0 \\)",
+        "\\( f^{\\prime} \\) is differentiable at \\( x=0 \\)",
+        "\\( f^{\\prime} \\) is differentiable at \\( x=0 \\)",
+        "f is twice differentiable at \\( x=0 \\)"
+      ]
+    },
+    {
+      "text": "Which of the following functions is/are Riemann integrable on [0, 1]?",
+      "options": [
+        "\\( f(x)=\\int_{0}^{x}|\\frac{1}{2}-t|dt \\)",
+        "\\( f(x)=\\begin{cases}x~sin(1/x)&if~x\\ne0\\\\ 0&if~x=0\\end{cases} \\)",
+        "\\( f(x)=\\begin{cases}1&if~x\\in\\mathbb{Q}\\\\ -1&otherwise\\end{cases} \\)",
+        "\\( f(x)=\\begin{cases}1&if~x\\in[0,1)\\\\ 0&if~x=1\\end{cases} \\)"
+      ]
+    },
+    {
+      "text": "A subset \\( S\\subseteq\\mathbb{R}^{2} \\) is said to be bounded if there is an \\( M > 0 \\) such that \\( |x|\\le M \\) and \\( |y|\\le M \\) for all \\( (x,y)\\in S. \\) Which of the following subsets of \\( \\mathbb{R}^{2} \\) is/are bounded?",
+      "options": [
+        "\\( \\{(x,y)\\in\\mathbb{R}^{2}:e^{x^{2}}+y^{2}\\le4\\} \\)",
+        "\\( \\{(x,y)\\in\\mathbb{R}^{2}:x^{4}+y^{2}\\le4\\} \\)",
+        "\\( \\{(x,y)\\in\\mathbb{R}^{2}:|x|+|y|\\le4\\} \\)",
+        "\\( \\{(x,y)\\in\\mathbb{R}^{2}:e^{x^{3}}+y^{2}\\le4\\} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) be defined as follows: \\( f(x,y)=\\begin{cases}\\frac{x^{4}y^{3}}{x^{6}+y^{6}}&if(x,y)\\ne(0,0)\\\\ 0&if(x,y)=(0,0)\\end{cases} \\). Then",
+      "options": [
+        "\\( \\frac{\\partial f}{\\partial x}|_{(0,0)} \\) exists and equals 0",
+        "\\( \\frac{\\partial f}{\\partial y}|_{(0,0)} \\) exists and equals 0",
+        "\\( lim_{t\\rightarrow0}\\frac{f(t,t)-f(0,0)}{t} \\) exists and equals \\( \\frac{1}{2} \\)",
+        "\\( lim_{t\\rightarrow0}\\frac{f(t,2t)-f(0,0)}{t} \\) exists and equals \\( \\frac{1}{3} \\)"
+      ]
+    },
+    {
+      "text": "Which of the following is/are TRUE?",
+      "options": [
+        "Every surjective linear transformation from \\( \\mathbb{R}^{2} \\) to \\( \\mathbb{R}^{2} \\) maps lines onto lines",
+        "Every bijective linear transformation from \\( \\mathbb{R}^{2} \\) to \\( \\mathbb{R}^{2} \\) maps pairs of parallel lines to pairs of parallel lines",
+        "Every linear transformation from \\( \\mathbb{R}^{2} \\) to \\( \\mathbb{R}^{2} \\) maps lines onto points or lines",
+        "Every bijective linear transformation from \\( \\mathbb{R}^{2} \\) to \\( \\mathbb{R}^{2} \\) maps pairs of perpendicular lines to pairs of perpendicular lines"
+      ]
+    },
+    {
+      "text": "Which of the following is/are linear transformations?",
+      "options": [
+        "\\( T:\\mathbb{R}\\rightarrow\\mathbb{R} \\) given by \\( T(x)=sin(x) \\)",
+        "\\( T:M_{2}(\\mathbb{R})\\rightarrow\\mathbb{R} \\) given by \\( T(A)=trace(A) \\)",
+        "\\( T:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) given by \\( T(x,y)=x+y+1 \\)",
+        "\\( T:P_{2}(\\mathbb{R})\\rightarrow\\mathbb{R} \\) given by \\( T(p(x))=p(1) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( R_{1} \\) and \\( R_{2} \\) be the radii of convergence of the power series \\( \\sum_{n=1}^{\\infty}(-1)^{n}x^{n-1} \\) and \\( \\sum_{n=1}^{\\infty}(-1)^{n}\\frac{x^{n+1}}{n(n+1)}, \\) respectively. Then",
+      "options": [
+        "\\( R_{1}=R_{2} \\)",
+        "\\( R_{1} > R_{2} \\)",
+        "\\( \\sum_{n=1}^{\\infty}(-1)^{n}x^{n-1} \\) converges for all \\( x\\in[-1,1] \\)",
+        "\\( \\sum_{n=1}^{\\infty}(-1)^{n}\\frac{x^{n+1}}{n(n+1)} \\) converges for all \\( x\\in[-1,1] \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) be the function defined as follows: \\( f(x,y)=\\begin{cases}(x^{2}-1)^{2}cos^{2}(\\frac{y^{2}}{(x^{2}-1)^{2}})&if~x\\ne\\pm1\\\\ 0&if~x=\\pm1\\end{cases} \\) The number of points of discontinuity of \\( f(x,y) \\) is equal to"
+    },
+    {
+      "text": "Let \\( T:P_{2}(\\mathbb{R})\\rightarrow P_{4}(\\mathbb{R}) \\) be the linear transformation given by \\( T(p(x))=p(x^{2}) \\). Then the rank of T is equal to"
+    },
+    {
+      "text": "If y is the solution of \\( y^{\\prime\\prime}-2y^{\\prime}+y=e^{x} \\) \\( y(0)=0 \\) \\( y^{\\prime}(0)=-1/2, \\) then \\( y(1) \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "The value of \\( lim_{n\\rightarrow\\infty}(n\\int_{0}^{1}\\frac{x^{n}}{x+1}dx) \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "For \\( \\sigma\\in S_{8} \\) let \\( o(\\sigma) \\) denote the order of \\( \\sigma \\). Then \\( max\\{o(\\sigma):\\sigma\\in S_{8}\\} \\) is equal to"
+    },
+    {
+      "text": "For \\( g\\in\\mathbb{Z}, \\) let \\( \\overline{g}\\in\\mathbb{Z}_{8} \\) denote the residue class of g modulo 8. Consider the group \\( \\mathbb{Z}_{8}^{\\times}=\\{\\overline{x}\\in\\mathbb{Z}_{8}:1\\le x\\le 7, gcd(x,8)=1\\} \\) with respect to multiplication modulo 8. The number of group isomorphisms from \\( \\mathbb{Z}_{8}^{\\times} \\) onto itself is equal to"
+    },
+    {
+      "text": "Let \\( f(x)=\\sqrt[3]{x} \\) for \\( x\\in(0,\\infty), \\) and \\( \\theta(h) \\) be a function such that \\( f(3+h)-f(3)=hf^{\\prime}(3+\\theta(h)h) \\) for all \\( h\\in(-1,1). \\) Then \\( lim_{h\\rightarrow0}\\theta(h) \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let V be the volume of the region S defined by \\( S=\\{(x,y,z):xy\\le z\\le4, 0\\le x^{2}+y^{2}\\le1\\} \\) Then \\( \\frac{V}{\\pi} \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "The sum of the series \\( \\sum_{n=1}^{\\infty}\\frac{2n+1}{(n^{2}+1)(n^{2}+2n+2)} \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "The value of \\( lim_{n\\rightarrow\\infty}(1+\\frac{1}{2^{n}}+\\frac{1}{3^{n}}+\\cdot\\cdot\\cdot+\\frac{1}{(2023)^{n}})^{\\frac{1}{n}} \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{3}\\rightarrow\\mathbb{R} \\) be defined as \\( f(x,y,z)=x^{3}+y^{3}+z^{3}, \\) and let \\( L:\\mathbb{R}^{3}\\rightarrow\\mathbb{R} \\) be the linear map satisfying \\( lim_{(x,y,z)\\rightarrow(0,0,0)}\\frac{f(1+x,1+y,1+z)-f(1,1,1)-L(x,y,z)}{\\sqrt{x^{2}+y^{2}+z^{2}}}=0. \\) Then \\( L(1,2,4) \\) is equal to"
+    },
+    {
+      "text": "The global minimum value of \\( f(x)=|x-1|+|x-2|^{2} \\) on R is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( y:(1,\\infty)\\rightarrow\\mathbb{R} \\) be the solution of the differential equation \\( y' + y^2 = 0 \\) satisfying \\( y(2)=1 \\) and \\( lim_{x\\rightarrow\\infty}y(x)=0 \\) Then \\( y(3) \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "The number of permutations in \\( S_{4} \\) that have exactly two disjoint cycles in their cycle decompositions is equal to"
+    },
+    {
+      "text": "Let S be the triangular region whose vertices are (0,0), \\( (0,\\frac{\\pi}{2}) \\) and \\( (\\frac{\\pi}{2},0). \\) The value of \\( \\iint_{S}sin(x)cos(y)dx~dy \\) is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}1&1&0&0&1\\\\ 1&1&1&1&3\\\\ 1&1&4&4&4\\end{pmatrix} \\) and B be a \\( 5\\times5 \\) real matrix such that AB is the zero matrix. Then the maximum possible rank of B is equal to"
+    },
+    {
+      "text": "Let W be the subspace of \\( M_{3}(\\mathbb{R}) \\) consisting of all matrices with the property that the sum of the entries in each row is zero and the sum of the entries in each column is zero. Then the dimension of W is equal to"
+    },
+    {
+      "text": "The maximum number of linearly independent eigenvectors of the matrix \\( \\begin{pmatrix}1&1&0&0\\\\ 2&2&0&0\\\\ 0&0&3&0\\\\ 0&0&1&3\\end{pmatrix} \\) is equal to"
+    },
+    {
+      "text": "Let S be the set of all real numbers \\( \\alpha \\) such that the solution of the initial value problem \\( \\frac{dy}{dx}=y(2-y) \\) \\( y(0)=\\alpha. \\) exists on \\( [0,\\infty) \\) . Then the minimum of the set S is equal to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a bijective function such that for all \\( x\\in\\mathbb{R} \\) \\( f(x)=\\sum_{n=1}^{\\infty}a_{n}x^{n} \\) and \\( f^{-1}(x)=\\sum_{n=1}^{\\infty}b_{n}x^{n}; \\) where \\( f^{-1} \\) is the inverse function of f. If \\( a_{1}=2 \\) and \\( a_{2}=4, \\) then \\( b_{1} \\) is equal to (rounded off to two decimal places)"
+    }
+  ],
+  "answers": [
+    "B",
+    "D",
+    "A",
+    "D",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A, C",
+    "A, B, C",
+    "B, D",
+    "A, C, D",
+    "A, B, D",
+    "A, B, C",
+    "A, B, C",
+    "A, B, C",
+    "B, D",
+    "A, D",
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      -0.01,
+      0.01
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      3.99,
+      4.01
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      0.99,
+      1.01
+    ],
+    [
+      20.99,
+      21.01
+    ],
+    [
+      0.74,
+      0.76
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      -0.01,
+      0.01
+    ],
+    [
+      0.49,
+      0.51
+    ]
+  ]
+}

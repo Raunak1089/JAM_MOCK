@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "The value of the limit \\( \\lim_{n\\to\\infty}((1+\\frac{1}{n})(1+\\frac{2}{n})\\cdot\\cdot\\cdot(1+\\frac{n}{n}))^{\\frac{1}{n}} \\) is equal to",
+      "options": [
+        "e",
+        "\\( \\frac{1}{e} \\)",
+        "\\( \\frac{3}{e} \\)",
+        "\\( \\frac{4}{e} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be a function defined by \\( f(x)=x^7+5x^3+11x+15 \\). Then, which of the following statements is TRUE?",
+      "options": [
+        "f is both one-one and onto",
+        "f is neither one-one nor onto",
+        "f is one-one but NOT onto",
+        "f is onto but NOT one-one"
+      ]
+    },
+    {
+      "text": "The value of the limit \\( \\lim_{x\\to0}\\frac{e^{-3x}-e^{x}+4x}{5(1-\\cos x)} \\) is equal to",
+      "options": [
+        "1",
+        "0",
+        "\\( \\frac{2}{5} \\)",
+        "\\( \\frac{8}{5} \\)"
+      ]
+    },
+    {
+      "text": "The value of the limit \\( \\lim_{n\\to\\infty}\\sum_{k=0}^{n}\\binom{2n}{k}\\frac{1}{4^{n}} \\) is equal to",
+      "options": [
+        "1",
+        "\\( \\frac{1}{2} \\)",
+        "0",
+        "\\( \\frac{1}{4} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of independent and identically distributed random variables with probability density function \\( f(x)=1 \\) if \\( 0 < x < 1 \\), 0 otherwise. Then, the value of the limit \\( \\lim_{n\\to\\infty}P(-\\frac{1}{n}\\sum_{i=1}^{n}\\ln X_{i}\\le1+\\frac{1}{\\sqrt{n}}) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{2} \\)",
+        "\\( \\Phi(1) \\)",
+        "\\( \\Phi(2) \\)",
+        "1"
+      ]
+    },
+    {
+      "text": "Let \\( X \\) be a \\( U(0,1) \\) random variable and let \\( Y=X^{2} \\). If \\( \\rho \\) is the correlation coefficient between the random variables X and Y, then \\( 48 \\rho^{2} \\) is equal to",
+      "options": [
+        "48",
+        "30",
+        "35",
+        "15"
+      ]
+    },
+    {
+      "text": "Let M be a \\( 3\\times3 \\) real matrix. Let \\( \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} \\), \\( \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\) and \\( \\begin{pmatrix} 0 \\\\ -1 \\\\ \\alpha \\end{pmatrix} \\) be the eigenvectors of M corresponding to three distinct eigenvalues of M, where \\( \\alpha \\) is a real number. Then, which of the following is NOT a possible value of \\( \\alpha \\)?",
+      "options": [
+        "0",
+        "1",
+        "-2",
+        "2"
+      ]
+    },
+    {
+      "text": "If the series \\( \\Sigma_{n=1}^{\\infty}a_{n} \\) converges absolutely, then which of the following series diverges?",
+      "options": [
+        "\\( \\Sigma_{n=1}^{\\infty}|a_{2n}| \\)",
+        "\\( \\sum_{n=1}^{\\infty}\\frac{a_{n}+a_{n+1}}{2} \\)",
+        "\\( \\Sigma_{n=1}^{\\infty}(a_{n})^{3} \\)",
+        "\\( \\Sigma_{n=2}^{\\infty}(\\frac{1}{(\\ln n)^{2}}+a_{n}) \\)"
+      ]
+    },
+    {
+      "text": "There are three urns, labeled, Urn 1, Urn 2 and Urn 3. Urn 1 contains 2 white balls and 2 black balls, Urn 2 contains 1 white ball and 3 black balls and Urn 3 contains 3 white balls and 1 black ball. Consider two coins with probability of obtaining head in their single trial as 0.2 and 0.3. The two coins are tossed independently once, and an urn is selected according to the following scheme: Urn 1 is selected if 2 heads are obtained; Urn 3 is selected if 2 tails are obtained; otherwise Urn 2 is selected. A ball is then drawn at random from the selected urn. Then P(Urn 1 is selected | the ball drawn is white) is equal to",
+      "options": [
+        "\\( \\frac{6}{109} \\)",
+        "\\( \\frac{12}{109} \\)",
+        "\\( \\frac{1}{18} \\)",
+        "\\( \\frac{1}{9} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable with probability density function \\( f(x)=\\frac{1}{2}e^{-|x|} \\), \\( -\\infty < x < \\infty \\). Then, which of the following statements is FALSE?",
+      "options": [
+        "\\( E(X|X|)=0 \\)",
+        "\\( E(X|X|^{2})=0 \\)",
+        "\\( E(|X|\\sin(\\frac{x}{|x|}))=0 \\)",
+        "\\( E(|x|\\sin^{2}(\\frac{x}{|x|}))=0 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{2}\\to\\mathbb{R} \\) be a function defined by \\( f(x,y)=\\frac{y^{3}}{x^{2}+y^{2}} \\) if \\( (x,y)\\ne(0,0) \\) and 0 if \\( (x,y)=(0,0) \\). Let \\( f_{x}(x,y) \\) and \\( f_{y}(x,y) \\) denote the first order partial derivatives of \\( f(x,y) \\) with respect to x and y, respectively, at the point (x, y). Then, which of the following statements is FALSE?",
+      "options": [
+        "\\( f_{x}(x,y) \\) exists and is bounded at every \\( (x,y)\\in\\mathbb{R}^{2} \\)",
+        "\\( f_{y}(x,y) \\) exists and is bounded at every \\( (x,y)\\in\\mathbb{R}^{2} \\)",
+        "\\( f_{y}(0,0) \\) exists and \\( f_{y}(x,y) \\) is continuous at (0,0)",
+        "f is NOT differentiable at (0,0)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of independent and identically distributed \\( N(0,1) \\) random variables. Then, \\( \\lim_{n\\to\\infty}P(\\frac{\\sum_{i=1}^{n}X_{i}^{4}-3n}{\\sqrt{32 n}}\\le\\sqrt{6}) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{2} \\)",
+        "\\( \\Phi(\\sqrt{2}) \\)",
+        "0",
+        "\\( \\Phi(1) \\)"
+      ]
+    },
+    {
+      "text": "Consider a sequence of independent Bernoulli trials with probability of success in each trial as \\( \\frac{1}{3} \\). The probability that three successes occur before four failures is equal to",
+      "options": [
+        "\\( \\frac{179}{243} \\)",
+        "\\( \\frac{179}{841} \\)",
+        "\\( \\frac{233}{729} \\)",
+        "\\( \\frac{179}{1215} \\)"
+      ]
+    },
+    {
+      "text": "Let X and Y be independent \\( N(0,1) \\) random variables and \\( Z=\\frac{|X|}{|Y|} \\). Then, which of the following expectations is finite?",
+      "options": [
+        "\\( E(\\frac{1}{\\sqrt{Z}}) \\)",
+        "\\( E(Z\\sqrt{Z}) \\)",
+        "\\( E(Z) \\)",
+        "\\( E(\\frac{1}{Z\\sqrt{Z}}) \\)"
+      ]
+    },
+    {
+      "text": "Consider three coins having probabilities of obtaining head in a single trial as \\( \\frac{1}{4} \\), \\( \\frac{1}{2} \\) and \\( \\frac{3}{4} \\), respectively. A player selects one of these three coins at random (each coin is equally likely to be selected). If the player tosses the selected coin five times independently, the probability of obtaining two tails in five tosses is equal to",
+      "options": [
+        "\\( \\frac{85}{384} \\)",
+        "\\( \\frac{255}{384} \\)",
+        "\\( \\frac{125}{384} \\)",
+        "\\( \\frac{64}{384} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having the probability density function \\( f(x)=e^{-x} \\) for \\( x > 0 \\) and 0 otherwise. Define \\( Y=[X] \\) where [X] denotes the largest integer not exceeding X. Then, \\( E(Y^{2}) \\) is equal to",
+      "options": [
+        "\\( \\frac{e(e+1)}{e-1} \\)",
+        "\\( \\frac{e+1}{(e-1)^{2}} \\)",
+        "\\( \\frac{(e+1)^{2}}{(e-1)^{2}} \\)",
+        "\\( \\frac{e(e+1)^{2}}{e-1} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable having the moment generating function \\( M(t)=\\frac{e^{t}-1}{t} \\), \\( t\\ne0 \\). Let \\( \\alpha=P(48X^{2}-40X+3 > 0) \\) and \\( \\beta=P((\\ln X)^{2}+2\\ln X-3 > 0) \\). Then, the value of \\( \\alpha-2\\ln\\beta \\) is equal to",
+      "options": [
+        "\\( \\frac{10}{3} \\)",
+        "\\( \\frac{19}{3} \\)",
+        "\\( \\frac{13}{3} \\)",
+        "\\( \\frac{17}{3} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n}(n\\ge3) \\) be a random sample from Poisson(\\(\\theta\\)), where \\( \\theta\\in(0,\\infty) \\) is unknown and let \\( T=\\sum_{i=1}^{n}X_{i} \\). Then the uniformly minimum variance unbiased estimator of \\( e^{-2\\theta}\\theta^3 \\)",
+      "options": [
+        "is \\( \\frac{T}{n}(\\frac{T}{n}-1)(\\frac{T}{n}-2)(1-\\frac{2}{n})^{T-3} \\)",
+        "is \\( \\frac{T(T-1)(T-2)(n-2)^{T-3}}{n^{T}} \\)",
+        "does NOT exist",
+        "is \\( e^{-\\frac{2T}{n}}(\\frac{T}{n})^{3} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n}(n\\ge2) \\) be a random sample from \\( U(\\theta-5,\\theta+5) \\) where \\( \\theta\\in(0,\\infty) \\) is unknown. Let \\( T=\\max\\{X_{1},X_{2},...,X_{n}\\} \\) and \\( U=\\min\\{X_{1},X_{2},...,X_{n}\\} \\). Then, which of the following is an MLE of \\( \\theta \\)?",
+      "options": [
+        "\\( \\frac{T+U}{2} \\) is the unique MLE of \\( \\theta \\)",
+        "\\( \\frac{2}{T+U} \\) is an MLE of \\( \\frac{1}{\\theta} \\)",
+        "MLE of \\( \\frac{1}{\\theta} \\) does NOT exist",
+        "\\( U+8 \\) is an MLE of \\( \\theta \\)"
+      ]
+    },
+    {
+      "text": "Let X and Y be random variables having chi-square distributions with 6 and 3 degrees of freedom, respectively. Then, which of the following statements is TRUE?",
+      "options": [
+        "\\( P(X > 0.7) > P(Y > 0.7) \\)",
+        "\\( P(X > 0.7) < P(Y > 0.7) \\)",
+        "\\( P(X > 3) < P(Y > 3) \\)",
+        "\\( P(X < 6) > P(Y < 6) \\)"
+      ]
+    },
+    {
+      "text": "Let (X, Y) be a random vector with joint moment generating function \\( M(t_{1},t_{2})=\\frac{1}{(1-(t_{1}+t_{2}))(1-t_{2})} \\). Let \\( Z=X+Y \\). Then, \\( Var(Z) \\) is equal to",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "9"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable with distribution function \\( F(x)=ax^2 \\) if \\( 0\\le x < 2 \\), 0 if x < 0, 1 if x > =2, for some real constant a. Then, \\( E(X) \\) is equal to",
+      "options": [
+        "\\( \\frac{4}{3} \\)",
+        "\\( \\frac{2}{3} \\)",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from an exponential distribution with probability density function \\( f(x;\\theta)=\\theta e^{-\\theta x} \\) for x > 0. Let \\( \\alpha\\in(0,1) \\) be fixed. Consider the critical region \\( R=\\{(x_{1},...,x_{n}):\\sum_{i=1}^{n}x_{i} > \\frac{1}{2}\\chi_{2n}^{2}(1-\\alpha)\\} \\). Then, the critical region R corresponds to the",
+      "options": [
+        "most powerful test of size \\( \\alpha \\) for testing \\( H_{0}:\\theta=1 \\) against \\( H_{1}:\\theta=2 \\)",
+        "most powerful test of size \\( 1-\\alpha \\) for testing \\( H_{0}:\\theta=1 \\) against \\( H_{1}:\\theta=2 \\)",
+        "most powerful test of size \\( \\alpha \\) for testing \\( H_{0}:\\theta=2 \\) against \\( H_{1}:\\theta=1 \\)",
+        "most powerful test of size \\( 1-\\alpha \\) for testing \\( H_{0}:\\theta=2 \\) against \\( H_{1}:\\theta=1 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( S=\\sum_{k=1}^{\\infty}(-1)^{k-1}\\frac{1}{k}(\\frac{1}{4})^{k} \\) and \\( T=\\sum_{k=1}^{\\infty}\\frac{1}{k}(\\frac{1}{5})^{k} \\). Then, which of the following statements is TRUE?",
+      "options": [
+        "\\( S-T=0 \\)",
+        "\\( 5S-4T=0 \\)",
+        "\\( 4S-5T=0 \\)",
+        "\\( 16S-25T=0 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( E_{1} \\), \\( E_{2} \\), \\( E_{3} \\) and \\( E_{4} \\) be four events such that \\( P(E_{i}|E_{4})=\\frac{2}{3} \\), \\( P(E_{i}\\cap E_{j}^{c}|E_{4})=\\frac{1}{6} \\) for \\( i\\ne j \\) and \\( P(E_{1}\\cap E_{2}\\cap E_{3}^{c}|E_{4})=\\frac{1}{6} \\). Then, \\( P(E_{1}\\cup E_{2}\\cup E_{3}|E_{4}) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{2} \\)",
+        "\\( \\frac{2}{3} \\)",
+        "\\( \\frac{5}{6} \\)",
+        "\\( \\frac{7}{12} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( a_{1}=5 \\) and define recursively \\( a_{n+1}=3^{\\frac{1}{4}}(a_{n})^{\\frac{3}{4}} \\), \\( n\\ge1 \\). Then, which of the following statements is TRUE?",
+      "options": [
+        "\\( \\{a_{n}\\} \\) is monotone increasing, and \\( \\lim_{n\\to\\infty}a_{n}=3 \\)",
+        "\\( \\{a_{n}\\} \\) is monotone decreasing, and \\( \\lim_{n\\to\\infty}a_{n}=3 \\)",
+        "\\( \\{a_{n}\\} \\) is non-monotone, and \\( \\lim_{n\\to\\infty}a_{n}=3 \\)",
+        "\\( \\{a_{n}\\} \\) is decreasing, and \\( \\lim_{n\\to\\infty}a_{n}=0 \\)"
+      ]
+    },
+    {
+      "text": "Consider the problem of testing \\( H_{0}:X\\sim f_{0} \\) against \\( H_{1}:X\\sim f_{1} \\) based on a sample of size 1, where \\( f_{0}(x)=1 \\) on [0,1] and \\( f_{1}(x)=2-2x \\) on [0,1]. Then, the probability of Type II error of the most powerful test of size \\( \\alpha=0.1 \\) is equal to",
+      "options": [
+        "0.81",
+        "0.91",
+        "0.19",
+        "1"
+      ]
+    },
+    {
+      "text": "For \\( a\\in\\mathbb{R} \\), consider the system of linear equations \\( x+ay+(a-1)z=a-4 \\), \\( ax+ay+(a-2)z=-8 \\), \\( ax+ay=a+2 \\). Then, which of the following statements is TRUE?",
+      "options": [
+        "The given system has a unique solution for \\( a=1 \\)",
+        "The given system has infinitely many solutions for \\( a=2 \\)",
+        "The given system has a unique solution for \\( a=-2 \\)",
+        "The given system has infinitely many solutions for \\( a=-2 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{a_{n}\\}_{n\\ge1} \\) be a sequence of real numbers such that \\( a_{n}\\ge1 \\), for all \\( n\\ge1 \\). Then, which of the following conditions imply the divergence of \\( \\{a_{n}\\}_{n\\ge1} \\)?",
+      "options": [
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) is non-increasing",
+        "\\( \\Sigma_{n=1}^{\\infty}b_{n} \\) converges, where \\( b_{1}=a_{1} \\) and \\( b_{n}=a_{n+1}-a_{n} \\)",
+        "\\( \\lim_{n\\to\\infty}\\frac{a_{2n+1}}{a_{2n}}=\\frac{1}{2} \\)",
+        "\\( \\{\\sqrt{a_{n}}\\}_{n\\ge1} \\) converges"
+      ]
+    },
+    {
+      "text": "Let \\( E_{1} \\), \\( E_{2} \\) and \\( E_{3} \\) be three events such that \\( P(E_{1})=\\frac{4}{5} \\), \\( P(E_{2})=\\frac{1}{2} \\) and \\( P(E_{3})=\\frac{9}{10} \\). Then, which of the following statements is FALSE?",
+      "options": [
+        "\\( P(E_{1}\\cup E_{2}\\cup E_{3})\\ge\\frac{9}{10} \\)",
+        "\\( P(E_{2}\\cap E_{3})\\le\\frac{1}{2} \\)",
+        "\\( P(E_{1}\\cap E_{2}\\cap E_{3})\\le\\frac{1}{6} \\)",
+        "\\( P(E_{1}\\cup E_{2})\\ge\\frac{4}{5} \\)"
+      ]
+    },
+    {
+      "text": "Consider the linear system \\( A\\underline{x}=\\underline{b} \\) where A is an \\( m\\times n \\) matrix. Suppose there exists \\( \\underline{c} \\) such that \\( A\\underline{x}=\\underline{c} \\) has NO solution. Then, which of the following statements is/are necessarily TRUE?",
+      "options": [
+        "If \\( m\\le n \\) and \\( \\underline{d} \\) is the first column of A, then \\( A\\underline{x}=\\underline{d} \\) has a unique solution",
+        "If \\( m\\ge n \\), then \\( Rank(A) < n \\)",
+        "\\( Rank(A) < m \\)",
+        "If \\( m > n \\), then \\( A\\underline{x}=\\underline{0} \\) has a solution \\( \\underline{x}\\ne\\underline{0} \\)"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 3\\times3 \\) real matrix such that \\( A\\ne I_{3} \\) and the sum of the entries in each row of A is 1. Then, which of the following statements is/are necessarily TRUE?",
+      "options": [
+        "\\( A-I_{3} \\) is an invertible matrix",
+        "The set \\( \\{\\underline{x}\\in\\mathbb{R}^{3}:(A-I_{3})\\underline{x}=\\underline{0}\\} \\) has at least two elements",
+        "The characteristic polynomial, \\( p(\\lambda) \\), of \\( A+2A^{2}+A^{3} \\) has \\( (\\lambda-4) \\) as a factor",
+        "A cannot be an orthogonal matrix"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) be a random sample from \\( N(\\theta,1) \\). Consider testing \\( H_{0}:\\theta\\le0 \\) against \\( H_{1}:\\theta > 0 \\). Let \\( \\beta(\\theta) \\) denote the power function of the likelihood ratio test of size \\( \\alpha \\). Then, which of the following statements is/are TRUE?",
+      "options": [
+        "\\( \\beta(\\theta) > \\beta(0) \\), for all \\( \\theta > 0 \\)",
+        "\\( \\beta(\\theta) < \\beta(0) \\), for all \\( \\theta > 0 \\)",
+        "The critical region is \\( \\{\\sqrt{n}\\bar{X} > \\tau_{\\alpha/2}\\} \\) where \\( P(Z > \\tau_{\\alpha/2})=\\alpha/2 \\)",
+        "The critical region is \\( \\{\\sqrt{n}\\bar{X} > \\tau_{\\alpha}\\} \\) where \\( P(Z > \\tau_{\\alpha})=\\alpha \\)"
+      ]
+    },
+    {
+      "text": "Consider the function \\( f(x,y)=3x^{2}+4xy+y^{2} \\). If \\( S=\\{(x,y):x^{2}+y^{2}=1\\} \\) then which of the following statements is/are TRUE?",
+      "options": [
+        "The maximum value of f on S is \\( 3+\\sqrt{5} \\)",
+        "The minimum value of f on S is \\( 3-\\sqrt{5} \\)",
+        "The maximum value of f on S is \\( 2+\\sqrt{5} \\)",
+        "The minimum value of f on S is \\( 2-\\sqrt{5} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be a twice differentiable function. Then, which of the following statements is/are necessarily TRUE?",
+      "options": [
+        "\\( f'' \\) is continuous",
+        "If \\( f'(0)=f'(1) \\) then \\( f''(x)=0 \\) has a solution in (0, 1)",
+        "\\( f' \\) is bounded on [8, 10]",
+        "\\( f'' \\) is bounded on (0, 1)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) (n  > = 2) be i.i.d. random variables with pdf \\( f(x)=1/x^2 \\) for \\( x\\ge1 \\). Which of the following random variables has/have finite expectation?",
+      "options": [
+        "\\( X_{1} \\)",
+        "\\( \\frac{1}{X_{2}} \\)",
+        "\\( \\sqrt{X_{1}} \\)",
+        "\\( \\min\\{X_{1},...,X_{n}\\} \\)"
+      ]
+    },
+    {
+      "text": "A sample of size n is drawn randomly (without replacement) from an urn containing \\( 5n^{2} \\) balls, of which \\( 2n^{2} \\) are red and \\( 3n^{2} \\) are black. Let \\( X_{n} \\) denote the number of red balls. If \\( l=\\lim_{n\\to\\infty}\\frac{E(X_{n})}{n} \\) and \\( m=\\lim_{n\\to\\infty}\\frac{Var(X_{n})}{n} \\), then which is/are TRUE?",
+      "options": [
+        "\\( l+m=\\frac{16}{25} \\)",
+        "\\( l-m=\\frac{3}{25} \\)",
+        "\\( lm=\\frac{14}{125} \\)",
+        "\\( \\frac{l}{m}=\\frac{5}{3} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) be a random sample from \\( f(x;\\theta)=\\frac{1}{2\\theta} \\) for \\( -\\theta\\le x\\le\\theta \\). If \\( R=\\min\\{X_{i}\\} \\) and \\( S=\\max\\{X_{i}\\} \\), then which is/are TRUE?",
+      "options": [
+        "(R, S) is jointly sufficient for \\( \\theta \\)",
+        "S is an MLE of \\( \\theta \\)",
+        "\\( \\max\\{|X_{1}|,...,|X_{n}|\\} \\) is a complete and sufficient statistic for \\( \\theta \\)",
+        "Distribution of \\( \\frac{R}{S} \\) does NOT depend on \\( \\theta \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) be a random sample from \\( f(x;\\theta)=\\frac{3x^{2}}{\\theta}e^{-x^{3}/\\theta} \\) for x > 0. If \\( T=\\Sigma_{i=1}^{n}X_{i}^{3} \\), which is/are TRUE?",
+      "options": [
+        "\\( \\frac{n-1}{T} \\) is the UMVUE of \\( \\frac{1}{\\theta} \\)",
+        "\\( \\frac{n}{T} \\) is the UMVUE of \\( \\frac{1}{\\theta} \\)",
+        "\\( (n-1)\\Sigma \\frac{1}{x_i^3} \\) is the MLE of \\( \\frac{1}{\\theta} \\)",
+        "\\( \\frac{n}{T} \\) is the MLE of \\( \\frac{1}{\\theta} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) be a random sample from \\( f(x;\\theta)=\\theta x^{\\theta-1} \\) for \\( 0\\le x\\le1 \\). Which is/are TRUE?",
+      "options": [
+        "Cramer-Rao lower bound for \\( \\theta^{3} \\) is \\( 9\\frac{\\theta^{6}}{n} \\)",
+        "Cramer-Rao lower bound for \\( \\theta^{3} \\) is \\( 9\\frac{\\theta^{5}}{n} \\)",
+        "There does NOT exist any unbiased estimator of \\( \\frac{1}{\\theta} \\) which attains the CR lower bound",
+        "There exists an unbiased estimator of \\( \\frac{1}{\\theta} \\) which attains the CR lower bound"
+      ]
+    },
+    {
+      "text": "Let \\( \\alpha, \\beta, \\gamma \\) be the eigenvalues of \\( M=\\begin{pmatrix} 0 & 1 & 0 \\\\ 1 & 3 & 3 \\\\ -1 & 2 & 2 \\end{pmatrix} \\). If \\( \\gamma=1 \\) and \\( \\alpha > \\beta \\) then \\( 2\\alpha+3\\beta \\) is"
+    },
+    {
+      "text": "Let \\( M=\\begin{pmatrix} 5 & -6 \\\\ 3 & -4 \\end{pmatrix} \\). If \\( \\alpha=det(M^{4}-6I_{2}) \\), then \\( \\alpha^{2} \\) is"
+    },
+    {
+      "text": "Let \\( S=\\{(x,y)\\in\\mathbb{R}^{2}:2\\le x\\le y\\le4\\} \\). Then, the value of \\( \\iint_{S}\\frac{1}{4-x}dx dy \\) is"
+    },
+    {
+      "text": "Let \\( A=\\{(x,y,z)\\in\\mathbb{R}^{3}:0\\le x\\le y\\le z\\le1\\} \\). Let \\( \\alpha \\) be the value of the integral \\( \\iint_{A}xyz dx dy dz \\). Then, \\( 384\\alpha \\) is equal to"
+    },
+    {
+      "text": "Consider the problem of testing the null hypothesis \\( H_{0}:X\\sim f_{0} \\) against \\( H_{1}:X\\sim f_{1} \\) based on a single sample X. If \\( \\alpha \\) and \\( \\beta \\), respectively, denote the size and power of the test with critical region \\( \\{x\\in\\mathbb{R}:x > 3\\} \\), then \\( 10(\\alpha+\\beta) \\) is equal to"
+    },
+    {
+      "text": "Let 5, 10, 4, 15, 6 be an observed random sample of size 5 from a distribution with probability density function \\( f(x;\\theta)=e^{-(x-\\theta)}, x\\ge\\theta \\), 0 otherwise, where \\( \\theta\\in(-\\infty,3] \\) is unknown. Then, the maximum likelihood estimate of \\( \\theta \\) based on the observed sample is equal to"
+    },
+    {
+      "text": "Let \\( \\alpha=\\lim_{n\\to\\infty}\\sum_{m=n^{2}}^{2n^{2}}\\frac{1}{\\sqrt{5n^{4}+n^{3}+m}} \\). Then, \\( 10\\sqrt{5}\\alpha \\) is equal to"
+    },
+    {
+      "text": "Let X be a random variable having the probability density function \\( f(x)=\\frac{1}{8\\sqrt{2\\pi}}(2e^{-x^{2}/2}+3e^{-x^{2}/8}) \\). Then, \\( 4E(X^{4}) \\) is equal to"
+    },
+    {
+      "text": "Let X be a random variable with moment generating function \\( M_{X}(t)=\\frac{1}{12}+\\frac{1}{6}e^{t}+\\frac{1}{3}e^{2t}+\\frac{1}{4}e^{-t}+\\frac{1}{6}e^{-2t}, t\\in\\mathbb{R} \\). Then, \\( 8E(X) \\) is equal to"
+    },
+    {
+      "text": "Let \\( \\beta \\) denote the length of the curve \\( y=\\ln(\\sec x) \\) from \\( x=0 \\) to \\( x=\\frac{\\pi}{4} \\). Then, the value of \\( 3\\sqrt{2}(e^{\\beta}-1) \\) is equal to"
+    },
+    {
+      "text": "Let \\( S\\subseteq\\mathbb{R}^{2} \\) be the region bounded by the parallelogram with vertices at the points (1,0), (3, 2), (3, 5) and (1, 3). Then, the value of the integral \\( \\iint_{S}(x+2~y)dx~dy \\) is equal to"
+    },
+    {
+      "text": "Let \\( A=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}-\\frac{1}{2\\sqrt{\\pi}} < y < x^{2}+\\frac{1}{2\\sqrt{\\pi}}\\} \\) and let the joint probability density function of (X, Y) be \\( f(x,y)=\\begin{cases}e^{-(x-1)^{2}},&(x,y)\\in A\\\\ 0,&otherwise\\end{cases} \\) Then, the covariance between the random variables X and Y is equal to"
+    },
+    {
+      "text": "Let \\( X_{1} \\) and \\( X_{2} \\) be independent \\( N(0,1) \\) random variables. Define \\( sgn(u)=\\begin{cases}-1,&if~u < 0\\\\ 0,&if~u=0\\\\ 1,&if~u\\ge0\\end{cases} \\) Let \\( Y_{1}=X_{1}sgn(X_{2}) \\) and \\( Y_{2}=X_{2}sgn(X_{1}). \\) If the correlation coefficient between \\( Y_{1} \\) and \\( Y_{2} \\) is \\( \\alpha \\), then \\( \\pi\\alpha \\) is equal to"
+    },
+    {
+      "text": "Let \\( a_{n}=\\sum_{k=2}^{n}\\binom{n}{k}\\frac{2^{k}(n-2)^{n-k}}{n^{n}},n=2,3,... \\) Then, \\( e^{2} \\) \\( \\lim_{n\\to\\infty}(1-a_{n}) \\) is equal to"
+    },
+    {
+      "text": "Let \\( E_{1},E_{2} \\) \\( E_{3} \\) and \\( E_{4} \\) be four independent events such that \\( P(E_{1})=\\frac{1}{2} \\), \\( P(E_{2})=\\frac{1}{3} \\) \\( P(E_{3})=\\frac{1}{4} \\) and \\( P(E_{4})=\\frac{1}{5} \\) Let p be the probability that at most two events among \\( E_{1} \\), \\( E_{2} \\), \\( E_{3} \\) and \\( E_{4} \\) occur. Then, 240 p is equal to"
+    },
+    {
+      "text": "Let the random vector (X, Y) have the joint probability mass function\n\nf(x,y) = \\begin{cases}\n\\binom{10}{x}\\binom{5}{y}\\left(\\frac{1}{4}\\right)^{x-y+5}\\left(\\frac{3}{4}\\right)^{y-x+10}, & x=0,1,\\ldots,10;\\ y=0,1,\\ldots,5, \\\\\n0, & \\text{otherwise.}\n\\end{cases}\n\nLet Z = Y - X + 10. If \\(\\alpha = E(Z)\\) and \\(\\beta = \\operatorname{Var}(Z)\\), then find the value of \\(8\\alpha + 48\\beta\\)."
+    },
+    {
+      "text": "Let \\( S=\\{(x,y)\\in\\mathbb{R}^{2}:0\\le x\\le\\pi,min\\{sin~x,cos~x\\}\\le y\\le max\\{sin~x,cos~x\\}\\} \\). If \\( \\alpha \\) is the area of S, then the value of \\( 2\\sqrt{2}\\alpha \\) is equal to"
+    },
+    {
+      "text": "The number of real roots of the polynomial \\( f(x)=x^{11}-13~x+5 \\) is"
+    },
+    {
+      "text": "Let \\( \\alpha=\\lim_{n\\to\\infty}(1+n~sin\\frac{3}{n^{2}})^{2n}. \\) Then, \\( \\ln \\alpha \\) is equal to"
+    },
+    {
+      "text": "Let \\( \\phi: (-1, 1) \\to \\mathbb{R} \\) be defined by \\( \\phi(x)=\\int_{x^{7}}^{x^{4}}\\frac{1}{1+t^{3}}dt \\) If \\( \\alpha=\\lim_{x\\to0}\\frac{\\phi(x)}{e^{2x^{4}}-1} \\) then 42 \\( \\alpha \\) is equal to"
+    }
+  ],
+  "answers": [
+    "D",
+    "A",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "X",
+    "A",
+    "C",
+    "A",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B,C",
+    "A",
+    "C,D",
+    "B,C",
+    "B,C,D",
+    "A,D",
+    "A,C,D",
+    "A,D",
+    "A,D",
+    [
+      7,
+      7
+    ],
+    [
+      2500,
+      2500
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      147,
+      147
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      42,
+      42
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      218,
+      218
+    ],
+    [
+      225,
+      225
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      21,
+      21
+    ]
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( M=\\begin{pmatrix}1 & -1 & 0 \\\\ -1 & 2 & -1 \\\\ 0 & -1 & 1\\end{pmatrix} \\). If a non-zero vector \\( X=(x,y,z)^{T}\\in\\mathbb{R}^{3} \\) satisfies \\( M^{6}X=X \\), then a subspace of \\( \\mathbb{R}^{3} \\) that contains the vector X is",
+      "options": [
+        "\\( \\{(x,y,z)^{T}\\in\\mathbb{R}^{3}:x=0, y+z=0\\} \\)",
+        "\\( \\{(x,y,z)^{T}\\in\\mathbb{R}^{3}:y=0, x+z=0\\} \\)",
+        "\\( \\{(x,y,z)^{T}\\in\\mathbb{R}^{3}:z=0, x+y=0\\} \\)",
+        "\\( \\{(x,y,z)^{T}\\in\\mathbb{R}^{3}:x=0, y-z=0\\} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( M=M_{1}M_{2} \\), where \\( M_{1} \\) and \\( M_{2} \\) are two \\( 3\\times3 \\) distinct matrices. Consider the following two statements:\n(I) The rows of M are linear combinations of rows of \\( M_{2} \\).\n(II) The columns of M are linear combinations of columns of \\( M_{1} \\).\nThen,",
+      "options": [
+        "only (I) is TRUE",
+        "only (II) is TRUE",
+        "both (I) and (II) are TRUE",
+        "neither (I) nor (II) is TRUE"
+      ]
+    },
+    {
+      "text": "Let \\( X\\sim F_{6,2} \\) and \\( Y\\sim F_{2,6} \\). If \\( P(X\\le2)=\\frac{216}{343} \\) and \\( P(Y\\le\\frac{1}{2})=\\alpha \\), then \\( 686\\alpha \\) equals",
+      "options": [
+        "246",
+        "254",
+        "260",
+        "264"
+      ]
+    },
+    {
+      "text": "Let \\( Y\\sim F_{4,2} \\). Then, \\( P(Y\\le2) \\) equals",
+      "options": [
+        "0.60",
+        "0.62",
+        "0.64",
+        "0.66"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},... \\) be a sequence of i. i. d. random variables each having \\( U(0,1) \\) distribution. Let Y be a random variable having the distribution function G. Suppose that \\( \\lim_{n\\to\\infty}P(\\frac{X_{1}+X_{2}+\\cdot\\cdot\\cdot+X_{n}-n/2}{\\sqrt{n/12}}\\le x)=G(x) \\), for all \\( x\\in\\mathbb{R} \\). Then, \\( Var(Y) \\) equals",
+      "options": [
+        "\\( \\frac{1}{12} \\)",
+        "\\( \\frac{1}{32} \\)",
+        "\\( \\frac{1}{48} \\)",
+        "\\( \\frac{1}{64} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\) be a random sample from an \\( N(\\theta,1) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\) is an unknown parameter. Then, which one of the following conditional expectations does NOT depend on \\( \\theta \\)?",
+      "options": [
+        "\\( E(X_{1}+X_{2}-X_{3}|X_{1}+X_{2}) \\)",
+        "\\( E(X_{1}+X_{2}-X_{3}|X_{2}+X_{3}) \\)",
+        "\\( E(X_{1}+X_{2}-X_{3}|X_{1}-X_{3}) \\)",
+        "\\( E(X_{1}+X_{2}-X_{3}|X_{1}+X_{2}+X_{3}) \\)"
+      ]
+    },
+    {
+      "text": "For the function \\( f:\\mathbb{R}\\times\\mathbb{R}\\to\\mathbb{R} \\) defined by \\( f(x,y)=2x^{2}-xy-3y^{2}-3x+7y \\), the point (1, 1) is",
+      "options": [
+        "a point of local maximum",
+        "a point of local minimum",
+        "a saddle point",
+        "NOT a critical point"
+      ]
+    },
+    {
+      "text": "Let \\( E_{1} \\), \\( E_{2} \\) and \\( E_{3} \\) be three events such that \\( P(E_{1}\\cap E_{2})=\\frac{1}{4} \\), \\( P(E_{1}\\cap E_{3})=P(E_{2}\\cap E_{3})=\\frac{1}{5} \\) and \\( P(E_{1}\\cap E_{2}\\cap E_{3})=\\frac{1}{6} \\). Then, among the events \\( E_{1} \\), \\( E_{2} \\) and \\( E_{3} \\), the probability that at least two events occur, equals",
+      "options": [
+        "\\( \\frac{17}{60} \\)",
+        "\\( \\frac{23}{60} \\)",
+        "\\( \\frac{19}{60} \\)",
+        "\\( \\frac{29}{60} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable such that \\( P(X\\ge0)=1 \\) and \\( Var(X)<\\infty \\). Then, \\( E(X^{2}) \\) is",
+      "options": [
+        "\\( 2\\int_{0}^{\\infty}x^{2}P(X > x)dx \\)",
+        "\\( \\int_{0}^{\\infty}x^{2}P(X > x)dx \\)",
+        "\\( 2\\int_{0}^{\\infty}x P(X > x)dx \\)",
+        "\\( \\int_{0}^{\\infty}x P(X > x)dx \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having a probability density function \\( f(x;\\theta)=(3-\\theta)x^{2-\\theta} \\) if \\( 0 < x < 1 \\), and 0 otherwise, where \\( \\theta\\in\\{0,1\\} \\). For testing the null hypothesis \\( H_{0}:\\theta=0 \\) against \\( H_{1}:\\theta=1 \\), if the power of the most powerful test, at the level of significance \\( \\alpha=0.125 \\), equals",
+      "options": [
+        "0.15",
+        "0.25",
+        "0.35",
+        "0.45"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\) and \\( X_{2} \\) be i. i. d. random variables having the common probability density function \\( f(x)=e^{-x} \\) if \\( x\\ge0 \\), and 0 otherwise. Define \\( X_{(1)}=\\min\\{X_{1},X_{2}\\} \\) and \\( X_{(2)}=\\max\\{X_{1},X_{2}\\} \\). Then, which one of the following statements is FALSE?",
+      "options": [
+        "\\( \\frac{2X_{(1)}}{X_{(2)}-X_{(1)}}\\sim F_{2,2} \\)",
+        "\\( 2(X_{(2)}-X_{(1)})\\sim\\chi_{2}^{2} \\)",
+        "\\( E(X_{(1)})=\\frac{1}{2} \\)",
+        "\\( P(3X_{(1)} < X_{(2)})=\\frac{1}{3} \\)"
+      ]
+    },
+    {
+      "text": "Let X and Y be random variables such that \\( X\\sim N(1,2) \\) and \\( P(Y=\\frac{X}{2}+1)=1 \\). Let \\( \\alpha=Cov(X,Y) \\), \\( \\beta=E(Y) \\) and \\( \\gamma=Var(Y) \\). Then, the value of \\( \\alpha+2\\beta+4\\gamma \\) equals",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "text": "A point (a, b) is chosen at random from the rectangular region \\( R=\\{(x,y)\\in\\mathbb{R}\\times\\mathbb{R}:0 < x < 2, 0 < y < 1\\} \\). Then, the probability that the area of the region \\( \\{(x,y)\\in\\mathbb{R}\\times\\mathbb{R}:bx+ay\\le ab, x,y\\ge0\\} \\) will be less than 2, equals",
+      "options": [
+        "\\( \\frac{1+\\ln 2}{4} \\)",
+        "\\( \\frac{1+\\ln 2}{2} \\)",
+        "\\( \\frac{2+\\ln 2}{4} \\)",
+        "\\( \\frac{1+2\\ln 2}{4} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},... \\) be a sequence of independent random variables such that \\( P(X_{i}=i)=\\frac{1}{4} \\) and \\( P(X_{i}=2i)=\\frac{3}{4} \\), \\( i=1,2,... \\). For some real constants \\( c_{1} \\) and \\( c_{2} \\), suppose that \\( \\frac{c_{1}}{\\sqrt{n}}\\sum_{i=1}^{n}\\frac{X_{i}}{i}+c_{2}\\sqrt{n} \\xrightarrow{d} N(0,1) \\), as \\( n\\to\\infty \\). Then, the value of \\( \\sqrt{3}(3c_{1}+c_{2}) \\) equals",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},... \\) be a sequence of i. i. d. random variables such that \\( P(X_{1}=0)=P(X_{1}=1)=P(X_{1}=2)=\\frac{1}{3} \\). Let \\( S_{n}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i} \\) and \\( T_{n}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i}^{2} \\), \\( n=1,2,... \\). Suppose that \\( \\alpha_{1}=\\lim_{n\\to\\infty}P(|S_{n}-\\frac{1}{2}| < \\frac{3}{4}) \\), \\( \\alpha_{2}=\\lim_{n\\to\\infty}P(|S_{n}-\\frac{1}{3}| < 1) \\), \\( \\alpha_{3}=\\lim_{n\\to\\infty}P(|T_{n}-\\frac{1}{3}| < \\frac{3}{2}) \\) and \\( \\alpha_{4}=\\lim_{n\\to\\infty}P(|T_{n}-\\frac{2}{3}| < \\frac{1}{2}) \\). Then, the value of \\( \\alpha_{1}+2\\alpha_{2}+3\\alpha_{3}+4\\alpha_{4} \\) equals",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "text": "For \\( x\\in\\mathbb{R} \\), the curve \\( y=x^{2} \\) intersects the curve \\( y=x\\sin x+\\cos x \\) at exactly n points. Then, n equals",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ]
+    },
+    {
+      "text": "Let (X, Y) be a random vector having the joint probability density function \\( f(x,y)=\\alpha|x| \\) if \\( x^{2}\\le y\\le2x^{2}, -1\\le x\\le1 \\), and 0 otherwise, where \\( \\alpha \\) is a positive constant. Then, \\( P(X > Y) \\) equals",
+      "options": [
+        "\\( \\frac{5}{48} \\)",
+        "\\( \\frac{7}{48} \\)",
+        "\\( \\frac{5}{24} \\)",
+        "\\( \\frac{7}{24} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\), \\( X_{4} \\) be a random sample of size 4 from an \\( N(\\theta,1) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\) is an unknown parameter. Let \\( \\overline{X}=\\frac{1}{4}\\Sigma_{i=1}^{4}X_{i} \\), \\( g(\\theta)=\\theta^{2}+2\\theta \\) and \\( L(\\theta) \\) be the Cramer-Rao lower bound on variance of unbiased estimators of \\( g(\\theta) \\). Then, which one of the following statements is FALSE?",
+      "options": [
+        "\\( L(\\theta)=(1+\\theta)^{2} \\)",
+        "\\( \\overline{X}+e^{\\overline{X}} \\) is a sufficient statistic",
+        "\\( (1+\\overline{X})^{2} \\) is the uniformly minimum variance unbiased estimator of \\( g(\\theta) \\)",
+        "\\( Var((1+\\overline{X})^{2})\\ge\\frac{(1+\\theta)^{2}}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from a population having the probability density function \\( f(x;\\mu)=\\frac{1}{2}e^{-(\\frac{x-2\\mu}{2})} \\) if \\( x > 2\\mu \\), and 0 otherwise, where \\( -\\infty < \\mu < \\infty \\). For estimating \\( \\mu \\), consider estimators \\( T_{1}=\\frac{\\overline{X}-2}{2} \\) and \\( T_{2}=\\frac{nX_{(1)}-2}{2n} \\), where \\( \\overline{X}=\\frac{1}{n}\\Sigma_{i=1}^{n}X_{i} \\) and \\( X_{(1)}=\\min\\{X_{1},X_{2},...,X_{n}\\} \\). Then, which one of the following statements is TRUE?",
+      "options": [
+        "\\( T_{1} \\) is consistent but \\( T_{2} \\) is NOT consistent",
+        "\\( T_{2} \\) is consistent but \\( T_{1} \\) is NOT consistent",
+        "Both \\( T_{1} \\) and \\( T_{2} \\) are consistent",
+        "Neither \\( T_{1} \\) nor \\( T_{2} \\) is consistent"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from a \\( U(\\theta+\\frac{\\sigma}{\\sqrt{3}},\\theta+\\sqrt{3}\\sigma) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are unknown parameters. Let \\( \\overline{X}=\\frac{1}{n}\\Sigma_{i=1}^{n}X_{i} \\) and \\( S=\\sqrt{\\frac{1}{n}\\Sigma_{i=1}^{n}(X_{i}-\\overline{X})^{2}} \\). Let \\( \\hat{\\theta} \\) and \\( \\hat{\\sigma} \\) be the method of moment estimators of \\( \\theta \\) and \\( \\sigma \\), respectively. Then, which one of the following statements is FALSE?",
+      "options": [
+        "\\( \\hat{\\sigma}+\\sqrt{3}\\hat{\\theta}=\\sqrt{3}\\overline{X}-3S \\)",
+        "\\( 2\\sqrt{3}\\hat{\\sigma}+\\hat{\\theta}=\\overline{X}-4\\sqrt{3}S \\)",
+        "\\( \\sqrt{3}\\hat{\\sigma}+\\hat{\\theta}=\\overline{X} \\)",
+        "\\( \\hat{\\sigma}-\\sqrt{3}\\hat{\\theta}=9S-\\sqrt{3}\\overline{X} \\)"
+      ]
+    },
+    {
+      "text": "Let (X, Y, Z) be a random vector having the joint probability density function \\( f(x,y,z)=\\frac{1}{2y^{2}} \\) if \\( 0 < z < y < x < 1 \\), \\( \\frac{1}{2x^{2}} \\) if \\( 0 < z < x < y < 2x < 2 \\), and 0 otherwise. Then which one of the following statements is FALSE?",
+      "options": [
+        "\\( P(Z < Y < X)=\\frac{1}{2} \\)",
+        "\\( P(X < Y < Z)=0 \\)",
+        "\\( E(\\min\\{X,Y\\})=\\frac{1}{4} \\)",
+        "\\( Var(Y|X=\\frac{1}{2})=\\frac{1}{12} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable such that the moment generating function of X exists in a neighborhood of zero and \\( E(X^{n})=(-1)^{n}\\frac{2}{5}+\\frac{2^{n+1}}{5}+\\frac{1}{5} \\), \\( n=1,2,3,... \\). Then, \\( P(|X-\\frac{1}{2}| > 1) \\) equals",
+      "options": [
+        "\\( \\frac{1}{5} \\)",
+        "\\( \\frac{2}{5} \\)",
+        "\\( \\frac{3}{5} \\)",
+        "\\( \\frac{4}{5} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having a probability mass function \\( p(x) \\) which is positive only for non-negative integers. If \\( p(x+1)=(\\frac{\\ln 3}{x+1})p(x) \\), \\( x=0,1,2,... \\), then \\( Var(X) \\) equals",
+      "options": [
+        "\\( \\ln 3 \\)",
+        "\\( \\ln 6 \\)",
+        "\\( \\ln 9 \\)",
+        "\\( \\ln 18 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{a_{n}\\}_{n\\ge1} \\) be a sequence such that \\( a_{1}=1 \\) and \\( 4a_{n+1}=\\sqrt{45+16a_{n}} \\), \\( n=1,2,3,... \\). Then, which one of the following statements is TRUE?",
+      "options": [
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) is monotonically increasing and converges to \\( \\frac{17}{8} \\)",
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) is monotonically increasing and converges to \\( \\frac{9}{4} \\)",
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) is bounded above by \\( \\frac{17}{8} \\)",
+        "\\( \\Sigma_{n=1}^{\\infty}a_{n} \\) is convergent"
+      ]
+    },
+    {
+      "text": "Let the series S and T be defined by \\( \\sum_{n=0}^{\\infty}\\frac{2\\cdot5\\cdot8\\cdot\\cdot\\cdot(3n+2)}{1\\cdot5\\cdot9\\cdot\\cdot\\cdot(4n+1)} \\) and \\( \\sum_{n=1}^{\\infty}(1+\\frac{1}{n})^{-n^{2}} \\), respectively. Then, which one of the following statements is TRUE?",
+      "options": [
+        "S is convergent and T is divergent",
+        "S is divergent and T is convergent",
+        "Both S and T are convergent",
+        "Both S and T are divergent"
+      ]
+    },
+    {
+      "text": "The volume of the region \\( R=\\{(x,y,z)\\in\\mathbb{R}\\times\\mathbb{R}\\times\\mathbb{R}:x^{2}+y^{2}\\le4, 0\\le z\\le4-y\\} \\) is",
+      "options": [
+        "\\( 16\\pi-1 \\)",
+        "\\( 16\\pi \\)",
+        "\\( 8\\pi \\)",
+        "\\( 16\\pi+4 \\)"
+      ]
+    },
+    {
+      "text": "For real constants \\( \\alpha \\) and \\( \\beta \\), suppose that the system of linear equations \\( x+2y+3z=6; x+y+\\alpha z=3; 2y+z=\\beta \\), has infinitely many solutions. Then, the value of \\( 4\\alpha+3\\beta \\) equals",
+      "options": [
+        "18",
+        "23",
+        "28",
+        "32"
+      ]
+    },
+    {
+      "text": "Let \\( x_{1}, x_{2}, x_{3} \\) and \\( x_{4} \\) be observed values of a random sample from an \\( N(\\theta,\\sigma^{2}) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are unknown parameters. Suppose that \\( \\overline{x}=\\frac{1}{4}\\Sigma_{i=1}^{4}x_{i}=3.6 \\) and \\( \\frac{1}{3}\\Sigma_{i=1}^{4}(x_{i}-\\overline{x})^{2}=20.25 \\). For testing the null hypothesis \\( H_{0}:\\theta=0 \\) against \\( H_{1}:\\theta\\ne0 \\), the p-value of the likelihood ratio test equals",
+      "options": [
+        "0.77",
+        "0.208",
+        "0.104",
+        "0.052"
+      ]
+    },
+    {
+      "text": "Let X and Y be jointly distributed random variables such that, for every fixed \\( \\lambda > 0 \\), the conditional distribution of X given \\( Y=\\lambda \\) is the Poisson distribution with mean \\( \\lambda \\). If the distribution of Y is Gamma \\( (2,\\frac{1}{2}) \\), then the value of \\( P(X=0)+P(X=1) \\) equals",
+      "options": [
+        "\\( \\frac{7}{27} \\)",
+        "\\( \\frac{20}{27} \\)",
+        "\\( \\frac{8}{27} \\)",
+        "\\( \\frac{16}{27} \\)"
+      ]
+    },
+    {
+      "text": "Among all the points on the sphere \\( x^{2}+y^{2}+z^{2}=24 \\), the point \\( (\\alpha,\\beta,\\gamma) \\) is closest to the point (1, 2, -1). Then, the value of \\( \\alpha+\\beta+\\gamma \\) equals",
+      "options": [
+        "4",
+        "-4",
+        "2",
+        "-2"
+      ]
+    },
+    {
+      "text": "Let M be a \\( 3\\times3 \\) real matrix. If \\( P=M+M^{T} \\) and \\( Q=M-M^{T} \\) then which of the following statements is/are always TRUE?",
+      "options": [
+        "\\( det(P^{2}Q^{3})=0 \\)",
+        "\\( trace(Q+Q^{2})=0 \\)",
+        "\\( X^{T}Q^{2}X=0 \\) for all \\( X\\in\\mathbb{R}^{3} \\)",
+        "\\( X^{T}PX=2X^{T}MX \\) for all \\( X\\in\\mathbb{R}^{3} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\) be i. i. d. random variables, each having the \\( N(0,1) \\) distribution. Then, which of the following statements is/are TRUE?",
+      "options": [
+        "\\( \\frac{\\sqrt{2}(X_{1}-X_{2})}{\\sqrt{(X_{1}+X_{2})^{2}+2X_{3}^{2}}}\\sim t_{1} \\)",
+        "\\( \\frac{(X_{1}+X_{2})^{2}}{(X_{1}-X_{2})^{2}+2X_{3}^{2}}\\sim F_{1,2} \\)",
+        "\\( E(\\frac{X_{1}}{X_{2}^{2}+X_{3}^{2}})=0 \\)",
+        "\\( P(X_{1} < X_{2}+X_{3})=\\frac{1}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( x_{1},x_{2},...,x_{10} \\) be the observed values of a random sample of size 10 from an \\( N(\\theta,\\sigma^{2}) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are unknown parameters. If \\( \\overline{x}=\\frac{1}{10}\\sum_{i=1}^{10}x_{i}=0 \\) and \\( s=\\sqrt{\\frac{1}{9}\\sum_{i=1}^{10}(x_{i}-\\overline{x})^{2}}=2 \\), then based on the values of \\( \\overline{x} \\) and s and using Student's t-distribution with 9 degrees of freedom, 90% confidence interval(s) for \\( \\theta \\) is/are",
+      "options": [
+        "(-0.8746, \\( \\infty \\))",
+        "(-0.8746, 0.8746)",
+        "(-1.1587, 1.1587)",
+        "(\\( -\\infty \\), 0.8746)"
+      ]
+    },
+    {
+      "text": "Let \\( (X_{1},X_{2}) \\) be a random vector having the probability mass function \\( f(x_{1},x_{2})=\\frac{c}{x_{1}!x_{2}!(12-x_{1}-x_{2})!} \\) if \\( x_{1},x_{2}\\in\\{0,...,12\\},x_{1}+x_{2}\\le12 \\), and 0 otherwise, where c is a real constant. Then, which of the following statements is/are TRUE?",
+      "options": [
+        "\\( E(X_{1}+X_{2})=8 \\)",
+        "\\( Var(X_{1}+X_{2})=\\frac{8}{3} \\)",
+        "\\( Cov(X_{1}, X_{2}) = -\\frac{4}{3} \\)",
+        "\\( Var(X_{1}+2X_{2})=8 \\)"
+      ]
+    },
+    {
+      "text": "Let P be a \\( 3\\times3 \\) matrix having the eigenvalues 1, 1 and 2. Let \\( (1,-1,2)^{T} \\) be the only linearly independent eigenvector corresponding to the eigenvalue 1. If the adjoint of the matrix 2P is denoted by Q, then which of the following statements is/are TRUE?",
+      "options": [
+        "\\( trace(Q)=20 \\)",
+        "\\( det(Q)=64 \\)",
+        "\\( (2,-2,4)^{T} \\) is an eigenvector of the matrix Q",
+        "\\( QX=20X \\) has a solution \\( X\\in\\mathbb{R}^{3} \\setminus \\{0\\} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\times\\mathbb{R}\\to\\mathbb{R} \\) be a function defined by \\( f(x,y)=\\frac{xy(x+y)}{x^{2}+y^{2}} \\) if \\( (x,y)\\ne(0,0) \\), and 0 if \\( (x,y)=(0,0) \\). Then, which of the following statements is/are TRUE?",
+      "options": [
+        "f is continuous on \\( \\mathbb{R}\\times\\mathbb{R} \\)",
+        "The partial derivative of f with respect to y exists at (0,0), and is 0",
+        "The partial derivative of f with respect to x is continuous on \\( \\mathbb{R}\\times\\mathbb{R} \\)",
+        "f is NOT differentiable at (0, 0)"
+      ]
+    },
+    {
+      "text": "Let X and Y be i. i. d. random variables each having the \\( N(0,1) \\) distribution. Let \\( U=\\frac{X}{Y} \\) and \\( Z=|U| \\). Then, which of the following statements is/are TRUE?",
+      "options": [
+        "U has a Cauchy distribution",
+        "\\( E(Z^{p})<\\infty \\), for some \\( p\\ge1 \\)",
+        "\\( E(e^{tZ}) \\) does not exist for \\( t\\in(-\\infty,0) \\)",
+        "\\( Z^{2}\\sim F_{1,1} \\)"
+      ]
+    },
+    {
+      "text": "Which of the following is/are TRUE?",
+      "options": [
+        "\\( \\int_{0}^{1}\\int_{0}^{1}e^{\\max\\{x^{2},y^{2}\\}}dx~dy=e-1 \\)",
+        "\\( \\int_{0}^{1}\\int_{0}^{1}e^{\\min\\{x^{2},y^{2}\\}}dx~dy=\\int_{0}^{1}e^{t^{2}}dt-(e-1) \\)",
+        "\\( \\int_{0}^{1}\\int_{0}^{1}e^{\\max\\{x^{2},y^{2}\\}}dx~dy=2\\int_{0}^{1}\\int_{y}^{1}e^{x^{2}}dx~dy \\)",
+        "\\( \\int_{0}^{1}\\int_{0}^{1}e^{\\min\\{x^{2},y^{2}\\}}dx~dy=2\\int_{0}^{1}\\int_{x}^{1}e^{y^{2}}dy~dx \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having the probability density function \\( f(x)=\\frac{5}{x^{6}} \\) if \\( x > 1 \\), and 0 otherwise. Then, which of the following statements is/are TRUE for the distribution of X?",
+      "options": [
+        "The coefficient of variation is \\( \\frac{1}{\\sqrt{15}} \\)",
+        "The first quartile is \\( (\\frac{4}{3})^{\\frac{1}{5}} \\)",
+        "The median is \\( (2)^{\\frac{1}{5}} \\)",
+        "The upper bound obtained by Chebyshev's inequality for \\( P(X\\ge\\frac{5}{2}) \\) is \\( \\frac{4}{15} \\)"
+      ]
+    },
+    {
+      "text": "Based on 10 data points \\( (x_{1},y_{1}),...,(x_{10},y_{10}) \\) on a variable (X, Y), the simple regression lines of Y on X and X on Y are obtained as \\( 2y-x=8 \\) and \\( y-x=-3 \\) respectively. Let \\( \\overline{x}=\\frac{1}{10}\\Sigma_{i=1}^{10}x_{i} \\) and \\( \\overline{y}=\\frac{1}{10}\\Sigma_{i=1}^{10}y_{i} \\). Then, which of the following statements is/are TRUE?",
+      "options": [
+        "\\( \\Sigma_{i=1}^{10}x_{i}=140 \\)",
+        "\\( \\Sigma_{i=1}^{10}y_{i}=110 \\)",
+        "\\( \\frac{\\Sigma_{i=1}^{10}(x_{i}-\\overline{x})(y_{i}-\\overline{y})}{\\sqrt{(\\Sigma_{i=1}^{10}(x_{i}-\\overline{x})^{2})(\\Sigma_{i=1}^{10}(y_{i}-\\overline{y})^{2})}}=-\\frac{1}{\\sqrt{2}} \\)",
+        "\\( \\frac{\\Sigma_{i=1}^{10}(x_{i}-\\overline{x})^{2}}{\\Sigma_{i=1}^{10}(y_{i}-\\overline{y})^{2}}=2 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be a function defined by \\( f(x)=x^{2}-x \\), \\( x\\in\\mathbb{R} \\). Let \\( g:\\mathbb{R}\\to\\mathbb{R} \\) be a twice differentiable function such that \\( g(x)=0 \\) has exactly three distinct roots in the open interval (0, 1). Let \\( h(x)=f(x)g(x) \\), \\( x\\in\\mathbb{R} \\), and \\( h'' \\) be the second order derivative of the function h. If n is the number of roots of \\( h''(x)=0 \\) in (0,1), then the minimum possible value of n equals"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},... \\) be a sequence of i. i. d. random variables, each having the probability density function \\( f(x)=\\frac{x^{2}e^{-x}}{2} \\) if \\( x\\ge0 \\), and 0 otherwise. For some real constants \\( \\beta \\), \\( \\gamma \\) and k, suppose that \\( \\lim_{n\\to\\infty}P(\\frac{1}{n}\\sum_{i=1}^{n}X_{i}\\le x)=0 \\) if \\( x < \\beta \\), \\( kx \\) if \\( \\beta \\le x \\le \\gamma \\), and 1 if \\( x > \\gamma \\). Then, the value of \\( 2\\beta+3\\gamma+6k \\) equals"
+    },
+    {
+      "text": "Let \\( \\alpha \\) and \\( \\beta \\) be real constants such that \\( \\lim_{x\\to0^{+}}\\frac{\\int_{0}^{x}(\\frac{\\alpha t^{2}}{1+t^{4}})dt}{\\beta x-\\sin x}=1 \\). Then, the value of \\( \\alpha+\\beta \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be a random sample from an \\( N(0,\\sigma^{2}) \\) distribution, where \\( \\sigma > 0 \\) is an unknown parameter. For some real constant c, let \\( T=c\\sum_{i=1}^{10}|X_{i}| \\) be an unbiased estimator of \\( \\sigma \\). Then, the value of c equals (round off to two decimal places)"
+    },
+    {
+      "text": "Let X be a random variable having the probability density function \\( f(x)=\\frac{x}{2} \\) if \\( 0 < x < 2 \\), and 0 otherwise. Then, \\( Var(\\ln(\\frac{2}{X})) \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\) be i. i. d. random variables, each having the \\( N(2,4) \\) distribution. If \\( P(2X_{1}-3X_{2}+6X_{3} > 17)=1-\\Phi(\\beta) \\), then \\( \\beta \\) equals"
+    },
+    {
+      "text": "Let the probability mass function of a random variable X be \\( P(X=n)=\\frac{k}{(n-1)n} \\), \\( n=2,3,... \\), where k is a positive constant. Then, \\( P(X\\ge17|X\\ge5) \\) equals"
+    },
+    {
+      "text": "Let \\( S_{n}=\\sum_{k=1}^{n}\\frac{1+k2^{k}}{4^{k-1}} \\), \\( n=1,2,... \\). Then, \\( \\lim_{n\\to\\infty}S_{n} \\) equals (round off to two decimal places)"
+    },
+    {
+      "text": "A box contains a certain number of balls out of which 80% are white, 15% are blue and 5% are red. All the balls of the same color are indistinguishable. Among all the white balls, \\( \\alpha \\)% are marked defective, among all the blue balls, 6% are marked defective and among all the red balls, 9% are marked defective. A ball is chosen at random from the box. If the conditional probability that the chosen ball is white, given that it is defective, is 0.4, then \\( \\alpha \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\) be a random sample from a distribution having a probability density function \\( f(x;\\theta)=\\frac{1}{\\theta}e^{-\\frac{x}{\\theta}} \\) if \\( x > 0 \\), and 0 otherwise, where \\( \\theta\\in(0,\\infty) \\) is an unknown parameter. For testing the null hypothesis \\( H_{0}:\\theta=1 \\) against \\( H_{1}:\\theta\\ne1 \\), consider a test that rejects \\( H_{0} \\) for small observed values of the statistic \\( W=\\frac{X_{1}+X_{2}}{2} \\). If the observed values of \\( X_{1} \\) and \\( X_{2} \\) are 0.25 and 0.75, respectively, then the p-value equals (round off to two decimal places)"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be a function defined by \\( f(x)=x^{2}\\sin(x-1)+xe^{(x-1)^{2}} \\), \\( x\\in\\mathbb{R} \\). Then, \\( \\lim_{n\\to\\infty}n(f(1+\\frac{1}{n})+f(1+\\frac{2}{n})+\\cdot\\cdot\\cdot+f(1+\\frac{10}{n})-10) \\) equals"
+    },
+    {
+      "text": "Let the random vector \\( (X_{1},X_{2}) \\) follow the bivariate normal distribution with \\( E(X_{1})=E(X_{2})=1 \\), \\( Var(X_{1})=4 \\), \\( Var(X_{2})=4 \\) and \\( Cov(X_{1},X_{2})=1 \\). Then, \\( Var(X_{1}+X_{2}|X_{1}=\\frac{1}{2}) \\) equals"
+    },
+    {
+      "text": "Let \\( \\int_{-\\infty}^{\\infty}\\int_{-\\infty}^{\\infty} e^{-(x^2+y^2+\\sqrt{2}x+y)} dx~dy = \\alpha \\pi \\), for some \\( \\alpha\\in(0,\\infty) \\). Then \\( \\alpha \\) equals (round off to two decimal places)"
+    },
+    {
+      "text": "Let \\( x_{1}=2.1 \\), \\( x_{2}=4.2 \\), \\( x_{3}=5.8 \\) and \\( x_{4}=3.9 \\) be the observed values of a random sample \\( X_{1},...,X_{4} \\) from a population having a probability density function \\( f(x;\\theta)=\\frac{x}{\\theta^{2}}e^{-\\frac{x}{\\theta}} \\) if \\( x > 0 \\), and 0 otherwise, where \\( \\theta\\in(0,\\infty) \\) is an unknown parameter. Then, the maximum likelihood estimate of \\( Var(X_{1}) \\) equals"
+    },
+    {
+      "text": "Let \\( x_{1}=2, x_{2}=5 \\) and \\( x_{3}=4 \\) be the observed values of a random sample from a population having a probability mass function \\( f(x;\\theta)=\\theta(\\frac{x}{2})^2 \\) if \\( x=1,2 \\), \\( (\\frac{x}{2}\\theta)^2 \\) if \\( x=3 \\), \\( (\\frac{x}{2}-\\theta) \\) if \\( x=4 \\), and 0 otherwise, where \\( \\theta\\in(0,1) \\) is an unknown parameter. If \\( \\hat{\\tau} \\) is the uniformly minimum variance unbiased estimate of \\( \\theta^{2} \\), then \\( 156\\hat{\\tau} \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{5} \\) be i. i. d. random variables, each having the \\( Bin(1,\\frac{1}{2}) \\) distribution. Let \\( K=X_{1}+X_{2}+\\cdot\\cdot\\cdot+X_{5} \\) and \\( U=0 \\) if \\( K=0 \\), \\( X_{1}+X_{2}+\\cdot\\cdot\\cdot+X_{K} \\) if \\( K=1,2,...,5 \\). Then, \\( E(U) \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1}\\sim Gamma(1,4) \\), \\( X_{2}\\sim Gamma(2,2) \\) and \\( X_{3}\\sim Gamma(3,4) \\) be three independent random variables. If \\( Y=X_{1}+2X_{2}+X_{3} \\), then \\( E((\\frac{Y}{4})^{4}) \\) equals"
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\) be a random sample from a \\( U(0,\\theta) \\) distribution, where \\( \\theta > 0 \\) is an unknown parameter. For testing the null hypothesis \\( H_{0}:\\theta\\in(0,1]\\cup[2,\\infty) \\) against \\( H_{1}:\\theta\\in(1,2) \\), consider the critical region \\( R=\\{(x_{1},x_{2})\\in\\mathbb{R}\\times\\mathbb{R}:\\frac{5}{4}<\\max\\{x_{1},x_{2}\\}<\\frac{7}{4}\\} \\). Then, the size of the critical region equals"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{5} \\) be a random sample from a \\( Bin(1,\\theta) \\) distribution, where \\( \\theta\\in(0,1) \\) is an unknown parameter. For testing the null hypothesis \\( H_{0}:\\theta\\le0.5 \\) against \\( H_{1}:\\theta > 0.5 \\), consider the two tests \\( T_{1} \\) and \\( T_{2} \\) defined as: \\( T_{1} \\): Reject \\( H_{0} \\) if, and only if, \\( \\Sigma_{i=1}^{5}X_{i}=5 \\). \\( T_{2} \\): Reject \\( H_{0} \\) if, and only if, \\( \\Sigma_{i=1}^{5}X_{i}\\ge3 \\). Let \\( \\beta_{i} \\) be the probability of making Type II error, at \\( \\theta=\\frac{2}{3} \\), when the test \\( T_{i} \\), \\( i=1,2 \\), is used. Then, the value of \\( \\beta_{1}+\\beta_{2} \\) equals (round off to two decimal places)"
+    },
+    {
+      "text": "Let \\( X_{1}\\sim N(2,1) \\), \\( X_{2}\\sim N(-1,4) \\) and \\( X_{3}\\sim N(0,1) \\) be mutually independent random variables. Then, the probability that exactly two of these three random variables are less than 1, equals (round off to two decimal places)"
+    }
+  ],
+  "answers": [
+    "B",
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "C",
+    "C",
+    "C",
+    "B",
+    "D",
+    "B",
+    "B",
+    "D",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "A",
+    "A,D",
+    "C",
+    "A,C,D",
+    "A,B,D",
+    "A,C",
+    "A,B,D",
+    "A,D",
+    "A,C",
+    "C,D",
+    "A,B,D",
+    [
+      3,
+      3
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      1.5,
+      1.5
+    ],
+    [
+      1.24,
+      1.26
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      9.32,
+      9.34
+    ],
+    [
+      1.125,
+      1.125
+    ],
+    [
+      0.25,
+      0.27
+    ],
+    [
+      165,
+      165
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      0.59,
+      0.61
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1.5,
+      1.5
+    ],
+    [
+      3024,
+      3024
+    ],
+    [
+      0.375,
+      0.375
+    ],
+    [
+      1.07,
+      1.09
+    ],
+    [
+      0.63,
+      0.65
+    ]
+  ]
+}

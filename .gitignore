@@ -1,0 +1,7 @@
+jam_mock/credentials.json
+jam_mock/token.pickle
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/

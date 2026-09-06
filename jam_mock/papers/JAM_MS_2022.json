@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( \\{a_n\\}_{n\\ge1} \\) be a sequence of non-zero real numbers. Then which one of the following statements is true?",
+      "options": [
+        "If \\( \\left\\{\\frac{a_{n+1}}{a_n}\\right\\}_{n\\ge1} \\) is a convergent sequence, then \\( \\{a_n\\}_{n\\ge1} \\) is a convergent sequence",
+        "If \\( \\{a_n\\}_{n\\ge1} \\) is a bounded sequence, then \\( \\{a_n\\}_{n\\ge1} \\) is a convergent sequence",
+        "If \\( |a_{n+2}-a_{n+1}| \\le \\frac{3}{4}|a_{n+1}-a_n| \\) for all \\( n\\ge1 \\), then \\( \\{a_n\\}_{n\\ge1} \\) is a Cauchy sequence",
+        "If \\( \\{|a_n|\\}_{n\\ge1} \\) is a Cauchy sequence, then \\( \\{a_n\\}_{n\\ge1} \\) is also a Cauchy sequence"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} \\lim_{h\\to0} \\frac{(x+h)\\sin(\\frac{1}{x+h}) - x\\sin\\frac{1}{x}}{h}, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases} \\)\n              </div>\n              <br>\n              Then which one of the following statements is NOT true?",
+      "options": [
+        "\\( f(\\frac{2}{\\pi}) = 1 \\)",
+        "\\( f(\\frac{1}{\\pi}) = \\frac{1}{\\pi} \\)",
+        "\\( f(-\\frac{2}{\\pi}) = -1 \\)",
+        "\\( f \\) is not continuous at \\( x=0 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\det\\begin{pmatrix} 1+x & 9 & 9 \\\\ 9 & 1+x & 9 \\\\ 9 & 9 & 1+x \\end{pmatrix} \\)\n              </div>\n              <br>\n              Then the maximum value of \\( f \\) on the interval \\( [9, 10] \\) equals",
+      "options": [
+        "118",
+        "112",
+        "114",
+        "116"
+      ]
+    },
+    {
+      "text": "Let \\( A \\) and \\( B \\) be two events such that \\( 0 < P(A) < 1 \\) and \\( 0 < P(B) < 1 \\). Then which one of the following statements is NOT true?",
+      "options": [
+        "If \\( P(A|B) > P(A) \\), then \\( P(B|A) > P(B) \\)",
+        "If \\( P(A\\cup B) = 1 \\), then \\( A \\) and \\( B \\) cannot be independent",
+        "If \\( P(A|B) > P(A) \\), then \\( P(A^c|B) < P(A^c) \\)",
+        "If \\( P(A|B) > P(A) \\), then \\( P(A^c|B^c) < P(A^c) \\)"
+      ]
+    },
+    {
+      "text": "If \\( M(t) \\), \\( t\\in\\mathbb{R} \\), is the moment generating function of a random variable, then which one of the following is NOT the moment generating function of any random variable?",
+      "options": [
+        "\\( \\frac{5e^{-5t}}{1-4t^2} M(t), \\quad |t| < \\frac{1}{2} \\)",
+        "\\( e^{-t} M(t), \\quad t\\in\\mathbb{R} \\)",
+        "\\( \\frac{1+e^t}{2(2-e^t)} M(t), \\quad t < \\ln 2 \\)",
+        "\\( M(4t), \\quad t\\in\\mathbb{R} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X \\) be a random variable having binomial distribution with parameters \\( n(>1) \\) and \\( p(0<p<1) \\). Then \\( E\\left(\\frac{1}{1+X}\\right) \\) equals",
+      "options": [
+        "\\( \\frac{1-(1-p)^{n+1}}{(n+1)p} \\)",
+        "\\( \\frac{1-p^{n+1}}{(n+1)(1-p)} \\)",
+        "\\( \\frac{(1-p)^{n+1}}{n(1-p)} \\)",
+        "\\( \\frac{1-p^n}{(n+1)p} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X, Y) \\) be a random vector having the joint probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x,y) = \\begin{cases} \\frac{\\sqrt{2}}{\\sqrt{\\pi}} e^{-2x} e^{-\\frac{(y-x)^2}{2}}, & 0 < x < \\infty, -\\infty < y < \\infty \\\\ 0, & \\text{otherwise.} \\end{cases} \\)\n              </div>\n              <br>\n              Then \\( E(Y) \\) equals",
+      "options": [
+        "\\( \\frac{1}{2} \\)",
+        "2",
+        "1",
+        "\\( \\frac{1}{4} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_1 \\) and \\( X_2 \\) be two independent and identically distributed discrete random variables having the probability mass function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} (\\frac{1}{2})^x, & x = 1, 2, 3, \\dots \\\\ 0, & \\text{otherwise.} \\end{cases} \\)\n              </div>\n              <br>\n              Then \\( P(\\min\\{X_1, X_2\\} \\ge 5) \\) equals",
+      "options": [
+        "\\( \\frac{1}{256} \\)",
+        "\\( \\frac{1}{512} \\)",
+        "\\( \\frac{1}{64} \\)",
+        "\\( \\frac{9}{256} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_n \\) \\( (n\\ge2) \\) be a random sample from \\( Exp(\\frac{1}{\\theta}) \\) distribution, where \\( \\theta > 0 \\) is unknown. If \\( \\overline{X} = \\frac{1}{n} \\sum_{i=1}^n X_i \\), then which one of the following statements is NOT true?",
+      "options": [
+        "\\( \\overline{X} \\) is the uniformly minimum variance unbiased estimator of \\( \\theta \\)",
+        "\\( \\overline{X}^2 \\) is the uniformly minimum variance unbiased estimator of \\( \\theta^2 \\)",
+        "\\( \\frac{n}{n+1} \\overline{X}^2 \\) is the uniformly minimum variance unbiased estimator of \\( \\theta^2 \\)",
+        "\\( Var(E(X_n|\\overline{X})) \\le Var(X_n) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_n \\) \\( (n\\ge3) \\) be a random sample from a \\( N(\\mu, \\sigma^2) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are both unknown. Then which one of the following is a simple null hypothesis?",
+      "options": [
+        "\\( H_0: \\mu < 5, \\sigma^2 = 3 \\)",
+        "\\( H_0: \\mu = 5, \\sigma^2 > 3 \\)",
+        "\\( H_0: \\mu = 5, \\sigma^2 = 3 \\)",
+        "\\( H_0: \\mu = 5 \\)"
+      ]
+    },
+    {
+      "text": "The value of\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( \\lim_{n\\to\\infty} \\frac{6}{n+2} \\left\\{ \\left(2+\\frac{1}{n}\\right)^2 + \\left(2+\\frac{2}{n}\\right)^2 + \\dots + \\left(2+\\frac{n-1}{n}\\right)^2 \\right\\} \\)\n              </div>\n              <br>\n              equals",
+      "options": [
+        "38",
+        "36",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^2\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x,y) = \\begin{cases} x^2 \\sin \\frac{1}{x} + y^2 \\cos y, & x \\ne 0 \\\\ 0, & x = 0 \\end{cases} \\)\n              </div>\n              <br>\n              Then which one of the following statements is NOT true?",
+      "options": [
+        "\\( f \\) is continuous at \\( (0,0) \\)",
+        "The partial derivative of \\( f \\) with respect to \\( x \\) is not continuous at \\( (0,0) \\)",
+        "The partial derivative of \\( f \\) with respect to \\( y \\) is continuous at \\( (0,0) \\)",
+        "\\( f \\) is not differentiable at \\( (0,0) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:[1,2]\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(t) = \\int_{1}^{t} \\sqrt{x^2 e^{x^2} - 1} \\, dx \\)\n              </div>\n              <br>\n              Then the arc length of the graph of \\( f \\) over the interval \\( [1,2] \\) equals",
+      "options": [
+        "\\( e^2 - \\sqrt{e} \\)",
+        "\\( e - \\sqrt{e} \\)",
+        "\\( e^2 - e \\)",
+        "\\( e^2 - 1 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( F:[0,2]\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( F(x) = \\int_{x^2}^{x+2} e^{x[t]} \\, dt \\)\n              </div>\n              <br>\n              where \\( [t] \\) denotes the greatest integer less than or equal to \\( t \\). Then the value of the derivative of \\( F \\) at \\( x=1 \\) equals",
+      "options": [
+        "\\( e^3 + 2e^2 - e \\)",
+        "\\( e^3 - e^2 + 2e \\)",
+        "\\( e^3 - 2e^2 + e \\)",
+        "\\( e^3 + 2e^2 + e \\)"
+      ]
+    },
+    {
+      "text": "Let the system of equations\n              <br><br>\n              \\( x + ay + z = 1 \\) <br>\n              \\( 2x + 4y + z = -b \\) <br>\n              \\( 3x + y + 2z = b+2 \\)\n              <br><br>\n              have infinitely many solutions, where \\( a \\) and \\( b \\) are real constants. Then the value of \\( 2a + 8b \\) equals",
+      "options": [
+        "-11",
+        "-10",
+        "-13",
+        "-14"
+      ]
+    },
+    {
+      "text": "Let\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( A = \\begin{pmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 1 \\end{pmatrix} \\)\n              </div>\n              <br>\n              Then the sum of all the elements of \\( A^{100} \\) equals",
+      "options": [
+        "101",
+        "103",
+        "102",
+        "100"
+      ]
+    },
+    {
+      "text": "Suppose that four persons enter a lift on the ground floor of a building. There are seven floors above the ground floor and each person independently chooses her exit floor as one of these seven floors. If each of them chooses the topmost floor with probability \\( \\frac{1}{3} \\) and each of the remaining floors with an equal probability, then the probability that no two of them exit at the same floor equals",
+      "options": [
+        "\\( \\frac{200}{729} \\)",
+        "\\( \\frac{220}{729} \\)",
+        "\\( \\frac{240}{729} \\)",
+        "\\( \\frac{180}{729} \\)"
+      ]
+    },
+    {
+      "text": "A year is chosen at random from the set of years {2012, 2013, ..., 2021}. From the chosen year, a month is chosen at random and from the chosen month, a day is chosen at random. Given that the chosen day is the \\( 29^{th} \\) of a month, the conditional probability that the chosen month is February equals",
+      "options": [
+        "\\( \\frac{279}{9965} \\)",
+        "\\( \\frac{289}{9965} \\)",
+        "\\( \\frac{269}{9965} \\)",
+        "\\( \\frac{259}{9965} \\)"
+      ]
+    },
+    {
+      "text": "Suppose that a fair coin is tossed repeatedly and independently. Let \\( X \\) denote the number of tosses required to obtain for the first time a tail that is immediately preceded by a head. Then \\( E(X) \\) and \\( P(X > 4) \\), respectively, are",
+      "options": [
+        "4 and \\( \\frac{5}{16} \\)",
+        "4 and \\( \\frac{11}{16} \\)",
+        "6 and \\( \\frac{5}{16} \\)",
+        "6 and \\( \\frac{11}{16} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X \\) be a random variable with the moment generating function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( M(t) = \\frac{1}{(1-4t)^5}, \\quad t < \\frac{1}{4} \\)\n              </div>\n              <br>\n              Then the lower bounds for \\( P(X < 40) \\), using Chebyshev's inequality and Markov's inequality, respectively, are",
+      "options": [
+        "\\( \\frac{4}{5} \\) and \\( \\frac{5}{6} \\)",
+        "\\( \\frac{5}{6} \\) and \\( \\frac{4}{5} \\)",
+        "\\( \\frac{1}{2} \\) and \\( \\frac{1}{2} \\)",
+        "\\( \\frac{5}{6} \\) and \\( \\frac{5}{6} \\)"
+      ]
+    },
+    {
+      "text": "In a store, the daily demand for milk (in litres) is a random variable having \\( Exp(\\lambda) \\) distribution, where \\( \\lambda > 0 \\). At the beginning of the day, the store purchases \\( c (>0) \\) litres of milk at a fixed price \\( b (>0) \\) per litre. The milk is then sold to the customers at a fixed price \\( s (>b) \\) per litre. At the end of the day, the unsold milk is discarded. Then the value of \\( c \\) that maximizes the expected net profit for the store equals",
+      "options": [
+        "\\( -\\frac{1}{\\lambda} \\ln(\\frac{b}{s}) \\)",
+        "\\( -\\frac{1}{\\lambda} \\ln(\\frac{b}{s+b}) \\)",
+        "\\( -\\frac{1}{\\lambda} \\ln(\\frac{s-b}{s}) \\)",
+        "\\( -\\frac{1}{\\lambda} \\ln(\\frac{s}{s+b}) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2 \\) and \\( X_3 \\) be three independent and identically distributed random variables having \\( U(0,1) \\) distribution. Then \\( E\\left[\\left(\\frac{\\ln X_1}{\\ln X_1 X_2 X_3}\\right)^2\\right] \\) equals",
+      "options": [
+        "\\( \\frac{1}{6} \\)",
+        "\\( \\frac{1}{3} \\)",
+        "\\( \\frac{1}{8} \\)",
+        "\\( \\frac{1}{4} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X,Y) \\) be a random vector having bivariate normal distribution with parameters \\( E(X)=0 \\), \\( Var(X)=1 \\), \\( E(Y)=-1 \\), \\( Var(Y)=4 \\) and \\( \\rho(X,Y) = -\\frac{1}{2} \\), where \\( \\rho(X,Y) \\) denotes the correlation coefficient between \\( X \\) and \\( Y \\). Then \\( P(X+Y > 1 | 2X-Y=1) \\) equals",
+      "options": [
+        "\\( \\Phi(-\\frac{1}{2}) \\)",
+        "\\( \\Phi(-\\frac{1}{3}) \\)",
+        "\\( \\Phi(-\\frac{1}{4}) \\)",
+        "\\( \\Phi(-\\frac{4}{3}) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_n\\}_{n\\ge1} \\) be a sequence of independent and identically distributed random variables having the common probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} \\frac{2}{x^3}, & x \\ge 1 \\\\ 0, & \\text{otherwise} \\end{cases} \\)\n              </div>\n              <br>\n              If \\( \\lim_{n\\to\\infty} P\\left( \\left| \\sum_{i=1}^n X_i - n\\delta \\right| < \\epsilon \\right) = 1 \\) for all \\( \\epsilon > 0 \\), then \\( \\delta \\) equals",
+      "options": [
+        "4",
+        "2",
+        "\\( \\ln 4 \\)",
+        "\\( \\ln 2 \\)"
+      ]
+    },
+    {
+      "text": "Let 0.2, 1.2, 1.4, 0.3, 0.9, 0.7 be the observed values of a random sample of size 6 from a continuous distribution with the probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} 1, & 0 < x \\le \\frac{1}{2} \\\\ \\frac{1}{2\\theta-1}, & \\frac{1}{2} < x \\le \\theta \\end{cases} \\)\n              </div>\n              <br>\n              where \\( \\theta > \\frac{1}{2} \\) is unknown. Then the maximum likelihood estimate and the method of moments estimate of \\( \\theta \\), respectively, are",
+      "options": [
+        "\\( \\frac{7}{5} \\) and 2",
+        "\\( \\frac{47}{60} \\) and \\( \\frac{32}{15} \\)",
+        "\\( \\frac{7}{5} \\) and \\( \\frac{32}{15} \\)",
+        "\\( \\frac{7}{5} \\) and \\( \\frac{47}{60} \\)"
+      ]
+    },
+    {
+      "text": "For \\( n=1,2,3,\\dots \\), let the joint moment generating function of \\( (X, Y_n) \\) be\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( M_{X,Y_n}(t_1, t_2) = e^{\\frac{t_1^2}{2}}(1-2t_2)^{-\\frac{n}{2}}, \\quad t_1 \\in \\mathbb{R}, t_2 < \\frac{1}{2} \\)\n              </div>\n              <br>\n              If \\( T_n = \\frac{\\sqrt{n}X}{\\sqrt{Y_n}} \\), \\( n\\ge1 \\), then which one of the following statements is true?",
+      "options": [
+        "The minimum value of \\( n \\) for which \\( Var(T_n) \\) is finite is 2",
+        "\\( E(T_{10}^3) = 10 \\)",
+        "\\( Var(X+Y_4) = 7 \\)",
+        "\\( \\lim_{n\\to\\infty} P(|T_n| > 3) = 1 - \\frac{\\sqrt{2}}{\\sqrt{\\pi}} \\int_{0}^{3} e^{-\\frac{t^2}{2}} dt \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{(1)} < X_{(2)} < \\dots < X_{(9)} \\) be the order statistics corresponding to a random sample of size 9 from \\( U(0,1) \\) distribution. Then which one of the following statements is NOT true?",
+      "options": [
+        "\\( E\\left(\\frac{X_{(9)}}{1-X_{(9)}}\\right) \\) is finite",
+        "\\( E(X_{(5)}) = 0.5 \\)",
+        "The median of \\( X_{(5)} \\) is 0.5",
+        "The mode of \\( X_{(5)} \\) is 0.5"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_{16} \\) be a random sample from a \\( N(4\\mu, 1) \\) distribution and \\( Y_1, Y_2, \\dots, Y_8 \\) be a random sample from a \\( N(\\mu, 1) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) is unknown. Assume that the two random samples are independent. If you are looking for a confidence interval for \\( \\mu \\) based on the statistic \\( 8\\overline{X} + \\overline{Y} \\), where \\( \\overline{X} = \\frac{1}{16}\\sum_{i=1}^{16}X_i \\) and \\( \\overline{Y} = \\frac{1}{8}\\sum_{i=1}^{8}Y_i \\), then which one of the following statements is true?",
+      "options": [
+        "There exists a 90% confidence interval for \\( \\mu \\) of length less than 0.1",
+        "There exists a 90% confidence interval for \\( \\mu \\) of length greater than 0.3",
+        "\\( \\left[ \\frac{8\\overline{X}+\\overline{Y}}{33} - \\frac{1.645}{2\\sqrt{66}}, \\frac{8\\overline{X}+\\overline{Y}}{33} + \\frac{1.645}{2\\sqrt{66}} \\right] \\) is the unique 90% confidence interval for \\( \\mu \\)",
+        "\\( \\mu \\) always belongs to its 90% confidence interval"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, X_3, X_4 \\) be a random sample from a distribution with the probability mass function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} \\theta^x(1-\\theta)^{1-x}, & x=0, 1 \\\\ 0, & \\text{otherwise} \\end{cases} \\)\n              </div>\n              <br>\n              where \\( \\theta\\in(0,1) \\) is unknown. Let \\( 0 < \\alpha \\le 1 \\). To test the hypothesis \\( H_0: \\theta = \\frac{1}{2} \\) against \\( H_1: \\theta > \\frac{1}{2} \\), consider the size \\( \\alpha \\) test that rejects \\( H_0 \\) if and only if \\( \\sum_{i=1}^4 X_i \\ge k_\\alpha \\) for some \\( k_\\alpha \\in \\{0,1,2,3,4\\} \\). Then for which one of the following values of \\( \\alpha \\), the size \\( \\alpha \\) test does NOT exist?",
+      "options": [
+        "\\( \\frac{1}{16} \\)",
+        "\\( \\frac{1}{4} \\)",
+        "\\( \\frac{11}{16} \\)",
+        "\\( \\frac{5}{16} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, X_3, X_4 \\) be a random sample from a Poisson distribution with unknown mean \\( \\lambda > 0 \\). For testing the hypothesis \\( H_0: \\lambda = 1 \\) against \\( H_1: \\lambda = 1.5 \\), let \\( \\beta \\) denote the power of the test that rejects \\( H_0 \\) if and only if \\( \\sum_{i=1}^4 X_i \\ge 5 \\). Then which one of the following statements is true?",
+      "options": [
+        "\\( \\beta > 0.80 \\)",
+        "\\( 0.75 < \\beta \\le 0.80 \\)",
+        "\\( 0.70 < \\beta \\le 0.75 \\)",
+        "\\( 0.65 < \\beta \\le 0.70 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{a_n\\}_{n\\ge1} \\) be a sequence of real numbers such that \\( a_n = \\frac{1}{3^n} \\) for all \\( n\\ge1 \\). Then which of the following statements is/are true?",
+      "options": [
+        "\\( \\sum_{n=1}^{\\infty} (-1)^{n+1} a_n \\) is a convergent series",
+        "\\( \\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n} (a_1 + a_2 + \\dots + a_n) \\) is a convergent series",
+        "The radius of convergence of the power series \\( \\sum_{n=1}^{\\infty} a_n x^n \\) is 3",
+        "\\( \\sum_{n=1}^{\\infty} a_n \\sin \\frac{1}{a_n} \\) is a convergent series"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^2\\to\\mathbb{R} \\) be the function defined by\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x,y) = 8(x^2-y^2) - x^4 + y^4 \\)\n              </div>\n              <br>\n              Then which of the following statements is/are true?",
+      "options": [
+        "\\( f \\) has 9 critical points",
+        "\\( f \\) has a saddle point at (2,2)",
+        "\\( f \\) has a local maximum at (-2,0)",
+        "\\( f \\) has a local minimum at (0,-2)"
+      ]
+    },
+    {
+      "text": "If \\( n\\ge2 \\), then which of the following statements is/are true?",
+      "options": [
+        "If \\( A \\) and \\( B \\) are \\( n\\times n \\) real orthogonal matrices such that \\( \\det(A) + \\det(B) = 0 \\), then \\( A+B \\) is a singular matrix",
+        "If \\( A \\) is an \\( n\\times n \\) real matrix such that \\( I_n + A \\) is non-singular, then \\( I_n - A^2 \\) equals \\( (I_n + A)^{-1}(I_n - A) \\)",
+        "If \\( A \\) is an \\( n\\times n \\) real orthogonal matrix, then \\( \\det(A - \\lambda I_n) \\ne 0 \\) for all \\( \\lambda \\in \\{x\\in\\mathbb{R}: x \\ne \\pm 1\\} \\)",
+        "If \\( A \\) is an \\( n\\times n \\) real matrix such that \\( I_n+A \\) is non-singular, then \\( A(I_n+A)^{-1} = (I_n+A)^{-1}A \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\Omega = \\{1, 2, 3, \\dots\\} \\) be the sample space of a random experiment and suppose that all subsets of \\( \\Omega \\) are events. Further, let \\( P \\) be a probability function such that \\( P(\\{i\\}) > 0 \\) for all \\( i\\in\\Omega \\). Then which of the following statements is/are true?",
+      "options": [
+        "For every \\( \\epsilon > 0 \\), there exists an event \\( A \\) such that \\( 0 < P(A) < \\epsilon \\)",
+        "There exists a sequence of disjoint events \\( \\{A_k\\}_{k\\ge1} \\) with \\( P(A_k) \\ge 10^{-6} \\) for all \\( k\\ge1 \\)",
+        "There exists \\( j\\in\\Omega \\) such that \\( P(\\{j\\}) \\ge P(\\{i\\}) \\) for all \\( i\\in\\Omega \\)",
+        "Let \\( \\{A_k\\}_{k\\ge1} \\) be a sequence of events such that \\( \\sum_{k=1}^{\\infty} P(A_k) < \\infty \\). Then for each \\( i\\in\\Omega \\), there exists \\( N\\ge1 \\) (which may depend on \\( i \\)) such that \\( i \\notin \\bigcup_{k=N}^{\\infty} A_k \\)"
+      ]
+    },
+    {
+      "text": "A university bears the yearly medical expenses of each of its employees up to a maximum of Rs. 1000. If the yearly medical expenses of an employee exceed Rs. 1000, then the employee gets the excess amount from an insurance policy up to a maximum of Rs. 500. If the yearly medical expenses of a randomly selected employee has \\( U(250, 1750) \\) distribution and \\( Y \\) denotes the amount the employee gets from the insurance policy, then which of the following statements is/are true?",
+      "options": [
+        "\\( E(Y) = \\frac{500}{3} \\)",
+        "\\( P(Y > 300) = \\frac{3}{10} \\)",
+        "The median of \\( Y \\) is zero",
+        "The quantile of order 0.6 for \\( Y \\) equals 100"
+      ]
+    },
+    {
+      "text": "Let \\( X \\) and \\( Y \\) be two independent random variables having \\( N(0, \\sigma_1^2) \\) and \\( N(0, \\sigma_2^2) \\) distributions, respectively, where \\( 0 < \\sigma_1 < \\sigma_2 \\). Then which of the following statements is/are true?",
+      "options": [
+        "\\( X+Y \\) and \\( X-Y \\) are independent",
+        "\\( 2X+Y \\) and \\( X-Y \\) are independent if \\( 2\\sigma_1^2 = \\sigma_2^2 \\)",
+        "\\( X+Y \\) and \\( X-Y \\) are identically distributed",
+        "\\( X+Y \\) and \\( 2X-Y \\) are independent if \\( 2\\sigma_1^2 = \\sigma_2^2 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X,Y) \\) be a discrete random vector. Then which of the following statements is/are true?",
+      "options": [
+        "If \\( X \\) and \\( Y \\) are independent, then \\( X^2 \\) and \\( |Y| \\) are also independent",
+        "If the correlation coefficient between \\( X \\) and \\( Y \\) is 1, then \\( P(Y=aX+b)=1 \\) for some \\( a, b\\in\\mathbb{R} \\)",
+        "If \\( X \\) and \\( Y \\) are independent and \\( E[(XY)^2] = 0 \\), then \\( P(X=0)=1 \\) or \\( P(Y=0)=1 \\)",
+        "If \\( Var(X)=0 \\), then \\( X \\) and \\( Y \\) are independent"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2 \\) and \\( X_3 \\) be three independent and identically distributed random variables having \\( N(0,1) \\) distribution. If\n              <br><br>\n              \\( U = \\frac{2X_1^2}{(X_2+X_3)^2} \\) and \\( V = \\frac{2(X_2-X_3)^2}{2X_1^2+(X_2+X_3)^2} \\)\n              <br><br>\n              then which of the following statements is/are true?",
+      "options": [
+        "\\( U \\) has \\( F_{1,1} \\) distribution and \\( V \\) has \\( F_{1,2} \\) distribution",
+        "\\( U \\) has \\( F_{1,1} \\) distribution and \\( V \\) has \\( F_{2,1} \\) distribution",
+        "\\( U \\) and \\( V \\) are independent",
+        "\\( \\frac{1}{2}V(1+U) \\) has \\( F_{2,3} \\) distribution"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, X_3, X_4 \\) be a random sample from a continuous distribution with the probability density function \\( f(x) = \\frac{1}{2}e^{-|x-\\theta|}, x\\in\\mathbb{R} \\), where \\( \\theta\\in\\mathbb{R} \\) is unknown. Let the corresponding order statistics be denoted by \\( X_{(1)} < X_{(2)} < X_{(3)} < X_{(4)} \\). Then which of the following statements is/are true?",
+      "options": [
+        "\\( \\frac{1}{2}(X_{(2)}+X_{(3)}) \\) is the unique maximum likelihood estimator of \\( \\theta \\)",
+        "\\( (X_{(1)}, X_{(2)}, X_{(3)}, X_{(4)}) \\) is a sufficient statistic for \\( \\theta \\)",
+        "\\( \\frac{1}{4}(X_{(2)}+X_{(3)})(X_{(2)}+X_{(3)}+2) \\) is a maximum likelihood estimator of \\( \\theta(\\theta+1) \\)",
+        "\\( (X_1 X_2 X_3, X_1 X_2 X_4) \\) is a complete statistic"
+      ]
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_n \\) \\( (n>1) \\) be a random sample from a \\( N(\\mu, 1) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) is unknown. Let \\( 0 < \\alpha < 1 \\). To test the hypothesis \\( H_0: \\mu=0 \\) against \\( H_1: \\mu = \\delta \\), where \\( \\delta > 0 \\) is a constant, let \\( \\beta \\) denote the power of the size \\( \\alpha \\) test that rejects \\( H_0 \\) if and only if \\( \\frac{1}{n}\\sum_{i=1}^n X_i > c_\\alpha \\), for some constant \\( c_\\alpha \\). Then which of the following statements is/are true?",
+      "options": [
+        "For a fixed value of \\( \\delta \\), \\( \\beta \\) increases as \\( \\alpha \\) increases",
+        "For a fixed value of \\( \\alpha \\), \\( \\beta \\) increases as \\( \\delta \\) increases",
+        "For a fixed value of \\( \\delta \\), \\( \\beta \\) decreases as \\( \\alpha \\) increases",
+        "For a fixed value of \\( \\alpha \\), \\( \\beta \\) decreases as \\( \\delta \\) increases"
+      ]
+    },
+    {
+      "text": "Let \\( \\{a_n\\}_{n\\ge1} \\) be a sequence of real numbers such that \\( a_{1+5m}=2, a_{2+5m}=3, a_{3+5m}=4, a_{4+5m}=5, a_{5+5m}=6 \\), \\( m=0,1,2,\\dots \\). Then \\( \\limsup_{n\\to\\infty} a_n + \\liminf_{n\\to\\infty} a_n \\) equals"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\to\\mathbb{R} \\) be a function such that\n              <br><br>\n              \\( 20(x-y) \\le f(x)-f(y) \\le 20(x-y) + 2(x-y)^2 \\)\n              <br><br>\n              for all \\( x,y\\in\\mathbb{R} \\) and \\( f(0)=2 \\). Then \\( f(101) \\) equals"
+    },
+    {
+      "text": "Let \\( A \\) be a \\( 3\\times3 \\) real matrix such that \\( \\det(A)=6 \\) and\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( \\text{adj } A = \\begin{pmatrix} 1 & -1 & 2 \\\\ 5 & 7 & 1 \\\\ -1 & 1 & 1 \\end{pmatrix} \\)\n              </div>\n              <br>\n              where \\( \\text{adj } A \\) denotes the adjoint of \\( A \\). Then the trace of \\( A \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X \\) and \\( Y \\) be two independent and identically distributed random variables having \\( U(0,1) \\) distribution. Then \\( P(X^2 < Y < X) \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Consider a sequence of independent Bernoulli trials, where \\( \\frac{3}{4} \\) is the probability of success in each trial. Let \\( X \\) be a random variable defined as follows: If the first trial is a success, then \\( X \\) counts the number of failures before the next success. If the first trial is a failure, then \\( X \\) counts the number of successes before the next failure. Then \\( 2E(X) \\) equals"
+    },
+    {
+      "text": "Let \\( X \\) be a random variable denoting the amount of loss in a business. The moment generating function of \\( X \\) is\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( M(t) = \\left(\\frac{2}{2-t}\\right)^2, \\quad t < 2 \\)\n              </div>\n              <br>\n              If an insurance policy pays 60% of the loss, then the variance of the amount paid by the insurance policy equals"
+    },
+    {
+      "text": "Let \\( (X,Y) \\) be a random vector having the joint moment generating function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( M(t_1, t_2) = \\left(\\frac{1}{2}e^{-t_1} + \\frac{1}{2}e^{t_1}\\right)^2 \\left(\\frac{1}{2} + \\frac{1}{2}e^{t_2}\\right)^2, \\quad (t_1, t_2)\\in\\mathbb{R}^2 \\)\n              </div>\n              <br>\n              Then \\( P(|X+Y|=2) \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_1 \\) and \\( X_2 \\) be two independent and identically distributed random variables having \\( \\chi_2^2 \\) distribution and \\( W = X_1 + X_2 \\). Then \\( P(W > E(W)) \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let 2.5, -1.0, 0.5, 1.5 be the observed values of a random sample of size 4 from a continuous distribution with the probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\frac{1}{8}e^{-|x-2|} + \\frac{3}{4\\sqrt{2\\pi}}e^{-\\frac{1}{2}(x-\\theta)^2}, \\quad x\\in\\mathbb{R} \\)\n              </div>\n              <br>\n              where \\( \\theta\\in\\mathbb{R} \\) is unknown. Then the method of moments estimate of \\( \\theta \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_{25} \\) be a random sample from a \\( N(\\mu, 1) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) is unknown. Consider testing of the hypothesis \\( H_0: \\mu = 5.2 \\) against \\( H_1: \\mu = 5.6 \\). The null hypothesis is rejected if and only if \\( \\frac{1}{25}\\sum_{i=1}^{25} X_i > k \\), for some constant \\( k \\). If the size of the test is 0.05, then the probability of type-II error equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^2\\to\\mathbb{R} \\) be the function defined by \\( f(x,y) = x^2 - 12y \\). If \\( M \\) and \\( m \\) be the maximum value and the minimum value, respectively, of the function \\( f \\) on the circle \\( x^2+y^2=49 \\), then \\( |M|+|m| \\) equals"
+    },
+    {
+      "text": "The value of \\( \\int_{0}^{1} \\int_{0}^{1} (x+y)^2 e^{x+y} \\, dy \\, dx \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( A = \\begin{pmatrix} 1 & -1 & 2 \\\\ -1 & 0 & 1 \\\\ 2 & 1 & 1 \\end{pmatrix} \\)\n              </div>\n              <br>\n              and let \\( \\begin{pmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{pmatrix} \\) be an eigenvector corresponding to the smallest eigenvalue of \\( A \\), satisfying \\( x_1^2 + x_2^2 + x_3^2 = 1 \\). Then the value of \\( |x_1| + |x_2| + |x_3| \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Five men go to a restaurant together and each of them orders a dish that is different from the dishes ordered by the other members of the group. However, the waiter serves the dishes randomly. Then the probability that exactly one of them gets the dish he ordered equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X \\) be a random variable having the probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} ax^2 + b, & 0 \\le x \\le 3 \\\\ 0, & \\text{otherwise,} \\end{cases} \\)\n              </div>\n              <br>\n              If \\( P(X \\ge 2) = \\frac{2}{3} \\), then \\( E(X) \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "A vaccine, when it is administered to an individual, produces no side effects with probability \\( \\frac{4}{5} \\), mild side effects with probability \\( \\frac{2}{15} \\) and severe side effects with probability \\( \\frac{1}{15} \\). Assume that the development of side effects is independent across individuals. The vaccine was administered to 1000 randomly selected individuals. If \\( X_1 \\) denotes the number of individuals who developed mild side effects and \\( X_2 \\) denotes the number of individuals who developed severe side effects, then the coefficient of variation of \\( X_1 + X_2 \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( \\{X_n\\}_{n\\ge1} \\) be a sequence of independent and identically distributed random variables having \\( U(0,1) \\) distribution. Let \\( Y_n = n \\min\\{X_1, X_2, \\dots, X_n\\}, n\\ge1 \\). If \\( Y_n \\) converges to \\( Y \\) in distribution, then the median of \\( Y \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_{(1)} < X_{(2)} < X_{(3)} < X_{(4)} < X_{(5)} \\) be the order statistics based on a random sample of size 5 from a continuous distribution with the probability density function\n              <br><br>\n              <div style=\"text-align: center;\">\n                \\( f(x) = \\begin{cases} \\frac{1}{x^2}, & 1 < x < \\infty \\\\ 0, & \\text{otherwise.} \\end{cases} \\)\n              </div>\n              <br>\n              Then the sum of all possible values of \\( r\\in\\{1,2,3,4,5\\} \\) for which \\( E(X_{(r)}) \\) is finite equals"
+    },
+    {
+      "text": "Consider the linear regression model \\( y_i = \\beta_0 + \\beta_1 x_i + \\epsilon_i, i=1, 2, \\dots, 6 \\), where \\( \\beta_0 \\) and \\( \\beta_1 \\) are unknown parameters and \\( \\epsilon_i \\) are independent and identically distributed random variables having \\( N(0,1) \\) distribution. The data on \\( (x_i, y_i) \\) are given in the following table.\n              <br><br>\n              <table border=\"1\" style=\"margin: 0 auto; text-align: center; border-collapse: collapse;\">\n                <tr> <th>\\( x_i \\)</th> <td>1.0</td> <td>2.0</td> <td>2.5</td> <td>3.0</td> <td>3.5</td> <td>4.5</td> </tr>\n                <tr> <th>\\( y_i \\)</th> <td>2.0</td> <td>3.0</td> <td>3.5</td> <td>4.2</td> <td>5.0</td> <td>5.4</td> </tr>\n              </table>\n              <br>\n              If \\( \\hat{\\beta_0} \\) and \\( \\hat{\\beta_1} \\) are the least squares estimates of \\( \\beta_0 \\) and \\( \\beta_1 \\), respectively, based on the above data, then \\( \\hat{\\beta_0} + \\hat{\\beta_1} \\) equals (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_1, X_2, \\dots, X_9 \\) be a random sample from a \\( N(\\mu, \\sigma^2) \\) distribution, where \\( \\mu\\in\\mathbb{R} \\) and \\( \\sigma > 0 \\) are unknown. Let the observed values of \\( \\overline{X} = \\frac{1}{9}\\sum_{i=1}^{9} X_i \\) and \\( S^2 = \\frac{1}{8}\\sum_{i=1}^{9} (X_i - \\overline{X})^2 \\) be 9.8 and 1.44, respectively. If the likelihood ratio test is used to test the hypothesis \\( H_0: \\mu = 8.8 \\) against \\( H_1: \\mu > 8.8 \\), then the p-value of the test equals (round off to 3 decimal places)"
+    }
+  ],
+  "answers": [
+    "C",
+    "B",
+    "D",
+    "D",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "X",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "B",
+    "C",
+    "A,B,D",
+    "A,B,C,D",
+    "A,C,D",
+    "A,C,D",
+    "A,B,C",
+    "B,C,D",
+    "A,B,C,D",
+    "A,C",
+    "B,C",
+    "A,B",
+    [
+      8,
+      8
+    ],
+    [
+      2022,
+      2022
+    ],
+    [
+      3.45,
+      3.55
+    ],
+    [
+      0.15,
+      0.18
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0.17,
+      0.19
+    ],
+    [
+      0.23,
+      0.27
+    ],
+    [
+      0.39,
+      0.43
+    ],
+    [
+      0.48,
+      0.52
+    ],
+    [
+      0.34,
+      0.38
+    ],
+    [
+      169,
+      169
+    ],
+    [
+      12.7,
+      12.9
+    ],
+    [
+      1.7,
+      1.76
+    ],
+    [
+      0.35,
+      0.4
+    ],
+    [
+      2.1,
+      2.25
+    ],
+    [
+      0.05,
+      0.07
+    ],
+    [
+      0.67,
+      0.71
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      2.0,
+      2.1
+    ],
+    [
+      0.017,
+      0.021
+    ]
+  ]
+}

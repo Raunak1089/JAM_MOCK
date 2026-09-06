@@ -1,0 +1,2356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assessment Examination Center</title>
+    <script src="https://raunak1089.github.io/all_scripts/fontawesome.js"></script>
+    <script
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+    ></script>
+
+    <style>
+      /* --- Instructions Modal Styles (from instructions.html) --- */
+      .inst-header {
+        background-color: #d9edf7;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 16px;
+        color: #31708f;
+        border: 1px solid #bce8f1;
+        margin-bottom: 10px;
+      }
+      .inst-content {
+        padding: 0 15px;
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 4em;
+      }
+      .inst-title {
+        text-align: center;
+        font-weight: bold;
+        margin-bottom: 15px;
+        color: #000;
+      }
+      .red-text {
+        color: red;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 15px;
+        display: block;
+      }
+      .legend-table {
+        width: 100%;
+        max-width: 600px;
+        border-collapse: collapse;
+        margin: 10px 0;
+      }
+      .legend-table td {
+        border: 1px solid #ccc;
+        padding: 5px;
+        vertical-align: middle;
+      }
+      .legend-icon {
+        display: inline-block;
+        width: 25px;
+        height: 23px;
+        line-height: 25px;
+        text-align: center;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 2px;
+        font-size: 12px;
+      }
+      .icon-grey {
+        background-color: #e0e0e0;
+        color: #000;
+        border: 1px solid #ccc;
+      }
+      .icon-red {
+        background-color: #d9534f;
+        border-radius: 0 0 8px 8px;
+        corner-shape: bevel;
+      }
+      .icon-green {
+        background-color: #5cb85c;
+        border-radius: 8px 8px 0 0;
+        corner-shape: bevel;
+      }
+      .icon-purple {
+        background-color: #a020f0;
+        border-radius: 15px;
+      }
+      .icon-purple-tick {
+        background-color: #a020f0;
+        position: relative;
+        border-radius: 15px;
+      }
+      .icon-purple-tick::after {
+        content: "✔";
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        color: green;
+        font-size: 14px;
+      }
+      .nav-icon {
+        background-color: #337ab7;
+        color: white;
+        padding: 2px 5px;
+        border-radius: 2px;
+        font-size: 10px;
+        display: inline-block;
+      }
+      .nav-icon-blue {
+        color: #337ab7;
+        font-size: 14px;
+      }
+      .math-table {
+        width: 50%;
+        border-collapse: collapse;
+        font-size: 12px;
+        margin-top: 10px;
+      }
+      .math-table td,
+      .math-table th {
+        border: 1px solid #000;
+        padding: 4px;
+        text-align: left;
+      }
+      .disclaimer-container {
+        font-size: 12px;
+        display: flex;
+        align-items: flex-start;
+        padding: 5px;
+        background: #ffffff;
+        border-top: 1px solid #ddd;
+        width: 75%;
+        position: fixed;
+        bottom: 4.5em;
+      }
+      .disclaimer-container input {
+        margin-right: 10px;
+        margin-top: 2px;
+      }
+      /* --- GLOBAL RESET --- */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        background-color: #fff;
+        user-select: none;
+      }
+      * {
+        box-sizing: border-box;
+      }
+
+      /* --- 1. TOP BANNER --- */
+      #top-banner {
+        height: 50px;
+        background-color: #e6f7ff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 15px;
+        border-bottom: 2px solid #337ab7;
+      }
+      .logos {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      #top-banner h1 {
+        color: #c00000;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+        text-transform: uppercase;
+      }
+      .inst-link-group {
+        display: flex;
+        gap: 10px;
+      }
+      .inst-btn {
+        background: #333;
+        color: white;
+        padding: 6px 12px;
+        border-radius: 3px;
+        text-decoration: none;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      /* --- 2. EXAM INFO BAR --- */
+      #exam-bar {
+        height: 40px;
+        background-color: #38aae9;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 10px;
+      }
+      .paper-name {
+        font-weight: bold;
+        font-size: 14px;
+      }
+      .right-info {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+      .timer-block {
+        font-weight: bold;
+        font-size: 14px;
+        background: #000;
+        padding: 5px 10px;
+        border-radius: 2px;
+      }
+
+      /* --- 3. MAIN LAYOUT --- */
+      #main-container {
+        display: flex;
+        flex: 1;
+        height: calc(100vh - 90px);
+      }
+
+      /* --- LEFT PANEL (Question Area) --- */
+      #left-panel {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        border-right: 1px solid #ccc;
+        position: relative;
+      }
+
+      /* Tabs */
+      .tabs {
+        display: flex;
+        background: #fff;
+        border-bottom: 1px solid #ccc;
+        height: 40px;
+        align-items: center;
+        padding-left: 5px;
+      }
+      .tab {
+        padding: 8px 15px;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-bottom: none;
+        margin-right: 2px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: bold;
+        color: #337ab7;
+        border-radius: 4px 4px 0 0;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        position: relative;
+      }
+      .tab:hover {
+        background-color: #f0f0f0;
+      }
+      .tab.active {
+        background: #337ab7;
+        color: white;
+        border-color: #337ab7;
+      }
+
+      /* Info Icon & Custom Tooltip */
+      .info-icon {
+        background: #17a2b8;
+        color: white;
+        border-radius: 50%;
+        width: 16px;
+        height: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+        font-weight: bold;
+        font-style: italic;
+        cursor: help;
+      }
+
+      /* Tooltip Container */
+      .tooltip-box {
+        display: none;
+        position: absolute;
+        top: 39px;
+        left: 0;
+        width: 200px;
+        background: #fff;
+        border: 1px solid #ccc;
+        padding: 0;
+        z-index: 9999;
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+        color: #333;
+        font-weight: normal;
+        text-align: left;
+      }
+      .tab:hover .tooltip-box {
+        display: block;
+      }
+
+      /* Tooltip Content Rows */
+      .tt-row {
+        display: flex;
+        align-items: center;
+        padding: 6px 10px;
+        border-bottom: 1px solid #eee;
+        font-size: 12px;
+      }
+      .tt-row:last-child {
+        border-bottom: none;
+      }
+
+      /* Shapes inside Tooltip (reusing legend styles) */
+      .tt-shape {
+        width: 22px;
+        height: 22px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+        color: white;
+        font-weight: bold;
+        margin-right: 10px;
+      }
+
+      /* Question Header */
+      .q-header {
+        padding: 8px 15px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 1.1em;
+        font-weight: bold;
+        background: #fff;
+        margin-bottom: 10px;
+        color: #000;
+      }
+      .marks-info {
+        color: #555;
+        font-size: 12px;
+      }
+      .marks-pos {
+        color: green;
+      }
+      .marks-neg {
+        color: #c00000;
+      }
+
+      /* Question Body */
+      .q-body {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .q-no {
+        font-weight: bold;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 10px;
+        margin-bottom: 15px;
+      }
+
+      /* Option Inputs */
+      .option-row {
+        margin: 12px 0;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        cursor: pointer;
+      }
+      .option-row input {
+        margin-top: 5px;
+        transform: scale(1.2);
+      }
+      .math-tex {
+        font-family: "Times New Roman", serif;
+        font-style: italic;
+        font-weight: bold;
+      }
+
+      /* NAT Keypad Style (Section C) */
+      .nat-wrapper {
+        margin-top: 20px;
+      }
+      .nat-input {
+        padding: 10px;
+        font-size: 18px;
+        width: 250px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        display: block;
+      }
+      .keypad {
+        display: grid;
+        grid-template-columns: repeat(3, 60px);
+        gap: 5px;
+      }
+      .key {
+        height: 40px;
+        background: #fff;
+        border: 1px solid #ccc;
+        font-weight: bold;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border-radius: 4px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      }
+      .key:hover {
+        background: #e2e6ea;
+      }
+      .key.action {
+        font-size: 12px;
+        background: #f0f0f0;
+      }
+
+      /* Footer */
+      .q-footer {
+        height: 50px;
+        background: #f9f9f9;
+        border-top: 1px solid #ccc;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        justify-content: space-between;
+      }
+      .btn {
+        padding: 8px 15px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 12px;
+        border-radius: 2px;
+        background: #fff;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      }
+      .btn:hover {
+        background: #e6e6e6;
+      }
+      .btn-save {
+        background: #337ab7;
+        color: white;
+        border-color: #2e6da4;
+      }
+      .btn-save:hover {
+        background: #286090;
+      }
+
+      /* --- RIGHT PANEL (Sidebar) --- */
+      #right-panel {
+        width: 18em;
+        background: #eef7fa;
+        border-left: 5px solid #e0e0e0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .user-profile {
+        padding: 10px;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 1px solid #ccc;
+      }
+      .user-pic {
+        width: 50px;
+        height: 50px;
+        background: #ddd;
+        border: 1px solid #999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        color: #fff;
+      }
+
+      /* Legend Summary on Right */
+      .legend-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        padding: 10px;
+        font-size: 11px;
+        background: #fff;
+        border-bottom: 1px solid #ccc;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .legend-item .count {
+        font-weight: bold;
+      }
+
+      /* --- PALETTE SHAPES (Used in Legend & Grid & Tooltip) --- */
+      /* Common base */
+      .lg-base {
+        width: 22px;
+        height: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        color: white;
+        font-weight: bold;
+      }
+
+      /* Specific Styles */
+      .lg-green {
+        background: #5cb85c;
+        border-radius: 7px 7px 0 0;
+        corner-shape: bevel;
+      } /* Round Top */
+      .lg-red {
+        background: #d9534f;
+        border-radius: 0 0 7px 7px;
+        corner-shape: bevel;
+      } /* Round Bottom */
+      .lg-grey {
+        background: #f0f0f0;
+        color: black;
+        border: 1px solid #ccc;
+        border-radius: 0;
+      } /* Square */
+      .lg-purple {
+        background: #7b1fa2;
+        border-radius: 50%;
+      } /* Circle */
+      .lg-purple-tick {
+        background: #7b1fa2;
+        border-radius: 50%;
+        position: relative;
+      }
+      /* THE GREEN TICK FIX */
+      .lg-purple-tick::after {
+        content: "\f00c";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        bottom: 0px;
+        right: -3px;
+        color: #5cb85c; /* Green Icon */
+        background: white;
+        border-radius: 50%;
+        font-size: 9px;
+        padding: 1px;
+        border: 1px solid #fff;
+      }
+
+      .palette-header {
+        background: #337ab7;
+        color: white;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      .palette-sub {
+        background: #d9edf7;
+        padding: 5px 10px;
+        font-size: 12px;
+        font-weight: bold;
+        border-bottom: 1px solid #ccc;
+      }
+
+      /* Question Palette Grid */
+      .question-grid {
+        padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        overflow-y: auto;
+        flex: 1;
+        align-content: flex-start;
+      }
+
+      /* Grid Buttons behave like the legends */
+      .q-btn {
+        height: 2.5em;
+        width: 2.7em;
+        border: 1px solid #ccc;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        font-size: 1em;
+        position: relative;
+        color: black;
+      }
+
+      /* Mapping Palette Classes */
+      .q-btn.not-answered {
+        background-color: #d9534f;
+        color: white;
+        border-radius: 0 0 15px 15px;
+        corner-shape: bevel;
+      }
+      .q-btn.answered {
+        background-color: #5cb85c;
+        color: white;
+        border-radius: 15px 15px 0 0;
+        corner-shape: bevel;
+      }
+      .q-btn.not-visited {
+        background-color: #f0f0f0;
+        color: black;
+        border-radius: 5px;
+      }
+      .q-btn.marked {
+        background-color: #7b1fa2;
+        color: white;
+        border-radius: 50%;
+      }
+
+      .q-btn.marked-ans {
+        background-color: #7b1fa2;
+        color: white;
+        border-radius: 50%;
+      }
+      .q-btn.marked-ans::after {
+        content: "\f00c";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        color: #5cb85c;
+        background: white;
+        border-radius: 50%;
+        font-size: 10px;
+        padding: 1px;
+      }
+
+      .q-btn:hover {
+        opacity: 0.8;
+      }
+      .q-btn.current {
+        border: 1px solid #000;
+        z-index: 10;
+      }
+
+      .q-btn.correct {
+        background-color: #5cb85c;
+        color: white;
+        border-radius: 15px 15px 0 0;
+        corner-shape: bevel;
+      }
+      .q-btn.wrong {
+        background-color: #d9534f;
+        color: white;
+        border-radius: 0 0 15px 15px;
+        corner-shape: bevel;
+      }
+      .q-btn.not-attempted {
+        background-color: #f0f0f0;
+        color: black;
+        border-radius: 5px;
+      }
+
+      .submit-container {
+        padding: 10px;
+        background: #eef7fa;
+        border-top: 1px solid #ccc;
+      }
+      .submit-btn {
+        background: #337ab7;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 3px;
+      }
+      .submit-btn:hover {
+        background: #286090;
+      }
+
+      /* Modals */
+      .modal-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 2000;
+        justify-content: center;
+        align-items: center;
+      }
+      .modal-content {
+        width: 80%;
+        height: 80%;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #337ab7;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+      }
+      .modal-header {
+        background: #337ab7;
+        color: white;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        font-weight: bold;
+      }
+      .modal-body {
+        padding: 20px;
+        overflow-y: auto;
+        flex: 1;
+      }
+
+      /* Updated Styles for Clean List View */
+      .question-container {
+        margin-bottom: 20px;
+        border-top: 1px solid #ccc; /* Separator above the question */
+        padding-top: 20px;
+        padding-bottom: 10px;
+      }
+      /* Remove border for the very first question so there's no line at the top of the page */
+      .question-container:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      .q-content {
+        margin-bottom: 15px;
+        line-height: 1.6;
+        font-size: 1em;
+      }
+      .q-options {
+        margin-left: 20px;
+        margin-bottom: 20px;
+      }
+      .q-option {
+        margin-bottom: 8px;
+      }
+
+      /* Plain text meta style as requested */
+      .q-meta {
+        font-size: 0.95em;
+        color: #333;
+        font-weight: 500;
+        margin-top: 15px;
+        margin-left: 50px;
+        font-style: italic;
+        padding-top: 10px;
+        border-top: 1px dashed #eee;
+      }
+
+      @media (max-width: 600px) {
+        body {
+          height: auto;
+          min-height: 100vh;
+          overflow-x: hidden;
+          overflow-y: auto;
+        }
+
+        #top-banner,
+        #exam-bar {
+          height: auto;
+          min-height: 48px;
+          gap: 8px;
+        }
+
+        #top-banner {
+          padding: 7px 9px;
+        }
+
+        #top-banner h1 {
+          font-size: 14px;
+        }
+
+        .inst-link-group {
+          gap: 5px;
+        }
+
+        .inst-btn {
+          padding: 6px 8px;
+          font-size: 0;
+        }
+
+        .inst-btn i {
+          font-size: 14px;
+        }
+
+        #main-container {
+          height: auto;
+          min-height: calc(100vh - 96px);
+          flex-direction: column;
+        }
+
+        #left-panel {
+          width: 100%;
+          min-width: 0;
+          min-height: calc(100vh - 96px);
+          border-right: 0;
+        }
+
+        #right-panel {
+          width: 100%;
+          min-width: 0;
+          border-top: 5px solid #e0e0e0;
+          border-left: 0;
+        }
+
+        .tabs {
+          overflow-x: auto;
+          overflow-y: hidden;
+          padding-right: 5px;
+        }
+
+        .tab {
+          flex: 0 0 auto;
+        }
+
+        .q-header,
+        .q-footer {
+          height: auto;
+          min-height: 50px;
+          flex-wrap: wrap;
+          gap: 7px;
+        }
+
+        .q-body {
+          min-height: 360px;
+          padding: 14px;
+        }
+
+        .nat-input,
+        .keypad {
+          width: min(100%, 250px);
+        }
+
+        .keypad {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+    </style>
+    {% include 'jam_mock/_instruction_styles.html' %}
+  </head>
+  <body>
+    <div id="top-banner">
+      <div class="logos">
+        <i
+          class="fa-solid fa-graduation-cap"
+          style="color: #d9534f; font-size: 28px"
+        ></i>
+        <h1>{{ paper_id }}</h1>
+      </div>
+      <div class="inst-link-group">
+        <div class="inst-btn" onclick="openModal('inst')">
+          <i class="fa-solid fa-circle-info"></i> Instructions
+        </div>
+        <div class="inst-btn" onclick="openModal('qp')">
+          <i class="fa-solid fa-file-lines"></i> Question Paper
+        </div>
+      </div>
+    </div>
+
+    <div id="exam-bar">
+      <div class="paper-name">{{ exam_config.title }}</div>
+      <div class="right-info">
+        <div class="timer-block">
+          Time Left : <span id="timer">{{ exam_config.duration_minutes }}:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="main-container">
+      <div id="left-panel">
+        <div class="tabs"></div>
+
+        <div class="q-header" style="border-bottom: 1px solid #ccc">
+          <div>Question Type: <span id="q-type-label">{{ exam_config.rules[0].type }}</span></div>
+          <div class="marks-info">
+            Marks for correct answer: <span class="marks-pos">{{ exam_config.rules[0].correct_marks_label }}</span> |
+            Marks for incorrect answer: <span class="marks-neg" id="neg-marks">{{ exam_config.rules[0].negative_label }}</span>
+          </div>
+        </div>
+
+        <div class="q-body" id="q-content"></div>
+
+        <div class="q-footer">
+          <div style="display: flex; gap: 5px">
+            <button class="btn" onclick="handleAction('review')">
+              Mark for Review & Next
+            </button>
+            <button class="btn" onclick="handleAction('clear')">
+              Clear Response
+            </button>
+          </div>
+          <button class="btn btn-save" onclick="handleAction('save')">
+            Save & Next
+          </button>
+        </div>
+      </div>
+
+      <div id="right-panel">
+        <div class="user-profile">
+          <div class="user-pic"><i class="fa-solid fa-user"></i></div>
+          <div style="font-weight: bold">{{ user_name }}</div>
+        </div>
+
+        <div class="legend-grid">
+          <div class="legend-item">
+            <div class="lg-base lg-green" id="leg-ans">0</div>
+            <span id="leg-ans-label" style="font-weight: bold">Answered</span>
+          </div>
+          <div class="legend-item">
+            <div class="lg-base lg-red" id="leg-not">0</div>
+            <span id="leg-not-label" style="font-weight: bold">Not Answered</span>
+          </div>
+          <div class="legend-item">
+            <div class="lg-base lg-grey" id="leg-vis">0</div>
+            <span id="leg-vis-label">Not Visited</span>
+          </div>
+          <div class="legend-item">
+            <div class="lg-base lg-purple" id="leg-mark">0</div>
+            Marked for Review
+          </div>
+          <div class="legend-item" style="grid-column: span 2">
+            <div class="lg-base lg-purple-tick" id="leg-markans">0</div>
+            Ans & Marked for Review
+          </div>
+        </div>
+
+        <div class="palette-header" id="section-title">{{ exam_config.sections[0].name }}</div>
+        <div class="palette-sub">Choose a Question</div>
+
+        <div class="question-grid" id="palette-grid"></div>
+
+        <div class="submit-container">
+          <button class="submit-btn" onclick="submitExam()">Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="wrapper">
+      <div id="minwidth">
+        <div id="candidateConsoleId" class="Container">
+          <div id="questionContent">
+            <div id="loadCalc" class="ui-draggable unselectable">
+              <!--	<title>SCIENTIFIC CALCULATOR</title>-->
+              <link
+                type="text/css"
+                rel="stylesheet"
+                href="https://www.digialm.com//OnlineAssessment/css/calclayout.css"
+              />
+              <script
+                type="text/javascript"
+                src="https://www.digialm.com//OnlineAssessment/js/oscZenoedited.js"
+              ></script>
+              <meta
+                http-equiv="Content-Type"
+                content="text/html; charset=utf-8"
+              />
+              <style type="text/css">
+                *.unselectable {
+                  -moz-user-select: -moz-none;
+                  -khtml-user-select: none;
+                  -webkit-user-select: none;
+                  -ms-user-select: none;
+                  user-select: none;
+                }
+                #loadCalc {
+                  position: fixed;
+                  z-index: 999;
+                  padding-top: 1%;
+                }
+                #helptopDiv {
+                  padding: 18px;
+                }
+              </style>
+
+              <div
+                id="keyPad"
+                class="calc_container"
+                style="width: 463px !important"
+              >
+                <div id="helptopDiv" class="ui-draggable-handle">
+                  <span id="scientificText"></span>
+                  <span id="normalText" style="display: none"></span>
+                  <div
+                    class="help_back"
+                    id="keyPad_Help"
+                    href="https://www.digialm.com//OnlineAssessment/#nogo"
+                  ></div>
+                  <div
+                    class="help_back"
+                    id="keyPad_Helpback"
+                    href="https://www.digialm.com//OnlineAssessment/#nogo"
+                    style="display: none"
+                  ></div>
+                </div>
+                <div id="calc_min" class="calc_min"></div>
+                <div id="closeButton1" class="calc_close"></div>
+                <!--<div class="calc_close" id="closeButton">X</div>-->
+                <div id="mainContentArea">
+                  <input
+                    type="text"
+                    id="keyPad_UserInput1"
+                    class="keyPad_TextBox1"
+                    readonly="readonly"
+                    onfocus="this.value = this.value;"
+                    style="width: 434px !important"
+                  />
+                  <div class="text_container">
+                    <input
+                      type="text"
+                      id="keyPad_UserInput"
+                      class="keyPad_TextBox"
+                      maxlength="30"
+                      readonly="readonly"
+                      style="width: 434px !important"
+                    />
+                    <span
+                      id="memory"
+                      class="memoryhide importantRuleMemoryScientific"
+                      style="height: 22px"
+                      ><font size="2">M</font></span
+                    >
+                  </div>
+                  <div class="clear"></div>
+                  <div class="left_sec">
+                    <div class="calc_row clear">
+                      <a
+                        id="keyPad_btnMod"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >mod</a
+                      >
+                      <div class="degree_radian" style="width: 80px !important">
+                        <input
+                          id="degree_or_radian"
+                          type="radio"
+                          name="degree_or_radian"
+                          value="deg"
+                          checked="checked"
+                        />Deg
+                        <input
+                          id="degree_or_radian"
+                          type="radio"
+                          name="degree_or_radian"
+                          value="rad"
+                        />Rad
+                      </div>
+                      <a
+                        id="keyPad_btnPi"
+                        class="keyPad_btnConst"
+                        style="visibility: hidden; margin-right: 5px"
+                        >π</a
+                      >
+                      <a
+                        id="keyPad_btnE"
+                        class="keyPad_btnConst"
+                        style="visibility: hidden; margin-right: 5px"
+                        >e</a
+                      >
+                      <a
+                        id="keyPad_btnE"
+                        class="keyPad_btnConst"
+                        style="visibility: hidden; margin-right: 5px"
+                        >e</a
+                      >
+                      <a
+                        id="keyPad_MC"
+                        class="keyPad_btnMemoryOp"
+                        style="margin-right: 5px"
+                        >MC</a
+                      >
+                      <a
+                        id="keyPad_MR"
+                        class="keyPad_btnMemoryOp"
+                        style="margin-right: 5px"
+                        >MR</a
+                      >
+                      <a
+                        id="keyPad_MS"
+                        class="keyPad_btnMemoryOp"
+                        style="margin-right: 5px"
+                        >MS</a
+                      >
+                      <a
+                        id="keyPad_M+"
+                        class="keyPad_btnMemoryOp"
+                        style="margin-right: 5px"
+                        >M+</a
+                      >
+                      <a
+                        id="keyPad_M-"
+                        class="keyPad_btnMemoryOp"
+                        style="margin-right: 5px"
+                        >M-</a
+                      >
+                    </div>
+                    <div class="calc_row clear">
+                      <a
+                        id="keyPad_btnSinH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >sinh</a
+                      >
+                      <a
+                        id="keyPad_btnCosinH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >cosh</a
+                      >
+                      <a
+                        id="keyPad_btnTgH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >tanh</a
+                      >
+                      <a
+                        id="keyPad_EXP"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >Exp</a
+                      >
+                      <a
+                        id="keyPad_btnOpen"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >(</a
+                      >
+                      <a
+                        id="keyPad_btnClose"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >)</a
+                      >
+                      <span>
+                        <a
+                          id="keyPad_btnBack"
+                          class="keyPad_btnCommand calc_arrows"
+                          style="margin-right: 5px"
+                        >
+                          <div
+                            id="calcBackBtn"
+                            style="position: relative; top: -3px"
+                          >
+                            ←
+                          </div>
+                        </a>
+                        <a
+                          id="keyPad_btnAllClr"
+                          class="keyPad_btnCommand"
+                          style="margin-right: 5px"
+                          >C</a
+                        >
+                        <a
+                          id="keyPad_btnInverseSign"
+                          class="keyPad_btnUnaryOp"
+                          style="margin-right: 5px"
+                          >+/-</a
+                        >
+                        <a
+                          id="keyPad_btnSquareRoot"
+                          class="keyPad_btnUnaryOp"
+                          style="margin-right: 5px"
+                        >
+                          <div style="position: relative; top: 1px">√</div>
+                        </a>
+                      </span>
+                    </div>
+                    <div class="calc_row clear" style="margin-top: 5px">
+                      <a
+                        id="keyPad_btnAsinH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">sinh</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnAcosH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">cosh</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnAtanH"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">tanh</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnLogBase2"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">log</span
+                        ><span class="subscript">2</span
+                        ><span class="baseele">x</span></a
+                      >
+                      <a
+                        id="keyPad_btnLn"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        >ln</a
+                      >
+                      <a
+                        id="keyPad_btnLg"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        >log</a
+                      >
+                      <a
+                        id="keyPad_btn7"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >7</a
+                      >
+                      <a
+                        id="keyPad_btn8"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >8</a
+                      >
+                      <a
+                        id="keyPad_btn9"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >9</a
+                      >
+                      <a
+                        id="keyPad_btnDiv"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >/</a
+                      >
+                      <a
+                        id="keyPad_%"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >%</a
+                      >
+                    </div>
+                    <div class="calc_row clear">
+                      <a
+                        id="keyPad_btnPi"
+                        class="keyPad_btnConst"
+                        style="margin-right: 5px"
+                        >π</a
+                      >
+                      <a
+                        id="keyPad_btnE"
+                        class="keyPad_btnConst"
+                        style="margin-right: 5px"
+                        >e</a
+                      >
+                      <a
+                        id="keyPad_btnFact"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        >n!</a
+                      >
+                      <a
+                        id="keyPad_btnYlogX"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">log</span
+                        ><span class="subscript">y</span
+                        ><span class="baseele">x</span></a
+                      >
+                      <a
+                        id="keyPad_btnExp"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">e</span
+                        ><span class="superscript">x</span></a
+                      >
+                      <a
+                        id="keyPad_btn10X"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">10</span
+                        ><span class="superscript">x</span></a
+                      >
+
+                      <a
+                        id="keyPad_btn4"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >4</a
+                      >
+                      <a
+                        id="keyPad_btn5"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >5</a
+                      >
+                      <a
+                        id="keyPad_btn6"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >6</a
+                      >
+                      <a
+                        id="keyPad_btnMult"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        ><div
+                          id="calcMult"
+                          style="position: relative; top: 3px; font-size: 20px"
+                        >
+                          *
+                        </div></a
+                      >
+                      <a
+                        id="keyPad_btnInverse"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">1/x</span></a
+                      >
+                    </div>
+                    <div class="calc_row clear">
+                      <a
+                        id="keyPad_btnSin"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >sin</a
+                      >
+                      <a
+                        id="keyPad_btnCosin"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >cos</a
+                      >
+                      <a
+                        id="keyPad_btnTg"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        >tan</a
+                      >
+                      <a
+                        id="keyPad_btnYpowX"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">x</span
+                        ><span class="superscript">y</span></a
+                      >
+                      <a
+                        id="keyPad_btnCube"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">x</span
+                        ><span class="superscript">3</span></a
+                      >
+                      <a
+                        id="keyPad_btnSquare"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">x</span
+                        ><span class="superscript">2</span></a
+                      >
+                      <a
+                        id="keyPad_btn1"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >1</a
+                      >
+                      <a
+                        id="keyPad_btn2"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >2</a
+                      >
+                      <a
+                        id="keyPad_btn3"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >3</a
+                      >
+                      <a
+                        id="keyPad_btnMinus"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        ><div
+                          id="calcMinus"
+                          style="position: relative; top: -1px; font-size: 20px"
+                        >
+                          -
+                        </div></a
+                      >
+                    </div>
+                    <div class="calc_row clear">
+                      <a
+                        id="keyPad_btnAsin"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">sin</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnAcos"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">cos</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnAtan"
+                        class="keyPad_btnUnaryOp min"
+                        style="margin-right: 5px"
+                        ><span class="baseele">tan</span
+                        ><span class="superscript">-1</span></a
+                      >
+                      <a
+                        id="keyPad_btnYrootX"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        ><span class="superscript" style="top: -8px">y</span
+                        ><span
+                          class="baseele"
+                          style="font-size: 1.2em; margin: -6px 0 0 -9px"
+                          >√x</span
+                        ></a
+                      >
+                      <a
+                        id="keyPad_btnCubeRoot"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><font size="3">∛ </font></a
+                      >
+                      <a
+                        id="keyPad_btnAbs"
+                        class="keyPad_btnUnaryOp"
+                        style="margin-right: 5px"
+                        ><span class="baseele">|x|</span></a
+                      >
+                      <a
+                        id="keyPad_btn0"
+                        class="keyPad_btnNumeric"
+                        style="width: 76px !important"
+                        >0</a
+                      >
+                      <a
+                        id="keyPad_btnDot"
+                        class="keyPad_btnNumeric"
+                        style="margin-right: 5px"
+                        >.</a
+                      >
+                      <a
+                        id="keyPad_btnPlus"
+                        class="keyPad_btnBinaryOp"
+                        style="margin-right: 5px"
+                        >+</a
+                      >
+                      <a
+                        id="keyPad_btnEnter"
+                        class="keyPad_btnCommand"
+                        style="margin-right: 5px"
+                        ><div id="calcEnter" style="margin-bottom: 2px">
+                          =
+                        </div></a
+                      >
+                    </div>
+                  </div>
+                  <div class="clear"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-inst" class="modal-overlay">
+      <div class="modal-content">
+        <div class="modal-header">
+          Instructions
+          <span style="cursor: pointer" onclick="closeModal('inst')"
+            >Close &times;</span
+          >
+        </div>
+        <div class="modal-body">
+          {% set instruction_page = 1 %}
+          {% include 'jam_mock/_instruction_page.html' %}
+          {% set instruction_page = 2 %}
+          {% include 'jam_mock/_instruction_page.html' %}
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-qp" class="modal-overlay">
+      <div class="modal-content">
+        <div class="modal-header">
+          Question Paper
+          <span style="cursor: pointer" onclick="closeModal('qp')"
+            >Close &times;</span
+          >
+        </div>
+        <div class="modal-body">
+          <div id="full-paper-view"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+    document.addEventListener("contextmenu", function (e) {
+    //   e.preventDefault();
+    });
+    /* --- 1. CONFIG & DB --- */
+
+    const examConfig = {{ exam_config|tojson }};
+    const sectionTabs = examConfig.sections;
+    const totalQuestions = examConfig.total_questions;
+    const qTypeLookup = Array(totalQuestions + 1).fill(null);
+    const rightMarks = Array(totalQuestions + 1).fill(0);
+    const rightMarkLabels = Array(totalQuestions + 1).fill("0");
+    const wrongMarks = Array(totalQuestions + 1).fill(0);
+    const wrongMarkLabels = Array(totalQuestions + 1).fill("0");
+
+    examConfig.rules.forEach((rule) => {
+      for (let questionNumber = rule.start; questionNumber <= rule.end; questionNumber++) {
+        qTypeLookup[questionNumber] = rule.type;
+        rightMarks[questionNumber] = Number(rule.correct_marks);
+            rightMarkLabels[questionNumber] = rule.correct_marks_label;
+        wrongMarks[questionNumber] = Number(rule.negative_marks);
+        wrongMarkLabels[questionNumber] = rule.negative_label;
+      }
+    });
+
+    const questionDB = [];
+
+    // INJECTED FROM FLASK
+    const savedResponses = {{ saved_responses|tojson }};
+    const savedAnswers = savedResponses.answers;
+    const savedTimes = savedResponses.times;
+    const time_left = savedResponses.time_left;
+    let isSubmitted = {{ "true" if is_submitted else "false" }};
+    // -----------------------
+
+    let isSolutionMode = false;
+
+    // --- EDITABLE QUESTIONS ---
+
+    // Questions Data (Injected from Server File)
+    const questions = {{ questions_json|tojson }};
+
+    // Correct Answers (Injected from Server File)
+    const correct_ans = {{ correct_ans_json|tojson }};
+
+    // --- INITIALIZATION LOOP ---
+    for (let i = 1; i <= totalQuestions; i++) {
+        let q = { id: i, status: "not-visited", answer: null };
+
+        // Restore Time Taken
+        q.timeTaken = (savedTimes == undefined || savedTimes[i - 1] == undefined) ? 0 : savedTimes[i - 1];
+
+        // Restore Saved Answer
+        if(savedAnswers && savedAnswers[i-1] !== undefined && savedAnswers[i-1] !== null) {
+            q.answer = savedAnswers[i-1];
+            if(q.answer !== "") q.status = "answered";
+        }
+
+        // 1. DETERMINE SECTION (Visual Tab)
+        const secObj = sectionTabs.find(s => i >= s.start && i <= s.end);
+        q.section = secObj ? secObj.id : "A"; // Default to A if not found
+
+        // 2. DETERMINE TYPE (Logic)
+        // Look up the type from the 'qTypeLookup' array we generated earlier.
+        q.type = qTypeLookup[i] || "MCQ";
+
+        // Load content
+        q.content = questions[i - 1] || { text: "Question not loaded", options: ["A", "B", "C", "D"] };
+        q.correctAnswer = correct_ans[i - 1] ?? "";
+
+        questionDB.push(q);
+    }
+
+    /* --- 2. STATE --- */
+    let currentSection = sectionTabs[0].id;
+    let currentQIndex = 1;
+
+
+    /* --- 3. CORE FUNCTIONS --- */
+
+    let loaded;
+    let lastOpenedAt;
+    let skippedFirst = false;
+
+    function loadQuestion(id) {
+        if (skippedFirst && questionDB[loaded - 1]) {
+            questionDB[loaded - 1].timeTaken += lastOpenedAt - time;
+        }
+        loaded = id;
+        lastOpenedAt = time;
+        skippedFirst = true;
+
+        currentQIndex = id;
+        const q = questionDB[id - 1];
+
+        // Update marks display
+        document.querySelector(".marks-pos").innerText = rightMarkLabels[id] ?? "0";
+        document.getElementById("neg-marks").innerText = wrongMarkLabels[id] ?? "0";
+
+        // Switch tab logic
+        if (q.section !== currentSection) {
+            switchSection(q.section, false);
+        }
+
+        // Update status 'not-visited' -> 'not-answered' upon viewing
+        if (q.status === "not-visited") {
+            q.status = "not-answered";
+        }
+
+        renderQuestionContent(q);
+        renderPalette();
+        updateLegends();
+
+        if (isSolutionMode) {
+          const time_per_qn = examConfig.duration_minutes * 60 / totalQuestions;
+            const m = Math.floor(q.timeTaken / 60);
+            const s = q.timeTaken % 60;
+            const timeEl = document.querySelector('#time-taken');
+            if(timeEl) {
+                timeEl.innerHTML = `Time taken: ${m}:${s < 10 ? "0" + s : s}`;
+                if (q.timeTaken > time_per_qn) {
+                    timeEl.style.color = 'red';
+                } else {
+                    timeEl.style.color = 'green';
+                }
+            }
+        }
+    }
+
+    function switchSection(secId, autoLoadFirst = true) {
+        currentSection = secId;
+      const secObj = sectionTabs.find(s => s.id === secId);
+
+        // UI Update
+        document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+        const activeTab = document.getElementById("tab-" + secId);
+        if (activeTab) activeTab.classList.add("active");
+
+        // Update Section Title Bar
+        document.getElementById("section-title").innerText = secObj.name;
+
+        // We NO LONGER update q-type-label here, because a section can have mixed types.
+        // It is now handled in loadQuestion().
+
+        if (autoLoadFirst) {
+            loadQuestion(secObj.start);
+        } else {
+            renderPalette();
+        }
+    }
+
+    // NEW: Dynamically generate tabs based on config
+    function generateTabs() {
+        const tabContainer = document.querySelector('.tabs');
+        const calcBtnHTML = `
+              <div onclick="loadCalculator()" style="margin-left: auto; cursor: pointer; font-size: 1.5em; color: orange;">
+                <span id="time-taken" style="font-size: 0.8em; color: green;"></span>
+                <span class="calc-icon"><i class="fas fa-calculator"></i></span>
+              </div>`;
+
+        let tabsHTML = '';
+
+        sectionTabs.forEach((sec, index) => {
+            const activeClass = index === 0 ? 'active' : '';
+            tabsHTML += `
+              <div class="tab ${activeClass}" id="tab-${sec.id}" onclick="switchSection('${sec.id}')">
+                ${sec.name}
+                <div class="info-icon">i</div>
+                <div class="tooltip-box" id="tooltip-${sec.id}"></div>
+              </div>
+            `;
+        });
+
+        tabContainer.innerHTML = tabsHTML + calcBtnHTML;
+    }
+
+    function renderQuestionContent(q) {
+        const container = document.getElementById("q-content");
+        let html = `<div class="q-no">Question No. ${q.id}</div>`;
+        html += `<div style="margin-bottom:20px;">${q.content.text}</div>`;
+
+        if (q.type === "MCQ") {
+            q.content.options.forEach((opt, idx) => {
+                const letter = String.fromCharCode(65 + idx);
+                const checked = q.answer === letter ? "checked" : "";
+                let labelHTML = opt;
+                if (isSolutionMode && letter === q.correctAnswer) {
+                    labelHTML += ' <span style="color: green;">&check;</span>';
+                }
+                html += `
+                  <div class="option-row" onclick="setAnswer(${q.id}, ${idx}, 'MCQ')">
+                      <input type="radio" name="opt" ${checked}>
+                      <label>${labelHTML}</label>
+                  </div>`;
+            });
+        } else if (q.type === "MSQ") {
+            q.content.options.forEach((opt, idx) => {
+                const letter = String.fromCharCode(65 + idx);
+                const isChecked = q.answer && q.answer.includes(letter) ? "checked" : "";
+                let labelHTML = opt;
+                if (isSolutionMode && String(q.correctAnswer).split(",").map((s) => s.trim()).includes(letter)) {
+                    labelHTML += ' <span style="color: green;">&check;</span>';
+                }
+                html += `
+                  <div class="option-row" onclick="setAnswer(${q.id}, ${idx}, 'MSQ')">
+                      <input type="checkbox" name="opt" ${isChecked}>
+                      <label>${labelHTML}</label>
+                  </div>`;
+            });
+        } else if (q.type === "NAT") {
+            const val = q.answer || "";
+            html += `
+              <div class="nat-wrapper">
+                  <input type="text" class="nat-input" id="nat-display" value="${val}" oninput="questionDB[currentQIndex - 1].answer = this.value">
+                  <div class="keypad">
+                      <div class="key action" style="grid-column: span 3;" onclick="natKey('BS')">Backspace</div>
+                      <div class="key" onclick="natKey('7')">7</div>
+                      <div class="key" onclick="natKey('8')">8</div>
+                      <div class="key" onclick="natKey('9')">9</div>
+                      <div class="key" onclick="natKey('4')">4</div>
+                      <div class="key" onclick="natKey('5')">5</div>
+                      <div class="key" onclick="natKey('6')">6</div>
+                      <div class="key" onclick="natKey('1')">1</div>
+                      <div class="key" onclick="natKey('2')">2</div>
+                      <div class="key" onclick="natKey('3')">3</div>
+                      <div class="key" onclick="natKey('0')">0</div>
+                      <div class="key" onclick="natKey('.')">.</div>
+                      <div class="key" onclick="natKey('-')">-</div>
+                      <div style="grid-column: span 3; display: flex; justify-content: center; gap: 10px;">
+                          <div class="key action" style="width: 32%;" onclick="natKey('LEFT')">&larr;</div>
+                          <div class="key action" style="width: 32%;" onclick="natKey('RIGHT')">&rarr;</div>
+                      </div>
+                      <div class="key action" style="grid-column: span 3;" onclick="natKey('CLR')">Clear All</div>
+                  </div>
+              </div>`;
+        }
+
+        if (isSolutionMode) {
+            if (q.correctAnswer === 'X') {
+                html += `<div style="margin-top: 10px; color: orange;">Discrepancy in question. Marks given to all.</div>`;
+            } else {
+                const correct = Array.isArray(q.correctAnswer)
+                    ? `${q.correctAnswer[0]} to ${q.correctAnswer[1]}`
+                    : q.correctAnswer;
+                html += `<div style="margin-top: 10px; color: green;">Correct Answer: ${correct}</div>`;
+            }
+        }
+
+        container.innerHTML = html;
+        MathJax.typesetPromise([container]).then(() => {
+            if (isSolutionMode) {
+                disableInputsSolutionMode();
+            }
+        });
+    }
+
+    function renderPalette() {
+        const grid = document.getElementById("palette-grid");
+        grid.innerHTML = "";
+
+        const secObj = sectionTabs.find(s => s.id === currentSection);
+
+        if (secObj) {
+            for (let i = secObj.start; i <= secObj.end; i++) {
+                const q = questionDB[i - 1];
+                const btn = document.createElement("div");
+                btn.className = "q-btn " + q.status;
+                if (i === currentQIndex) btn.classList.add("current");
+                btn.innerText = i;
+                btn.onclick = () => loadQuestion(i);
+                grid.appendChild(btn);
+            }
+        }
+    }
+
+    /* --- 4. LOGIC --- */
+
+    function setAnswer(qId, val, type) {
+        if (isSubmitted) return;
+
+        const q = questionDB[qId - 1];
+        if (type === "MCQ") {
+            q.answer = String.fromCharCode(65 + val);
+            loadQuestion(qId);
+        } else if (type === "MSQ") {
+            if (!q.answer) q.answer = [];
+            const letter = String.fromCharCode(65 + val);
+            const idx = q.answer.indexOf(letter);
+            if (idx > -1) q.answer.splice(idx, 1);
+            else q.answer.push(letter);
+            q.answer.sort();
+            loadQuestion(qId);
+        }
+
+        syncToServer();
+    }
+
+    function natKey(k) {
+        if (isSubmitted) return;
+
+        const el = document.getElementById("nat-display");
+        const q = questionDB[currentQIndex - 1];
+        el.focus();
+
+        let start = el.selectionStart;
+        let end = el.selectionEnd;
+        let val = el.value;
+
+        if (k === "CLR") {
+            val = "";
+            start = end = 0;
+        } else if (k === "BS") {
+            if (start === end) {
+                if (start > 0) {
+                    val = val.slice(0, start - 1) + val.slice(end);
+                    start--;
+                }
+            } else {
+                val = val.slice(0, start) + val.slice(end);
+            }
+            end = start;
+        } else if (k === "LEFT") {
+            if (start > 0) start--;
+            end = start;
+        } else if (k === "RIGHT") {
+            if (start < val.length) start++;
+            end = start;
+        } else if (k === "ENT") {
+        } else {
+            val = val.slice(0, start) + k + val.slice(end);
+            start++;
+            end = start;
+        }
+
+        el.value = val;
+        q.answer = val;
+        syncToServer();
+        el.setSelectionRange(start, end);
+    }
+
+    function handleAction(type) {
+        const q = questionDB[currentQIndex - 1];
+        let hasAns = false;
+
+        if (q.type === "MSQ") {
+            hasAns = q.answer && q.answer.length > 0;
+        } else {
+            hasAns = q.answer !== null && q.answer !== "";
+        }
+
+        if (type === "save") {
+            if (hasAns) q.status = "answered";
+            else q.status = "not-answered";
+            moveToNext();
+        } else if (type === "review") {
+            if (hasAns) q.status = "marked-ans";
+            else q.status = "marked";
+            moveToNext();
+        } else if (type === "clear") {
+            q.answer = null;
+            q.status = "not-answered";
+            if (q.type === "NAT")
+                document.getElementById("nat-display").value = "";
+            else loadQuestion(currentQIndex);
+        }
+
+        syncToServer();
+    }
+
+    function moveToNext() {
+        if (currentQIndex < totalQuestions) {
+            loadQuestion(currentQIndex + 1);
+        } else {
+            renderPalette();
+            updateLegends();
+        }
+    }
+
+    /* --- 5. TOOLTIPS & LEGENDS --- */
+    function updateLegends() {
+      const resultMode = isSolutionMode || isSubmitted;
+      document.getElementById("leg-ans-label").innerText = resultMode ? "Correct" : "Answered";
+      document.getElementById("leg-not-label").innerText = resultMode ? "Incorrect" : "Not Answered";
+      document.getElementById("leg-vis-label").innerText = resultMode ? "Unattempted" : "Not Visited";
+
+        sectionTabs.forEach((sec) => {
+            const stats = { ans: 0, not: 0, vis: 0, mark: 0, markans: 0 };
+
+            for (let i = sec.start - 1; i < sec.end; i++) {
+                const st = questionDB[i].status;
+          if (resultMode) {
+            if (st === "correct") stats.ans++;
+            else if (st === "wrong") stats.not++;
+            else if (st === "not-attempted") stats.vis++;
+          } else {
+            if (st === "answered") stats.ans++;
+            else if (st === "not-answered") stats.not++;
+            else if (st === "not-visited") stats.vis++;
+            else if (st === "marked") stats.mark++;
+            else if (st === "marked-ans") stats.markans++;
+          }
+            }
+
+            const ttHTML = `
+            <div class="tt-row"><div class="tt-shape lg-green">${stats.ans}</div> ${resultMode ? "Correct" : "Answered"}</div>
+            <div class="tt-row"><div class="tt-shape lg-red">${stats.not}</div> ${resultMode ? "Incorrect" : "Not Answered"}</div>
+            <div class="tt-row"><div class="tt-shape lg-grey">${stats.vis}</div> ${resultMode ? "Unattempted" : "Not Visited"}</div>
+                  <div class="tt-row"><div class="tt-shape lg-purple">${stats.mark}</div> Marked for Review</div>
+                  <div class="tt-row"><div class="tt-shape lg-purple-tick">${stats.markans}</div> Ans & Marked for Review</div>
+              `;
+            const tooltip = document.getElementById("tooltip-" + sec.id);
+            if (tooltip) tooltip.innerHTML = ttHTML;
+
+            if (sec.id === currentSection) {
+                document.getElementById("leg-ans").innerText = stats.ans;
+                document.getElementById("leg-not").innerText = stats.not;
+                document.getElementById("leg-vis").innerText = stats.vis;
+                document.getElementById("leg-mark").innerText = stats.mark;
+                document.getElementById("leg-markans").innerText = stats.markans;
+            }
+        });
+    }
+
+    /* --- 6. UTILS --- */
+
+    let time = examConfig.duration_minutes * 60;
+    if (time_left != undefined) {
+        time = time_left;
+    }
+
+    if (!isSubmitted) {
+        var timerInterval = setInterval(() => {
+            if (isSubmitted) {
+                clearInterval(timerInterval);
+                return;
+            }
+
+            const m = Math.floor(time / 60);
+            const s = time % 60;
+            const timerEl = document.getElementById("timer");
+            if(timerEl) {
+                timerEl.innerText = `${m}:${s < 10 ? "0" + s : s}`;
+            }
+
+            if (time > 0) {
+                time--;
+            } else {
+                clearInterval(timerInterval);
+                submitExam();
+            }
+        }, 1000);
+    }
+
+
+    function populateFullPaperView() {
+        const container = document.getElementById("full-paper-view");
+        container.innerHTML = "";
+        let html = `<div>`;
+
+        questions.forEach((q, index) => {
+            const qNum = index + 1;
+            const qType = qTypeLookup[qNum] || "Unknown";
+            const rightMark = rightMarkLabels[qNum];
+            const wrongMark = wrongMarkLabels[qNum];
+
+            html += `
+                <div class="question-container">
+                  <div class="q-header">Q. ${qNum})</div>
+                  <div class="q-content">${q.text}</div>
+                  <div class="q-meta">
+                    Question Type: <strong>${qType}</strong> ; Marks for correct answer: <span style="color: #009900; font-weight: bold;">${rightMark}</span>; Marks for incorrect answer: <span style="color: #cc0000; font-weight: bold;">${wrongMark}</span>
+                  </div>
+                </div>
+              `;
+        });
+        html += `</div>`;
+        container.innerHTML = html;
+        if (window.MathJax) {
+            MathJax.typesetPromise([container]).then(() => {});
+        }
+    }
+
+    function submitExam() {
+        let plainAnswers = questionDB.map(function(q) { return q.answer; });
+        let timesTaken = questionDB.map(function(q) { return q.timeTaken; });
+
+        fetch('/jam_sync_data', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                answers: plainAnswers,
+                times: timesTaken,
+                time_left: time,
+                submitted: true
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.status === 'success') {
+                isSubmitted = true;
+                enableSolutionMode();
+                showResultSummaryBox();
+            } else {
+                alert("Submission Failed: " + data.message);
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            alert("Network Error.");
+        });
+    }
+
+    function openModal(id) {
+        if (id === "qp") populateFullPaperView();
+        document.getElementById("modal-" + id).style.display = "flex";
+        if (id === "inst" && window.MathJax) {
+            MathJax.typesetPromise([document.querySelector('#modal-inst .modal-body')]);
+        }
+    }
+    function closeModal(id) {
+        document.getElementById("modal-" + id).style.display = "none";
+    }
+
+    // Calculator Drag Logic
+    const calc = document.querySelector("#loadCalc");
+    if(calc) {
+        calc.style.right = "10px";
+        calc.style.top = "40px";
+        calc.style.display = "none";
+
+        let from_x, from_y, init_x, init_y;
+        let dragging;
+        calc.onmousedown = (ev) => {
+            from_x = parseInt(window.getComputedStyle(calc).getPropertyValue("left"));
+            from_y = parseInt(calc.style.top);
+            init_x = ev.clientX;
+            init_y = ev.clientY;
+            dragging = true;
+        };
+        document.onmouseup = () => { dragging = false; };
+        document.onmousemove = (ev) => {
+            if (dragging) {
+                calc.style.left = from_x + ev.clientX - init_x + "px";
+                calc.style.top = from_y + ev.clientY - init_y + "px";
+            }
+        };
+    }
+
+    function loadCalculator() {
+        if(!calc) return;
+        if (calc.style.display == "none") calc.style.display = "";
+        else calc.style.display = "none";
+    }
+
+    function normalizeCalculatorDisplay() {
+      const expressionDisplay = document.getElementById("keyPad_UserInput1");
+      if (!expressionDisplay) return;
+      expressionDisplay.value = expressionDisplay.value.replace(/\s+/g, "");
+      expressionDisplay.scrollLeft = expressionDisplay.scrollWidth;
+    }
+
+    const calculatorKeypad = document.getElementById("keyPad");
+    if (calculatorKeypad) {
+      calculatorKeypad.addEventListener("click", () => {
+        window.requestAnimationFrame(normalizeCalculatorDisplay);
+      });
+    }
+
+    if(document.querySelector("#closeButton1")) {
+        document.querySelector("#closeButton1").onclick = () => { calc.style.display = "none"; };
+    }
+
+    function enableSolutionMode() {
+        isSolutionMode = true;
+
+        let totalScore = 0;
+
+        questionDB.forEach((q, idx) => {
+            if (q.correctAnswer === 'X') {
+                q.status = "correct";
+                totalScore += Number(rightMarks[idx + 1]);
+                return;
+            }
+            let attempted = false;
+            if (q.type === "MSQ") {
+                attempted = q.answer && q.answer.length > 0;
+            } else {
+                attempted = q.answer !== null && q.answer !== "";
+            }
+
+            if (!attempted) {
+                q.status = "not-attempted";
+                return;
+            }
+
+            let isCorrect = false;
+            if (q.type === "NAT") {
+              const numAnswer = parseFloat(q.answer);
+              if (Array.isArray(q.correctAnswer) && q.correctAnswer.length === 2) {
+                    isCorrect = numAnswer >= q.correctAnswer[0] && numAnswer <= q.correctAnswer[1];
+              } else {
+                isCorrect = numAnswer === Number(q.correctAnswer);
+                }
+            } else if (q.type === "MSQ") {
+                const yourAnsSorted = Array.isArray(q.answer) ? q.answer.sort().join(",") : q.answer;
+                const correctAnsSorted = String(q.correctAnswer).split(",").map((s) => s.trim()).sort().join(",");
+                isCorrect = yourAnsSorted === correctAnsSorted;
+            } else {
+                isCorrect = q.answer === q.correctAnswer;
+            }
+
+            q.status = isCorrect ? "correct" : "wrong";
+
+            if (isCorrect) {
+                totalScore += Number(rightMarks[idx + 1]);
+            } else {
+              totalScore -= Number(wrongMarks[idx + 1]);
+            }
+        });
+
+        // UPDATE TOP-RIGHT DISPLAY
+        const timerBlock = document.querySelector('.timer-block');
+        if (timerBlock) {
+            timerBlock.style.display = 'block';
+            timerBlock.style.background = '#4CAF50';
+            timerBlock.innerHTML = `Total Score : ${totalScore.toFixed(2)}`;
+            timerBlock.onclick = () => { showResultSummaryBox(); };
+            timerBlock.style.cursor = 'pointer';
+            timerBlock.title = 'Click to view detailed result summary';
+            timerBlock.onmouseover = () => { timerBlock.style.filter = 'brightness(0.5)'; };
+            timerBlock.onmouseout = () => { timerBlock.style.filter = 'brightness(1)'; };
+        }
+
+        // UPDATE FOOTER BUTTONS
+        const footer = document.querySelector('.q-footer');
+        if (footer) {
+            footer.innerHTML = `
+                <button class="btn" style="background-color: #337ab7; color: white;" onclick="if(currentQIndex > 1) loadQuestion(currentQIndex - 1)">&lt; Previous</button>
+                <button class="btn" style="background-color: #337ab7; color: white;" onclick="if(currentQIndex < ${totalQuestions}) loadQuestion(currentQIndex + 1)">Next &gt;</button>
+            `;
+        }
+
+        disableInputsSolutionMode();
+        renderQuestionContent(questionDB[currentQIndex - 1]);
+        renderPalette();
+        updateLegends();
+    }
+
+    function disableInputsSolutionMode() {
+        document.querySelectorAll('#q-content input[type="radio"], #q-content input[type="checkbox"], #q-content input[type="text"]').forEach((input) => {
+            input.disabled = true;
+        });
+        document.querySelectorAll("#q-content .option-row").forEach((row) => {
+            row.onclick = null;
+            row.style.pointerEvents = "none";
+            row.style.opacity = 0.7;
+        });
+        document.querySelectorAll("#q-content .key").forEach((key) => {
+            key.onclick = null;
+            key.style.pointerEvents = "none";
+            key.style.opacity = 0.7;
+        });
+    }
+
+    // Init
+    window.onload = () => {
+        generateTabs();
+        loadQuestion(1);
+
+        if (isSubmitted) {
+            enableSolutionMode();
+            const submitBtn = document.querySelector('.submit-btn');
+            if(submitBtn) submitBtn.style.display = 'none';
+        }
+    };
+
+    function showResultSummaryBox() {
+        let attempted = 0, correct = 0, wrong = 0, totalScore = 0;
+        questionDB.forEach((q, idx) => {
+            if (q.status === "correct" || q.status === "wrong") attempted++;
+            if (q.status === "correct") correct++;
+            if (q.status === "wrong") wrong++;
+            if (q.status === "correct") {
+                totalScore += Number(rightMarks[idx + 1]);
+            } else if (q.status === "wrong") {
+              totalScore -= Number(wrongMarks[idx + 1]);
+            }
+        });
+        const unattempted = totalQuestions - attempted;
+        const accuracy = attempted > 0 ? ((correct / attempted) * 100).toFixed(2) : "0.00";
+
+        const modal = document.createElement("div");
+        modal.style.cssText = "position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; z-index:9999;";
+
+        const box = document.createElement("div");
+        box.style.cssText = "background:#fff; padding:60px 50px; border-radius:18px; box-shadow:0 8px 48px rgba(0,0,0,0.25); min-width:70em; max-width:90vw; max-height:90vh; overflow-y:auto; display:flex; flex-direction:column; align-items:center;";
+
+        box.innerHTML = `
+            <h2 style="margin-bottom: 20px; color: #337ab7; font-size: 2em;">Result Summary</h2>
+            <div style="display: flex; gap: 40px; margin-bottom: 20px; flex-wrap: wrap; justify-content: center;">
+                <div style="text-align: left;">
+                    <div style="font-size: 18px; margin-bottom: 10px;">Attempted: <b>${attempted}</b></div>
+                    <div style="font-size: 18px; margin-bottom: 10px; color: green;">Correct: <b>${correct}</b></div>
+                    <div style="font-size: 18px; margin-bottom: 10px; color: #c00000;">Wrong: <b>${wrong}</b></div>
+                    <div style="font-size: 18px; margin-bottom: 10px; color: #e6b800;">Unattempted: <b>${unattempted}</b></div>
+                </div>
+                <div style="text-align: left; border-left: 2px solid #eee; padding-left: 40px;">
+                    <div style="font-size: 18px; margin-bottom: 10px;">Total Score: <b>${totalScore.toFixed(2)}</b></div>
+                    <div style="font-size: 18px; margin-bottom: 10px;">Accuracy: <b>${accuracy}%</b></div>
+                </div>
+            </div>
+            <div style="width: 300px; height: 300px; position: relative; margin-bottom: 20px;">
+                <canvas id="resultPieChart"></canvas>
+            </div>
+            <button id="closeResultSummaryBtn" style="padding: 10px 30px; background: #337ab7; color: #fff; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">Close</button>
+        `;
+
+        modal.appendChild(box);
+        document.body.appendChild(modal);
+
+        document.getElementById("closeResultSummaryBtn").onclick = function () {
+            document.body.removeChild(modal);
+        };
+
+        function drawPieChart() {
+            const ctx = document.getElementById("resultPieChart").getContext("2d");
+            new window.Chart(ctx, {
+                type: "pie",
+                data: {
+                    labels: ["Correct", "Wrong", "Unattempted"],
+                    datasets: [{
+                        data: [correct, wrong, unattempted],
+                        backgroundColor: ["#28a745", "#c00000", "#e6b800"],
+                    }],
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: "bottom",
+                            labels: { font: { size: 12 } },
+                        },
+                    },
+                },
+            });
+        }
+
+        if (!window.Chart) {
+            const script = document.createElement("script");
+            script.src = "https://cdn.jsdelivr.net/npm/chart.js";
+            script.onload = drawPieChart;
+            document.head.appendChild(script);
+        } else {
+            drawPieChart();
+        }
+    }
+
+    function syncToServer(finalSubmit = false) {
+        if (isSubmitted && !finalSubmit) return;
+
+        let plainAnswers = questionDB.map(function(q) { return q.answer; });
+        let timesTaken = questionDB.map(function(q) { return q.timeTaken; });
+
+        fetch('/jam_sync_data', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                answers: plainAnswers,
+                times: timesTaken,
+                time_left: time,
+                submitted: finalSubmit
+            })
+        }).catch(err => console.log("Auto-save error:", err));
+    }
+    </script>
+
+
+    <script src="https://www.digialm.com//OnlineAssessment/js/jquery-3.6.0.min.js?v=17.05.02.162418"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/jquery.cookie.js?v=17.05.02.162418"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/bean.js?v=17.05.02.162418"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/forge.min.js?v=17.05.02.162418"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/ckeditor.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/loader.js?undefined"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/event.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/editor_basic.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/env.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/ckeditor_basic.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/log.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/tools.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dtd.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/event.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/domobject.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/node.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/window.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/document.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/nodelist.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/element.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/documentfragment.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/walker.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/range.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/iterator.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/command.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/ckeditor_base.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/config.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/filter.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/focusmanager.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/keystrokehandler.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/lang.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/scriptloader.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/resourcemanager.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/plugins.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/ui.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/editor.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/basicwriter.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/node.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/comment.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/text.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/cdata.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/fragment.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/filter.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmldataprocessor.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/htmlparser/element.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/template.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/ckeditor.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/creators/inline.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/creators/themedui.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/editable.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/selection.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/style.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/comment.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/elementpath.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/text.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/dom/rangelist.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/skin.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/CKMathEditor/core/_bootstrap.js"></script>
+    <script src="https://www.digialm.com//OnlineAssessment/js/oscZenoedited.js"></script>
+  </body>
+</html>
+

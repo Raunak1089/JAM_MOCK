@@ -1,0 +1,222 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( A \\) be a symmetric matrix and \\( B \\) be a skew-symmetric matrix such that \\[ A + B = \\begin{bmatrix} 2 & 3 \\\\ 5 & 1 \\end{bmatrix} \\] then \\( AB \\) is equal to:",
+      "options": [
+        "\\( \\begin{bmatrix} -4 & 2 \\\\ 1 & 4 \\end{bmatrix} \\)",
+        "\\( \\begin{bmatrix} 4 & -2 \\\\ -1 & -4 \\end{bmatrix} \\)",
+        "\\( \\begin{bmatrix} 4 & -2 \\\\ -1 & -4 \\end{bmatrix} \\)",
+        "\\( \\begin{bmatrix} 4 & -2 \\\\ 1 & -4 \\end{bmatrix} \\)"
+      ]
+    },
+    {
+      "text": "The domain of the definition of the function \\( f(x) = \\frac{1}{4-x^2} + \\log_{10}(x^3 - x) \\) is:",
+      "options": [
+        "\\( (-1, 0) \\cup (1, 2) \\cup (3, \\infty) \\)",
+        "\\( (-2, -1) \\cup (-1, 0) \\cup (2, \\infty) \\)",
+        "\\( (-1, 0) \\cup (1, 2) \\cup (2, \\infty) \\)",
+        "\\( (1, 2) \\cup (2, \\infty) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( a, b, \\) and \\( c \\) be in GP with common ratio \\( r \\), where \\( a \\neq 0 \\) and \\( 0 < r \\le 1/2 \\). If \\( 3a, 7b, \\) and \\( 15c \\) are the first three terms of an AP, then the 4th term of this AP is:",
+      "options": [
+        "\\( 5a \\)",
+        "\\( \\frac{2}{3}a \\)",
+        "\\( a \\)",
+        "\\( \\frac{7}{3}a \\)"
+      ]
+    },
+    {
+      "text": "The number of four-digit numbers strictly greater than 4321 that can be formed using the digits 0, 1, 2, 3, 4, 5 (repetition of digits is allowed) is:",
+      "options": [
+        "306",
+        "310",
+        "360",
+        "288"
+      ]
+    },
+    {
+      "text": "If \\( a_1, a_2, a_3, \\dots, a_n \\) are in AP and \\[ a_1 + a_4 + a_7 + a_{10} + a_{13} + a_{16} = 114 \\] then \\( a_1 + a_6 + a_{11} + a_{16} \\) is equal to:",
+      "options": [
+        "64",
+        "76",
+        "98",
+        "38"
+      ]
+    },
+    {
+      "text": "The integral \\( \\int \\frac{2x^3 - 1}{x^4 + x} dx \\) is equal to (where \\( C \\) is a constant of integration):",
+      "options": [
+        "\\( \\frac{1}{2} \\log_e \\frac{|x^3+1|}{x^2} + C \\)",
+        "\\( \\frac{1}{2} \\log_e \\frac{(x^3+1)^2}{|x^3|} + C \\)",
+        "\\( \\log_e |\\frac{x^3+1}{x}| + C \\)",
+        "\\( \\log_e |\\frac{x^3+1}{x^2}| + C \\)"
+      ]
+    },
+    {
+      "text": "Let \\( z \\in C \\) with \\( Im(z) = 10 \\) and it satisfies \\( \\frac{2z-n}{2z+n} = 2i - 1 \\) for some natural number \\( n \\), then:",
+      "options": [
+        "\\( n=20 \\) and \\( Re(z) = -10 \\)",
+        "\\( n=40 \\) and \\( Re(z) = 10 \\)",
+        "\\( n=40 \\) and \\( Re(z) = -10 \\)",
+        "\\( n=20 \\) and \\( Re(z) = 10 \\)"
+      ]
+    },
+    {
+      "text": "A person throws two fair dice. He wins 15 for throwing a doublet (same numbers on the two dice), wins 12 when the throw results in the sum of 9, and loses 6 for any other outcome on the throw. Then, the expected gain/loss of the person is:",
+      "options": [
+        "1/2 gain",
+        "1/4 loss",
+        "1/2 loss",
+        "2 gain"
+      ]
+    },
+    {
+      "text": "Let \\( a, b, \\) and \\( c \\) be three real numbers satisfying \\[ [a\\ b\\ c] \\begin{bmatrix} 1 & 9 & 7 \\\\ 8 & 2 & 7 \\\\ 7 & 3 & 7 \\end{bmatrix} = [0\\ 0\\ 0] \\] If the point \\( P(a,b,c) \\) lies on the plane \\( 2x + y + z = 1 \\), then the value of \\( 7a + b + c \\) is:",
+      "options": [
+        "0",
+        "12",
+        "7",
+        "6"
+      ]
+    },
+    {
+      "text": "The maximum value of the function \\( f(x) = 3x^3 - 18x^2 + 27x - 40 \\) on the set \\( S=\\{x \\in R: x^2 + 30 \\le 11x \\} \\) is:",
+      "options": [
+        "122",
+        "-122",
+        "-222",
+        "222"
+      ]
+    },
+    {
+      "text": "\\[ \\lim_{x \\to 0} \\frac{\\sin^2 x}{\\sqrt{2} - \\sqrt{1+\\cos x}} \\] is equal to:",
+      "options": [
+        "\\( 4\\sqrt{2} \\)",
+        "\\( 2 \\)",
+        "\\( 2\\sqrt{2} \\)",
+        "\\( 4 \\)"
+      ]
+    },
+    {
+      "text": "If the constant term in the binomial expansion of \\( (\\sqrt{x} - \\frac{k}{x^2})^{10} \\) is 405, then \\( |k| \\) equals:",
+      "options": [
+        "9",
+        "1",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "text": "Let \\( f: R \\to (0, 1) \\) be a continuous function. Then, which of the following function(s) has (have) the value zero at some point in the interval \\( (0, 1) \\)?",
+      "options": [
+        "\\( e^x - \\int_0^x f(t)\\sin t dt \\)",
+        "\\( f(x) + \\int_0^{\\pi/2} f(t)\\sin t dt \\)",
+        "\\( x - \\int_0^{\\pi/2 - x} f(t)\\cos t dt \\)",
+        "\\( x^9 - f(x) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X \\) and \\( Y \\) be two arbitrary \\( 3 \\times 3 \\), non-zero, skew-symmetric matrices and \\( Z \\) be an arbitrary \\( 3 \\times 3 \\), non-zero, symmetric matrix. Then, which of the following matrices is/are skew-symmetric?",
+      "options": [
+        "\\( Y^3 Z^4 - Z^4 Y^3 \\)",
+        "\\( X^{44} + Y^{44} \\)",
+        "\\( X^4 Z^3 - Z^3 X^4 \\)",
+        "\\( X^{23} + Y^{23} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f \\) and \\( g \\) be functions satisfying \\( f(x+y) = f(x) + f(y) + f(x)f(y) \\) and \\( f(x) = x g(x) \\) for all \\( x, y \\in R \\). If \\( \\lim_{x \\to 0} g(x) = 1 \\), then which of the following statements is/are TRUE?",
+      "options": [
+        "\\( f \\) is differentiable at every \\( x \\in R \\)",
+        "If \\( g(0) = 1 \\), then \\( g \\) is differentiable at every \\( x \\in R \\)",
+        "The derivative \\( f'(1) \\) is equal to 1",
+        "The derivative \\( f'(0) \\) is equal to 1"
+      ]
+    },
+    {
+      "text": "Let \\( \\alpha \\) and \\( \\beta \\) be the roots of \\( x^2 - x - 1 = 0 \\), with \\( \\alpha > \\beta \\). For all positive integers \\( n \\), define \\( a_n = \\frac{\\alpha^n - \\beta^n}{\\alpha - \\beta} \\), \\( n \\ge 1 \\), \\( b_1 = 1 \\) and \\( b_n = a_{n-1} + a_{n+1} \\), \\( n \\ge 2 \\). Then which of the following options is/are correct?",
+      "options": [
+        "\\( \\sum_{n=1}^\\infty \\frac{b_n}{10^n} = \\frac{8}{89} \\)",
+        "\\( b_n = \\alpha^n + \\beta^n \\) for all \\( n \\ge 1 \\)",
+        "\\( a_1 + a_2 + \\dots + a_n = a_{n+2} - 1 \\) for all \\( n \\ge 1 \\)",
+        "\\( \\sum_{n=1}^\\infty \\frac{a_n}{10^n} = \\frac{10}{89} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( AP(a; d) \\) denote the set of all the terms of an infinite arithmetic progression with first term \\( a \\) and common difference \\( d > 0 \\). If \\( AP(1; 3) \\cap AP(2; 5) \\cap AP(3; 7) = AP(a; d) \\), then \\( a + d \\) equals ________."
+    },
+    {
+      "text": "Five persons A, B, C, D, and E are seated in a circular arrangement. If each of them is given a hat of one of the three colours red, blue and green, then the number of ways of distributing the hats such that the persons seated in adjacent seats get different coloured hats is ________."
+    },
+    {
+      "text": "The trace of a square matrix is defined to be the sum of its diagonal entries. If \\( A \\) is a \\( 2 \\times 2 \\) matrix such that the trace of \\( A \\) is 3 and the trace of \\( A^3 \\) is -18, then the value of the determinant of \\( A \\) is ________."
+    },
+    {
+      "text": "If \\( z \\) is any complex number satisfying \\( |z - 3 - 2i| \\le 2 \\), then the maximum value of \\( |2z - 6 + 5i| \\) is ________."
+    },
+    {
+      "text": "Let the function \\( f : R \\to R \\) be defined by \\( f(x) = \\frac{4^x}{4^x + 2} \\). Then the value of \\( f(\\frac{1}{40}) + f(\\frac{2}{40}) + f(\\frac{3}{40}) + \\dots + f(\\frac{39}{40}) - f(\\frac{1}{2}) \\) is ________."
+    },
+    {
+      "text": "The sides of a right angled triangle are in arithmetic progression. If the triangle has area 24, then the length of its smallest side is ________."
+    },
+    {
+      "text": "Let \\( S \\) be the sample space of all \\( 3 \\times 3 \\) matrices with entries from the set \\( \\{0, 1\\} \\). Let the events \\( E_1 \\) and \\( E_2 \\) be given by \\( E_1 = \\{A \\in S : \\det A = 0\\} \\) and \\( E_2 = \\{A \\in S : \\text{sum of entries of } A \\text{ is } 7\\} \\). The number of matrices present in the set \\( E_1 \\cap E_2 \\) is ________."
+    },
+    {
+      "text": "The natural number \\( m \\), for which the coefficient of \\( x \\) in the binomial expansion of \\( (x^m + \\frac{1}{x^2})^{22} \\) is 1540, is ________."
+    }
+  ],
+  "answers": [
+    "D",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C",
+    "D",
+    "A",
+    "A",
+    "C",
+    "C,D",
+    "C,D",
+    "A,B,D",
+    "B,C,D",
+    [
+      157,
+      157
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      13,
+      13
+    ]
+  ]
+}

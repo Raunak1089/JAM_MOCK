@@ -1,0 +1,221 @@
+<style>
+.instruction-document {
+  box-sizing: content-box;
+  color: #000;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  user-select: text;
+}
+
+.instruction-document *,
+.instruction-document *::before,
+.instruction-document *::after {
+  box-sizing: content-box;
+}
+
+/* Exact layout from jam_instr_1.html, scoped for embedding. */
+.instruction-page-one {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.instruction-page-one h2 {
+  margin-bottom: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.instruction-page-one .intro {
+  margin-bottom: 40px;
+  padding: 0 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.instruction-page-one ol {
+  margin-top: 12px;
+  margin-bottom: 25px;
+  padding-left: 28px;
+}
+
+.instruction-page-one li {
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+.instruction-page-one ol[type="a"] {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding-left: 32px;
+}
+
+.instruction-page-one table {
+  width: 85%;
+  margin: 15px 0 15px 25px;
+  border: 2px solid #b5b5b5;
+  border-collapse: separate;
+  border-spacing: 0;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.instruction-page-one td {
+  padding: 8px 12px;
+  border: 1px solid #b5b5b5;
+  font-size: 15.5px;
+  vertical-align: middle;
+}
+
+.instruction-page-one .icon-col {
+  width: 55px;
+  background-color: #fcfcfc;
+  text-align: center;
+}
+
+.instruction-page-one .section-heading {
+  margin-top: 45px;
+  margin-bottom: 18px;
+  margin-left: 25px;
+  font-size: 16.5px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.instruction-page-one .caution {
+  margin-bottom: 25px;
+  margin-left: 25px;
+  font-size: 15.5px;
+}
+
+.instruction-page-one .caution strong { font-weight: bold; }
+
+.instruction-page-one .palette-icon {
+  width: 28px;
+  height: 28px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14.5px;
+  font-weight: bold;
+}
+
+.instruction-page-one .box-1 {
+  width: 26px;
+  height: 26px;
+  color: #333;
+  background: linear-gradient(to bottom, #fefefe, #e0e0e0);
+  border: 1px solid #999;
+  border-radius: 3px;
+  box-shadow: inset 1px 1px 2px #fff;
+}
+
+.instruction-page-one .box-2 {
+  background: linear-gradient(to bottom, #f25b33, #ce3210);
+  border-radius: 0 0 9px 9px;
+  corner-shape: bevel;
+}
+
+.instruction-page-one .box-3 {
+  background: linear-gradient(to bottom, #86c540, #5da01b);
+  border-radius: 9px 9px 0 0;
+  corner-shape: bevel;
+}
+
+.instruction-page-one .box-4 {
+  background: linear-gradient(to bottom, #9872ac, #6f4686);
+  border-radius: 50%;
+}
+
+.instruction-page-one .box-5 {
+  background: linear-gradient(to bottom, #9872ac, #6f4686);
+  border-radius: 50%;
+}
+
+.instruction-page-one .box-5::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  background: #73c332;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+}
+
+.instruction-page-one .svg-icon {
+  margin: 0 5px;
+  vertical-align: middle;
+}
+
+/* Exact layout from jam_instr_2.html, scoped for embedding. */
+.instruction-page-two {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.instruction-page-two h2 {
+  margin-bottom: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.instruction-page-two ol {
+  margin-top: 10px;
+  margin-bottom: 25px;
+  padding-left: 25px;
+}
+
+.instruction-page-two li {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+.instruction-page-two table {
+  width: 85%;
+  margin: 20px auto;
+  border: 1px solid #000;
+  border-collapse: collapse;
+}
+
+.instruction-page-two th,
+.instruction-page-two td {
+  padding: 6px 10px;
+  border: 1px solid #000;
+  font-size: 13.5px;
+  vertical-align: middle;
+}
+
+.instruction-page-two th {
+  background-color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.instruction-page-two .symbol-col { width: 25%; }
+.instruction-page-two .desc-col { width: 75%; }
+.instruction-page-two .math-symbol { font-family: "Times New Roman", Times, serif; }
+
+@media (max-width: 680px) {
+  .instruction-page-one,
+  .instruction-page-two {
+    margin: 24px auto;
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .instruction-page-one .intro { padding: 0 10px; }
+  .instruction-page-one table,
+  .instruction-page-two table { width: 100%; margin-right: 0; margin-left: 0; }
+}
+</style>

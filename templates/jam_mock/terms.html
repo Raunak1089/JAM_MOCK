@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | Mercury</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" sizes="192x192" href="https://raunak1089.github.io/Required-files/Mercury/only_logo_mercury.png">
+    <script src="https://raunak1089.github.io/all_scripts/fontawesome.js"></script>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- THEME VARIABLES --- */
+        :root {
+            --primary: #6C5CE7;    /* Creative Wisdom (Purple) */
+            --secondary: #2D3436;  /* Trust (Dark Grey) */
+            --accent: #00CEC9;     /* Highlights (Mint) */
+            --bg: #F9F9F9;         /* Background */
+            --white: #ffffff;
+        }
+
+        /* --- GLOBAL RESET --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--secondary);
+            line-height: 1.7;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .brand-font {
+            font-family: 'Comfortaa', cursive;
+        }
+
+        /* --- GLOBAL PAGE WATERMARK --- */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            max-width: 500px;
+            opacity: 0.03; /* Very subtle */
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* --- HEADER & NAV (Matched with Landing Page) --- */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 0 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 90px;
+            transition: all 0.3s ease;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+
+        .brand-logo img {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+            transition: height 0.3s ease;
+        }
+
+        .tagline-nav {
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 600;
+            font-family: 'Comfortaa', cursive;
+            display: block;
+        }
+
+        /* --- MOBILE HEADER RESPONSIVENESS --- */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                justify-content: center;
+                gap: 5px;
+                height: auto;
+                background: #f4f6fa;
+            }
+
+            .brand-logo img {
+                height: 10em; /* Large logo on mobile */
+            }
+
+            .tagline-nav {
+                display: none;
+            }
+        }
+
+        /* --- MAIN CONTAINER --- */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--white);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(108, 92, 231, 0.05);
+            border-top: 5px solid var(--primary);
+            position: relative;
+        }
+
+        /* --- TYPOGRAPHY & SECTIONS --- */
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #636e72;
+            margin-bottom: 50px;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        h2 {
+            color: var(--secondary);
+            font-size: 1.4rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2 i { color: var(--accent); font-size: 1.2rem; }
+
+        p, li { color: #555; font-size: 1rem; }
+
+        ul { list-style: none; }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        li::before {
+            content: "\f00c"; /* FontAwesome Check */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-size: 0.9rem;
+            top: 2px;
+        }
+
+        /* --- FEATURE HIGHLIGHT BOX --- */
+        .features-box {
+            position: relative;
+            overflow: hidden; /* Keeps watermark inside */
+            z-index: 1;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        /* Faded Watermark for Boxes */
+        .features-box::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: 80%;
+            background-image: url('https://raunak1089.github.io/Required-files/mercury_logo.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.05; /* Faint watermark */
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .features-box {
+            background-color: #F0F3FF; /* Very Light Purple */
+            border-left: 4px solid var(--primary);
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* --- FOOTER & BUTTONS --- */
+        .btn-close {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3);
+            font-family: 'Comfortaa', cursive;
+        }
+
+        .btn-close:hover {
+            transform: translateY(-2px);
+            background-color: #5849be;
+            box-shadow: 0 6px 20px rgba(108, 92, 231, 0.4);
+        }
+
+        /* --- SITE FOOTER --- */
+        footer {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .footer-logo {
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+            font-family: 'Comfortaa', cursive;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .social-link {
+            color: var(--white);
+            font-size: 1.4rem;
+            transition: color 0.3s;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .social-link:hover {
+            color: var(--white);
+            background: var(--primary);
+        }
+
+        /* Specific hover colors */
+        .social-link.whatsapp:hover { background: #25D366; }
+        .social-link.linkedin:hover { background: #0077b5; }
+        .social-link.telegram:hover { background: #0088cc; }
+        .social-link:hover { background: var(--accent); }
+
+        .copyright {
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container { padding: 25px; margin: 20px; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://raunak1089.github.io/Required-files/mercury_logo.png" alt="Watermark" class="watermark">
+
+    <header>
+        <a href="#" class="brand-logo">
+            <img src="https://raunak1089.github.io/Required-files/Mercury/mercury_logo.png" alt="Mercury Logo">
+        </a>
+        <div class="tagline-nav">The Sufficient Statistic for Success</div>
+    </header>
+
+    <div class="container">
+        <h1>Terms & Conditions</h1>
+        <div class="subtitle">Last Updated: December 2025</div>
+
+        <p>Welcome to <strong>Mercury</strong>. By registering for a test paper on our platform, you agree to comply with and be bound by the following terms and conditions.</p>
+
+        <h2><i class="fa-solid fa-file-contract"></i> 1. Service Description</h2>
+        <p>We provide online mock examinations simulating the Joint Admission Test for Masters (JAM) for Mathematical Statistics (MS) and Mathematics (MA). Users can access specific papers to practice in a high-fidelity simulated environment.</p>
+
+        <h2><i class="fa-solid fa-medal"></i> 2. Service Commitments</h2>
+        <p>We are committed to providing the most realistic practice environment possible, including the following features:</p>
+
+        <div class="features-box">
+            <ul>
+                <li><strong>Real Exam Interface:</strong> A pixel-perfect simulation of the official TCS iON platform layout.</li>
+                <li><strong>Smart Auto-Save:</strong> Real-time cloud sync. Power cuts or crashes won't lose your answers.</li>
+                <li><strong>Pro Tools:</strong> Access to a 180-minute timer and the official virtual scientific calculator.</li>
+                <li><strong>Full Question Support:</strong> MCQ, MSQ, and NAT support with professional LaTeX mathematical rendering.</li>
+                <li><strong>Instant Analytics:</strong> Immediate score generation, Accuracy %, and visual performance breakdowns.</li>
+                <li><strong>Solution Mode:</strong> Full post-exam access to review questions with correct answers marked.</li>
+            </ul>
+        </div>
+
+        <h2><i class="fa-solid fa-user-shield"></i> 3. User Responsibilities</h2>
+        <ul>
+            <li><strong>Single User Access:</strong> The login credentials provided are for your personal use only. Sharing passwords is prohibited.</li>
+            <li><strong>Device Requirements:</strong> For the best simulation experience, we strongly recommend using a Laptop or Desktop with Chrome, Edge, or Firefox.</li>
+        </ul>
+
+        <h2><i class="fa-solid fa-scale-balanced"></i> 4. Limitation of Liability</h2>
+        <p>Mercury is an educational mock test platform. We are not affiliated with IITs, IISc, or the official JAM organizing body. Scores obtained here are for self-assessment purposes only.</p>
+
+        <div style="text-align: center;">
+            <a href="javascript:window.close();" class="btn-close">Close Window</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-logo">
+            <i class="fa-notdog fa-solid fa-droplet" style="color:var(--accent);"></i> Mercury
+        </div>
+
+        <div class="social-icons">
+            <a href="https://wa.me/916290414495" class="social-link whatsapp" title="WhatsApp Us" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:m.ost1001wante.d@gmail.com" class="social-link" title="Email Us">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://t.me/mercury1089" class="social-link telegram" title="Telegram">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/raunak-ray-a355a5220" class="social-link linkedin" target="_blank" title="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 Mercury - The Sufficient Statistic for Success. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

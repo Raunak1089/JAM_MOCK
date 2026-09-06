@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( \\{a_{n}\\}_{n\\ge1} \\) and \\( \\{b_{n}\\}_{n\\ge1} \\) be sequences given by \\( a_{n}=[\\frac{n^{2}}{n+1}] \\) and \\( b_{n}=\\frac{n^{2}}{n+1}-a_{n}. \\)",
+      "options": [
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) converges and \\( \\{b_{n}\\}_{n\\ge1} \\) diverges",
+        "\\( \\{a_{n}\\}_{n\\ge1} \\) diverges and \\( \\{b_{n}\\}_{n\\ge1} \\) converges",
+        "Both \\( \\{a_{n}\\}_{n\\ge1} \\) and \\( \\{b_{n}\\}_{n\\ge1} \\) diverge",
+        "Both \\( \\{a_{n}\\}_{n\\ge1} \\) and \\( \\{b_{n}\\}_{n\\ge1} \\) converge"
+      ]
+    },
+    {
+      "text": "Let a, b, c be real numbers with \\( b\\ne c \\). Define the matrix \\( M=\\begin{pmatrix}a&b&c\\\\ c&a&b\\\\ b&c&a\\end{pmatrix}. \\) Then the number of characteristic roots of M that are real is",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a continuous odd function that is not identically zero. Further, suppose that f is a periodic function. Define \\( g(x)=\\int_{0}^{x}f(t)dt. \\) Then",
+      "options": [
+        "g is odd and not periodic",
+        "g is odd and periodic",
+        "g is even and not periodic",
+        "g is even and periodic"
+      ]
+    },
+    {
+      "text": "Suppose \\( Z_{1},Z_{2},...Z_{128} \\) are i.i.d. \\( Bin(1,0.5) \\) random variables. Define \\( X=(Z_{1},Z_{2},...,Z_{64})^{T} \\) and \\( Y=(Z_{65},Z_{66},...,Z_{128})^{T} \\) Then the value of \\( Var(X^{T}Y) \\) is",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\) \\( X_{2} \\), \\( X_{3} \\) be i.i.d. \\( Bin(1,\\theta) \\) random variables. Consider the problem of testing the null hypothesis \\( H_{0} \\): \\( \\theta=\\frac{1}{2} \\) against the alternative hypothesis \\( H_{1}:\\theta=\\frac{1}{4} \\) based on \\( X_{1} \\), \\( X_{2} \\), \\( X_{3} \\). Then the power of the most powerful test of size 0.125 is",
+      "options": [
+        "0",
+        "\\( \\frac{1}{64} \\)",
+        "\\( \\frac{27}{64} \\)",
+        "\\( \\frac{7}{8} \\)"
+      ]
+    },
+    {
+      "text": "Suppose X is a Poisson(\\(\\lambda\\)) random variable. Define \\( Y=(-1)^{X}X \\) Then the expected value of Y is",
+      "options": [
+        "\\( -\\lambda e^{-2\\lambda} \\)",
+        "\\( -\\lambda e^{-\\lambda} \\)",
+        "\\( \\lambda e^{-2\\lambda} \\)",
+        "\\( -\\lambda \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{Y_{k}\\}_{k\\ge1} \\) be a sequence of i.i.d. \\( Bin(1,p) \\) random variables, where \\( 0 < p < 1 \\) is an unknown parameter. Let \\( \\hat{p}_{n} \\) be the maximum likelihood estimator of p based on \\( Y_{1},Y_{2},...,Y_{n} \\) It is claimed that: (I) \\( \\frac{\\hat{p}_{n}-p}{\\sqrt{\\frac{p(1-p)}{n}}}\\rightarrow N(0,1) \\) as \\( n\\rightarrow\\infty \\) (II) \\( \\frac{\\hat{p}_{n}-p}{\\sqrt{\\frac{\\hat{p}_{n}(1-\\hat{p}_{n})}{n}}}\\xrightarrow{d} N(0,1) \\) as \\( n\\rightarrow\\infty \\) Which of the following statements is correct?",
+      "options": [
+        "(I) is correct and (II) is incorrect",
+        "(I) is incorrect and (II) is correct",
+        "Both (I) and (II) are correct",
+        "Both (I) and (II) are incorrect"
+      ]
+    },
+    {
+      "text": "Let \\( f(x)=\\begin{cases}1&if~0 < x < 1,\\\\ 0&otherwise,\\end{cases} \\) Let X be a continuous random variable with probability density function \\( f(x) \\). Consider the problem of testing the null hypothesis \\( H_{0}:f(x)=\\begin{cases}1&if~0 < x < 1,\\\\ 0&otherwise,\\end{cases} \\) against the alternative hypothesis \\( H_{1}:f(x)=\\begin{cases}2x&if~0 < x < 1,\\\\ 0&otherwise.\\end{cases} \\) Then the power of the most powerful size \\( \\alpha \\) test, where \\( 0 < \\alpha < 1 \\), based on a single sample, is",
+      "options": [
+        "\\( \\alpha(1-\\alpha) \\)",
+        "\\( \\alpha(2-\\alpha) \\)",
+        "\\( 1-\\alpha \\)",
+        "\\( \\alpha \\)"
+      ]
+    },
+    {
+      "text": "Suppose \\( X\\sim N(0,4) \\) and \\( Y\\sim N(0,9) \\) are independent random variables. Then the value of \\( \\mathbb{P}(9X^{2}+4Y^{2} < 6) \\) is",
+      "options": [
+        "\\( 1-e^{-1/4} \\)",
+        "\\( 1-e^{-1/12} \\)",
+        "\\( 1-e^{-1/6} \\)",
+        "\\( 1-e^{-1/9} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a single observation from a continuous distribution with probability density function \\( f(x;\\theta)=\\begin{cases}\\frac{2(\\theta-x)}{\\theta^{2}}&if~0 < x < \\theta,\\\\ 0&otherwise,\\end{cases} \\) where \\( \\theta > 0 \\) is an unknown parameter. For \\( 0 < \\alpha < 0.05 \\), a \\( 100(1-\\alpha)\\% \\) confidence interval for \\( \\theta \\) based on X is",
+      "options": [
+        "\\( (\\frac{X}{1-\\sqrt{\\frac{\\alpha}{2}}},\\frac{X}{1-\\sqrt{1-\\frac{\\alpha}{2}}}) \\)",
+        "\\( (\\frac{X}{1-\\sqrt{\\alpha}},\\frac{X}{1-\\sqrt{1-\\alpha}}) \\)",
+        "\\( ((1-\\sqrt{1-\\frac{\\alpha}{2}})X,(1-\\sqrt{\\frac{\\alpha}{2}})X) \\)",
+        "\\( (\\frac{\\alpha}{2}X,(1-\\frac{\\alpha}{2})X) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be given by \\( f(x)=x+\\pi~cos~x \\). Then the number of solutions of the equation \\( f(x)=0 \\) is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "text": "A fair die is thrown three times independently. The probability that 4 is the maximum value that appears among these throws is equal to",
+      "options": [
+        "\\( \\frac{8}{27} \\)",
+        "\\( \\frac{1}{216} \\)",
+        "\\( \\frac{37}{216} \\)",
+        "\\( \\frac{1}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let A be an \\( n\\times n \\) matrix. Which of the following statements is NOT necessarily true?",
+      "options": [
+        "If \\( rank(A^{5})=rank(A^{6}) \\), then \\( rank(A^{6})=rank(A^{7}) \\)",
+        "If \\( rank(A)=n \\), then it is possible to obtain a singular matrix by suitably changing a single entry of A",
+        "If \\( rank(A)=n \\) , then \\( rank(A+A^{T})\\ge\\frac{n}{2} \\)",
+        "If \\( rank(A) < n \\), then it is possible to obtain a nonsingular matrix by suitably changing \\( n-rank(A) \\) entries of A"
+      ]
+    },
+    {
+      "text": "Let V be a subspace of \\( \\mathbb{R}^{10} \\) Suppose A is a \\( 10\\times10 \\) matrix with real entries. Let \\( A^{k}(V)=\\{A^{k}x:x\\in V\\} \\) for \\( k\\ge1 \\) and \\( A(V)=A^{1}(V) \\). Which one of the following statements is NOT true?",
+      "options": [
+        "If A is nonsingular, then \\( dim(V)=dim(A(V)) \\) necessarily holds",
+        "It is possible that A is singular and \\( dim(V)=dim(A(V)) \\)",
+        "If \\( rank(A)=8 \\), then \\( dim(A(V))\\ge dim(V)-2 \\) necessarily holds",
+        "If \\( dim(V)=dim(A(V))=dim(A^{2}(V))=\\cdot\\cdot\\cdot=dim(A^{5}(V)) \\), then \\( dim(A^{6}(V))=dim(V) \\) necessarily holds"
+      ]
+    },
+    {
+      "text": "A function \\( f:(0,1)\\rightarrow\\mathbb{R} \\) is said to have property I if, for any \\( 0 < x_{1} < x_{2} < 1 \\) and for any c between \\( f(x_{1}) \\) and \\( f(x_{2}) \\), there exists \\( y\\in[x_{1},x_{2}] \\) such that \\( f(y)=c \\). Consider the following statements: (I) If \\( g:(0,1)\\rightarrow\\mathbb{R} \\) satisfies property I, then g is necessarily continuous. (II) If \\( h:(0,1)\\rightarrow\\mathbb{R} \\) is differentiable, then h' necessarily satisfies property I. Then",
+      "options": [
+        "(I) is correct and (II) is incorrect",
+        "(I) is incorrect and (II) is correct",
+        "Both (I) and (II) are correct",
+        "Both (I) and (II) are incorrect"
+      ]
+    },
+    {
+      "text": "Suppose f is a polynomial of degree n with real coefficients, and A is an \\( n\\times n \\) matrix with real entries satisfying \\( f(A)=0 \\). Consider the following statements: (I) If \\( f(0)\\ne0 \\), then A is necessarily nonsingular. (II) If \\( f(0)=0 \\), then A is necessarily singular. Then",
+      "options": [
+        "(I) is correct and (II) is incorrect",
+        "(I) is incorrect and (II) is correct",
+        "Both (I) and (II) are correct",
+        "Both (I) and (II) are incorrect"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\) and \\( X_{2} \\) be i.i.d. \\( N(0,\\sigma^{2}) \\) random variables. Define \\( Z_{1}=X_{1}+X_{2} \\) and \\( Z_{2}=X_{1}-X_{2} \\) Then which one of the following statements is NOT correct?",
+      "options": [
+        "\\( Z_{1} \\) and \\( Z_{2} \\) are independently distributed",
+        "\\( Z_{1} \\) and \\( Z_{2} \\) are identically distributed",
+        "\\( \\mathbb{P}(\\frac{Z_{1}}{Z_{2}} < 1)=0.5 \\)",
+        "\\( \\frac{Z_{1}}{Z_{2}} \\) and \\( Z_{1}^{2}+Z_{2}^{2} \\) are independently distributed"
+      ]
+    },
+    {
+      "text": "Consider a circle C with unit radius and center at \\( A=(0,0) \\). Let \\( B=(1,0) \\). Suppose \\( \\Theta\\sim U(0,\\pi) \\) and \\( D=(\\cos~\\Theta,\\sin~\\Theta) \\). Note that the angle \\( \\angle DAB=\\Theta \\). Then the expected area of the triangle ABD is",
+      "options": [
+        "\\( \\frac{1}{\\pi} \\)",
+        "\\( \\frac{2}{\\pi} \\)",
+        "\\( \\frac{1}{2\\pi} \\)",
+        "1"
+      ]
+    },
+    {
+      "text": "Suppose \\( Y\\sim U(0,1) \\) and the conditional distribution of X given \\( Y=y \\) is \\( Bin(6,y) \\), for \\( 0 < y < 1 \\). Then the probability that \\( (X+1) \\) is an even number is",
+      "options": [
+        "\\( \\frac{3}{7} \\)",
+        "\\( \\frac{1}{2} \\)",
+        "\\( \\frac{4}{7} \\)",
+        "\\( \\frac{5}{14} \\)"
+      ]
+    },
+    {
+      "text": "Let X be an \\( Exp(\\lambda) \\) random variable. Suppose \\( Y=\\min\\{X,2\\} \\). Let \\( F_{X} \\) and \\( F_{Y} \\) denote the distribution functions of X and Y respectively. Then which of the following statements is true?",
+      "options": [
+        "\\( F_{Y} \\) is a continuous function",
+        "\\( F_{Y}(y) \\) is discontinuous at \\( y=2 \\)",
+        "\\( F_{Y}(t)\\le F_{X}(t) \\) for all \\( t\\in\\mathbb{R} \\)",
+        "\\( \\mathbb{E}(Y) > \\mathbb{E}(X) \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{5} \\) be i.i.d. \\( N(0,\\sigma^{2}) \\) random variables. Suppose c is such that \\( \\mathbb{E}(c\\sqrt{\\sum_{i=1}^{5}X_{i}^{2}})=\\sigma. \\) Then the value of c is",
+      "options": [
+        "\\( \\sqrt{\\frac{9\\pi}{128}} \\)",
+        "\\( \\sqrt{\\frac{9\\pi}{64}} \\)",
+        "\\( \\sqrt{\\frac{9}{128\\pi}} \\)",
+        "\\( \\sqrt{\\frac{3}{64\\pi}} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be a random sample from a continuous distribution with probability density function \\( f(x;\\theta)=\\frac{1}{2\\theta}e^{-\\frac{|x|}{\\theta}}, \\) \\( x\\in\\mathbb{R} \\), where \\( \\theta > 0 \\) is an unknown parameter. The critical region for the uniformly most powerful test for testing the null hypothesis \\( H_{0}:\\theta=2 \\) against the alternative hypothesis \\( H_{1}:\\theta > 2 \\) at level \\( \\alpha \\), where \\( 0 < \\alpha < 1 \\), is",
+      "options": [
+        "\\( \\{(x_{1},...,x_{n})\\in\\mathbb{R}^{n}:2\\sum_{i=1}^{n}|x_{i}| < \\chi_{2n,1-\\alpha}^{2}\\} \\)",
+        "\\( \\{(x_{1},...,x_{n})\\in\\mathbb{R}^{n}:2\\sum_{i=1}^{n}|x_{i}| > \\chi_{2n,\\alpha}^{2}\\} \\)",
+        "\\( \\{(x_{1},...,x_{n})\\in\\mathbb{R}^{n}:\\sum_{i=1}^{n}|x_{i}| < \\chi_{2n,1-\\alpha}^{2}\\} \\)",
+        "\\( \\{(x_{i},...,x_{n})\\in\\mathbb{R}^{n}:\\sum_{i=1}^{n}|x_{i}| > \\chi_{2n,\\alpha}^{2}\\} \\)"
+      ]
+    },
+    {
+      "text": "Let (X,Y) have the \\( N_{2}(0,0,1,1,0.25) \\) distribution. Then the correlation coefficient between \\( e^{X} \\) and \\( e^{2Y} \\) is",
+      "options": [
+        "\\( \\frac{e^{3}-e^{5/2}}{(e^{5}(e-1)(e^{4}-1))^{1/2}} \\)",
+        "\\( \\frac{e^{2}-e^{5/2}}{(e^{5}(e-1)(e^{4}-1))^{1/2}} \\)",
+        "\\( \\frac{e^{3}-e^{5/2}}{(e^{4}(e-1)(e^{5}-1))^{1/2}} \\)",
+        "\\( \\frac{e^{3/2}-e^{5/2}}{(e^{5}(e^{2}-1)(e^{4}-1))^{1/2}} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{k}\\}_{k\\ge1} \\) be a sequence of i.i.d. U(-1,1) random variables. Suppose \\( Y_{n}=\\frac{\\sqrt{3n}\\sum_{i=1}^{n}X_{i}}{\\sum_{i=1}^{n}X_{i}^{2}}. \\) Then \\( \\{Y_{n}\\}_{n\\ge1} \\) converges in distribution as \\( n\\rightarrow\\infty \\) to a",
+      "options": [
+        "\\( N(0,1) \\) random variable",
+        "random variable degenerate at 0",
+        "\\( N(0,25) \\) random variable",
+        "\\( N(0,0.04) \\) random variable"
+      ]
+    },
+    {
+      "text": "If (X,Y)~ \\( N_{2}(0,0,1,1,0.5) \\), then the value of \\( \\mathbb{E}(e^{-XY}) \\) is",
+      "options": [
+        "\\( \\frac{2}{\\sqrt{5}} \\)",
+        "\\( \\frac{2}{\\sqrt{3}} \\)",
+        "\\( \\frac{1}{\\sqrt{2}} \\)",
+        "\\( \\frac{1}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X_{1},Y_{1}),(X_{2},Y_{2}),...,(X_{n},Y_{n}) \\) be a random sample from a \\( N_{2}(0,0,1,1,\\rho) \\) distribution, where \\( \\rho \\) is an unknown parameter. Which of the following statements is NOT correct?",
+      "options": [
+        "\\( (\\sum_{i=1}^{n}X_{i}^{2},\\sum_{i=1}^{n}Y_{i}^{2},\\sum_{i=1}^{n}X_{i}Y_{i}) \\) is a sufficient statistic for \\( \\rho \\)",
+        "\\( (\\sum_{i=1}^{n}X_{i}^{2},\\sum_{i=1}^{n}Y_{i}^{2},\\sum_{i=1}^{n}X_{i}Y_{i}) \\) is not a minimal sufficient statistic for \\( \\rho \\)",
+        "\\( \\sum_{i=1}^{n}X_{i}^{2} \\) is an ancillary statistic",
+        "\\( (\\sum_{i=1}^{n}X_{i}^{2},\\sum_{i=1}^{n}Y_{i}^{2}) \\) is an ancillary statistic"
+      ]
+    },
+    {
+      "text": "Let \\( (Y_{1},Y_{2},Y_{3})\\in\\{0,1,...,n\\}^{3} \\) be a discrete random vector having joint probability mass function \\( \\mathbb{P}(Y_{1}=y_{1},Y_{2}=y_{2},Y_{3}=y_{3})=\\begin{cases}\\frac{n!}{y_{1}!y_{2}!y_{3}!}p^{y_{1}}(2p)^{y_{2}}(1-3p)^{y_{3}}&if~y_{1}+y_{2}+y_{3}=n,\\\\ 0&otherwise,\\end{cases} \\) where \\( 0\\le p\\le\\frac{1}{3} \\) is an unknown parameter. Assume the convention \\( 0^{0}=1 \\). The maximum likelihood estimator of p is denoted by \\( \\hat{p} \\). Which of the following statements is correct?",
+      "options": [
+        "\\( \\mathbb{E}(\\hat{p}) > p \\)",
+        "\\( \\hat{p} \\) is an unbiased estimator of p, but not the uniformly minimum variance unbiased estimator of p",
+        "\\( \\hat{p} \\) is the uniformly minimum variance unbiased estimator of p",
+        "\\( \\mathbb{E}(\\hat{p}) < p \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d. \\( N(0,1) \\) random variables, where \\( n > 3 \\). If \\( \\overline{X}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i} \\) and \\( S^{2}=\\frac{1}{n-1}\\sum_{i=1}^{n}(X_{i}-\\overline{X})^{2} \\) , then \\( Var(\\frac{\\overline{X}}{S}) \\) is equal to",
+      "options": [
+        "\\( \\frac{(n-3)}{n(n-1)} \\)",
+        "\\( \\frac{(n-1)}{n(n-3)} \\)",
+        "\\( \\frac{(n-1)}{n(n-2)} \\)",
+        "\\( \\frac{(n-2)}{n(n-1)} \\)"
+      ]
+    },
+    {
+      "text": "Suppose \\( (X_{i},Y_{i}) \\), \\( i=1,2,...,200 \\), are i.i.d. random vectors each having joint probability density function \\( f(x,y)=\\begin{cases}\\frac{1}{25\\pi}&if~x^{2}+y^{2}\\le25,\\\\ 0&otherwise.\\end{cases} \\) Let M be the cardinality of the set \\( \\{i\\in\\{1,2,...,200\\}:X_{i}^{2}+Y_{i}^{2}\\le0.25\\} \\). Then \\( \\mathbb{P}(M\\ge1) \\) is closest to",
+      "options": [
+        "\\( \\Phi(0.5) \\)",
+        "\\( 1-e^{-1} \\)",
+        "\\( \\Phi(3) \\)",
+        "\\( 1-e^{-2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of random variables, where \\( X_{n}\\sim Bin(n,p_{n}) \\) with \\( p_{n}\\in(0,1) \\). Which of the following conditions implies that \\( X_{n}\\longrightarrow0 \\) as \\( n\\rightarrow\\infty? \\)",
+      "options": [
+        "\\( \\lim_{n\\rightarrow\\infty}p_{n}=0 \\)",
+        "\\( \\lim_{n\\rightarrow\\infty}\\mathbb{P}(X_{n}=k)=0 \\) for each \\( k\\in\\mathbb{N} \\)",
+        "\\( \\lim_{n\\rightarrow\\infty}\\mathbb{E}(X_{n})=0 \\)",
+        "\\( \\sup_{n\\ge1}Var(X_{n}) < \\infty \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{x_{n}\\}_{n\\ge1} \\) be a sequence given by \\( x_{n}=\\frac{2}{3}(x_{n-1}+\\frac{2}{x_{n-1}}), \\) for \\( n\\ge2 \\), with \\( x_{1}=-10 \\) Then which of the following statement(s) is/are correct?",
+      "options": [
+        "\\( \\{x_{n}\\}_{n\\ge1} \\) converges",
+        "\\( \\{x_{n}\\}_{n\\ge1} \\) diverges",
+        "\\( x_{2025}-x_{2024} \\) is positive",
+        "\\( x_{2025}-x_{2024} \\) is negative"
+      ]
+    },
+    {
+      "text": "Let \\( a,b\\in\\mathbb{R} \\) Consider the system of linear equations \\( x+y+3z=5 \\) \\( ax-y+4z=11 \\), \\( 2x+by+z=3 \\). Then which of the following statements is/are correct?",
+      "options": [
+        "There are finitely many pairs (a,b) such that the system has a unique solution",
+        "There are finitely many pairs (a,b) such that the system has no solution",
+        "There are finitely many pairs (a,b) such that the system has infinitely many solutions",
+        "If \\( a=b=1 \\), the system has no solution"
+      ]
+    },
+    {
+      "text": "Suppose \\( f:(0,\\infty)\\rightarrow(0,\\infty) \\) is continuously differentiable. Assume further that \\( \\lim_{x\\rightarrow\\infty}f(x)=0 \\) . Which of the following statements is/are necessarily true?",
+      "options": [
+        "\\( \\lim_{x\\rightarrow\\infty}f'(x) \\) exists and is equal to 0",
+        "\\( \\limsup_{x\\rightarrow\\infty} f'(x)=0 \\)",
+        "\\( \\lim_{x\\rightarrow\\infty}f(x)f'(x)=0 \\)",
+        "\\( \\liminf_{x\\rightarrow\\infty}|f'(x)|=0 \\)"
+      ]
+    },
+    {
+      "text": "Let (X,Y) be a random vector with joint moment generating function \\( M_{X,Y}(s,t)=(\\frac{1}{4}+\\frac{1}{2}e^{s}+\\frac{1}{4}e^{t})^{2},(s,t)\\in\\mathbb{R}^{2}. \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( \\mathbb{E}(X)=1 \\)",
+        "\\( \\mathbb{E}(Y^{2})=\\frac{3}{8} \\)",
+        "\\( Cov(X,Y)=-\\frac{1}{4} \\)",
+        "\\( Var(X)=\\frac{1}{2} \\)"
+      ]
+    },
+    {
+      "text": "The joint probability density function of X and Y is given by \\( f(x,y)=\\begin{cases}c(x+y)&if~0\\le x,y\\le1,\\\\ 0&otherwise,\\end{cases} \\) for some constant c. Which of the following statements is/are correct?",
+      "options": [
+        "\\( c=1 \\)",
+        "X and Y are independent",
+        "The probability density function of X is \\( g(x)=\\begin{cases}2x&if~0\\le x\\le1,\\\\ 0&otherwise.\\end{cases} \\)",
+        "\\( X+Y \\) has a probability density function"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{20} \\) be a random sample from a \\( N(\\mu,\\sigma^{2}) \\) population. Suppose \\( P=\\frac{1}{10}\\sum_{i=1}^{10}X_{i} \\) and \\( Q=\\frac{1}{9}\\sum_{i=1}^{10}(X_{i}-P)^{2} \\) Then which of the following statements is/are correct?",
+      "options": [
+        "\\( \\frac{X_{11}+P-X_{12}-X_{20}}{\\sqrt{Q}}\\sim\\sqrt{\\frac{31}{10}}t_{9} \\)",
+        "\\( \\frac{P-X_{15}}{\\sqrt{9Q+(X_{18}-\\mu)^{2}}}\\sim\\frac{\\sqrt{11}}{10}t_{10} \\)",
+        "\\( \\frac{(X_{12}-X_{20})^{2}}{Q}\\sim 2F_{1,9} \\)",
+        "\\( \\frac{P-X_{14}}{\\sqrt{Q}}\\sim\\frac{\\sqrt{11}}{10}t_{9} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) where \\( n > 1 \\), be a random sample from a \\( N(\\theta,\\theta) \\) distribution, where \\( \\theta > 0 \\) is an unknown parameter. Suppose \\( T_{n}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i} \\) and \\( S_{n}^{2}=\\frac{1}{n}\\sum_{i=1}^{n}(X_{i}-T_{n})^{2} \\) . Then which of the following statements is/are correct?",
+      "options": [
+        "\\( T_{n}S_{n}^{2} \\) is a consistent estimator for \\( \\theta^{2} \\)",
+        "\\( T_{n}^{4}S_{n}^{-4} \\) is a consistent estimator for \\( \\theta^{2} \\)",
+        "\\( (\\sum_{i=1}^{n}X_{i},\\sum_{i=1}^{n}X_{i}^{2}) \\) is a complete statistic",
+        "\\( \\sum_{i=1}^{n}X_{i}^{2} \\) is a complete sufficient statistic for \\( \\theta \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) where \\( n > 1 \\), be a random sample from a continuous distribution with probability density function \\( f(x;\\theta)=\\begin{cases}\\theta~x^{\\theta-1}&if~0 < x < 1,\\\\ 0&otherwise,\\end{cases} \\) where \\( \\theta > 0 \\) is an unknown parameter. Then which of the following statistics is/are sufficient for \\( \\theta \\)?",
+      "options": [
+        "\\( (X_{1},X_{2},...,X_{n}) \\)",
+        "\\( (X_{(1)},X_{(2)},...,X_{(n)}) \\), where \\( X_{(r)} \\) is the \\( r^{th} \\) order statistic, \\( r=1,...,n \\)",
+        "\\( \\sum_{i=1}^{n}X_{i} \\)",
+        "\\( \\prod_{i=1}^{n}X_{i} \\)"
+      ]
+    },
+    {
+      "text": "A simple linear regression model \\( Y_{i}=\\beta_{0}+\\beta_{1}x_{i}+\\epsilon_{i} \\), with \\( x_{i}=(-1)^{i} \\) for \\( i=1,2,...,20 \\), is fitted. The random error variables \\( \\epsilon_{i} \\) are uncorrelated with mean 0 and finite variance \\( \\sigma^{2} > 0 \\) Let \\( \\hat{\\beta}_{0} \\) and \\( \\hat{\\beta}_{1} \\) be the least squares estimators of \\( \\beta_{0} \\) and \\( \\beta_{1} \\) respectively. Let \\( \\hat{Y}_{i} \\) be the fitted value of the \\( i^{th} \\) response variable \\( Y_{i} \\) for \\( i=1,...,20 \\) Which of the following statements is/are correct?",
+      "options": [
+        "\\( Cov(\\hat{\\beta}_{0},\\hat{\\beta}_{1})=0 \\)",
+        "\\( Var(\\hat{\\beta}_{0})=Var(\\hat{\\beta}_{1}) \\)",
+        "\\( Var(\\hat{\\beta}_{0})=Cov(\\hat{Y}_{i},\\hat{\\beta}_{0}) \\) for all \\( i=1,...,20 \\)",
+        "\\( Var(\\hat{\\beta}_{1})=Cov(\\hat{Y}_{i},\\hat{\\beta}_{1}) \\) for all \\( i=1,...,20 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( Y_{1},Y_{2},...,Y_{n} \\) be i.i.d. discrete random variables from a population with probability mass function \\( \\mathbb{P}(Y=y;\\theta)=\\begin{cases}\\theta(1-\\theta)^{y}&if~y\\in\\mathbb{N}\\cup\\{0\\},\\\\ 0&otherwise,\\end{cases} \\) where \\( 0 < \\theta\\le1 \\) is an unknown parameter. Assume the convention \\( 0^{0}=1 \\). If \\( \\hat{\\theta} \\) is the method of moments estimator of \\( \\theta \\) , then which of the following statements is/are correct?",
+      "options": [
+        "\\( \\hat{\\theta} \\) is also the maximum likelihood estimator of \\( \\theta \\)",
+        "\\( \\hat{\\theta} \\) is an unbiased estimator of \\( \\theta \\)",
+        "\\( \\hat{\\theta} \\) is a consistent estimator of \\( \\theta \\)",
+        "\\( \\frac{1}{\\hat{\\theta}} \\) is an unbiased estimator of \\( \\frac{1}{\\theta} \\)"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 7\\times7 \\) real matrix with rank(A) = 1. Suppose the trace of \\( A^{2} \\) is 2025. Let the characteristic polynomial of A be written as \\( \\sum_{n=0}^{7}a_{n}x^{n}. \\) Then \\( |a_{1}| \\) is (answer in integer)"
+    },
+    {
+      "text": "The radius of convergence of the power series \\( \\sum_{n\\ge1}\\frac{n!}{n^{n}}x^{n} \\) is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( f(x)=x~sin(\\frac{\\pi}{2x}),x > 0. \\) Then \\( \\lim_{h\\rightarrow0}\\frac{1}{\\pi^{2}h^{2}}[3f(1)-2f(1+h)-f(1-2h)] \\) is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( \\{X_{k}\\}_{k\\ge1} \\) be a sequence of i.i.d. random variables with \\( \\mathbb{E}(X_{1})=\\mu \\) and \\( Var(X_{1})=\\sigma^{2} < \\infty. \\) Suppose c is a constant that does not depend on n such that \\( \\frac{c}{n}\\sum_{i=1}^{n}(X_{2i}-X_{2i-1})^{2} \\) is a consistent estimator of \\( \\sigma^{2} \\). Then c is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{10} \\) be i.i.d. U(0,\\(\\theta\\)) random variables, where \\( \\theta > 0 \\) is unknown. For testing the null hypothesis \\( H_{0}:\\theta=1 \\) against the alternative hypothesis \\( H_{1}:\\theta=0.9 \\), consider a test that rejects \\( H_{0} \\) if \\( X_{(10)}=\\max\\{X_{1},X_{2},...,X_{10}\\} < 0.8 \\). Then the probability of type I error of the test is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( (X_{1},Y_{1}),(X_{2},Y_{2}),...,(X_{100},Y_{100}) \\) be i.i.d. discrete random vectors each having joint probability mass function \\( P(X=x,Y=y)=\\frac{e^{-\\lambda(1+x)}(\\lambda(1+x))^{y}}{y!}p^{x}(1-p)^{1-x}, x\\in\\{0,1\\},y\\in\\mathbb{N}\\cup\\{0\\}, \\) where \\( \\lambda > 0 \\) and \\( 0 < p < 1 \\) are unknown parameters. If the observed values of \\( \\sum_{i=1}^{100}X_{i} \\) and \\( \\sum_{i=1}^{100}Y_{i} \\) are 54 and 521 respectively, the maximum likelihood estimate of \\( \\lambda \\) is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let X and Y be i.i.d. random variables with probability density function \\( f(x)=\\begin{cases}\\frac{1}{x^{2}}&if~x\\ge1,\\\\ 0&otherwise.\\end{cases} \\) Suppose \\( Z=\\min\\{X,Y\\} \\), then \\( \\mathbb{E}(Z) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "The joint probability density function of the random vector (X,Y,Z) is given by \\( f(x,y,z)=\\begin{cases}\\frac{1}{x~y}&if~0 < z < y < x < 1,\\\\ 0&otherwise.\\end{cases} \\) Then the value of \\( \\mathbb{P}(X > 5Y) \\) is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Suppose \\( U_{1} \\) and \\( U_{2} \\) are i.i.d. \\( U(0,1) \\) random variables. Further, let X be a \\( Bin(2,0.5) \\) random variable that is independent of \\( (U_{1},U_{2}) \\). Then \\( 36\\mathbb{P}(U_{1}+U_{2} > X) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "A drawer contains 5 pairs of shoes of different sizes. Assume that all 10 shoes are distinguishable. A person selects 5 shoes from the drawer at random. Then the probability that there are exactly 2 complete pairs of shoes among these 5 shoes is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( C=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2}=12\\} \\) be a circle in the plane. Let (a,b) be the point on C which minimizes the distance to the point (1,2). Then \\( b-a \\) is (round off to 2 decimal places)"
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) and \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be given by \\( f(x)=x^{3}+2x^{2}-15x \\) and \\( g(x)=x \\) respectively. Let \\( x_{0} \\) be the smallest strictly positive number such that \\( f(x_{0})=0 \\). Then the area of the region enclosed by the graphs of f and g between the lines \\( x=0 \\) and \\( x=x_{0} \\) is (round off to 2 decimal places)"
+    },
+    {
+      "text": "The volume of the region \\( \\{(x,y,z)\\in\\mathbb{R}^{3}:x^{2}+y^{2}+\\frac{z^{2}}{4}\\le1~and~|z|\\le1\\} \\) is equal to (round off to 2 decimal places)"
+    },
+    {
+      "text": "Suppose \\( X_{1},X_{2},...,X_{10},Y_{1},Y_{2},...,Y_{10} \\) are independent random variables, where \\( X_{i}\\sim N(0,\\sigma^{2}) \\) and \\( Y_{i}\\sim N(0,3\\sigma^{2}) \\) for \\( i=1,2,...,10 \\) The observables are \\( D_{1},...,D_{10} \\), where \\( D_{i} \\) denotes the Euclidean distance between the points \\( (X_{i},Y_{i},0) \\) and (0,0,5) for \\( i=1,2,...,10 \\) If the observed value of \\( \\sum_{i=1}^{10}D_{i}^{2} \\) is equal to 1050, then the method of moments estimate of \\( \\sigma^{2} \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Consider a sequence of independent Bernoulli trials with success probability \\( p=\\frac{1}{7} \\) Then the expected number of trials required to get two consecutive successes for the first time is equal to (answer in integer)"
+    },
+    {
+      "text": "Let X be a real valued random variable with \\( \\mathbb{E}(X)=1 \\), \\( \\mathbb{E}(X^{2})=4 \\), \\( \\mathbb{E}(X^{4})=16 \\). Then \\( \\mathbb{E}(X^{3}) \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},X_{3},X_{4} \\) be a random sample from a continuous distribution with probability density function \\( f(x;\\theta)=\\begin{cases}2~\\theta^{2}x^{-3}&if~\\theta < x < \\infty,\\\\ 0&otherwise,\\end{cases} \\) where \\( \\theta > 0 \\) is an unknown parameter. It is known that \\( X_{(1)}=\\min\\{X_{1},X_{2},X_{3},X_{4}\\} \\) is a complete sufficient statistic for \\( \\theta \\). If the observed values are \\( x_{1}=15 \\) \\( x_{2}=11 \\), \\( x_{3}=10 \\) \\( x_{4}=17 \\), the uniformly minimum variance unbiased estimate of \\( \\theta^{2} \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Let X be a random variable with probability density function \\( f(x)=\\begin{cases}3~x^{2}&if~0 < x < 1,\\\\ 0&otherwise.\\end{cases} \\) Let \\( \\alpha \\) denote the conditional expectation of X given that \\( X\\le\\frac{1}{2} \\) Then the value of \\( 80\\alpha \\) is equal to (answer in integer)"
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{7} \\) be i.i.d. continuous random variables with median 0. If \\( X_{(1)} < X_{(2)} < \\cdot\\cdot\\cdot < X_{(7)} \\) are the corresponding order statistics, then \\( \\mathbb{P}(X_{(2)} > 0) \\) is equal to (round off to 3 decimal places)."
+    },
+    {
+      "text": "Suppose (X,Y) has the \\( N_{2}(3,0,4,1,0.5) \\) distribution. Then \\( 4~Cov(X+Y,Y^{3}) \\) is equal to (answer in integer)"
+    }
+  ],
+  "answers": [
+    "B",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "C",
+    "X",
+    "C",
+    "X",
+    "B",
+    "A",
+    "C",
+    "A",
+    "A",
+    "B",
+    "X",
+    "D",
+    "A",
+    "C",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A,C",
+    "C",
+    "D",
+    "A,C,D",
+    "A,D",
+    "A,B,C",
+    "A,B,D",
+    "A,B,D",
+    "A,B,C",
+    "A,C,D",
+    [
+      46,
+      46
+    ],
+    [
+      2.7,
+      2.72
+    ],
+    [
+      0.75,
+      0.75
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.1,
+      0.11
+    ],
+    [
+      3.38,
+      3.39
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0.2,
+      0.2
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      0.23,
+      0.25
+    ],
+    [
+      1.54,
+      1.56
+    ],
+    [
+      33.7,
+      33.8
+    ],
+    [
+      1.82,
+      1.84
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      56,
+      56
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      75,
+      75
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      0.062,
+      0.063
+    ],
+    [
+      24,
+      24
+    ]
+  ]
+}

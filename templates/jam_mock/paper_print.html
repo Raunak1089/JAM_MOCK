@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ paper.paper_code }} - Question Paper</title>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    @page { size: A4; margin: 16mm; }
+
+    * { box-sizing: border-box; }
+
+    body {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px;
+      color: #17211d;
+      background: #ffffff;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: 0;
+    }
+
+    header {
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #17211d;
+    }
+
+    h1 { margin: 0 0 4px; font-size: 24px; }
+    header p { margin: 0; color: #56645e; }
+
+    .print-button {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      padding: 10px 14px;
+      color: #ffffff;
+      background: #235d48;
+      border: 0;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .question {
+      break-inside: avoid;
+      padding: 16px 0;
+      border-bottom: 1px solid #d8ded9;
+    }
+
+    .question-number { margin-bottom: 8px; font-weight: 700; }
+    .question-text { overflow-wrap: anywhere; }
+
+    .options {
+      display: grid;
+      gap: 7px;
+      margin: 12px 0 0 20px;
+    }
+
+    .meta { margin-top: 11px; color: #5d6a64; font-size: 11px; }
+
+    @media print {
+      body { max-width: none; padding: 0; }
+      .print-button { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-button" type="button" onclick="window.print()">Save as PDF / Print</button>
+  <header>
+    <h1>{{ paper.title }}</h1>
+    <p>{{ paper.paper_code }} | {{ paper.duration_minutes }} minutes | {{ paper.total_questions }} questions</p>
+  </header>
+
+  <main>
+    {% for row in question_rows %}
+      <article class="question">
+        <div class="question-number">Question {{ row.number }}</div>
+        <div class="question-text">{{ row.question.text|safe }}</div>
+        {% if row.rule.type != 'NAT' and row.question.options %}
+          <div class="options">
+            {% for option in row.question.options %}
+              <div><strong>{{ 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[loop.index0] }}.</strong> {{ option|safe }}</div>
+            {% endfor %}
+          </div>
+        {% endif %}
+        <div class="meta">
+          {{ row.rule.type }} | Correct: {{ row.rule.correct_marks_label }} | Incorrect: {{ row.rule.negative_label }}
+        </div>
+      </article>
+    {% endfor %}
+  </main>
+
+  <script>
+    window.addEventListener('load', async () => {
+      if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+        await MathJax.startup.promise;
+      }
+      window.setTimeout(() => window.print(), 150);
+    });
+  </script>
+</body>
+</html>

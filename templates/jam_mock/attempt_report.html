@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attempt {{ report.attempt_id }} - {{ report.paper_code }}</title>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    :root {
+      --ink: #17211d;
+      --muted: #607069;
+      --line: #d8ded9;
+      --green: #2f7d55;
+      --green-soft: #e5f3eb;
+      --red: #bd4141;
+      --red-soft: #fbe9e7;
+      --gray: #aeb8b3;
+      --gray-soft: #f0f2f1;
+      --lime: #a3e635;
+      --lime-border: #65a30d;
+    }
+
+    @page { size: A4; margin: 14mm; }
+    * { box-sizing: border-box; }
+
+    body {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px;
+      color: var(--ink);
+      background: #edf1ee;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: 0;
+    }
+
+    h1, h2, p { margin-top: 0; }
+
+    .print-button {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      z-index: 10;
+      padding: 10px 14px;
+      color: #ffffff;
+      background: #235d48;
+      border: 0;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .report-cover,
+    .question-details {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 32px rgba(23, 33, 29, 0.08);
+    }
+
+    .report-cover {
+      min-height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 42px;
+    }
+
+    .cover-label {
+      margin-bottom: 8px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .cover-title { margin-bottom: 7px; font-size: 30px; line-height: 1.2; }
+    .cover-subtitle { margin-bottom: 0; color: var(--muted); }
+
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 26px;
+      margin: 24px 0 28px;
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .identity-item span { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    .identity-item strong { display: block; margin-top: 3px; overflow-wrap: anywhere; }
+
+    .summary-layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      align-items: center;
+      gap: 44px;
+    }
+
+    .pie-wrap { display: grid; justify-items: center; gap: 18px; }
+
+    .pie-chart {
+      --correct-end: {{ report.correct_degrees }}deg;
+      --incorrect-end: {{ report.incorrect_degrees }}deg;
+      width: 220px;
+      height: 220px;
+      position: relative;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: conic-gradient(
+        var(--green) 0 var(--correct-end),
+        var(--red) var(--correct-end) var(--incorrect-end),
+        var(--gray) var(--incorrect-end) 360deg
+      );
+    }
+
+    .pie-chart::before {
+      content: "{{ report.total_questions }} questions";
+      width: 124px;
+      height: 124px;
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      color: var(--ink);
+      background: #ffffff;
+      border-radius: 50%;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .legend-item { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .legend-dot.correct { background: var(--green); }
+    .legend-dot.incorrect { background: var(--red); }
+    .legend-dot.unattempted { background: var(--gray); }
+
+    .summary-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .summary-card { min-height: 96px; padding: 17px; background: #f7f9f7; border: 1px solid var(--line); border-radius: 6px; }
+    .summary-card span { display: block; margin-bottom: 6px; color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    .summary-card strong { font-size: 24px; line-height: 1.1; }
+    .summary-card.correct strong { color: var(--green); }
+    .summary-card.incorrect strong { color: var(--red); }
+    .summary-card.wide { grid-column: 1 / -1; }
+    .summary-card.wide strong { font-size: 30px; }
+
+    .cover-note { margin: 28px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
+
+    .question-details { margin-top: 28px; padding: 34px; }
+    .details-heading { margin-bottom: 6px; font-size: 24px; }
+    .details-note { margin-bottom: 24px; color: var(--muted); }
+    .key { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; color: var(--muted); font-size: 12px; }
+    .key-swatch { display: inline-block; width: 22px; height: 14px; margin-right: 5px; vertical-align: -2px; border-radius: 3px; }
+    .key-swatch.correct-selected { background: var(--lime); border: 2px solid var(--lime-border); }
+    .key-swatch.correct-unselected { background: #f0fdf4; border: 2px solid var(--green); }
+    .key-swatch.incorrect-selected { background: #fecaca; border: 2px solid var(--red); }
+
+    .question-report {
+      break-inside: avoid;
+      margin-bottom: 18px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+
+    .question-report:last-child { margin-bottom: 0; }
+
+    .question-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 13px;
+    }
+
+    .question-heading { display: flex; align-items: center; gap: 9px; }
+    .question-number { font-weight: 700; }
+    .time-taken { color: var(--muted); font-size: 12px; white-space: nowrap; }
+
+    .result-badge {
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .result-badge.correct { color: #235e43; background: var(--green-soft); }
+    .result-badge.incorrect { color: #8b3030; background: var(--red-soft); }
+    .result-badge.unattempted { color: #59635e; background: var(--gray-soft); }
+
+    .question-text { margin-bottom: 14px; overflow-wrap: anywhere; }
+    .options { display: grid; gap: 8px; }
+
+    .option {
+      min-height: 42px;
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      align-items: center;
+      gap: 8px;
+      padding: 9px 11px;
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 5px;
+    }
+
+    .option.correct-selected { background: var(--lime); border-color: var(--lime-border); }
+    .option.correct-unselected { background: #f0fdf4; border-color: var(--green); }
+    .option.incorrect-selected { background: #fecaca; border-color: var(--red); }
+    .option-letter { font-weight: 700; }
+
+    .nat-response {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 10px;
+    }
+    .nat-answer {
+      min-height: 58px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 28px;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 13px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+    }
+    .nat-answer span.label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+    .nat-answer.correct { background: var(--green-soft); border-color: var(--green); }
+    .nat-answer.incorrect { background: var(--red-soft); border-color: var(--red); }
+    .nat-answer.correct-answer { background: #f0fdf4; border-color: var(--green); }
+    .nat-response.correct .nat-answer { grid-column: 1 / -1; }
+    .nat-symbol { font-size: 21px; font-weight: 800; text-align: right; }
+    .nat-symbol.correct { color: var(--green); }
+    .nat-symbol.incorrect { color: var(--red); }
+    .empty-response { color: var(--muted); font-style: italic; }
+    .all-awarded { padding: 11px 13px; color: #65510e; background: #fff7d8; border-left: 4px solid #c59c20; }
+
+    .question-meta { margin-top: 14px; padding-top: 10px; color: var(--muted); border-top: 1px dashed var(--line); font-size: 11px; }
+
+    @media (max-width: 720px) {
+      body { padding: 12px; }
+      .report-cover, .question-details { padding: 22px; }
+      .summary-layout { grid-template-columns: 1fr; gap: 28px; }
+      .identity-grid, .nat-response { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body { max-width: none; padding: 0; background: #ffffff; }
+      .print-button { display: none; }
+      .report-cover, .question-details { border: 0; box-shadow: none; }
+      .report-cover {
+        min-height: 255mm;
+        padding: 8mm;
+        break-after: page;
+        page-break-after: always;
+      }
+      .question-details { margin: 0; padding: 0; }
+      .question-report { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-button" type="button" onclick="window.print()">Save as PDF / Print</button>
+
+  <section class="report-cover">
+    <div>
+      <p class="cover-label">Attempt performance report</p>
+      <h1 class="cover-title">{{ report.paper_title }}</h1>
+      <p class="cover-subtitle">A concise summary of the completed attempt.</p>
+
+      <div class="identity-grid">
+        <div class="identity-item"><span>Student</span><strong>{{ report.student_name }}</strong></div>
+        <div class="identity-item"><span>Email</span><strong>{{ report.student_email }}</strong></div>
+        <div class="identity-item"><span>Paper</span><strong>{{ report.paper_code }}</strong></div>
+        <div class="identity-item"><span>Attempt ID</span><strong>{{ report.attempt_id }}</strong></div>
+      </div>
+
+      <div class="summary-layout">
+        <div class="pie-wrap">
+          <div class="pie-chart" role="img" aria-label="{{ report.counts.correct }} correct, {{ report.counts.incorrect }} incorrect, {{ report.counts.unattempted }} unattempted"></div>
+          <div class="legend">
+            <span class="legend-item"><i class="legend-dot correct"></i>Correct {{ report.counts.correct }}</span>
+            <span class="legend-item"><i class="legend-dot incorrect"></i>Incorrect {{ report.counts.incorrect }}</span>
+            <span class="legend-item"><i class="legend-dot unattempted"></i>Unattempted {{ report.counts.unattempted }}</span>
+          </div>
+        </div>
+
+        <div class="summary-cards">
+          <div class="summary-card correct"><span>Correct</span><strong>{{ report.counts.correct }}</strong></div>
+          <div class="summary-card incorrect"><span>Incorrect</span><strong>{{ report.counts.incorrect }}</strong></div>
+          <div class="summary-card"><span>Attempted</span><strong>{{ report.attempted }} / {{ report.total_questions }}</strong></div>
+          <div class="summary-card"><span>Accuracy</span><strong>{{ report.accuracy_label }}%</strong></div>
+          <div class="summary-card wide"><span>Marks obtained</span><strong>{{ report.obtained_marks_label }} / {{ report.total_marks_label }}</strong></div>
+        </div>
+      </div>
+    </div>
+    <p class="cover-note">Detailed question-wise analysis begins on the next page.</p>
+  </section>
+
+  <section class="question-details">
+    <h2 class="details-heading">Question-wise analysis</h2>
+    <p class="details-note">Choice-question colors indicate whether an option was correct and whether the candidate selected it.</p>
+    <div class="key">
+      <span><i class="key-swatch correct-selected"></i>Correct and selected</span>
+      <span><i class="key-swatch correct-unselected"></i>Correct, not selected</span>
+      <span><i class="key-swatch incorrect-selected"></i>Incorrect and selected</span>
+    </div>
+
+    {% for row in report.question_rows %}
+      <article class="question-report">
+        <div class="question-header">
+          <div class="question-heading">
+            <span class="question-number">Question {{ row.number }}</span>
+            <span class="result-badge {{ row.status }}">{{ row.status_label }}</span>
+          </div>
+          <span class="time-taken">Time taken: {{ row.time_label }}</span>
+        </div>
+
+        <div class="question-text">{{ row.question.text|safe }}</div>
+
+        {% if row.options %}
+          <div class="options">
+            {% for option in row.options %}
+              <div class="option {{ option.state }}">
+                <span class="option-letter">{{ option.letter }}.</span>
+                <span>{{ option.text|safe }}</span>
+              </div>
+            {% endfor %}
+          </div>
+        {% elif row.all_awarded %}
+          <div class="all-awarded">This question was marked discrepant; full marks were awarded.</div>
+        {% else %}
+          <div class="nat-response {{ row.status }}">
+            <div class="nat-answer{% if row.status == 'correct' %} correct{% elif row.status == 'incorrect' %} incorrect{% endif %}">
+              <div>
+                <span class="label">Candidate answer</span>
+                {% if row.status == 'unattempted' %}
+                  <strong class="empty-response">No response</strong>
+                {% else %}
+                  <strong>{{ row.selected_answer }}</strong>
+                {% endif %}
+              </div>
+              {% if row.status == 'correct' %}<span class="nat-symbol correct">✓</span>{% endif %}
+              {% if row.status == 'incorrect' %}<span class="nat-symbol incorrect">×</span>{% endif %}
+            </div>
+            {% if row.status != 'correct' %}
+              <div class="nat-answer correct-answer">
+                <div><span class="label">Correct answer</span><strong>{{ row.correct_answer }}</strong></div>
+              </div>
+            {% endif %}
+          </div>
+        {% endif %}
+
+        {% if row.all_awarded and row.options %}
+          <div class="all-awarded">This question was marked discrepant; full marks were awarded.</div>
+        {% endif %}
+
+        <div class="question-meta">
+          {{ row.rule.type }} | Correct: {{ row.rule.correct_marks_label }} | Incorrect: {{ row.rule.negative_label }}
+        </div>
+      </article>
+    {% endfor %}
+  </section>
+
+  <script>
+    window.addEventListener('load', async () => {
+      if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+        await MathJax.startup.promise;
+      }
+    });
+  </script>
+</body>
+</html>

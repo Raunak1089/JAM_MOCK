@@ -1,0 +1,590 @@
+{
+  "questions": [
+    {
+      "text": "Even though I had planned to go skiing with my friends, I had to _______ at the last moment because of an injury. Select the most appropriate option to complete the above sentence.",
+      "options": [
+        "back up",
+        "back of",
+        "back on",
+        "back out"
+      ]
+    },
+    {
+      "text": "The President, along with the Council of Ministers, _______ to visit India next week. Select the most appropriate option to complete the above sentence.",
+      "options": [
+        "is wishing",
+        "are wishing",
+        "have wished",
+        "has wished"
+      ]
+    },
+    {
+      "text": "An electricity utility company charges ₹ 7 per kWh (kilo watt-hour). If a 40-watt desk light is left on for 10 hours each night for 180 days, what would be the cost of energy consumption? If the desk light is on for 2 more hours each night for the 180 days, what would be the percentage-increase in the cost of energy consumption?",
+      "options": [
+        "₹ 604.8; 10%",
+        "₹ 504; 20%",
+        "₹ 604.8; 12%",
+        "₹ 720; 15%"
+      ]
+    },
+    {
+      "text": "In the context of the given figure, which one of the following options correctly represents the entries in the blocks labelled (i), (ii), (iii), and (iv), respectively?<br><br><svg width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\">\n\n  <!-- Outer border -->\n  <rect x=\"40\" y=\"40\" width=\"340\" height=\"180\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" />\n\n  <!-- Vertical lines -->\n  <line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" />\n  <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" />\n  <line x1=\"295\" y1=\"40\" x2=\"295\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" />\n\n  <!-- Horizontal middle line -->\n  <line x1=\"40\" y1=\"130\" x2=\"380\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" />\n\n  <!-- Top row letters -->\n  <text x=\"82\"  y=\"95\" font-size=\"20\" text-anchor=\"middle\">N</text>\n  <text x=\"168\" y=\"95\" font-size=\"20\" text-anchor=\"middle\">U</text>\n  <text x=\"252\" y=\"95\" font-size=\"20\" text-anchor=\"middle\">F</text>\n  <text x=\"338\" y=\"95\" font-size=\"20\" text-anchor=\"middle\">(i)</text>\n\n  <!-- Bottom row letters -->\n  <text x=\"82\"  y=\"175\" font-size=\"20\" text-anchor=\"middle\">H</text>\n  <text x=\"168\" y=\"175\" font-size=\"20\" text-anchor=\"middle\">L</text>\n  <text x=\"252\" y=\"175\" font-size=\"20\" text-anchor=\"middle\">(ii)</text>\n  <text x=\"338\" y=\"175\" font-size=\"20\" text-anchor=\"middle\">O</text>\n\n  <!-- Numbers under top row -->\n  <text x=\"82\"  y=\"120\" font-size=\"16\" text-anchor=\"middle\">21</text>\n  <text x=\"168\" y=\"120\" font-size=\"16\" text-anchor=\"middle\">14</text>\n  <text x=\"252\" y=\"120\" font-size=\"16\" text-anchor=\"middle\">9</text>\n  <text x=\"338\" y=\"120\" font-size=\"16\" text-anchor=\"middle\">6</text>\n\n  <!-- Numbers under bottom row -->\n  <text x=\"82\"  y=\"210\" font-size=\"16\" text-anchor=\"middle\">12</text>\n  <text x=\"168\" y=\"210\" font-size=\"16\" text-anchor=\"middle\">(iv)</text>\n  <text x=\"252\" y=\"210\" font-size=\"16\" text-anchor=\"middle\">15</text>\n  <text x=\"338\" y=\"210\" font-size=\"16\" text-anchor=\"middle\">(iii)</text>\n\n</svg>",
+      "options": [
+        "Q, M, 12, and 8",
+        "K, L, 10 and 14",
+        "I, J, 10, and 8",
+        "L, K, 12 and 8"
+      ]
+    },
+    {
+      "text": "A bag contains Violet (V), Yellow (Y), Red (R), and Green (G) balls. On counting them, the following results are obtained:<br>(i) The sum of Yellow balls and twice the number of Violet balls is 50.<br>(ii) The sum of Violet and Green balls is 50.<br>(iii) The sum of Yellow and Red balls is 50.<br>(iv) The sum of Violet and twice the number of Red balls is 50.<br>Which one of the following Pie charts correctly represents the balls in the bag?",
+      "options": [
+        "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"transparent\" stroke=\"black\" /><path d=\"M50,50 L50,10 A40,40 0 0,1 90,50 Z\" fill=\"lightgreen\" /><text x=\"70\" y=\"30\" font-size=\"10\">G 40%</text><path d=\"M50,50 L90,50 A40,40 0 0,1 50,90 Z\" fill=\"red\" /><text x=\"70\" y=\"70\" font-size=\"10\">R 20%</text><path d=\"M50,50 L50,90 A40,40 0 0,1 10,50 Z\" fill=\"yellow\" /><text x=\"30\" y=\"70\" font-size=\"10\">Y 30%</text><path d=\"M50,50 L10,50 A40,40 0 0,1 50,10 Z\" fill=\"violet\" /><text x=\"30\" y=\"30\" font-size=\"10\">V 10%</text></svg>",
+        "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"transparent\" stroke=\"black\" /><path d=\"M50,50 L50,10 A40,40 0 0,1 90,50 Z\" fill=\"violet\" /><text x=\"70\" y=\"30\" font-size=\"10\">V 40%</text><path d=\"M50,50 L90,50 A40,40 0 0,1 50,90 Z\" fill=\"lightgreen\" /><text x=\"70\" y=\"70\" font-size=\"10\">G 30%</text><path d=\"M50,50 L50,90 A40,40 0 0,1 10,50 Z\" fill=\"red\" /><text x=\"30\" y=\"70\" font-size=\"10\">R 10%</text><path d=\"M50,50 L10,50 A40,40 0 0,1 50,10 Z\" fill=\"yellow\" /><text x=\"30\" y=\"30\" font-size=\"10\">Y 20%</text></svg>",
+        "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"transparent\" stroke=\"black\" /><path d=\"M50,50 L50,10 A40,40 0 0,1 90,50 Z\" fill=\"violet\" /><text x=\"70\" y=\"30\" font-size=\"10\">V 30%</text><path d=\"M50,50 L90,50 A40,40 0 0,1 50,90 Z\" fill=\"lightgreen\" /><text x=\"70\" y=\"70\" font-size=\"10\">G 20%</text><path d=\"M50,50 L50,90 A40,40 0 0,1 10,50 Z\" fill=\"red\" /><text x=\"30\" y=\"70\" font-size=\"10\">R 40%</text><path d=\"M50,50 L10,50 A40,40 0 0,1 50,10 Z\" fill=\"yellow\" /><text x=\"30\" y=\"30\" font-size=\"10\">Y 10%</text></svg>",
+        "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"transparent\" stroke=\"black\" /><path d=\"M50,50 L50,10 A40,40 0 0,1 90,50 Z\" fill=\"lightgreen\" /><text x=\"70\" y=\"30\" font-size=\"10\">G 10%</text><path d=\"M50,50 L90,50 A40,40 0 0,1 50,90 Z\" fill=\"violet\" /><text x=\"70\" y=\"70\" font-size=\"10\">V 20%</text><path d=\"M50,50 L50,90 A40,40 0 0,1 10,50 Z\" fill=\"yellow\" /><text x=\"30\" y=\"70\" font-size=\"10\">Y 40%</text><path d=\"M50,50 L10,50 A40,40 0 0,1 50,10 Z\" fill=\"red\" /><text x=\"30\" y=\"30\" font-size=\"10\">R 30%</text></svg>"
+      ]
+    },
+    {
+      "text": "\"His life was divided between the books, his friends, and long walks. A solitary man, he worked at all hours without much method, and probably courted his fatal illness in this way. To his own name there is not much to show; but such was his liberality that he was continually helping others, and fruits of his erudition are widely scattered, and have gone to increase many a comparative stranger's reputation.\"<br>(From E.V. Lucas's \"A Funeral\")<br>Based only on the information provided in the above passage, which one of the following statements is true?",
+      "options": [
+        "The solitary man described in the passage is dead.",
+        "Strangers helped create a grand reputation for the solitary man described in the passage.",
+        "The solitary man described in the passage found joy in scattering fruits.",
+        "The solitary man worked in a court where he fell ill."
+      ]
+    },
+    {
+      "text": "For the clock shown in the figure, if<br> \\( O^{*} = OQSZPRT \\), and <br> \\( X^{*} = X Z P W Y O Q \\), <br>then which one among the given options is most appropriate for \\( P^{*} \\)?<br><br><svg width=\"200\" height=\"200\" viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" />\n  <!-- Clock positions: 12 at (100, 20+5), 3 at (175, 100), 6 at (100, 175), 9 at (25, 100) -->\n  <!-- Radius approx 75 for text -->\n  <text x=\"100\" y=\"35\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">O</text> <!-- 12 -->\n  <text x=\"137\" y=\"45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">P</text> <!-- 1 -->\n  <text x=\"165\" y=\"72\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">Q</text> <!-- 2 -->\n  <text x=\"175\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">R</text> <!-- 3 -->\n  <text x=\"165\" y=\"137\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">S</text> <!-- 4 -->\n  <text x=\"137\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">T</text> <!-- 5 -->\n  <text x=\"100\" y=\"175\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">U</text> <!-- 6 -->\n  <text x=\"63\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">V</text> <!-- 7 -->\n  <text x=\"35\" y=\"137\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">W</text> <!-- 8 -->\n  <text x=\"25\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">X</text> <!-- 9 -->\n  <text x=\"35\" y=\"72\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">Y</text> <!-- 10 -->\n  <text x=\"63\" y=\"45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">Z</text> <!-- 11 -->\n</svg>",
+      "options": [
+        "PUWRTVX",
+        "PRTOQSU",
+        "PTVQSUW",
+        "PSUPRTV"
+      ]
+    },
+    {
+      "text": "Consider a five-digit number PQRST that has distinct digits P, Q, R, S, and T, and satisfies the following conditions:<br>\\( P < Q \\) <br> \\( S > P > T \\) <br> \\( R < T \\) <br> If integers 1 through 5 are used to construct such a number, the value of P is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "text": "A business person buys potatoes of two different varieties P and Q, mixes them in a certain ratio and sells them at ₹ 192 per kg. The cost of the variety P is ₹ 800 for 5 kg. The cost of the variety Q is ₹ 800 for 4 kg. If the person gets 8% profit, what is the P:Q ratio (by weight)?",
+      "options": [
+        "5:4",
+        "3:4",
+        "3:2",
+        "1:1"
+      ]
+    },
+    {
+      "text": "Three villages P, Q, and R are located in such a way that the distance PQ = 13 km, QR = 14 km, and RP = 15 km, as shown in the figure. A straight road joins Q and R. It is proposed to connect P to this road QR by constructing another road. What is the minimum possible length (in km) of this connecting road?<br><br><svg width=\"300\" height=\"200\" viewBox=\"0 0 300 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Triangle PQR. Base QR on x-axis. Q at (50, 170). R at (250, 170) (Length 200 units for 14km) -->\n  <!-- Scale: 200 units = 14km => 1 unit = 0.07km. 14.28 units/km -->\n  <!-- P coords: x projection = 5km from Q. y projection = 12km height. -->\n  <!-- x = 5 * 14.28 = 71.4. y = 12 * 14.28 = 171.4. -->\n  <!-- Coordinates relative to Q(50, 170): P(50+71.4, 170-171.4) = P(121.4, -1.4). Let's shift down. -->\n  <!-- Let Q = (50, 180). R = (50+14*12, 180) = (218, 180). Scale 12px/km -->\n  <!-- P = (50+5*12, 180-12*12) = (110, 36). -->\n  <polygon points=\"110,36 50,180 218,180\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" />\n  <line x1=\"50\" y1=\"180\" x2=\"218\" y2=\"180\" stroke=\"black\" stroke-width=\"2\" />\n  \n  <!-- Vertices -->\n  <text x=\"110\" y=\"25\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">P</text>\n  <text x=\"40\" y=\"190\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">Q</text>\n  <text x=\"228\" y=\"190\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">R</text>\n  \n  <!-- Labels -->\n  <text x=\"70\" y=\"100\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">13 km</text>\n  <text x=\"180\" y=\"100\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">15 km</text>\n  <text x=\"134\" y=\"195\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">14 km</text>\n  \n  <!-- Height line (Connecting road) -->\n  <line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"180\" stroke=\"red\" stroke-width=\"2\" stroke-dasharray=\"5,5\" />\n  <text x=\"115\" y=\"110\" font-family=\"sans-serif\" font-size=\"14\" fill=\"red\">?</text>\n</svg>",
+      "options": [
+        "10.5",
+        "11.0",
+        "12.0",
+        "12.5"
+      ]
+    },
+    {
+      "text": "Let \\( f:[0,\\infty)\\rightarrow[0,\\infty) \\) be a differentiable function with \\( f(x) > 0 \\) for all \\( x > 0 \\) and \\( f(0)=0 \\). Further, f satisfies \\( (f(x))^{2}=\\int_{0}^{x}((f(t))^{2}+f(t))dt \\), \\( x > 0 \\). Then which one of the following options is correct?",
+      "options": [
+        "\\( 0 < f(2)\\le1 \\)",
+        "\\( 1 < f(2)\\le2 \\)",
+        "\\( 2 < f(2)\\le3 \\)",
+        "\\( 3 < f(2)\\le4 \\)"
+      ]
+    },
+    {
+      "text": "Among the following four statements about countability and uncountability of different sets, which is the correct statement?",
+      "options": [
+        "The set \\( \\cup_{n=0}^{\\infty}\\{x\\in\\mathbb{R}:x=\\Sigma_{i=0}^{n}10^{i}a_{i} \\), where \\( a_{i}\\in\\{1,2\\} \\) for \\( i=0,1,2,...,n\\} \\) is uncountable",
+        "The set \\( \\{x \\in (0,1): x = \\sum_{n=1}^{\\infty} \\frac{a_n}{10^n}, \\text{ where } a_{n}=1 \\text{ or } 2 \\text{ for each } n\\in\\mathbb{N}\\} \\) is uncountable",
+        "There exists an uncountable set whose elements are pairwise disjoint open intervals in R",
+        "The set of all intervals with rational end points is uncountable"
+      ]
+    },
+    {
+      "text": "Let \\( S=\\{(x,y,z)\\in\\mathbb{R}^{3}\\backslash\\{(0,0,0)\\}:z=-(x+y)\\} \\). Denote \\( S^{\\perp}=\\{(p,q,r)\\in\\mathbb{R}^{3}:px+qy+rz=0 \\text{ for all } (x,y,z)\\in S\\} \\). Then which one of the following options is correct?",
+      "options": [
+        "\\( S^{\\perp} \\) is not a subspace of \\( \\mathbb{R}^{3} \\)",
+        "\\( S^{\\perp}=\\{(0,0,0)\\} \\)",
+        "\\( dim(S^{\\perp})=1 \\)",
+        "\\( dim(S^{\\perp})=2 \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having the Poisson distribution with mean \\( \\log_e 2 \\). Then \\( E(e^{(\\log_{e}3)X}) \\) equals",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "text": "Let \\( (X_{1},X_{2},X_{3}) \\) follow the multinomial distribution with the number of trials being 100 and the probability vector \\( (\\frac{3}{10},\\frac{1}{10},\\frac{3}{5}) \\). Then \\( E(X_{2}|X_{3}=40) \\) equals",
+      "options": [
+        "25",
+        "15",
+        "30",
+        "45"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of i.i.d. random variables with the common probability density function \\( f(x)=\\frac{1}{\\pi(1+x^{2})},-\\infty < x < \\infty \\). Define \\( Y_{n}=\\frac{1}{2}+\\frac{1}{\\pi}\\tan^{-1}(X_{n}) \\) for \\( n=1,2,.... \\) Then which one of the following options is correct?",
+      "options": [
+        "\\( \\frac{1}{n}\\sum_{i=1}^{n}Y_{i}\\xrightarrow{P} \\frac{1}{2} \\) as \\( n\\rightarrow\\infty \\)",
+        "\\( \\frac{1}{n}\\sum_{i=1}^{n}Y_{i}\\rightarrow0 \\) as \\( n\\rightarrow\\infty \\)",
+        "\\( \\frac{1}{n}\\sum_{i=1}^{n}X_{i}\\rightarrow0 \\) as \\( n\\rightarrow\\infty \\)",
+        "\\( \\frac{1}{n}\\sum_{i=1}^{n}X_{i}^{2}\\rightarrow\\frac{1}{2} \\) as \\( n\\rightarrow\\infty \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{N(t):t\\ge0\\} \\) be a homogenous Poisson process with the intensity/rate \\( \\lambda=2 \\). Let \\( X=N(6)-N(1) \\), \\( Y=N(5)-N(3) \\), \\( W=N(6)-N(5) \\), \\( Z=N(3)-N(1) \\). Then which one of the following options is correct?",
+      "options": [
+        "\\( Cov(W,Z)=2 \\)",
+        "\\( Y+Z\\sim Poisson(10) \\)",
+        "\\( Pr(Y=Z)=1 \\)",
+        "\\( Cov(X,Y)=4 \\)"
+      ]
+    },
+    {
+      "text": "Let T be a complete and sufficient statistic for a family \\( \\mathcal{P} \\) of distributions and let U be a sufficient statistic for \\( \\mathcal{P} \\). If \\( P_{f}(T\\ge0)=1 \\) for all \\( f\\in\\mathcal{P} \\), then which one of the following options is NOT necessarily correct?",
+      "options": [
+        "\\( T^{2} \\) is a complete statistic for \\( \\mathcal{P} \\)",
+        "\\( T^{2} \\) is a minimal sufficient statistic for \\( \\mathcal{P} \\)",
+        "T is a function of U",
+        "U is a function of T"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1}, X_{2} \\) be a random sample from \\( N(\\theta,1) \\) distribution, where \\( \\theta\\in\\mathbb{R} \\). Consider testing \\( H_{0}: \\theta=0 \\) against \\( H_{1}:\\theta\\ne0 \\). Let \\( \\phi(X_{1},X_{2}) \\) be the likelihood ratio test of size 0.05 for testing \\( H_{0} \\) against \\( H_{1} \\). Then which one of the following options is correct?",
+      "options": [
+        "\\( \\phi(X_{1},X_{2}) \\) is a uniformly most powerful test of size 0.05",
+        "\\( E_{\\theta}(\\phi(X_{1},X_{2}))\\ge0.05 \\quad \\forall\\theta\\in\\mathbb{R} \\)",
+        "There exists a uniformly most powerful test of size 0.05",
+        "\\( E_{\\theta=0}(X_{1}\\phi(X_{1},X_{2}))=0.05 \\)"
+      ]
+    },
+    {
+      "text": "Let a random variable X follow a distribution with density \\( f\\in\\{f_{0},f_{1}\\} \\), where \\( f_{0}(x)=1 \\) if \\( 0\\le x\\le1 \\), 0 otherwise, and \\( f_{1}(x)=1 \\) if \\( 1\\le x\\le2 \\), 0 otherwise. Let \\( \\phi \\) be a most powerful test of level 0.05 for testing \\( H_{0}: f=f_{0} \\) against \\( H_{1}:f=f_{1} \\) based on X. Then which one of the following options is necessarily correct?",
+      "options": [
+        "\\( E_{f_{0}}(\\phi(X))=0.05 \\)",
+        "\\( E_{f_{1}}(\\phi(X))=1 \\)",
+        "\\( P_{f}(\\phi(X)=1)=P_{f}(X > 1), f\\in \\{f_0, f_1\\} \\)",
+        "\\( P_{f_{1}}(\\phi(X)=1) < 1 \\)"
+      ]
+    },
+    {
+      "text": "Let X be a random variable having probability density function \\( f\\in\\{f_{0},f_{1}\\} \\). Let \\( \\phi \\) be a most powerful test of level 0.05 for testing \\( H_{0}:f=f_{0} \\) against \\( H_{1}:f=f_{1} \\) based on X. Then which one of the following options is NOT necessarily correct?",
+      "options": [
+        "\\( \\phi \\) is the unique most powerful test of level 0.05",
+        "\\( E_{f_{1}}(\\phi(X))\\ge0.05 \\)",
+        "\\( E_{f_{0}}(\\phi(X))\\le0.05 \\)",
+        "For some constant \\( c\\ge0 \\), \\( P_{f}(f_{1}(X) > cf_{0}(X))\\le P_{f}(\\phi(X)=1), \\forall f\\in\\{f_{0},f_{1}\\} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of i.i.d. random variables with common distribution function F, and let \\( F_{n} \\) be the empirical distribution function based on \\( \\{X_{1},X_{2},...,X_{n}\\} \\). Then, for each fixed \\( x\\in(-\\infty,\\infty) \\), which one of the following options is correct?",
+      "options": [
+        "\\( \\sqrt{n}(F_{n}(x)-F(x))\\xrightarrow{P}0 \\) as \\( n \\rightarrow \\infty \\)",
+        "\\( \\frac{n(F_{n}(x)-F(x))}{\\sqrt{F(x)(1-F(x))}}\\xrightarrow{d} Z \\) as \\( n\\rightarrow\\infty \\), where \\( Z\\sim N(0,1) \\)",
+        "\\( F_{n}(x)\\xrightarrow{a.s.}F(x) \\) as \\( n\\rightarrow\\infty \\)",
+        "\\( \\lim_{n\\rightarrow\\infty}n~Var(F_{n}(x))=0 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (X,Y)^{T} \\) follow a bivariate normal distribution with \\( E(X)=3, E(Y)=4, Var(X)=25, Var(Y)=100 \\), and \\( Cov(X,Y)=50\\rho \\) where \\( \\rho\\in(-1,1) \\). If \\( E(Y|X=5)=4.32 \\), then \\( \\rho \\) equals",
+      "options": [
+        "0.08",
+        "0.8",
+        "0.32",
+        "0.5"
+      ]
+    },
+    {
+      "text": "For a given data \\( (x_{i},y_{i}), i=1,2,...,n, \\) with \\( \\Sigma_{i=1}^{n}x_{i}^{2} > 0 \\), let \\( \\hat{\\beta} \\) satisfy \\( \\sum_{i=1}^{n}(y_{i}-\\hat{\\beta}x_{i})^{2}=\\inf_{\\beta\\in\\mathbb{R}}\\sum_{i=1}^{n}(y_{i}-\\beta x_{i})^{2}. \\) Further let \\( v_{j}=y_{j}-x_{j} \\) and \\( u_{j}=2x_{j} \\), for \\( j=1,2,...,n, \\) and let \\( \\hat{\\gamma} \\) satisfy \\( \\sum_{i=1}^{n}(v_{i}-\\hat{\\gamma}u_{i})^{2}=\\inf_{\\gamma\\in\\mathbb{R}}\\sum_{i=1}^{n}(v_{i}-\\gamma u_{i})^{2} \\) If \\( \\hat{\\beta}=10, \\) then the value of \\( \\hat{\\gamma} \\) is",
+      "options": [
+        "4.5",
+        "5",
+        "10",
+        "9"
+      ]
+    },
+    {
+      "text": "Let \\( I=\\pi^{2}\\int_{0}^{1}\\int_{0}^{1}y^{2}\\cos\\pi(1+xy)dx~dy. \\) The value of I is equal to"
+    },
+    {
+      "text": "Let \\( P=\\begin{pmatrix}1&2\\\\ -1&4\\end{pmatrix} \\) and \\( Q=P^{3}-2P^{2}-4P+13I_{2} \\) where \\( I_{2} \\) denotes the identity matrix of order 2. Then the determinant of Q is equal to"
+    },
+    {
+      "text": "Let \\( T:\\mathbb{R}^{3}\\rightarrow\\mathbb{R}^{3} \\) be a linear map defined by \\( T(x_{1},x_{2},x_{3})=(3x_{1}+5x_{2}+x_{3},x_{3},2x_{1}+2x_{3}). \\) Then the rank of T is equal to"
+    },
+    {
+      "text": "Let X be a random variable with distribution function F, such that \\( \\lim_{h\\rightarrow0^{-}}F(3+h)=\\frac{1}{4} \\) and \\( F(3)=\\frac{3}{4} \\). Then \\( 16 Pr(X=3) \\) equals"
+    },
+    {
+      "text": "Let \\( X\\sim Bin(2,\\frac{1}{3}) \\). Then \\( 18 E(X^{2}) \\) equals"
+    },
+    {
+      "text": "Let X follow a 10-dimensional multivariate normal distribution with zero mean vector and identity covariance matrix. Define \\( Y=\\log_{e}\\sqrt{X^{T}X} \\) and let \\( M_{Y}(t) \\) denote the moment generating function of Y at t, \\( t > -10 \\) Then \\( M_{Y}(2) \\) equals"
+    },
+    {
+      "text": "Let \\( \\{W(t):t\\ge0\\} \\) be a standard Brownian motion. Then \\( E((W(2)+W(3))^{2}) \\) equals"
+    },
+    {
+      "text": "Let \\( x_{1}=0 \\), \\( x_{2}=1 \\), \\( x_{3}=1 \\), \\( x_{4}=1 \\) and \\( x_{5}=0 \\) be observed values of a random sample of size 5 from \\( Bin(1,\\theta) \\) distribution, where \\( \\theta\\in(0,0.7] \\). Then the maximum likelihood estimate of \\( \\theta \\) based on the above sample is"
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{5} \\) be a random sample from \\( N(\\theta,6) \\) where \\( \\theta\\in\\mathbb{R} \\), and let \\( c(\\theta) \\) be the Cramer-Rao lower bound for the variances of unbiased estimators of \\( \\theta^{2} \\) based on the above sample. Then \\( 15 \\inf_{\\theta} c(\\theta) \\) equals"
+    },
+    {
+      "text": "Let (1,3), (2, 4), (7,8) be three independent observations. Then the sample Spearman rank correlation coefficient based on the above observations is"
+    },
+    {
+      "text": "Consider the multi-linear regression model \\( y_{i}=\\beta_{0}+\\beta_{1}x_{1i}+\\beta_{2}x_{2i}+\\beta_{3}x_{3i}+\\beta_{4}x_{4i}+\\epsilon_{i} \\), \\( i=1,2,...,25 \\), where \\( \\beta_{j} \\) \\( j=0,1,2,3,4 \\) are unknown parameters, the errors \\( \\epsilon_{i} \\)'s are i.i.d. random variables having \\( N(0,\\sigma^{2}) \\) distribution, where \\( \\sigma > 0 \\) is unknown. Suppose that the value of the coefficient of determination \\( R^{2} \\) is obtained as \\( \\frac{5}{6} \\). Then the value of adjusted \\( R^{2} \\) is"
+    },
+    {
+      "text": "Let \\( \\mathcal{F}=\\{f:[a,b]\\rightarrow\\mathbb{R}|f \\) is continuous on [a, b] and differentiable on (a, b)\\}. Which one of the following options is correct?",
+      "options": [
+        "There exists a non-constant \\( f\\in\\mathcal{F} \\) such that \\( |f(x)-f(y)|\\le|x-y|^{2} \\) for all \\( x,y\\in[a,b] \\)",
+        "If \\( f\\in\\mathcal{F} \\) and \\( x_{0}\\in(a,b) \\), then there exist distinct \\( x_{1} \\), \\( x_{2}\\in[a,b] \\) such that \\( \\frac{f(x_{1})-f(x_{2})}{x_{1}-x_{2}}=f'(x_{0}) \\)",
+        "Let \\( f\\in\\mathcal{F} \\) and \\( f'(x)\\ge0 \\) for all \\( x\\in(a,b) \\). If \\( f' \\) is zero only at two distinct points, then f is strictly increasing",
+        "Let \\( f\\in\\mathcal{F} \\). If \\( f'(x_{1}) < c < f'(x_{2}) \\) for some \\( x_{1},x_{2} \\), then there may NOT exist an \\( x_{0}\\in(x_{1},x_{2}) \\) such that \\( f'(x_{0})=c \\)"
+      ]
+    },
+    {
+      "text": "Let \\( U=\\{(x,y)\\in\\mathbb{R}^{2}:x+y\\le2\\} \\). Define \\( f:U\\rightarrow\\mathbb{R} \\) by \\( f(x,y)=(x-1)^{4}+(y-2)^{4} \\). The minimum value of f over U is",
+      "options": [
+        "0",
+        "\\( \\frac{1}{16} \\)",
+        "\\( \\frac{17}{81} \\)",
+        "\\( \\frac{1}{8} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( P=(a_{ij}) \\) be a \\( 10\\times10 \\) matrix with \\( a_{ij}=\\begin{cases}-\\frac{1}{10} & \\text{if } i\\ne j\\\\ \\frac{9}{10} & \\text{if } i=j\\end{cases} \\). Then rank(P) equals",
+      "options": [
+        "10",
+        "9",
+        "1",
+        "8"
+      ]
+    },
+    {
+      "text": "Let X be a random variable with the distribution function \\( F(x)=\\begin{cases}0&if~x < 0\\\\ \\alpha(1+2x^{2})&if~0\\le x < 1\\\\ 1&if~x\\ge1,\\end{cases} \\) where \\( \\alpha \\) is a real constant. If the median of X is \\( \\frac{1}{\\sqrt{2}}, \\) then the value of \\( \\alpha \\) equals",
+      "options": [
+        "\\( \\frac{1}{3} \\)",
+        "\\( \\frac{1}{2} \\)",
+        "\\( \\frac{1}{4} \\)",
+        "\\( \\frac{1}{6} \\)"
+      ]
+    },
+    {
+      "text": "Let X be a continuous random variable with probability density function \\( f(x)=\\frac{1}{\\sigma x\\sqrt{2\\pi}}e^{-\\frac{1}{2}(\\frac{\\log_{e}x-\\mu}{\\sigma})^{2}}, x > 0, \\) where \\( \\mu\\in\\mathbb{R} \\) \\( \\sigma > 0 \\). If \\( \\log_{e}(\\frac{E(X^{2})}{(E(X))^{2}})=4, \\) then \\( Var(\\log_{e}X) \\) equals",
+      "options": [
+        "2",
+        "4",
+        "16",
+        "64"
+      ]
+    },
+    {
+      "text": "Let X and Y be discrete random variables with joint probability mass function \\( p_{X,Y}(m,n)=\\frac{\\lambda^{n}e^{-\\lambda}}{2^{n}m!(n-m)!}, m=0,...,n, \\) and \\( n=0,1,2,..., \\) where \\( \\lambda \\) is a fixed positive real number. Then which one of the following options is correct?",
+      "options": [
+        "The marginal distribution of X is Poisson with mean \\( \\lambda \\)",
+        "The marginal distribution of Y is Poisson with mean \\( \\lambda \\)",
+        "The conditional distribution of X given \\( Y=3 \\) is Bin \\( (3,\\frac{1}{2}) \\)",
+        "\\( E(Y|X=2)=\\frac{\\lambda}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\), \\( n\\ge2 \\), be a random sample from a \\( N(-\\theta,\\theta) \\) distribution, where \\( \\theta > 0 \\) is an unknown parameter. Then which one of the following options is correct?",
+      "options": [
+        "\\( \\Sigma_{i=1}^{n}X_{i} \\) is a minimal sufficient statistic",
+        "\\( \\Sigma_{i=1}^{n}{X_{i}}^{2} \\) is a minimal sufficient statistic",
+        "\\( (\\frac{1}{n}\\Sigma_{i=1}^{n}X_{i},\\frac{1}{n-1}\\sum_{j=1}^{n}(X_{j}-\\frac{1}{n}\\sum_{i=1}^{n}X_{i})^{2}) \\) is a complete statistic",
+        "\\( -\\frac{1}{n}\\sum_{i=1}^{n}X_{i} \\) is a uniformly minimum variance unbiased estimator of \\( \\theta \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\) be a random sample from a distribution having probability density function \\( f_{\\theta}(x)=\\begin{cases}\\frac{1}{\\theta}e^{-\\frac{x}{\\theta}} & \\text{if } x > 0\\\\ 0 & \\text{otherwise},\\end{cases} \\) where \\( \\theta\\in(0,\\infty) \\) is an unknown parameter. For testing \\( H_{0}:\\theta\\le1 \\) against \\( H_{1}:\\theta > 1 \\), consider the test \\( \\phi(X_{1},X_{2})=\\begin{cases}1 & \\text{if } X_{1} > 1\\\\ 0 & \\text{otherwise.}\\end{cases} \\) Then which one of the following tests has the same power function as \\( \\phi \\)?",
+      "options": [
+        "\\( \\phi_{1}(X_{1},X_{2})=\\begin{cases}\\frac{X_{1}+X_{2}-1}{X_{1}+X_{2}} & \\text{if } X_{1}+X_{2} > 1\\\\ 0 & \\text{otherwise}\\end{cases} \\)",
+        "\\( \\phi_{2}(X_{1},X_{2})=\\begin{cases}\\frac{2X_{1}+2X_{2}-1}{2(X_{1}+X_{2})} & \\text{if } X_{1}+X_{2} > 1\\\\ 0 & \\text{otherwise}\\end{cases} \\)",
+        "\\( \\phi_{3}(X_{1},X_{2})=\\begin{cases}\\frac{3X_{1}+3X_{2}-1}{3(X_{1}+X_{2})} & \\text{if } X_{1}+X_{2} > 1\\\\ 0 & \\text{otherwise}\\end{cases} \\)",
+        "\\( \\phi_{4}(X_{1},X_{2})=\\begin{cases}\\frac{4X_{1}+4X_{2}-1}{4(X_{1}+X_{2})} & \\text{if } X_{1}+X_{2} > 1\\\\ 0 & \\text{otherwise}\\end{cases} \\)"
+      ]
+    },
+    {
+      "text": "Let X, \\( Y_{1} \\), \\( Y_{2} \\) be independent random variables such that X has the probability density function \\( f(x)=\\begin{cases}2e^{-2x} & \\text{if } x\\ge0\\\\ 0 & \\text{otherwise},\\end{cases} \\) and \\( Y_{1} \\) and \\( Y_{2} \\) are identically distributed with probability density function \\( g(x)=\\begin{cases}e^{-x} & \\text{if } x\\ge0\\\\ 0 & \\text{otherwise.}\\end{cases} \\) For \\( i=1,2, \\) let \\( R_{i} \\) denote the rank of \\( Y_{i} \\) among X, \\( Y_{1} \\), \\( Y_{2} \\). Then \\( E(R_{1}+R_{2}) \\) equals",
+      "options": [
+        "\\( \\frac{13}{3} \\)",
+        "\\( \\frac{22}{5} \\)",
+        "\\( \\frac{21}{5} \\)",
+        "\\( \\frac{9}{2} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{5} \\) be i.i.d. random vectors following the bivariate normal distribution with zero mean vector and identity covariance matrix. Define \\( 5\\times2 \\) matrix X as \\( X=(X_{1},X_{2},...,X_{5})^{T}. \\) Further, let \\( W=(W_{ij})=X^{T}X \\) and \\( Z=W_{11}+4W_{12}+4W_{22} \\). Then \\( Var(Z) \\) equals",
+      "options": [
+        "150",
+        "200",
+        "250",
+        "300"
+      ]
+    },
+    {
+      "text": "Consider the simple linear regression model \\( y_{i}=\\alpha+\\beta x_{i}+\\epsilon_{i} \\) \\( i=1,2,...,24 \\) where \\( \\alpha\\in\\mathbb{R} \\) and \\( \\beta\\in\\mathbb{R} \\) are unknown parameters, the errors \\( {\\epsilon_{i}}'s \\) are i.i.d. random variables having \\( N(0,\\sigma^{2}) \\) distribution, where \\( \\sigma > 0 \\) is unknown. Suppose the following summary statistics are obtained from a data set of 24 observations \\( (x_{1},y_{1}),...,(x_{24},y_{24}) \\) \\( S_{xx}=\\sum_{i=1}^{24}(x_{i}-\\overline{x})^{2}=22.82 \\) \\( S_{yy}=\\sum_{i=1}^{24}(y_{i}-\\overline{y})^{2}=43.62 \\) , and \\( S_{xy}=\\sum_{i=1}^{24}(x_{i}-\\overline{x})(y_{i}-\\overline{y})=15.48 \\) where \\( \\overline{x}=\\frac{1}{24}\\Sigma_{i=1}^{24}x_{i} \\) and \\( \\overline{y}=\\frac{1}{24}\\Sigma_{i=1}^{24}y_{i} \\) Then, for testing \\( H_{0}:\\beta=0 \\) against \\( H_{1}:\\beta\\ne0 \\), the value of the F- test statistic based on the least squares estimator of β, whose distribution is \\( F_{1,22} \\), equals (rounded off to two decimal places)",
+      "options": [
+        "2.54",
+        "2.98",
+        "3.17",
+        "6.98"
+      ]
+    },
+    {
+      "text": "Let \\( \\{x_{n}\\}_{n\\ge1} \\) be a sequence defined as \\( x_{n}=1+\\frac{1}{\\sqrt{2}}+\\frac{1}{\\sqrt{3}}+\\cdot\\cdot\\cdot+\\frac{1}{\\sqrt{n}}-2(\\sqrt{n}-1). \\) Then which of the following options is/are correct?",
+      "options": [
+        "The sequence \\( \\{x_{n}\\}_{n\\ge1} \\) is unbounded",
+        "The sequence \\( \\{x_{n}\\}_{n\\ge1} \\) is monotonically decreasing",
+        "The sequence \\( \\{x_{n}\\}_{n\\ge1} \\) is bounded but does not converge",
+        "The sequence \\( \\{x_{n}\\}_{n\\ge1} \\) converges"
+      ]
+    },
+    {
+      "text": "Let \\( \\mathcal{O}=\\{P:P \\) is a \\( 3\\times3 \\) real matrix satisfying \\( P^{T}P=I_{3} \\) and \\( det(P)=1\\}. \\) where \\( I_{3} \\) denotes the identity matrix of order 3. Then which of the following options is/are correct?",
+      "options": [
+        "There exists a \\( P\\in\\mathcal{O} \\) with \\( \\lambda=\\frac{1}{2} \\) as an eigen value",
+        "There exists a \\( P\\in\\mathcal{O} \\) with \\( \\lambda=2 \\) as an eigen value",
+        "If λ is the only real eigen value of \\( P\\in\\mathcal{O} \\), then \\( \\lambda=1 \\)",
+        "There exists a \\( P\\in\\mathcal{O} \\) with \\( \\lambda=-1 \\) as an eigen value"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2}, \\) and \\( X_{3} \\) be independent standard normal random variables, and let \\( Y_{1}=X_{1}-X_{2} \\), \\( Y_{2}=X_{1}+X_{2}-2X_{3} \\) and \\( Y_{3}=X_{1}+X_{2}+X_{3} \\) Then which of the following options is/are correct?",
+      "options": [
+        "\\( Y_{1} \\), \\( Y_{2} \\) and \\( Y_{3} \\) are independently distributed",
+        "\\( Y_{1}^{2}+Y_{2}^{2}+Y_{3}^{2}\\sim\\chi_{3}^{2} \\)",
+        "\\( \\frac{2Y_{3}}{\\sqrt{3Y_{1}^{2}+Y_{2}^{2}}}\\sim t_{2} \\)",
+        "\\( \\frac{3Y_{1}^{2}+2Y_{3}^{2}}{2Y_{2}^{2}}\\sim F_{1,1} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of independent random variables and \\( {X_{n}}^{a.s.}\\rightarrow0 \\) as \\( n\\rightarrow\\infty \\). Then which of the following options is/are necessarily correct?",
+      "options": [
+        "\\( E(X_{n}^{3})\\rightarrow0 \\) as \\( n\\rightarrow\\infty \\)",
+        "\\( X_{n}^{7}\\rightarrow0 \\) \\( n\\rightarrow\\infty \\)",
+        "For any \\( \\epsilon > 0 \\), \\( \\Sigma_{n=1}^{\\infty}Pr(|X_{n}|\\ge\\epsilon) < \\infty \\)",
+        "\\( X_{n}^{2}+X_{n}+5^{a.s.}\\rightarrow5~as~n\\rightarrow\\infty \\)"
+      ]
+    },
+    {
+      "text": "Consider a Markov chain \\( \\{X_{n}:n=1,2,...\\} \\) with state space \\( S=\\{1,2,3\\} \\) and transition probability matrix \\( P=\\begin{pmatrix}0&1/2&1/2\\\\ 1/3&0&2/3\\\\ 2/5&3/5&0\\end{pmatrix}. \\) Define \\( \\pi=(\\frac{18}{67},\\frac{24}{67},\\frac{25}{67}) \\) Which of the following options is/are correct?",
+      "options": [
+        "π is a stationary distribution of P",
+        "\\( \\pi^{T} \\) is an eigen vector of \\( P^{T} \\)",
+        "\\( Pr(X_{3}=1|X_{1}=1)=\\frac{11}{30} \\)",
+        "At least one state is transient"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n} \\) be a random sample from a uniform distribution over the interval \\( (-\\frac{\\theta}{2},\\frac{\\theta}{2}) \\) \\( \\theta > 0 \\) is an unknown parameter. Then which of the following options is/are correct?",
+      "options": [
+        "\\( 2~max\\{X_{1},...,X_{n}\\} \\) is the maximum likelihood estimator of",
+        "\\( (min\\{X_{1},...,X_{n}\\}, max\\{X_{1},...,X_{n}\\}) \\) is a sufficient statistic",
+        "\\( (min\\{X_{1},...,X_{n}\\}, max\\{X_{1},...,X_{n}\\}) \\) is a complete statistic",
+        "\\( \\frac{2(n+1)}{n}max\\{|X_{1}|,...,|X_{n}|\\} \\) is a uniformly minimum variance unbiased estimator of"
+      ]
+    },
+    {
+      "text": "Let \\( X=(X_{1},X_{2},X_{3})^{T} \\) be a 3-dimensional random vector having multivariate normal distribution with mean vector \\( (0,0,0)^{T} \\) and covariance matrix \\( \\Sigma=\\begin{pmatrix}4&0&0\\\\ 0&9&0\\\\ 0&0&4\\end{pmatrix}. \\) Let \\( \\alpha^{T}=(2,0,-1) \\) and \\( \\beta^{T}=(1,1,1) \\). Then which of the following statements is/are correct?",
+      "options": [
+        "\\( E(trace(XX^{T}\\alpha\\alpha^{T}))=20 \\)",
+        "\\( Var(trace(X\\alpha^{T}))=20 \\)",
+        "\\( E(trace(XX^{T}))=17 \\)",
+        "\\( Cov(\\alpha^{T}X,\\beta^{T}X)=3 \\)"
+      ]
+    },
+    {
+      "text": "For \\( Y\\in\\mathbb{R}^{n} \\), \\( X\\in\\mathbb{R}^{n\\times p} \\) and \\( \\beta\\in\\mathbb{R}^{p} \\), consider a regression model \\( Y=X~\\beta+\\epsilon, \\) where e has an n-dimensional multivariate normal distribution with zero mean vector and identity covariance matrix. Let \\( I_{p} \\) denote the identity matrix of order p. For \\( \\lambda > 0 \\), let \\( \\hat{\\beta}_{n}=(X^{T}X+\\lambda I_{p})^{-1}X^{T}Y, \\) be an estimator of . Then which of the following options is/are correct?",
+      "options": [
+        "\\( \\hat{\\beta}_{n} \\) is an unbiased estimator of",
+        "\\( (X^{T}X+\\lambda I_{p}) \\) is a positive definite matrix",
+        "\\( \\hat{\\beta}_{n} \\) has a multivariate normal distribution",
+        "\\( Var(\\hat{\\beta}_{n})=(X^{T}X+\\lambda I_{p})^{-1} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) be defined as \\( f(x,y)=x^{2}y^{2}+8x-4y \\) The number of saddle points of f is (answer in integer)."
+    },
+    {
+      "text": "Let \\( P=\\begin{pmatrix}0&1&1&1&1\\\\ -1&0&1&1&1\\\\ -1&-1&0&1&1\\\\ -1&-1&-1&0&1\\\\ -1&-1&-1&0\\end{pmatrix}, \\) If \\( \\lambda_{1} \\), \\( \\lambda_{2} \\), \\( \\lambda_{3} \\), \\( \\lambda_{4} \\) and \\( \\lambda_{5} \\) are eigen values of \\( P, \\) then \\( \\prod_{i=1}^{5}\\lambda_{i} \\) equals (answer in integer)."
+    },
+    {
+      "text": "Let \\( P=\\begin{pmatrix}2&1\\\\ 1&2\\end{pmatrix} \\) and \\( Q=\\begin{pmatrix}1&1\\\\ -2&4\\end{pmatrix} \\) Then the value of trace \\( (P^{5}+Q^{4}) \\) equals (answer in integer)."
+    },
+    {
+      "text": "The moment generating functions of three independent random variables X, Y and Z are respectively given as \\( M_{\\chi}(t)=\\frac{1}{9}(2+e^{t})^{2} \\) , , teR, \\( M_{Y}(t)=e^{(e^{t}-1)} \\), teR, and \\( M_{Z}(t)=e^{2(e^{t}-1)} \\), t∈R. Then 10 \\( )Pr(X > Y+Z) \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "The service times (in minutes) at two petrol pumps \\( P_{1} \\) and \\( P_{2} \\) follow distributions with probability density functions \\( f_{1}(x)=\\lambda e^{-\\lambda x} \\), \\( x > 0 \\) and f₂(x) = x²xe-x, x  >  0, respectively, where \\( \\lambda > 0 \\) For service, a customer chooses \\( P_{1} \\) or \\( P_{2} \\) randomly with equal probability. Suppose, the probability that the service time for the customer is more than one minute, is \\( 2e^{-2} \\). Then the value of equals (answer in integer)."
+    },
+    {
+      "text": "Let \\( \\{X_{n}\\}_{n\\ge1} \\) be a sequence of independent random variables with \\( Pr(X_{n}=-\\frac{1}{2^{n}})=Pr(X_{n}=\\frac{1}{2^{n}})=\\frac{1}{2}\\forall n\\in\\mathbb{N}. \\) Suppose that \\( \\Sigma_{i=1}^{n}X_{i}\\rightarrow U \\) as \\( n\\rightarrow\\infty \\) n → ∞. Then \\( 6~Pr(U\\le\\frac{2}{3}) \\) equals (answer in integer)."
+    },
+    {
+      "text": "Let be a random sample from a population having the probability \\( X_{1},X_{2},...,X_{7} \\) density function \\( f(x)=\\frac{1}{2}\\lambda^{3}x^{2}e^{-\\lambda x},x > 0 \\) , where \\( \\lambda > 0 \\) is an unknown parameter. Let \\( \\overline{\\lambda} \\) be the maximum likelihood estimator of λ, and \\( E(\\hat{\\lambda}-\\lambda)=\\alpha\\lambda \\) be the corresponding bias, where a is a real constant. Then the value of equals \\( \\frac{1}{a} \\) (answer in integer)."
+    },
+    {
+      "text": "Let \\( X_{1} \\), \\( X_{2} \\) be a random sample from a population having probability density function \\( f_{\\theta}(x)=\\begin{cases}e^{(x-\\theta)}\\\\ 0\\end{cases} \\) if \\( -\\infty < x\\le\\theta \\) otherwise, where \\( \\theta\\in\\mathbb{R} \\) is an unknown parameter. Consider testing \\( H_{0}:\\theta\\ge0 \\) against \\( H_{1}:\\theta < 0 \\) at level \\( \\alpha=0.09 \\). Let \\( \\beta(\\theta) \\) denote the power function of a uniformly most powerful test. Then \\( \\beta(log_{e}0.36) \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\( X\\sim Bin(3,\\theta) \\), where \\( \\theta\\in(0,1) \\) is an unknown parameter. For testing \\( H_{0}:\\frac{1}{4}\\le\\theta\\le\\frac{3}{4} \\) against H₁: \\( \\theta < \\frac{1}{4} \\) or0 \\( \\theta > \\frac{3}{4} \\) consider the test \\( \\phi(x)=\\begin{cases}1&if~x\\in\\{0,3\\}\\\\ 0&if~x\\in\\{1,2\\}.\\end{cases} \\) The size of the test is (rounded off to two decimal places)."
+    },
+    {
+      "text": "\\( Let(X_{1},X_{2},X_{3})^{T} \\) have the following distribution \\( N_{3}((\\begin{matrix}0\\\\ 0\\\\ 0\\end{matrix}),(\\begin{matrix}1&0.4&0\\\\ 0.4&1&0.6\\\\ 0&0.6&1\\end{matrix}) \\) Then the value of the partial correlation coefficient between \\( X_{1} \\) and \\( X_{2} \\) given \\( X_{3} \\) is (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\( (X,Y)^{T} \\) follow a bivariate normal distribution with \\( E(X)=2,E(Y)=3, \\) \\( Var(X)=16 \\), \\( Var(Y)=25, \\) and \\( Cov(X,Y)=14 \\) Then \\( 2\\pi(Pr(X > 2,Y > 3)-\\frac{1}{4}) \\) equals (rounded off to two decimal places)."
+    }
+  ],
+  "answers": [
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "D",
+    "D",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A",
+    "A",
+    [
+      -1,
+      -1
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      0.59,
+      0.61
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      0.98,
+      1.0
+    ],
+    [
+      0.79,
+      0.81
+    ],
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B,D",
+    "C,D",
+    "A,C",
+    "B,C,D",
+    "A,B,C",
+    "B,D",
+    "A,B,C",
+    "B,C",
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      341,
+      341
+    ],
+    [
+      0.42,
+      0.46
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      0.67,
+      0.72
+    ],
+    [
+      0.42,
+      0.46
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      0.75,
+      0.8
+    ]
+  ]
+}

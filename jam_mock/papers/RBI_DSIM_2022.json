@@ -1,0 +1,206 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( X \\) and \\( Y \\) be i.i.d. geometric random variables with parameter \\( p \\) and \\( q=1-p. \\) Let \\( Z=max(X,Y) \\) Find \\( P(Z=n) \\).",
+      "options": [
+        "\\( p^{2}q^{n-1} \\)",
+        "\\( q^{2n-2}p(2-p) \\)",
+        "\\( q^{n-1}p(2-(1+q)q^{n-1}) \\)",
+        "None of these"
+      ]
+    },
+    {
+      "text": "A quadratic equation \\( ax^{2}+bx+c=0 \\) is formed by throwing an ordinary die. Find the probability that the equation will have real roots.",
+      "options": [
+        "\\( \\frac{14}{216} \\)",
+        "\\( \\frac{43}{216} \\)",
+        "\\( \\frac{173}{216} \\)",
+        "\\( \\frac{1}{3} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d. random variables with Binomial \\( (m,p), \\) \\( 0<p<1 \\) Find the UMVUE of \\( (1-p) \\).",
+      "options": [
+        "\\( (1-\\frac{T}{mn}) \\)",
+        "\\( (1-\\frac{T}{n})^{m} \\)",
+        "\\( (\\frac{T}{mn}) \\)",
+        "\\( \\frac{n-T}{mn} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d. r.v.s with \\( U(0,\\theta) \\). The asymptotic distribution of \\( X_{(n)}=max~X_{i} \\) is:",
+      "options": [
+        "Degenerate at",
+        "Exponential",
+        "Normal",
+        "Poisson"
+      ]
+    },
+    {
+      "text": "Which is related to Wishart distribution.",
+      "options": [
+        "It is distribution of sample covariance matrix",
+        "It is generalized distribution of independent x² var",
+        "Both (a) and (b)",
+        "None"
+      ]
+    },
+    {
+      "text": "A random vector X has \\( N_{3}(0,\\Sigma) \\) where \\( \\Sigma=\\begin{bmatrix}1&\\rho&\\rho\\\\ \\rho&1&\\rho\\\\ \\rho&\\rho&1\\end{bmatrix}. \\) Obtain the conditional distribution of \\( X_{1} \\) given \\( (X_{2},X_{3}) \\),",
+      "options": [
+        "\\( N(\\frac{\\rho}{1+\\rho}(X_{2}+X_{3}),\\frac{2\\rho^{2}}{1+\\rho}) \\)",
+        "\\( N(\\rho(X_{2}+X_{3}),1-\\rho^{2}) \\)",
+        "\\( N(\\rho X_{2},1-\\rho^{2}) \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be iid random variables with pdf \\( f(x|\\mu)=\\frac{1}{2}e^{-|x-\\mu|}, \\) Find MLE of \\( \\mu \\).",
+      "options": [
+        "Median of sample",
+        "Mean of sample",
+        "Mode of sample",
+        "None"
+      ]
+    },
+    {
+      "text": "For \\( P=\\begin{bmatrix}0&0.5&0.5\\\\ 1/3&0&2/3\\\\ 0&0&1\\end{bmatrix}, \\) find the stationary distribution.",
+      "options": [
+        "\\( (0,0,1) \\)",
+        "\\( (1/4,1/4,1/2) \\)",
+        "\\( (1/3,1/3,1/3) \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "Let \\( X\\sim U(0,1) \\) and \\( p=P(|X-\\mu|>k\\sigma) \\) Then for \\( 0<p<1, \\) value of k will be less than \"a\". Find \\( a^{2} \\)",
+      "options": [
+        "1/3",
+        "1/2",
+        "1/6",
+        "1/12"
+      ]
+    },
+    {
+      "text": "Let X and Y be i.i.d. exponential with mean \\( \\frac{1}{\\lambda}. \\) The distribution of \\( X-Y \\) is:",
+      "options": [
+        "Laplace",
+        "Exponential",
+        "Normal",
+        "Uniform"
+      ]
+    },
+    {
+      "text": "Let X have exponential distribution with mean \\( \\frac{1}{\\lambda} \\) and \\( P(X\\le1)=P(X>1). \\) Find \\( Var(X) \\)",
+      "options": [
+        "\\( (ln~2)^{2} \\)",
+        "\\( (ln~2)^{-2} \\)",
+        "\\( 2(ln~2)^{-2} \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d. \\( U(0,\\theta) \\) The UMP test for \\( H_{0}:\\theta=\\theta_{0} \\) vs \\( H_{1}:\\theta=\\theta_{1} \\) is given by \\( \\phi(x)=1 \\) if max \\( X_{i}>\\theta_{0}. \\) Find power of the test",
+      "options": [
+        "\\( (\\frac{\\theta_{1}}{\\theta_{0}})^{n} \\)",
+        "\\( 1-(\\frac{\\theta_{1}}{\\theta_{0}})^{n} \\)",
+        "\\( (\\frac{\\theta_{0}}{\\theta_{1}})^{n}(1-\\alpha) \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "Which of the following is not correct?",
+      "options": [
+        "Bhattacharya bound assumes regularity condition",
+        "The UMVUE estimator need not be more efficient than MLE",
+        "The unbiased estimator is not unique",
+        "The uniformly most powerful test is always unique"
+      ]
+    },
+    {
+      "text": "Let \\( X_{1},...,X_{n}\\sim N(\\mu,\\mu). \\) The sufficient statistics for pare:",
+      "options": [
+        "\\( \\sum X_{i} \\)",
+        "\\( \\sum X_{i}^{2} \\)",
+        "Both (a) and (b) jointly",
+        "None"
+      ]
+    },
+    {
+      "text": "\\( TSS=54 \\), \\( SSE=12 \\) Find F-value for variety of wheat. there are 3 variety of Fertilizer and total number of observations is 12.",
+      "options": [
+        "2.5",
+        "4.5",
+        "3.0",
+        "none"
+      ]
+    },
+    {
+      "text": "Let \\( X\\sim Exp(\\theta) \\) Find the median of X.",
+      "options": [
+        "ln 2",
+        "\\( ln~2/\\theta \\)",
+        "\\( 2\\theta \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "For bivariate normal with \\( \\mu_{1}=1 \\) \\( \\mu_{2}=3 \\) \\( \\sigma_{1}^{2}=\\sigma_{2}^{2}=1 \\) \\( \\rho=-0.8 \\), find value of \\( (X-\\mu)^{\\prime}\\Sigma^{-1}(X-\\mu) \\).",
+      "options": [
+        "\\( \\frac{(x_{1}-1)^{2}-1.6(x_{1}-1)(x_{2}-3)+(x_{2}-3)^{2}}{0.36} \\)",
+        "\\( \\frac{(x_{1}-1)^{2}+(x_{2}-3)^{2}}{0.2} \\)",
+        "\\( \\frac{(x_{1}-1)^{2}+(x_{2}-3)^{2}}{0.72} \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "For sample \\( X_{1},...,X_{n}\\sim N(0,\\sigma^{2}) \\) UMP test of \\( H_{0}:\\sigma=\\sigma_{0} \\) vs \\( H_{1}:\\sigma>\\sigma_{0} \\) rejects when \\( \\sum X_{i}^{2}>K. \\) Find K corresponding to level \\( \\alpha. \\)",
+      "options": [
+        "\\( \\sigma_{0}^{2}\\chi_{n,1-\\alpha}^{2} \\)",
+        "\\( \\sigma_{0}^{2}\\chi_{n,\\alpha}^{2} \\)",
+        "\\( \\sigma_{0}^{2}n(1-\\alpha) \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "A writes a letter to B. If B receives it, he always replies. One out of n letters gets lost. Find the probability that B receives the letter.",
+      "options": [
+        "\\( \\frac{n-1}{n} \\)",
+        "\\( \\frac{1}{n} \\)",
+        "\\( \\frac{1}{n+1} \\)",
+        "None"
+      ]
+    },
+    {
+      "text": "A test has 20 questions each with 5 options. If Correct answer gives +5 marks, wrong or blank gives -2. Find the probability that student scores at least 50 marks.",
+      "options": [
+        "\\( \\sum_{k=14}^{20}\\binom{20}{k}(\\frac{1}{5})^{k}(\\frac{4}{5})^{20-k} \\)",
+        "\\( \\sum_{k=13}^{20}\\binom{20}{k}(\\frac{1}{5})^{k}(\\frac{4}{5})^{20-k} \\)",
+        "\\( \\sum_{k=0}^{13}\\binom{20}{k}(\\frac{1}{5})^{k}(\\frac{4}{5})^{20-k} \\)",
+        "None"
+      ]
+    }
+  ],
+  "answers": [
+    "C",
+    "B",
+    "A",
+    "A",
+    "C",
+    "D",
+    "A",
+    "A",
+    "X",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "D",
+    "B",
+    "D",
+    "B",
+    "A",
+    "B"
+  ]
+}

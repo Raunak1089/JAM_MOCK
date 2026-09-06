@@ -1,0 +1,207 @@
+{% if instruction_page == 1 %}
+<article class="instruction-document instruction-page-one">
+  <h2>{{ instruction_data.test_type_name }}: General Instructions during Examination</h2>
+
+  <div class="intro">
+    This is a Mock Test for candidates to familiarize themselves with the {{ instruction_data.test_type_name }} Examination pattern. Candidates are advised to practice with Online Calculator as its functionality will be different from Physical Calculators used.
+  </div>
+
+  <ol>
+    <li>Total duration of examination is <strong>{{ instruction_data.duration_minutes }}</strong> minutes.</li>
+    <li>Calculator is available on top, right hand side of the screen.</li>
+    <li>The clock will be set at the server. The countdown timer at the top right corner of screen will display the remaining time available for you to complete the examination. When the timer reaches zero, the examination will end by itself. You need not terminate the examination or submit your paper.</li>
+    <li>The Question Palette displayed on the right side of screen will show the status of each question using one of the following symbols:
+      <table>
+        <tbody>
+          <tr>
+            <td class="icon-col"><div class="palette-icon box-1">1</div></td>
+            <td>You have NOT visited the question yet.</td>
+          </tr>
+          <tr>
+            <td class="icon-col"><div class="palette-icon box-2">2</div></td>
+            <td>You have NOT answered the question.</td>
+          </tr>
+          <tr>
+            <td class="icon-col"><div class="palette-icon box-3">3</div></td>
+            <td>You have answered the question.</td>
+          </tr>
+          <tr>
+            <td class="icon-col"><div class="palette-icon box-4">4</div></td>
+            <td>You have NOT answered the question, but have marked the question for review.</td>
+          </tr>
+          <tr>
+            <td class="icon-col"><div class="palette-icon box-5">5</div></td>
+            <td>You have answered the question and marked for review. This will be evaluated.</td>
+          </tr>
+        </tbody>
+      </table>
+    </li>
+    <li>You can click on the &gt; arrow which appears to the left of question palette to collapse the question palette thereby maximizing the question window. To view the question palette again, you can click on &lt; which appears on the right side of question window.</li>
+    <li>You can click on
+      <svg class="svg-icon" width="30px" height="30px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(180deg);">
+        <circle cx="32" cy="32" r="30" fill="#3b7bc4"></circle>
+        <path fill="#ffffff" d="M48 30.3L32 15L16 30.3h10.6V49h10.3V30.3z"></path>
+      </svg>
+      to navigate to the bottom and
+      <svg class="svg-icon" width="30px" height="30px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#3b7bc4"></circle>
+        <path fill="#ffffff" d="M48 30.3L32 15L16 30.3h10.6V49h10.3V30.3z"></path>
+      </svg>
+      to navigate to the top of the question area, without scrolling.
+    </li>
+  </ol>
+
+  <div class="section-heading">Navigating to a Question:</div>
+
+  <ol start="7">
+    <li>To answer a question, do the following:
+      <ol type="a">
+        <li>Click on the question number in the Question Palette to go to that question directly.</li>
+        <li>Select the answer for a multiple choice type question and the answer(s) for a multiple select type question. Use the virtual numeric keypad to enter the answer for a numerical type question.</li>
+        <li>Click on <strong>Save &amp; Next</strong> to save your answer for the current question and then go to the next question.</li>
+        <li>Click on <strong>Mark for Review &amp; Next</strong> to save the answer and to mark it for review, and then go to the next question.</li>
+      </ol>
+    </li>
+  </ol>
+
+  <div class="caution">
+    <strong>Caution:</strong> Note that your answer for the current question will not be saved, if you navigate to another question directly by clicking on a question number in the Question Palette without saving the answer.
+  </div>
+
+  <ol start="8">
+    <li>You can also view all the questions by clicking on the <strong>Question Paper</strong> button on the top right corner of the screen. This feature is provided to view the entire question paper at a glance.</li>
+  </ol>
+
+  <div class="section-heading">Answering a Question:</div>
+
+  <ol start="9">
+    <li><u>Procedure for answering a multiple choice question (<strong>MCQ</strong>):</u>
+      <ol type="a">
+        <li>Choose the answer by selecting only one out of the four choices given below the question, by clicking on the radio button placed before the corresponding choice.</li>
+        <li>To deselect your chosen answer, click on the <strong>Clear Response</strong> button.</li>
+        <li>To change your chosen answer, click on the radio button corresponding to another choice.</li>
+        <li>To save your answer, you MUST click on the <strong>Save &amp; Next</strong> button.</li>
+      </ol>
+    </li>
+    <li><u>Procedure for answering a multiple select question (<strong>MSQ</strong>):</u>
+      <ol type="a">
+        <li>Choose the answer by selecting <strong>one or more than one</strong> out of the four choices given below the question, by clicking on the checkbox(es) placed before each of the corresponding choice (s).</li>
+        <li>To deselect your chosen answer(s), click on the checkbox(es) of the selected choice(s) again. To deselect all the selected choices, click on the <strong>Clear Response</strong> button.</li>
+        <li>To change a particular selected choice, deselect this choice and click on the checkbox of another choice.</li>
+        <li>To save your answer, you MUST click on the <strong>Save &amp; Next</strong> button.</li>
+      </ol>
+    </li>
+    <li><u>Procedure for answering a numerical answer type (<strong>NAT</strong>) question:</u>
+      <ol type="a">
+        <li>To enter a number as your answer, use the virtual numerical keypad that appears below the question.</li>
+        <li>A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0' before the decimal point.</li>
+        <li>To clear your answer, click on the <strong>Clear Response</strong> button.</li>
+        <li>To save your answer, you MUST click on the <strong>Save &amp; Next</strong> button.</li>
+      </ol>
+    </li>
+    <li>To mark a question for review, click on the <strong>Mark for Review &amp; Next</strong> button. <em>If an answer is selected (for MCQ and MSQ types) or entered (for NAT) for a question that is</em> <strong>Marked for Review</strong>, <em>that answer will be considered in the evaluation unless the status is modified by the candidate.</em></li>
+    <li>To change your answer to a question that has already been answered, first select that question and then follow the procedure for answering that type of question as described above.</li>
+  </ol>
+
+  <div class="section-heading">Navigating through Sections:</div>
+
+  <ol start="14">
+    <li>Sections in this question paper are displayed on the top bar of the screen. All sections are compulsory.</li>
+    <li>Questions in a section can be viewed by clicking on the name of that section. The section you are currently viewing is highlighted.</li>
+    <li><strong>To select another section, simply click the name of the section on the top bar. You can shuffle between different sections any number of times.</strong></li>
+    <li><strong>When you select a section, you will only be able to see questions in that Section.</strong></li>
+    <li>After clicking the <strong>Save &amp; Next</strong> button for the last question in a section, you will automatically be taken to the first question of the next section in sequence.</li>
+    <li>You can click on
+      <svg class="svg-icon" width="20px" height="20px" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#66a3e0" d="M512 64a448 448 0 1 1 0 896.064A448 448 0 0 1 512 64zm67.2 275.072c33.28 0 60.288-23.104 60.288-57.344s-27.072-57.344-60.288-57.344c-33.28 0-60.16 23.104-60.16 57.344s26.88 57.344 60.16 57.344zM590.912 699.2c0-6.848 2.368-24.64 1.024-34.752l-52.608 60.544c-10.88 11.456-24.512 19.392-30.912 17.28a12.992 12.992 0 0 1-8.256-14.72l87.68-276.992c7.168-35.136-12.544-67.2-54.336-71.296-44.096 0-108.992 44.736-148.48 101.504 0 6.784-1.28 23.68.064 33.792l52.544-60.608c10.88-11.328 23.552-19.328 29.952-17.152a12.8 12.8 0 0 1 7.808 16.128L388.48 728.576c-10.048 32.256 8.96 63.872 55.04 71.04 67.84 0 107.904-43.648 147.456-100.416z"></path>
+      </svg>
+      placed near the section name/subject name, to view the answering status for that section/subject.
+    </li>
+  </ol>
+</article>
+{% elif instruction_page == 2 %}
+<article class="instruction-document instruction-page-two">
+  <h2>Paper-specific Instructions</h2>
+
+  <ol>
+    <li>This test paper has a total of {{ instruction_data.total_questions }} questions carrying {{ instruction_data.total_marks_label }} marks. The entire question paper is divided into {{ instruction_data.section_count_word }} <strong>section{% if instruction_data.section_count != 1 %}s{% endif %}, {{ instruction_data.section_labels_sentence }}</strong>. All sections are compulsory. Questions in each section are of different types.</li>
+
+    {% for section in instruction_data.sections %}
+      <li><strong>Section – {{ section.id }}{% if section.name != 'Section ' ~ section.id %} ({{ section.name }}){% endif %}</strong> contains
+        {% if section.types|length == 1 %}
+          <strong>{{ section.types[0].name }} ({{ section.types[0].code }})</strong>{% if section.types[0].code == 'NAT' %} questions{% endif %}.
+        {% else %}
+          {% for type_info in section.types %}<strong>{{ type_info.name }} ({{ type_info.code }})</strong>{% if not loop.last %}{% if loop.revindex == 2 %} and {% else %}, {% endif %}{% endif %}{% endfor %}.
+        {% endif %}
+        {% for type_info in section.types %}
+          {% if type_info.code == 'MCQ' %}Each MCQ type question has four choices out of which only one choice is the correct answer.
+          {% elif type_info.code == 'MSQ' %}Each MSQ type question has four choices, out of which there may be one or more than one choice(s) that are correct. The candidate gets marks only if all the correct choices are selected and no incorrect choice(s) are selected.
+          {% elif type_info.code == 'NAT' %}For these questions, the answer is a real number which needs to be entered using the virtual numerical keypad on the monitor. No choices will be shown for this type of questions.
+          {% endif %}
+        {% endfor %}
+        This section has {{ section.question_count }} Questions and carry a total of {{ section.total_marks_label }} marks.
+        {% if section.groups|length == 1 %}
+          Questions {{ section.groups[0].range_label }} in this section carry {{ section.groups[0].correct_marks_label }} mark{% if section.groups[0].correct_marks_label != '1' %}s{% endif %} each.
+        {% else %}
+          {% for group in section.groups %}{% if loop.first %}{{ group.range_label }}{% else %}{% if loop.last %} and Questions {% else %}, Questions {% endif %}{{ group.range_label }}{% endif %} carry {{ group.correct_marks_label }} mark{% if group.correct_marks_label != '1' %}s{% endif %} each{% if loop.last %}.{% endif %}{% endfor %}
+        {% endif %}
+      </li>
+    {% endfor %}
+
+    <li>In all sections, questions not answered or not saved will result in zero mark.
+      {% for section in instruction_data.sections %}
+        {% if section.negative_groups %}
+          In <strong>Section – {{ section.id }}</strong>{% if section.types|length == 1 %} ({{ section.types[0].code }}){% endif %}, wrong answer will result in <strong>NEGATIVE</strong> marks.
+          {% for group in section.negative_groups %}For all {{ group.correct_marks_label }} mark{% if group.correct_marks_label != '1' %}s{% endif %} questions, {{ group.deduction_marks_label }} marks will be deducted for each wrong answer.{% if not loop.last %} {% endif %}{% endfor %}
+        {% endif %}
+        {% if section.zero_negative_groups|length == section.groups|length and section.types|length == 1 %}
+          {% if section.types[0].code == 'MSQ' %}In <strong>Section – {{ section.id }}</strong> (MSQ), there is <strong>NO NEGATIVE</strong> and <strong>NO PARTIAL</strong> marking provision.{% else %}There is <strong>NO NEGATIVE</strong> marking in <strong>Section – {{ section.id }}</strong> ({{ section.types[0].code }}).{% endif %}
+        {% elif section.zero_negative_groups %}
+          {% for group in section.zero_negative_groups %}There is <strong>NO NEGATIVE</strong>{% if group.type == 'MSQ' %} and <strong>NO PARTIAL</strong>{% endif %} marking provision for {{ group.range_label }} ({{ group.type }}) in <strong>Section – {{ section.id }}</strong>.{% if not loop.last %} {% endif %}{% endfor %}
+        {% endif %}
+      {% endfor %}
+    </li>
+    <li>A Virtual Scientific Calculator is provided at top right corner on your computer screen. Any other calculators, charts, graph sheets, tables, smart watches, watches, bags, pouches, Bluetooth devices, mobile phones or electronic gadgets are NOT allowed inside the examination hall.</li>
+    <li>You can use the scribble pad provided to you at the examination centre for all your rough work. Write your name and registration number on the scribble pad before using it. A candidate can possess only one scribble pad at any point of time. If the scribble pad gets filled, candidates can ask for another scribble pad, after returning the previous one to the invigilator. The scribble pad MUST be returned to the invigilators after the end of the examination.</li>
+    <li>Some useful data/notation required for your paper can be viewed by clicking on the Useful Data link that appears on top right hand side of the screen. The same information is also given below for your convenience.</li>
+  </ol>
+
+  <table>
+    <thead>
+      <tr><th colspan="2">Special Instructions / Useful Data</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="symbol-col">\( \mathbb{N} \)</td><td class="desc-col">The set of positive integers</td></tr>
+      <tr><td>\( \mathbb{R} \)</td><td>The set of real numbers</td></tr>
+      <tr><td>\( \mathbb{R}^n \)</td><td>\( \{(x_1, x_2, \dots, x_n) : x_i \in \mathbb{R}, i = 1, 2, \dots, n\} \)</td></tr>
+      <tr><td>\( \ln x \)</td><td>Natural logarithm of \( x \)</td></tr>
+      <tr><td>\( P(E) \)</td><td>Probability of event \( E \)</td></tr>
+      <tr><td>\( P(E \mid F) \)</td><td>Conditional probability of event \( E \) given the occurrence of event \( F \)</td></tr>
+      <tr><td>\( E(X) \)</td><td>Expectation of a random variable \( X \)</td></tr>
+      <tr><td>\( \text{Var}(X) \)</td><td>Variance of a random variable \( X \)</td></tr>
+      <tr><td>\( \text{Cov}(X, Y) \)</td><td>Covariance between the random variables \( X \) and \( Y \)</td></tr>
+      <tr><td>\( \text{Bin}(n, p) \)</td><td>Binomial distribution with parameters \( n \) and \( p \); \( n \in \mathbb{N}, 0 < p < 1 \)</td></tr>
+      <tr><td>\( \text{Poisson}(\lambda) \)</td><td>Poisson distribution with mean \( \lambda \); \( \lambda > 0 \)</td></tr>
+      <tr><td>\( U(a, b) \)</td><td>Continuous uniform distribution on the interval \( (a, b) \); \( a < b, a, b \in \mathbb{R} \)</td></tr>
+      <tr><td>\( \text{Exp}(\lambda) \)</td><td>Exponential distribution with mean \( 1/\lambda \); \( \lambda > 0 \)</td></tr>
+      <tr><td>\( N(\mu, \sigma^2) \)</td><td>Normal distribution with mean \( \mu \) and variance \( \sigma^2 \); \( \mu \in \mathbb{R}, \sigma > 0 \)</td></tr>
+      <tr><td>\( N_2(\mu_1, \mu_2, \sigma_1^2, \sigma_2^2, \rho) \)</td><td>Bivariate normal distribution with means \( \mu_1, \mu_2 \), variances \( \sigma_1^2, \sigma_2^2 \) <br> and correlation \( \rho \); \( \mu_1 \in \mathbb{R}, \mu_2 \in \mathbb{R}, \sigma_1 > 0, \sigma_2 > 0, -1 < \rho < 1 \)</td></tr>
+      <tr><td>\( \Phi(\cdot) \)</td><td>The cumulative distribution function of the \( N(0, 1) \) random variable</td></tr>
+      <tr><td>\( \chi_n^2 \)</td><td>Central chi-square distribution with \( n \) degrees of freedom</td></tr>
+      <tr><td>\( t_n \)</td><td>Central Student's \( t \) distribution with \( n \) degrees of freedom</td></tr>
+      <tr><td>\( F_{m,n} \)</td><td>Central \( F \) distribution with \( m \) and \( n \) degrees of freedom</td></tr>
+      <tr><td>\( \chi_{n,\alpha}^2 \)</td><td>A constant such that \( P(X > \chi_{n,\alpha}^2) = \alpha \), where \( X \sim \chi_n^2, \alpha \in (0,1) \)</td></tr>
+      <tr><td>\( t_{n,\alpha} \)</td><td>A constant such that \( P(X > t_{n,\alpha}) = \alpha \), where \( X \sim t_n, \alpha \in (0,1) \)</td></tr>
+      <tr><td>\( \xrightarrow{d} \)</td><td>Convergence in distribution</td></tr>
+      <tr><td>\( \xrightarrow{p} \)</td><td>Convergence in probability</td></tr>
+      <tr><td>i.i.d.</td><td>Independent and identically distributed</td></tr>
+      <tr><td>Stirling's<br>approximation</td><td>\( \Gamma(x+1) \approx \left(\frac{x}{e}\right)^x \sqrt{2\pi x} \) as \( x \to \infty \), where \( \Gamma \) is the Gamma function</td></tr>
+      <tr><td>\( \lfloor x \rfloor \)</td><td>Greatest integer smaller than or equal to \( x \)</td></tr>
+      <tr><td>\( \text{dim}(V) \)</td><td>Dimension of the vector space \( V \)</td></tr>
+      <tr><td>\( \text{rank}(A) \)</td><td>Rank of the matrix \( A \)</td></tr>
+      <tr><td>\( A^T \)</td><td>Transpose of the matrix \( A \)</td></tr>
+      <tr><td>\( f^\prime \)</td><td>Derivative of the function \( f \)</td></tr>
+    </tbody>
+  </table>
+</article>
+{% endif %}

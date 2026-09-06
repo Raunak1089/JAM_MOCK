@@ -1,0 +1,34 @@
+{% extends 'jam_mock/student_portal_base.html' %}
+{% block title %}Student Login | Mercury{% endblock %}
+{% block content %}
+  <section class="auth-layout">
+    <aside class="auth-aside">
+      <div>
+        <p class="eyebrow">Student portal</p>
+        <h1>Pick up where you left off.</h1>
+        <p>Open assigned tests, resume saved work, and return to completed papers from one dashboard.</p>
+      </div>
+      <span class="aside-mark">Mercury Mock Test Series</span>
+    </aside>
+    <div class="auth-panel">
+      <h2>Welcome back</h2>
+      <p class="subtext">Use your permanent student account password.</p>
+      {% if error %}<div class="form-message show error" role="alert">{{ error }}</div>{% endif %}
+      <form method="POST" action="{{ url_for('jam_student_login') }}">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" value="{{ email or '' }}" autocomplete="email" required autofocus>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="primary-button" type="submit">Log in <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <div class="auth-links">
+        <a href="{{ url_for('jam_student_forgot_password') }}">Forgot password?</a>
+        <a href="{{ url_for('jam_student_register') }}">Create an account</a>
+      </div>
+    </div>
+  </section>
+{% endblock %}

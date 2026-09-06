@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Consider the \\( 2\\times2 \\) matrix \\( M=\\begin{pmatrix}1&1\\\\ 1&0\\end{pmatrix}\\in M_{2}(\\mathbb{R}). \\) If the eighth power of M satisfies \\( M^{8}\\begin{pmatrix}1\\\\ 0\\end{pmatrix}=\\begin{pmatrix}x\\\\ y\\end{pmatrix} \\) then the value of x is",
+      "options": [
+        "21",
+        "22",
+        "34",
+        "35"
+      ]
+    },
+    {
+      "text": "The rank of the \\( 4\\times6 \\) matrix \\( \\begin{pmatrix}1&1&1&0&0&0\\\\ 1&0&0&1&1&0\\\\ 0&1&0&1&0&1\\\\ 0&0&1&0&1&1\\end{pmatrix} \\) with entries in \\( \\mathbb{R} \\), is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "text": "Let V be the real vector space consisting of all polynomials in one variable with real coefficients and having degree at most 6, together with the zero polynomial. Then which one of the following is true?",
+      "options": [
+        "\\( \\{f\\in V:f(1/2)\\notin\\mathbb{Q}\\} \\) is a subspace of V.",
+        "\\( \\{f\\in V:f(1/2)=1\\} \\) is a subspace of V.",
+        "\\( \\{f\\in V:f(1/2)=f(1)\\} \\) is a subspace of V.",
+        "\\( \\{f\\in V:f^{\\prime}(1/2)=1\\} \\) is a subspace of V."
+      ]
+    },
+    {
+      "text": "Let G be a group of order 2022. Let H and K be subgroups of G of order 337 and 674, respectively. If \\( H\\cup K \\) is also a subgroup of G, then which one of the following is FALSE?",
+      "options": [
+        "H is a normal subgroup of \\( H\\cup K \\).",
+        "The order of \\( H\\cup K \\) is 1011.",
+        "The order of \\( H\\cup K \\) is 674.",
+        "K is a normal subgroup of \\( H\\cup K \\)."
+      ]
+    },
+    {
+      "text": "The radius of convergence of the power series \\( \\sum_{n=1}^{\\infty}(\\frac{n^{3}}{4^{n}})x^{5n} \\) is",
+      "options": [
+        "4",
+        "\\( \\sqrt[5]{4} \\)",
+        "\\( \\frac{1}{4} \\)",
+        "\\( \\frac{1}{\\sqrt[5]{4}} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( (x_{n}) \\) and \\( (y_{n}) \\) be sequences of real numbers defined by \\( x_{1}=1 \\), \\( y_{1}=\\frac{1}{2}, \\) \\( x_{n+1}=\\frac{x_{n}+y_{n}}{2}, \\) and \\( y_{n+1}=\\sqrt{x_{n}y_{n}} \\) for all \\( n\\in\\mathbb{N}. \\) Then which one of the following is true?",
+      "options": [
+        "\\( (x_{n}) \\) is convergent, but \\( (y_{n}) \\) is not convergent.",
+        "\\( (x_{n}) \\) is not convergent, but \\( (y_{n}) \\) is convergent.",
+        "Both \\( (x_{n}) \\) and \\( (y_{n}) \\) are convergent and \\( \\lim_{n\\rightarrow\\infty}x_{n} > \\lim_{n\\rightarrow\\infty}y_{n} \\) .",
+        "Both \\( (x_{n}) \\) and \\( (y_{n}) \\) are convergent and \\( \\lim_{n\\rightarrow\\infty}x_{n}=\\lim_{n\\rightarrow\\infty}y_{n} \\)"
+      ]
+    },
+    {
+      "text": "Suppose \\( a_{n}=\\frac{3^{n}+3}{5^{n}-5} \\) and \\( b_{n}=\\frac{1}{(1+n^{2})^{\\frac{1}{4}}} \\) for \\( n=2,3,4,.... \\) Then which one of the following is true?",
+      "options": [
+        "\\( \\Sigma_{n=2}^{\\infty}a_{n} \\) is convergent and \\( \\Sigma_{n=2}^{\\infty}b_{n} \\) is convergent.",
+        "\\( \\Sigma_{n=2}^{\\infty}a_{n} \\) is convergent and \\( \\Sigma_{n=2}^{\\infty}b_{n} \\) is divergent.",
+        "\\( \\Sigma_{n=2}^{\\infty}a_{n} \\) is divergent and \\( \\Sigma_{n=2}^{\\infty}b_{n} \\) is convergent.",
+        "\\( \\Sigma_{n=2}^{\\infty}a_{n} \\) is divergent and \\( \\Sigma_{n=2}^{\\infty}b_{n} \\) is divergent."
+      ]
+    },
+    {
+      "text": "Consider the series \\( \\sum_{n=1}^{\\infty}\\frac{1}{n^{m}(1+\\frac{1}{n^{p}})} \\) where m and p are real numbers. Under which of the following conditions does the above series converge?",
+      "options": [
+        "\\( m > 1 \\)",
+        "\\( 0 < m < 1 \\) and \\( p > 1. \\)",
+        "\\( 0 < m\\le1 \\) and \\( 0\\le p\\le1 \\)",
+        "\\( m=1 \\) and \\( p > 1. \\)"
+      ]
+    },
+    {
+      "text": "Let c be a positive real number and let \\( u:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) be defined by \\( u(x,t)=\\frac{1}{2c}\\int_{x-ct}^{x+ct}e^{s^{2}}ds~for(x,t)\\in\\mathbb{R}^{2}.. \\) Then which one of the following is true?",
+      "options": [
+        "\\( \\frac{\\partial^{2}u}{\\partial t^{2}}=c^{2}\\frac{\\partial^{2}u}{\\partial x^{2}} \\) on \\( \\mathbb{R}^{2} \\)",
+        "\\( \\frac{\\partial u}{\\partial t}=c^{2}\\frac{\\partial^{2}u}{\\partial x^{2}} \\) on \\( \\mathbb{R}^{2}. \\)",
+        "\\( \\frac{\\partial u}{\\partial t}\\frac{\\partial u}{\\partial x}=0 \\) on \\( \\mathbb{R}^{2}. \\)",
+        "\\( \\frac{\\partial^{2}u}{\\partial t\\partial x}=0 \\) on \\( \\mathbb{R}^{2}. \\)"
+      ]
+    },
+    {
+      "text": "Let \\( \\theta\\in(\\frac{\\pi}{4},\\frac{\\pi}{2}) \\) Consider the functions \\( u:\\mathbb{R}^{2}-\\{(0,0)\\} \\rightarrow\\mathbb{R} \\) and \\( v:\\mathbb{R}^{2}-\\{(0,0)\\} \\rightarrow\\mathbb{R} \\) given by \\( u(x,y)=x-\\frac{x}{x^{2}+y^{2}} \\) and \\( v(x,y)=y+\\frac{y}{x^{2}+y^{2}}. \\) The value of the determinant \\( \\begin{bmatrix}\\frac{\\partial u}{\\partial x}&\\frac{\\partial u}{\\partial y}\\\\ \\frac{\\partial v}{\\partial x}&\\frac{\\partial v}{\\partial y}\\end{bmatrix} \\) at the point \\( (\\cos~\\theta,\\sin~\\theta) \\) is equal to",
+      "options": [
+        "\\( 4~\\sin~\\theta. \\)",
+        "\\( 4~\\cos~\\theta \\)",
+        "\\( 4~\\sin^{2}\\theta. \\)",
+        "\\( 4~\\cos^{2}\\theta \\)"
+      ]
+    },
+    {
+      "text": "Consider the open rectangle \\( G=\\{(s,t)\\in\\mathbb{R}^{2}: 0 < s < 1 \\text{ and } 0 < t < 1\\} \\) and the map \\( T:G\\rightarrow\\mathbb{R}^{2} \\) given by \\( T(s,t)=(\\frac{\\pi s(1-t)}{2},\\frac{\\pi(1-s)}{2}) \\) for \\( (s,t)\\in G \\) Then the area of the image \\( T(G) \\) of the map T is equal to",
+      "options": [
+        "\\( \\frac{\\pi}{4} \\)",
+        "\\( \\frac{\\pi^{2}}{4} \\)",
+        "\\( \\frac{\\pi^{2}}{8} \\)",
+        "1"
+      ]
+    },
+    {
+      "text": "Let T denote the sum of the convergent series \\( 1-\\frac{1}{2}+\\frac{1}{3}-\\frac{1}{4}+\\frac{1}{5}-\\frac{1}{6}+\\cdot\\cdot\\cdot+\\frac{(-1)^{n+1}}{n}+\\cdot\\cdot\\cdot \\) and let S denote the sum of the convergent series \\( 1-\\frac{1}{2}-\\frac{1}{4}+\\frac{1}{3}-\\frac{1}{6}-\\frac{1}{8}+\\frac{1}{5}-\\frac{1}{10}-\\frac{1}{12}+\\cdot\\cdot\\cdot=\\sum_{n=1}^{\\infty}a_{n}, \\) where \\( a_{3m-2}=\\frac{1}{2m-1} \\) \\( a_{3m-1}=\\frac{-1}{4m-2} \\) and \\( a_{3m}=\\frac{-1}{4m} \\) for \\( m\\in\\mathbb{N} \\) Then which one of the following is true?",
+      "options": [
+        "\\( T=S \\) and \\( S\\ne0. \\)",
+        "\\( 2T=S \\) and \\( S\\ne0. \\)",
+        "\\( T=2S \\) and \\( S\\ne0 \\)",
+        "\\( T=S=0. \\)"
+      ]
+    },
+    {
+      "text": "Let \\( u: \\mathbb{R} \\rightarrow \\mathbb{R} \\) be a twice continuously differentiable function such that \\( u(0) > 0 \\) and \\( u^{\\prime}(0) > 0 \\) Suppose u satisfies \\( u^{\\prime\\prime}(x)=\\frac{u(x)}{1+x^{2}} \\) for all \\( x \\in \\mathbb{R}. \\) Consider the following two statements:\nI. The function \\( uu^{\\prime} \\) is monotonically increasing on \\( [0,\\infty) \\) .\nII. The function u is monotonically increasing on \\( [0,\\infty) \\)\nThen which one of the following is correct?",
+      "options": [
+        "Both I and II are false.",
+        "Both I and II are true.",
+        "I is true, but II is false.",
+        "I is false, but II is true."
+      ]
+    },
+    {
+      "text": "The value of \\( \\lim_{n\\rightarrow\\infty}\\sum_{k=2}^{n}\\frac{\\sqrt{n+1}-\\sqrt{n}}{k(\\ln~k)^{2}} \\) is equal to",
+      "options": [
+        "\\( \\infty \\)",
+        "1",
+        "e",
+        "0"
+      ]
+    },
+    {
+      "text": "For \\( t\\in\\mathbb{R}, \\) let [t] denote the greatest integer less than or equal to t. Define functions \\( h:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) and \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) by \\( h(x,y)=\\begin{cases}\\frac{-1}{x^{2}-y}&if~x^{2}\\ne y,\\\\ 0&if~x^{2}=y\\end{cases} \\) and \\( g(x)=\\begin{cases}\\frac{\\sin~x}{x}&if~x\\ne0,\\\\ 0&if~x=0.\\end{cases} \\) Then which one of the following is FALSE?",
+      "options": [
+        "\\( \\lim_{(x,y)\\rightarrow(\\sqrt{2},\\pi)}\\cos(\\frac{x^{2}y}{x^{2}+1})=\\frac{-1}{2}. \\)",
+        "\\( \\lim_{(x,y)\\rightarrow(\\sqrt{2},2)}e^{h(x,y)}=0. \\)",
+        "\\( \\lim_{(x,y)\\rightarrow(e,e)}\\ln(x^{y-[y]})=e-2 \\)",
+        "\\( \\lim_{(x,y)\\rightarrow(0,0)}e^{2y}g(x)=1 \\)"
+      ]
+    },
+    {
+      "text": "Let \\( P\\in M_{4}(\\mathbb{R}) \\) be such that \\( P^{4} \\) is the zero matrix, but \\( P^{3} \\) is a nonzero matrix. Then which one of the following is FALSE?",
+      "options": [
+        "For every nonzero vector \\( v\\in\\mathbb{R}^{4} \\), the subset \\( \\{v,Pv,P^{2}v,P^{3}v\\} \\) of the real vector space \\( \\mathbb{R}^{4} \\) is linearly independent.",
+        "The rank of \\( P^{k} \\) is \\( 4-k \\) for every \\( k\\in\\{1,2,3,4\\}. \\)",
+        "0 is an eigenvalue of P.",
+        "If \\( Q\\in M_{4}(\\mathbb{R}) \\) is such that \\( Q^{4} \\) is the zero matrix, but \\( Q^{3} \\) is a nonzero matrix, then there exists a nonsingular matrix \\( S\\in M_{4}(\\mathbb{R}) \\) such that \\( S^{-1}QS=P \\)"
+      ]
+    },
+    {
+      "text": "For \\( X,Y\\in M_{2}(\\mathbb{R}) \\), define \\( (X,Y)=XY-YX. \\) Let \\( 0\\in M_{2}(\\mathbb{R}) \\) denote the zero matrix. Consider the two statements:\n\\( P:(X,(Y,Z))+(Y,(Z,X))+(Z,(X,Y))=0 \\) for all X, Y \\( ,Z\\in M_{2}(\\mathbb{R}) \\).\n\\( Q:(X,(Y,Z))=((X,Y),Z) \\) for all X, Y \\( ,Z\\in M_{2}(\\mathbb{R}). \\)\nThen which one of the following is correct?",
+      "options": [
+        "Both P and Q are true.",
+        "P is true, but Q is false.",
+        "P is false, but Q is true.",
+        "Both P and Q are false."
+      ]
+    },
+    {
+      "text": "Consider the system of linear equations\n\\( x+y+t=4, \\)\n\\( 2x-4t=7 \\)\n\\( x+y+z=5 \\)\n\\( x-3y-z-10t=\\lambda \\)\nwhere x, y, z, t are variables and \\( \\lambda \\) is a constant. Then which one of the following is true?",
+      "options": [
+        "If \\( \\lambda=1 \\), then the system has a unique solution.",
+        "If \\( \\lambda=2 \\), then the system has infinitely many solutions.",
+        "If \\( \\lambda=1 \\), then the system has infinitely many solutions.",
+        "If \\( \\lambda=2, \\) then the system has a unique solution."
+      ]
+    },
+    {
+      "text": "Consider the group \\( (\\mathbb{Q},+) \\) and its subgroup \\( (\\mathbb{Z},+) \\). For the quotient group \\( \\mathbb{Q}/\\mathbb{Z}, \\) which one of the following is FALSE?",
+      "options": [
+        "\\( \\mathbb{Q}/\\mathbb{Z} \\) contains a subgroup isomorphic to \\( (\\mathbb{Z},+). \\)",
+        "There is exactly one group homomorphism from \\( \\mathbb{Q}/\\mathbb{Z} \\) to \\( (\\mathbb{Q},+) \\).",
+        "For all \\( n\\in\\mathbb{N}, \\) there exists \\( g\\in\\mathbb{Q}/\\mathbb{Z} \\) such that the order of g is n.",
+        "\\( \\mathbb{Q}/\\mathbb{Z} \\) is not a cyclic group."
+      ]
+    },
+    {
+      "text": "For \\( P\\in M_{5}(\\mathbb{R}) \\) and i \\( ,j\\in\\{1,2,...,5\\} \\), let \\( p_{ij} \\) denote the \\( (i,j)^{th} \\) entry of P. Let \\( S=\\{P\\in M_{5}(\\mathbb{R}): p_{ij}=p_{rs} \\text{ for } i, j,r ,s\\in\\{1,2,...,5\\} \\text{ with } i+r=j+s\\} \\) Then which one of the following is FALSE?",
+      "options": [
+        "S is a subspace of the vector space over \\( \\mathbb{R} \\) of all \\( 5\\times5 \\) symmetric matrices.",
+        "The dimension of S over \\( \\mathbb{R} \\) is 5.",
+        "The dimension of S over \\( \\mathbb{R} \\) is 11.",
+        "If \\( P\\in S \\) and all the entries of P are integers, then 5 divides the sum of all the diagonal entries of P."
+      ]
+    },
+    {
+      "text": "On the open interval \\( (-c,c) \\) where c is a positive real number, \\( y(x) \\) is an infinitely differentiable solution of the differential equation \\( \\frac{dy}{dx}=y^{2}-1+\\cos~x, \\) with the initial condition \\( y(0)=0 \\) Then which one of the following is correct?",
+      "options": [
+        "\\( y(x) \\) has a local maximum at the origin.",
+        "\\( y(x) \\) has a local minimum at the origin.",
+        "\\( y(x) \\) is strictly increasing on the open interval \\( (-\\delta,\\delta) \\) for some positive real number \\( \\delta \\).",
+        "\\( y(x) \\) is strictly decreasing on the open interval \\( (-\\delta,\\delta) \\) for some positive real number \\( \\delta \\)."
+      ]
+    },
+    {
+      "text": "Let \\( H:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be the function given by \\( H(x)=\\frac{1}{2}(e^{x}+e^{-x}) \\) for \\( x\\in\\mathbb{R} \\) Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be defined by \\( f(x)=\\int_{0}^{\\pi}H(x~\\sin~\\theta)d\\theta \\) for \\( x\\in\\mathbb{R}. \\) Then which one of the following is true?",
+      "options": [
+        "\\( xf^{\\prime\\prime}(x)+f^{\\prime}(x)+xf(x)=0 \\) for all \\( x\\in\\mathbb{R}. \\)",
+        "\\( xf^{\\prime\\prime}(x)-f^{\\prime}(x)+xf(x)=0 \\) for all \\( x\\in\\mathbb{R}. \\)",
+        "\\( xf^{\\prime\\prime}(x)+f^{\\prime}(x)-xf(x)=0 \\) for all \\( x\\in\\mathbb{R}. \\)",
+        "\\( xf^{\\prime\\prime}(x)-f^{\\prime}(x)-xf(x)=0 \\) for all \\( x\\in\\mathbb{R}. \\)"
+      ]
+    },
+    {
+      "text": "Consider the differential equation \\( y^{\\prime\\prime}+ay^{\\prime}+y=\\sin~x \\) for \\( x\\in\\mathbb{R} \\). (**) Then which one of the following is true?",
+      "options": [
+        "If \\( a=0 \\) then all the solutions of (**) are unbounded over \\( \\mathbb{R} \\).",
+        "If \\( a=1 \\), then all the solutions of (**) are unbounded over \\( (0,\\infty) \\).",
+        "If \\( a=1 \\) then all the solutions of (**) tend to zero as \\( x\\rightarrow\\infty \\)",
+        "If \\( a=2 \\) then all the solutions of (**) are bounded over \\( (-\\infty, 0). \\)"
+      ]
+    },
+    {
+      "text": "For \\( g\\in\\mathbb{Z} \\) let \\( \\overline{g}\\in\\mathbb{Z}_{37} \\) denote the residue class of g modulo 37. Consider the group \\( U_{37}=\\{\\overline{g}\\in\\mathbb{Z}_{37}:1\\le g\\le 37 \\text{ with } gcd(g,37)=1\\} \\) with respect to multiplication modulo 37. Then which one of the following is FALSE?",
+      "options": [
+        "The set \\( \\{\\overline{g}\\in U_{37}: \\overline{g}=(\\overline{g})^{-1}\\} \\) contains exactly 2 elements.",
+        "The order of the element \\( \\overline{10} \\) in \\( U_{37} \\) is 36.",
+        "There is exactly one group homomorphism from \\( U_{37} \\) to \\( (\\mathbb{Q},+). \\)",
+        "There is exactly one group homomorphism from \\( U_{37} \\) to \\( (\\mathbb{Z},+). \\)"
+      ]
+    },
+    {
+      "text": "For some real number c with \\( 0 < c < 1 \\) let \\( \\phi:(1-c,1+c)\\rightarrow(0,\\infty) \\) be a differentiable function such that \\( \\phi(1)=1 \\) and \\( y=\\phi(x) \\) is a solution of the differential equation \\( (x^{2}+y^{2})dx-4xy~dy=0 \\). Then which one of the following is true?",
+      "options": [
+        "\\( (3(\\phi(x))^{2}+x^{2})^{2}=4x. \\)",
+        "\\( (3(\\phi(x))^{2}-x^{2})^{2}=4x \\).",
+        "\\( (3(\\phi(x))^{2}+x^{2})^{2}=4\\phi(x) \\) .",
+        "\\( (3(\\phi(x))^{2}-x^{2})^{2}=4\\phi(x) \\) ."
+      ]
+    },
+    {
+      "text": "For a \\( 4\\times4 \\) matrix \\( M\\in M_{4}(\\mathbb{C}) \\), let \\( \\overline{M} \\) denote the matrix obtained from M by replacing each entry of M by its complex conjugate. Consider the real vector space \\( H=\\{M\\in M_{4}(\\mathbb{C}):M^{\\top}=\\overline{M}\\} \\) where \\( M^{\\top} \\) denotes the transpose of M. The dimension of H as a vector space over \\( \\mathbb{R} \\) is equal to",
+      "options": [
+        "6",
+        "16",
+        "15",
+        "12"
+      ]
+    },
+    {
+      "text": "Let a, b be positive real numbers such that \\( a < b \\). Given that \\( \\lim_{N\\rightarrow\\infty}\\int_{0}^{N}e^{-t^{2}}dt=\\frac{\\sqrt{\\pi}}{2}, \\) the value of \\( \\lim_{N\\rightarrow\\infty}\\int_{0}^{N}\\frac{1}{t^{2}}(e^{-at^{2}}-e^{-bt^{2}})dt \\) is equal to",
+      "options": [
+        "\\( \\sqrt{\\pi}(\\sqrt{a}-\\sqrt{b}). \\)",
+        "\\( \\sqrt{\\pi}(\\sqrt{a}+\\sqrt{b}) \\)",
+        "\\( -\\sqrt{\\pi}(\\sqrt{a}+\\sqrt{b}). \\)",
+        "\\( \\sqrt{\\pi}(\\sqrt{b}-\\sqrt{a}) \\)"
+      ]
+    },
+    {
+      "text": "For \\( -1\\le x\\le1, \\) if \\( f(x) \\) is the sum of the convergent power series \\( x+\\frac{x^{2}}{2^{2}}+\\frac{x^{3}}{3^{2}}+\\cdot\\cdot\\cdot+\\frac{x^{n}}{n^{2}}+\\cdot\\cdot\\cdot \\) then \\( f(\\frac{1}{2}) \\) is equal to",
+      "options": [
+        "\\( \\frac{1}{2}\\int_{0}^{\\frac{1}{2}}\\frac{\\ln(1-t)}{t}dt. \\)",
+        "\\( -\\int_{0}^{\\frac{1}{2}}\\frac{\\ln(1-t)}{t}dt. \\)",
+        "\\( \\frac{1}{2}\\int_{0}^{\\frac{1}{2}}t~\\ln(1+t)dt. \\)",
+        "\\( \\int_{0}^{\\frac{1}{2}}t~\\ln(1-t)dt. \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\) and \\( x\\in[1,\\infty) \\) let \\( f_{n}(x)=\\int_{0}^{\\pi}(x^{2}+(\\cos~\\theta)\\sqrt{x^{2}-1})^{n}d\\theta. \\) Then which one of the following is true?",
+      "options": [
+        "\\( f_{n}(x) \\) is not a polynomial in x if n is odd and \\( n\\ge3 \\).",
+        "\\( f_{n}(x) \\) is not a polynomial in x if n is even and \\( n\\ge4 \\).",
+        "\\( f_{n}(x) \\) is a polynomial in x for all \\( n\\in\\mathbb{N} \\)",
+        "\\( f_{n}(x) \\) is not a polynomial in x for any \\( n\\ge3 \\)."
+      ]
+    },
+    {
+      "text": "Let P be a \\( 3\\times3 \\) real matrix having eigenvalues \\( \\lambda_{1}=0, \\) \\( \\lambda_{2}=1 \\) and \\( \\lambda_{3}=-1 \\). Further \\( v_{1}=\\begin{pmatrix}1\\\\ 0\\\\ 0\\end{pmatrix} \\) \\( v_{2}=\\begin{pmatrix}1\\\\ 1\\\\ 0\\end{pmatrix} \\) and \\( v_{3}=\\begin{pmatrix}1\\\\ 0\\\\ 1\\end{pmatrix} \\) are eigenvectors of the matrix P corresponding to the eigenvalues \\( \\lambda_{1} \\) \\( \\lambda_{2} \\) and \\( \\lambda_{3} \\), respectively. Then the entry in the first row and the third column of P is",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    },
+    {
+      "text": "Let (-c, c) be the largest open interval in \\( \\mathbb{R} \\) (where c is either a positive real number or \\( c=\\infty \\)) on which the solution \\( y(x) \\) of the differential equation \\( \\frac{dy}{dx}=x^{2}+y^{2}+1 \\) with initial condition \\( y(0)=0 \\) exists and is unique. Then which of the following is/are true?",
+      "options": [
+        "\\( y(x) \\) is an odd function on (-c, c).",
+        "\\( y(x) \\) is an even function on (-c, c)",
+        "\\( (y(x))^{2} \\) has a local minimum at 0.",
+        "\\( (y(x))^{2} \\) has a local maximum at 0."
+      ]
+    },
+    {
+      "text": "Let S be the set of all continuous functions \\( f:[-1,1]\\rightarrow\\mathbb{R} \\) satisfying the following three conditions:\n(i) f is infinitely differentiable on the open interval (-1, 1),\n(ii) the Taylor series \\( f(0)+f^{\\prime}(0)x+\\frac{f^{\\prime\\prime}(0)}{2!}x^{2}+\\cdot\\cdot\\cdot \\) of f at 0 converges to \\( f(x) \\) for each \\( x\\in(-1,1) \\) ,\n(iii) \\( f(\\frac{1}{n})=0 \\) for all \\( n\\in\\mathbb{N}. \\)\nThen which of the following is/are true?",
+      "options": [
+        "\\( f(0)=0 \\) for every \\( f\\in S. \\)",
+        "\\( f^{\\prime}(\\frac{1}{2})=0 \\) for every \\( f\\in S \\)",
+        "There exists \\( f\\in S \\) such that \\( f^{\\prime}(\\frac{1}{2})\\ne0 \\)",
+        "There exists \\( f\\in S \\) such that \\( f(x)\\ne0 \\) for some \\( x\\in[-1,1] \\)."
+      ]
+    },
+    {
+      "text": "Define \\( f:[0,1]\\rightarrow[0,1] \\) by \\( f(x)=\\begin{cases}1&if~x=0,\\\\ \\frac{1}{n}&if~x=\\frac{m}{n} for some m, n\\in\\mathbb{N} with m\\le n and gcd(m,n)=1,\\\\ 0&if~x\\in[0,1] is irrational\\end{cases} \\) and define \\( g:[0,1]\\rightarrow[0,1] \\) by \\( g(x)=\\begin{cases}0&if~x=0,\\\\ 1&if~x\\in(0,1]\\end{cases} \\) . Then which of the following is/are true?",
+      "options": [
+        "f is Riemann integrable on [0, 1].",
+        "g is Riemann integrable on [0, 1].",
+        "The composite function \\( f\\circ g \\) is Riemann integrable on [0, 1].",
+        "The composite function \\( g\\circ f \\) is Riemann integrable on [0, 1]."
+      ]
+    },
+    {
+      "text": "Let S be the set of all functions \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) satisfying \\( |f(x)-f(y)|^{2}\\le|x-y|^{3} \\) for all x, \\( y\\in\\mathbb{R}. \\) Then which of the following is/are true?",
+      "options": [
+        "Every function in S is differentiable.",
+        "There exists a function \\( f\\in S \\) such that f is differentiable, but f is not twice differentiable.",
+        "There exists a function \\( f\\in S \\) such that f is twice differentiable, but f is not thrice differentiable.",
+        "Every function in S is infinitely differentiable."
+      ]
+    },
+    {
+      "text": "A real-valued function \\( y(x) \\) defined on \\( \\mathbb{R} \\) is said to be periodic if there exists a real number \\( T > 0 \\) such that \\( y(x+T)=y(x) \\) for all \\( x\\in\\mathbb{R} \\) Consider the differential equation \\( \\frac{d^{2}y}{dx^{2}}+4y=\\sin(ax), \\) \\( x\\in\\mathbb{R} \\) (*) where \\( a\\in\\mathbb{R} \\) is a constant. Then which of the following is/are true?",
+      "options": [
+        "All solutions of (*) are periodic for every choice of a.",
+        "All solutions of (*) are periodic for every choice of \\( a\\in\\mathbb{R}-\\{-2,2\\} \\).",
+        "All solutions of (*) are periodic for every choice of \\( a\\in\\mathbb{Q}-\\{-2,2\\} \\).",
+        "If \\( a\\in\\mathbb{R}-\\mathbb{Q} \\) then there is a unique periodic solution of (*)."
+      ]
+    },
+    {
+      "text": "Let M be a positive real number and let u, \\( v:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) be continuous functions satisfying \\( \\sqrt{u(x, y)^{2}+v(x, y)^{2}}\\ge M\\sqrt{x^{2}+y^{2}} \\) for all \\( (x,y)\\in\\mathbb{R}^{2} \\). Let \\( F:\\mathbb{R}^{2}\\rightarrow\\mathbb{R}^{2} \\) be given by \\( F(x,y)=(u(x,y),v(x,y)) \\) for \\( (x,y)\\in\\mathbb{R}^{2} \\) . Then which of the following is/are true?",
+      "options": [
+        "F is injective.",
+        "If K is open in \\( \\mathbb{R}^{2} \\), then \\( F(K) \\) is open in \\( \\mathbb{R}^{2} \\).",
+        "If K is closed in \\( \\mathbb{R}^{2} \\) then \\( F(K) \\) is closed in \\( \\mathbb{R}^{2} \\).",
+        "If E is closed and bounded in \\( \\mathbb{R}^{2} \\), then \\( F^{-1}(E) \\) is closed and bounded in \\( \\mathbb{R}^{2} \\)."
+      ]
+    },
+    {
+      "text": "Let G be a finite group of order at least two and let e denote the identity element of G. Let \\( \\sigma:G\\rightarrow G \\) be a bijective group homomorphism that satisfies the following two conditions:\n(i) If \\( \\sigma(g)=g \\) for some \\( g\\in G \\) then \\( g=e, \\)\n(ii) \\( (\\sigma\\circ\\sigma)(g)=g \\) for all \\( g\\in G. \\)\nThen which of the following is/are correct?",
+      "options": [
+        "For each \\( g\\in G \\), there exists \\( h\\in G \\) such that \\( h^{-1}\\sigma(h)=g. \\)",
+        "There exists \\( x\\in G \\) such that \\( x\\sigma(x)\\ne e \\)",
+        "The map \\( \\sigma \\) satisfies \\( \\sigma(x)=x^{-1} \\) for every \\( x\\in G. \\)",
+        "The order of the group G is an odd number"
+      ]
+    },
+    {
+      "text": "Let \\( (x_{n}) \\) be a sequence of real numbers. Consider the set \\( P=\\{n\\in\\mathbb{N}:x_{n} > x_{m} \\text{ for all } m\\in\\mathbb{N} \\text{ with } m > n\\}. \\) Then which of the following is/are true?",
+      "options": [
+        "If P is finite, then \\( (x_{n}) \\) has a monotonically increasing subsequence.",
+        "If P is finite, then no subsequence of \\( (x_{n}) \\) is monotonically increasing.",
+        "If P is infinite, then \\( (x_{n}) \\) has a monotonically decreasing subsequence.",
+        "If P is infinite, then no subsequence of \\( (x_{n}) \\) is monotonically decreasing."
+      ]
+    },
+    {
+      "text": "Let V be the real vector space consisting of all polynomials in one variable with real coefficients and having degree at most 5, together with the zero polynomial. Let \\( T:V\\rightarrow\\mathbb{R} \\) be the linear map defined by \\( T(1)=1 \\) and \\( T(x(x-1)\\cdot\\cdot\\cdot(x-k+1))=1 \\) for \\( 1\\le k\\le5 \\) Then which of the following is/are true?",
+      "options": [
+        "\\( T(x^{3})=3. \\)",
+        "\\( T(x^{3})=5. \\)",
+        "\\( T(x^{4})=15 \\).",
+        "\\( T(x^{4})=14 \\)"
+      ]
+    },
+    {
+      "text": "Let P be a fixed \\( 3\\times3 \\) matrix with entries in \\( \\mathbb{R} \\). Which of the following maps from \\( M_{3}(\\mathbb{R}) \\) to \\( M_{3}(\\mathbb{R}) \\) is/are linear?",
+      "options": [
+        "\\( T_{1}:M_{3}(\\mathbb{R})\\rightarrow M_{3}(\\mathbb{R}) \\) given by \\( T_{1}(M)=MP-PM \\) for \\( M\\in M_{3}(\\mathbb{R}) \\).",
+        "\\( T_{2}:M_{3}(\\mathbb{R})\\rightarrow M_{3}(\\mathbb{R}) \\) given by \\( T_{2}(M)=M^{2}P-P^{2}M \\) for \\( M\\in M_{3}(\\mathbb{R}) \\).",
+        "\\( T_{3}:M_{3}(\\mathbb{R})\\rightarrow M_{3}(\\mathbb{R}) \\) given by \\( T_{3}(M)=MP^{2}+P^{2}M \\) for \\( M\\in M_{3}(\\mathbb{R}) \\).",
+        "\\( T_{4}:M_{3}(\\mathbb{R})\\rightarrow M_{3}(\\mathbb{R}) \\) given by \\( T_{4}(M)=MP^{2}-PM^{2} \\) for \\( M\\in M_{3}(\\mathbb{R}) \\)."
+      ]
+    },
+    {
+      "text": "The value of the limit \\( \\lim_{n\\rightarrow\\infty}(\\frac{(1^{4}+2^{4}+\\cdot\\cdot\\cdot+n^{4})}{n^{5}}+\\frac{1}{\\sqrt{n}}(\\frac{1}{\\sqrt{n+1}}+\\frac{1}{\\sqrt{n+2}}+\\cdot\\cdot\\cdot+\\frac{1}{\\sqrt{4n}})) \\) is equal to (Rounde off to two decimal places)"
+    },
+    {
+      "text": "Consider the function \\( u: \\mathbb{R}^{3}\\rightarrow\\mathbb{R} \\) given by \\( u(x_{1},x_{2},x_{3})=x_{1}x_{2}^{4}x_{3}^{2}-x_{1}^{3}x_{3}^{4}-26x_{1}^{2}x_{2}^{2}x_{3}^{3} \\). Let \\( c\\in\\mathbb{R} \\) and \\( k\\in\\mathbb{N} \\) be such that \\( x_{1}\\frac{\\partial u}{\\partial x_{2}}+2x_{2}\\frac{\\partial u}{\\partial x_{3}} \\) evaluated at the point ( \\( t,t^{2},t^{3}) \\), equals \\( ct^{k} \\) for every \\( t\\in\\mathbb{R}. \\) Then the value of k is equal to"
+    },
+    {
+      "text": "Let \\( y(x) \\) be the solution of the differential equation \\( \\frac{dy}{dx}+3x^{2}y=x^{2}, \\) for \\( x\\in\\mathbb{R}, \\) satisfying the initial condition \\( y(0)=4 \\). Then \\( \\lim_{x\\rightarrow\\infty}y(x) \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "The sum of the series \\( \\sum_{n=1}^{\\infty}\\frac{1}{(4n-3)(4n+1)} \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "The number of distinct subgroups of \\( \\mathbb{Z}_{999} \\) is"
+    },
+    {
+      "text": "The number of elements of order 12 in the symmetric group \\( S_{7} \\) is equal to"
+    },
+    {
+      "text": "Let \\( y(x) \\) be the solution of the differential equation \\( xy^{2}y^{\\prime}+y^{3}=\\frac{\\sin~x}{x} \\) for \\( x > 0, \\) satisfying \\( y(\\frac{\\pi}{2})=0 \\) Then the value of \\( y(\\frac{5\\pi}{2}) \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Consider the region \\( G=\\{(x,y,z)\\in\\mathbb{R}^{3}:0 < z < x^{2}-y^{2}, x^{2}+y^{2} < 1\\}. \\) Then the volume of G is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Given that \\( y(x) \\) is a solution of the differential equation \\( x^{2}y^{\\prime\\prime}+xy^{\\prime}-4y=x^{2} \\) on the interval \\( (0,\\infty) \\) such that \\( \\lim_{x\\rightarrow0^{+}}y(x) \\) exists and \\( y(1)=1 \\) The value of \\( y^{\\prime}(1) \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Consider the family \\( \\mathcal{F}_{1} \\) of curves lying in the region \\( \\{(x,y)\\in\\mathbb{R}^{2}: y > 0 \\text{ and } 0 < x < \\pi\\} \\) and given by \\( y=\\frac{c(1-\\cos~x)}{\\sin~x} \\) where c is a positive real number. Let \\( \\mathcal{F}_{2} \\) be the family of orthogonal trajectories to \\( \\mathcal{F}_{1} \\). Consider the curve C belonging to the family \\( \\mathcal{F}_{2} \\) passing through the point \\( (\\frac{\\pi}{3},1) \\). If a is a real number such that \\( (\\frac{\\pi}{4},a) \\) lies on C, then the value of \\( a^{4} \\) is equal to (Rounded off to two decimal places places)"
+    },
+    {
+      "text": "For \\( t\\in\\mathbb{R} \\), let [t] denote the greatest integer less than or equal to t. Let \\( D=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2} < 4\\} \\) Let \\( f:D\\rightarrow\\mathbb{R} \\) and \\( g:D\\rightarrow\\mathbb{R} \\) be defined by \\( f(0,0)=g(0,0)=0 \\) and \\( f(x,y)=[x^{2}+y^{2}]\\frac{x^{2}y^{2}}{x^{4}+y^{4}} \\) \\( g(x,y)=[y^{2}]\\frac{xy}{x^{2}+y^{2}} \\) for \\( (x,y)\\ne(0,0) \\). Let E be the set of points of D at which both f and g are discontinuous. The number of elements in the set E is"
+    },
+    {
+      "text": "If G is the region in \\( \\mathbb{R}^{2} \\) given by \\( G=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2} < 1, \\frac{x}{\\sqrt{3}} < y < \\sqrt{3}x, x > 0, y > 0 \\) then the value of \\( \\frac{200}{\\pi}\\iint_{G}x^{2}dx~dy \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( A=\\begin{pmatrix}1&1\\\\ 0&1\\\\ -1&1\\end{pmatrix} \\) and let \\( A^{\\top} \\) denote the transpose of A. Let \\( u=\\begin{pmatrix}u_{1}\\\\ u_{2}\\end{pmatrix} \\) and \\( v=\\begin{pmatrix}v_{1}\\\\ v_{2}\\\\ v_{3}\\end{pmatrix} \\) be column vectors with entries in \\( \\mathbb{R} \\) such that \\( u_{1}^{2}+u_{2}^{2}=1 \\) and \\( v_{1}^{2}+v_{2}^{2}+v_{3}^{2}=1 \\) Suppose \\( Au=\\sqrt{2}v \\) and \\( A^{T}v=\\sqrt{2}u. \\) Then \\( |u_{1}+2\\sqrt{2}v_{1}| \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( f:[0,\\pi]\\rightarrow\\mathbb{R} \\) be the function defined by \\( f(x)=\\begin{cases}(x-\\pi)e^{\\sin~x}&if~0\\le x\\le\\frac{\\pi}{2},\\\\ xe^{\\sin~x}+\\frac{4}{\\pi}&if~\\frac{\\pi}{2} < x\\le\\pi\\end{cases} \\) Then the value of \\( \\frac{1}{\\pi}\\int_{0}^{\\pi}f(x)dx \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Let r be the radius of convergence of the power series \\( \\frac{1}{3}+\\frac{x}{5}+\\frac{x^{2}}{3^{2}}+\\frac{x^{3}}{5^{2}}+\\frac{x^{4}}{3^{3}}+\\frac{x^{5}}{5^{3}}+\\frac{x^{6}}{3^{4}}+\\frac{x^{7}}{5^{4}}+\\cdot\\cdot\\cdot. \\) Then the value of \\( r^{2} \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "Define \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) by \\( f(x,y)=x^{2}+2y^{2}-x \\) for \\( (x,y)\\in\\mathbb{R}^{2}. \\) Let \\( D=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2}\\le1\\} \\) and \\( E=\\{(x,y)\\in\\mathbb{R}^{2}:\\frac{x^{2}}{4}+\\frac{y^{2}}{9}\\le1\\} \\) Consider the sets \\( D_{max}=\\{(a,b)\\in D:f \\text{ has absolute maximum on D at (a, b)}\\}, \\) \\( D_{min}=\\{(a,b)\\in D:f \\text{ has absolute minimum on D at (a, b)}\\}, \\) \\( E_{max}=\\{(c,d)\\in E: f \\text{ has absolute maximum on E at (c, d)}\\}, \\) \\( E_{min}=\\{(c,d)\\in E: f \\text{ has absolute minimum on E at (c, d)}\\}. \\) Then the total number of elements in the set \\( D_{max}\\cup D_{min}\\cup E_{max}\\cup E_{min} \\) is equal to"
+    },
+    {
+      "text": "Consider the \\( 4\\times4 \\) matrix \\( M=\\begin{pmatrix}11&10&10&10\\\\ 10&11&10&10\\\\ 10&10&11&10\\\\ 10&10&10&11\\end{pmatrix}. \\) Then the value of the determinant of M is equal to"
+    },
+    {
+      "text": "Let \\( \\sigma \\) be the permutation in the symmetric group \\( S_{5} \\) given by \\( \\sigma(1)=2 \\), \\( \\sigma(2)=3 \\), \\( \\sigma(3)=1 \\) \\( \\sigma(4)=5 \\), \\( \\sigma(5)=4 \\) Define \\( N(\\sigma)=\\{\\tau\\in S_{5}:\\sigma\\circ\\tau=\\tau\\circ\\sigma\\}. \\) Then the number of elements in \\( N(\\sigma) \\) is equal to"
+    },
+    {
+      "text": "Let \\( f:(-1,1)\\rightarrow\\mathbb{R} \\) and \\( g:(-1,1)\\rightarrow\\mathbb{R} \\) be thrice continuously differentiable functions such that \\( f(x)\\ne g(x) \\) for every nonzero \\( x\\in(-1,1) \\). Suppose \\( f(0)=\\ln~2 \\), \\( f^{\\prime}(0)=\\pi \\) \\( f^{\\prime\\prime}(0)=\\pi^{2} \\), and \\( f^{\\prime\\prime\\prime}(0)=\\pi^{9} \\) and \\( g(0)=\\ln~2 \\) \\( g^{\\prime}(0)=\\pi \\) \\( g^{\\prime\\prime}(0)=\\pi^{2} \\), and \\( g^{\\prime\\prime\\prime}(0)=\\pi^{3} \\). Then the value of the limit \\( \\lim_{x\\rightarrow0}\\frac{e^{f(x)}-e^{g(x)}}{f(x)-g(x)} \\) is equal to (Rounded off to two decimal places)"
+    },
+    {
+      "text": "If \\( f:[0,\\infty)\\rightarrow\\mathbb{R} \\) and \\( g:[0,\\infty)\\rightarrow[0,\\infty) \\) are continuous functions such that \\( \\int_{0}^{x^{3}+x^{2}}f(t)dt=x^{2} \\) and \\( \\int_{0}^{g(x)}t^{2}dt=9(x+1)^{3} \\) for all \\( x\\in[0,\\infty) \\) then the value of \\( f(2)+g(2)+16~f(12) \\) is equal to (Rounded off to two decimal places)"
+    }
+  ],
+  "answers": [
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "D",
+    "C",
+    "C",
+    "B",
+    "D",
+    "X",
+    "A",
+    "B",
+    "C",
+    "A",
+    "C",
+    "D",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "C",
+    "C",
+    "A,C",
+    "A,B",
+    "A,B,C",
+    "A,D",
+    "C,D",
+    "C,D",
+    "A,C,D",
+    "A,C",
+    "A,B",
+    "A,C",
+    [
+      2.19,
+      2.21
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      0.32,
+      0.34
+    ],
+    [
+      0.24,
+      0.26
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      420,
+      420
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      2.24,
+      2.26
+    ],
+    [
+      2.0,
+      2.0
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      4.15,
+      4.17
+    ],
+    [
+      3.0,
+      3.0
+    ],
+    [
+      2.0,
+      2.0
+    ],
+    [
+      3.0,
+      3.0
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      41,
+      41
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      2.0,
+      2.0
+    ],
+    [
+      13.39,
+      13.41
+    ]
+  ]
+}

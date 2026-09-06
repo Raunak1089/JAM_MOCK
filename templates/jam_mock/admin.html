@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercury Test Operations</title>
+  <link rel="icon" sizes="192x192" href="https://raunak1089.github.io/Required-files/Mercury/only_logo_mercury.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    :root {
+      --ink: #18231f;
+      --muted: #62706a;
+      --canvas: #f3f5f1;
+      --surface: #ffffff;
+      --line: #d8ded9;
+      --forest: #235d48;
+      --forest-soft: #e5f1eb;
+      --blue: #315f88;
+      --blue-soft: #e8f0f7;
+      --amber: #a9660b;
+      --amber-soft: #fff3dc;
+      --red: #a33a3a;
+      --red-soft: #fbe9e7;
+      --shadow: 0 12px 30px rgba(24, 35, 31, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--canvas);
+      background-image:
+        linear-gradient(rgba(35, 93, 72, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(35, 93, 72, 0.035) 1px, transparent 1px);
+      background-size: 28px 28px;
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 14px;
+    }
+
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: not-allowed; opacity: 0.5; }
+
+    .app-shell {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 224px minmax(0, 1fr);
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      padding: 24px 16px;
+      background: #17251f;
+      color: #f3f7f4;
+      border-right: 1px solid #2f4038;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 8px 30px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      color: #17251f;
+      background: #78c6a3;
+      border-radius: 8px;
+    }
+
+    .brand strong { display: block; font-size: 17px; }
+    .brand span { color: #9fb2a9; font-size: 12px; }
+
+    .nav-list { display: grid; gap: 7px; }
+
+    .nav-button {
+      width: 100%;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 12px;
+      color: #afc0b7;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      text-align: left;
+    }
+
+    .nav-button i { width: 18px; text-align: center; }
+    .nav-button:hover { color: #ffffff; background: #21352c; }
+    .nav-button.active { color: #ffffff; background: #2b493c; border-color: #416252; }
+
+    main { min-width: 0; padding: 30px clamp(18px, 3vw, 42px) 60px; }
+
+    .topbar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      margin: 0 0 5px;
+      color: var(--forest);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 0; font-size: clamp(24px, 3vw, 34px); line-height: 1.15; }
+    h2 { margin-bottom: 4px; font-size: 21px; }
+    h3 { margin-bottom: 12px; font-size: 16px; }
+    .section-subtitle { margin-bottom: 0; color: var(--muted); }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(135px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .metric {
+      min-height: 92px;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      box-shadow: 0 4px 14px rgba(24, 35, 31, 0.04);
+    }
+
+    .metric-label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 12px; }
+    .metric-value { font-family: "IBM Plex Mono", monospace; font-size: 26px; font-weight: 600; }
+
+    .notice {
+      margin-bottom: 18px;
+      padding: 12px 14px;
+      background: var(--red-soft);
+      border-left: 4px solid var(--red);
+      color: #792c2c;
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: reveal 180ms ease-out; }
+    @keyframes reveal { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 15px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .search-box { position: relative; min-width: min(100%, 260px); }
+    .search-box i { position: absolute; left: 12px; top: 50%; color: var(--muted); transform: translateY(-50%); }
+    .search-box input { width: 100%; padding-left: 35px; }
+
+    input, select, textarea {
+      width: 100%;
+      min-height: 39px;
+      padding: 8px 10px;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid #bdc8c1;
+      border-radius: 5px;
+      letter-spacing: 0;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: 3px solid rgba(49, 95, 136, 0.14);
+      border-color: var(--blue);
+    }
+
+    label { display: grid; gap: 6px; color: #47534e; font-size: 12px; font-weight: 600; }
+    label.checkbox-label { display: flex; align-items: center; gap: 9px; font-size: 13px; }
+    label.checkbox-label input { width: 17px; min-height: 17px; }
+
+    .button {
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 13px;
+      color: #ffffff;
+      background: var(--forest);
+      border: 1px solid var(--forest);
+      border-radius: 5px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .button:hover { filter: brightness(0.94); }
+    .button.secondary { color: var(--ink); background: #ffffff; border-color: #b9c4bd; }
+    .button.blue { background: var(--blue); border-color: var(--blue); }
+    .button.danger { background: var(--red); border-color: var(--red); }
+    .button.small { min-height: 31px; padding: 5px 9px; font-size: 12px; }
+    .icon-button { width: 32px; min-width: 32px; padding: 5px; }
+
+    .table-wrap {
+      overflow: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      box-shadow: var(--shadow);
+    }
+
+    table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+    th, td { padding: 11px 12px; border-bottom: 1px solid #e5e9e6; text-align: left; vertical-align: middle; }
+    th { position: sticky; top: 0; z-index: 1; color: #526059; background: #f3f6f3; font-size: 11px; text-transform: uppercase; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #fafcfb; }
+    tr.inactive { color: #8a958f; background: #f7f7f5; }
+    td.wrap { min-width: 190px; white-space: normal; }
+    td.actions { display: flex; gap: 6px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 12px; }
+    .empty-row { padding: 28px; color: var(--muted); text-align: center; }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      min-height: 25px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .status.assigned { color: #31516f; background: var(--blue-soft); }
+    .status.in_progress { color: #80530d; background: var(--amber-soft); }
+    .status.submitted, .status.available { color: #245b46; background: var(--forest-soft); }
+    .status.unavailable, .status.archived { color: #8a3434; background: var(--red-soft); }
+
+    dialog {
+      width: min(620px, calc(100vw - 30px));
+      max-height: calc(100vh - 40px);
+      padding: 0;
+      color: var(--ink);
+      background: #ffffff;
+      border: 0;
+      border-radius: 8px;
+      box-shadow: 0 24px 70px rgba(11, 22, 17, 0.3);
+    }
+
+    dialog.wide { width: min(1080px, calc(100vw - 30px)); }
+    dialog::backdrop { background: rgba(15, 27, 22, 0.68); }
+    .dialog-header { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 17px 20px; background: #ffffff; border-bottom: 1px solid var(--line); }
+    .dialog-header h2 { margin: 0; font-size: 19px; }
+    .dialog-body { padding: 20px; overflow: auto; }
+    .dialog-actions { position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 9px; padding: 14px 20px; background: #f7f9f7; border-top: 1px solid var(--line); }
+    .close-button { color: var(--muted); background: transparent; border: 0; font-size: 19px; }
+
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .form-grid .full { grid-column: 1 / -1; }
+
+    .selection-summary { margin-bottom: 15px; padding: 12px; background: var(--blue-soft); border-left: 4px solid var(--blue); }
+
+    pre {
+      max-height: 55vh;
+      overflow: auto;
+      padding: 16px;
+      color: #e5eee8;
+      background: #15231d;
+      border-radius: 6px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .paper-preview { max-width: 850px; margin: 0 auto; }
+    .preview-question { padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .preview-question:last-child { border-bottom: 0; }
+    .question-number { margin-bottom: 10px; font-family: "IBM Plex Mono", monospace; font-weight: 600; }
+    .question-options { display: grid; gap: 7px; margin: 12px 0; padding-left: 20px; }
+    .question-meta { margin-top: 12px; color: var(--muted); font-size: 12px; }
+    .answer-key { margin-top: 8px; color: var(--forest); font-weight: 700; }
+
+    .file-explorer {
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      box-shadow: var(--shadow);
+    }
+
+    .file-group + .file-group { border-top: 1px solid var(--line); }
+
+    .file-group summary {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 13px;
+      background: #f3f6f3;
+      cursor: pointer;
+      font-weight: 700;
+      list-style: none;
+    }
+
+    .file-group summary::-webkit-details-marker { display: none; }
+    .file-group summary .chevron { width: 13px; transition: transform 140ms ease; }
+    .file-group[open] summary .chevron { transform: rotate(90deg); }
+    .file-group summary .folder { color: #d49b2e; font-size: 18px; }
+    .file-count { margin-left: 4px; color: var(--muted); font-weight: 500; }
+
+    .file-header,
+    .file-row {
+      display: grid;
+      grid-template-columns: minmax(240px, 1fr) 170px 190px;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 13px;
+    }
+
+    .file-header {
+      color: var(--muted);
+      background: #fafbfa;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .file-row { min-height: 48px; border-bottom: 1px solid #edf0ed; }
+    .file-row:last-child { border-bottom: 0; }
+    .file-row:hover { background: #edf5ff; }
+    .file-name { min-width: 0; display: flex; align-items: center; gap: 10px; }
+    .file-name .file-icon { color: #28794f; font-size: 20px; }
+    .file-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .file-error { display: block; margin-top: 3px; color: var(--red); font-size: 11px; white-space: normal; }
+    .file-actions { display: flex; justify-content: flex-end; gap: 6px; }
+    .file-date { color: var(--muted); font-size: 12px; }
+
+    .editor-group { margin-top: 20px; }
+    .editor-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 9px; }
+    .range-row {
+      display: grid;
+      grid-template-columns: 0.7fr 1.4fr 0.7fr 0.7fr 34px;
+      gap: 7px;
+      margin-bottom: 7px;
+      align-items: end;
+    }
+    .range-row.rule { grid-template-columns: 0.7fr 0.7fr 0.8fr 1fr 1fr 34px; }
+    .range-row label { min-width: 0; }
+    .range-row input, .range-row select { min-width: 0; }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 20;
+      max-width: min(390px, calc(100vw - 44px));
+      padding: 13px 16px;
+      color: #ffffff;
+      background: #1d3028;
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: 160ms ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast.error { background: #872f2f; }
+
+    @media (max-width: 1000px) {
+      .app-shell { grid-template-columns: minmax(0, 1fr); }
+      .sidebar { position: sticky; z-index: 10; width: 100%; min-width: 0; height: auto; padding: 10px 14px; border-right: 0; border-bottom: 1px solid #2f4038; }
+      main { width: 100%; min-width: 0; }
+      .brand { display: none; }
+      .nav-list { display: flex; max-width: 100%; overflow-x: auto; }
+      .nav-button { width: auto; min-width: max-content; }
+      .metrics { grid-template-columns: repeat(3, minmax(120px, 1fr)); }
+      main { padding-top: 22px; }
+    }
+
+    @media (max-width: 680px) {
+      .topbar, .section-heading { align-items: flex-start; flex-direction: column; }
+      .metrics { grid-template-columns: repeat(2, minmax(110px, 1fr)); }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-grid .full { grid-column: auto; }
+      .range-row, .range-row.rule { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 10px; border: 1px solid var(--line); border-radius: 6px; }
+      .range-row .remove-row { grid-column: 2; justify-self: end; }
+      .file-explorer { overflow-x: auto; }
+      .file-header, .file-row { min-width: 690px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><i class="fa-solid fa-flask"></i></div>
+        <div><strong>Mercury</strong><span>Test operations</span></div>
+      </div>
+      <nav class="nav-list" aria-label="Admin sections">
+        <button class="nav-button active" data-tab="students"><i class="fa-solid fa-user-group"></i> Students</button>
+        <button class="nav-button" data-tab="attempts"><i class="fa-solid fa-clipboard-check"></i> Test attempts</button>
+        <button class="nav-button" data-tab="papers"><i class="fa-solid fa-file-lines"></i> Paper library</button>
+        <button class="nav-button" data-tab="types"><i class="fa-solid fa-sliders"></i> Test types</button>
+      </nav>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Administration</p>
+          <h1>Test operations</h1>
+        </div>
+        <a class="button secondary" href="{{ url_for('jam_home') }}" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Registration page</a>
+      </header>
+
+      {% if page_error %}
+        <div class="notice"><strong>Dashboard error:</strong> {{ page_error }}</div>
+      {% endif %}
+
+      <section class="metrics" aria-label="Current totals">
+        <div class="metric"><span class="metric-label">Students</span><strong class="metric-value">{{ stats.students }}</strong></div>
+        <div class="metric"><span class="metric-label">Available papers</span><strong class="metric-value">{{ stats.papers }}</strong></div>
+        <div class="metric"><span class="metric-label">All attempts</span><strong class="metric-value">{{ stats.attempts }}</strong></div>
+        <div class="metric"><span class="metric-label">In progress</span><strong class="metric-value">{{ stats.in_progress }}</strong></div>
+        <div class="metric"><span class="metric-label">Submitted</span><strong class="metric-value">{{ stats.submitted }}</strong></div>
+      </section>
+
+      <section class="tab-panel active" data-panel="students">
+        <div class="section-heading">
+          <div><h2>Student profiles</h2><p class="section-subtitle">Saved independently from test attempts.</p></div>
+          <button class="button" type="button" onclick="openStudentDialog()"><i class="fa-solid fa-user-plus"></i> Add student</button>
+        </div>
+        <div class="toolbar">
+          <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="studentSearch" type="search" placeholder="Search students" oninput="filterTable('studentSearch', 'studentTable')"></div>
+          <button class="button blue" type="button" onclick="openAssignmentDialog()"><i class="fa-solid fa-paper-plane"></i> Assign selected</button>
+          <button class="button secondary" type="button" onclick="sendSelectedAccountCredentials(this)"><i class="fa-solid fa-envelope"></i> Email account logins</button>
+          <span id="selectedCount" class="section-subtitle">0 selected</span>
+        </div>
+        <div class="table-wrap">
+          <table id="studentTable">
+            <thead><tr><th><input id="selectAllStudents" type="checkbox" aria-label="Select all students"></th><th>Student</th><th>Account password</th><th>Mobile</th><th>Graduation</th><th>Attempts</th><th>Latest assignment</th><th>Actions</th></tr></thead>
+            <tbody>
+              {% for student in students %}
+                <tr>
+                  <td><input class="student-select" type="checkbox" value="{{ student.id }}" aria-label="Select {{ student.full_name }}"></td>
+                  <td class="wrap"><strong>{{ student.full_name }}</strong><br><span class="section-subtitle">{{ student.email }}</span></td>
+                  <td class="wrap"><span class="mono">{{ student.password or '-' }}</span><br><span class="section-subtitle">{{ 'Verified' if student.email_verified_at else 'Unverified' }}{% if student.last_login_at %} / Last login {{ student.last_login_at.strftime('%d %b %Y') }}{% endif %}</span></td>
+                  <td>{{ student.mobile or '-' }}</td>
+                  <td>{{ student.grad_year or '-' }}</td>
+                  <td class="mono">{{ student.attempt_count }}</td>
+                  <td>{{ student.latest_attempt_at.strftime('%d %b %Y, %H:%M') if student.latest_attempt_at else '-' }}</td>
+                  <td class="actions">
+                    <button class="button secondary small icon-button" type="button" title="View attempts" onclick='viewStudentAttempts({{ student.full_name|tojson }})'><i class="fa-solid fa-clipboard-list"></i></button>
+                    <button class="button secondary small icon-button" type="button" title="Edit student" onclick="openStudentDialog({{ student.id }})"><i class="fa-solid fa-pen"></i></button>
+                    <button class="button secondary small icon-button" type="button" title="Email account login" onclick="sendAccountCredentials([{{ student.id }}], this)"><i class="fa-solid fa-envelope"></i></button>
+                    <button class="button danger small icon-button" type="button" title="Delete student" onclick="deleteStudent({{ student.id }})"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+              {% else %}
+                <tr><td class="empty-row" colspan="8">No student profiles found.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="attempts">
+        <div class="section-heading"><div><h2>Test attempts</h2><p class="section-subtitle">Credentials, progress, submissions, scores, and saved responses.</p></div></div>
+        <div class="toolbar">
+          <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="attemptSearch" type="search" placeholder="Search attempts" oninput="filterAttempts()"></div>
+          <select id="attemptStatusFilter" style="width: 170px" onchange="filterAttempts()"><option value="">All statuses</option><option value="assigned">Assigned</option><option value="in_progress">In progress</option><option value="submitted">Submitted</option></select>
+        </div>
+        <div class="table-wrap">
+          <table id="attemptTable">
+            <thead><tr><th>ID</th><th>Student</th><th>Paper</th><th>Password</th><th>Status</th><th>Score</th><th>Responses</th><th>Activity</th><th>Actions</th></tr></thead>
+            <tbody>
+              {% for attempt in attempts %}
+                <tr data-status="{{ attempt.status }}">
+                  <td class="mono">{{ attempt.id }}</td>
+                  <td class="wrap"><strong>{{ attempt.full_name }}</strong><br><span class="section-subtitle">{{ attempt.email }}</span></td>
+                  <td class="wrap"><strong>{{ attempt.paper_code or 'Missing paper' }}</strong><br><span class="section-subtitle">{{ attempt.paper_title or '-' }}</span></td>
+                  <td class="mono">{{ attempt.password or '-' }}</td>
+                  <td><span class="status {{ attempt.status }}">{{ attempt.status.replace('_', ' ') }}</span></td>
+                  <td class="mono">{{ attempt.score if attempt.score is not none else '-' }}</td>
+                  <td><button class="button secondary small" type="button" onclick="showResponses({{ attempt.id }})" {% if not attempt.response_summary.json %}disabled{% endif %}>{{ attempt.response_summary.attempted }} answered</button></td>
+                  <td class="wrap"><span>Created {{ attempt.created_at.strftime('%d %b %Y, %H:%M') if attempt.created_at else '-' }}</span><br><span class="section-subtitle">Last saved {{ attempt.last_saved_at.strftime('%d %b %Y, %H:%M') if attempt.last_saved_at else '-' }}</span></td>
+                  <td class="actions">
+                    <a class="button secondary small icon-button" title="View report" target="_blank" href="{{ url_for('jam_admin_attempt_report', attempt_id=attempt.id) }}"><i class="fa-solid fa-chart-pie"></i></a>
+                    <button class="button secondary small icon-button" type="button" title="Send login email" onclick="sendAttemptEmail({{ attempt.id }}, this)"><i class="fa-solid fa-envelope"></i></button>
+                    <button class="button secondary small icon-button" type="button" title="Reset attempt" onclick="resetAttempt({{ attempt.id }})"><i class="fa-solid fa-rotate-left"></i></button>
+                    <button class="button danger small icon-button" type="button" title="Delete attempt" onclick="deleteAttempt({{ attempt.id }})"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+              {% else %}
+                <tr><td class="empty-row" colspan="9">No test attempts found.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="papers">
+        <div class="section-heading">
+          <div><h2>Paper library</h2><p class="section-subtitle">JSON files from the papers folder; valid files appear on the registration page.</p></div>
+          <button class="button" type="button" onclick="openPaperUpload()"><i class="fa-solid fa-cloud-arrow-up"></i> Upload paper</button>
+        </div>
+        <div class="toolbar"><div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="paperSearch" type="search" placeholder="Search files" oninput="filterPaperExplorer()"></div></div>
+        <div id="paperExplorer" class="file-explorer">
+          {% for group in paper_groups %}
+            <details class="file-group" open>
+              <summary><i class="fa-solid fa-chevron-right chevron"></i><i class="fa-solid fa-folder folder"></i>{{ group.name }} <span class="file-count">{{ group.papers|length }} file{{ '' if group.papers|length == 1 else 's' }}</span></summary>
+              <div class="file-header"><span>Name</span><span>Date modified</span><span></span></div>
+              <div class="file-list">
+                {% for paper in group.papers %}
+                  <div class="file-row" data-file-name="{{ paper.json_filename|lower }}">
+                    <div class="file-name">
+                      <i class="fa-solid fa-file-code file-icon"></i>
+                      <div class="file-label" title="{{ paper.json_filename }}">
+                        <strong>{{ paper.json_filename }}</strong>
+                        {% if paper.availability_error %}<span class="file-error">{{ paper.availability_error }}</span>{% endif %}
+                      </div>
+                    </div>
+                    <div class="file-date">{{ paper.modified_at.strftime('%d %b %Y, %H:%M') if paper.modified_at else '-' }}</div>
+                    <div class="file-actions">
+                      <button class="button secondary small icon-button" type="button" title="Edit JSON" onclick="editPaper({{ paper.id }})"><i class="fa-solid fa-pen"></i></button>
+                      <button class="button secondary small icon-button" type="button" title="Preview" onclick="previewPaper({{ paper.id }})"><i class="fa-solid fa-eye"></i></button>
+                      <a class="button secondary small icon-button" title="Download JSON" href="{{ url_for('jam_admin_download_paper', paper_id=paper.id) }}"><i class="fa-solid fa-download"></i></a>
+                      {% if paper.availability_error %}
+                        <button class="button secondary small icon-button" type="button" title="Fix validation errors before saving as PDF" disabled><i class="fa-solid fa-file-pdf"></i></button>
+                      {% else %}
+                        <a class="button secondary small icon-button" title="Save as PDF" target="_blank" href="{{ url_for('jam_admin_print_paper', paper_id=paper.id) }}"><i class="fa-solid fa-file-pdf"></i></a>
+                      {% endif %}
+                      <button class="button danger small icon-button" type="button" title="Delete" onclick="deletePaper({{ paper.id }})"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+            </details>
+          {% else %}
+            <div class="empty-row">No JSON files found in the papers folder.</div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="tab-panel" data-panel="types">
+        <div class="section-heading">
+          <div><h2>Test types</h2><p class="section-subtitle">Duration, sections, question types, and marking rules.</p></div>
+          <button class="button" type="button" onclick="openTestTypeDialog()"><i class="fa-solid fa-plus"></i> New test type</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Code</th><th>Name</th><th>Duration</th><th>Questions</th><th>Sections</th><th>Rule groups</th><th>Actions</th></tr></thead>
+            <tbody>
+              {% for test_type in test_types %}
+                <tr>
+                  <td class="mono"><strong>{{ test_type.code }}</strong></td>
+                  <td>{{ test_type.name }}</td>
+                  <td>{{ test_type.duration_minutes }} minutes</td>
+                  <td class="mono">{{ test_type.total_questions }}</td>
+                  <td>{{ test_type.sections|length }}</td>
+                  <td>{{ test_type.rules|length }}</td>
+                  <td><button class="button secondary small" type="button" onclick="openTestTypeDialog({{ test_type.id }})"><i class="fa-solid fa-pen"></i> Edit</button></td>
+                </tr>
+              {% else %}
+                <tr><td class="empty-row" colspan="7">No test types found.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="studentDialog">
+    <form id="studentForm">
+      <div class="dialog-header"><h2 id="studentDialogTitle">Add student</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('studentDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="dialog-body form-grid">
+        <input id="studentId" type="hidden">
+        <label class="full">Full name<input id="studentName" required maxlength="100"></label>
+        <label>Email<input id="studentEmail" type="email" required maxlength="191"></label>
+        <label>Mobile<input id="studentMobile" maxlength="30"></label>
+        <label>Graduation year<input id="studentGradYear" type="number" min="1950" max="2200"></label>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" onclick="closeDialog('studentDialog')">Cancel</button><button class="button" type="submit"><i class="fa-solid fa-floppy-disk"></i> Save student</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="assignmentDialog">
+    <form id="assignmentForm">
+      <div class="dialog-header"><h2>Assign test</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('assignmentDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="dialog-body">
+        <div id="assignmentSelection" class="selection-summary"></div>
+        <div class="form-grid">
+          <label class="full">Paper<select id="assignmentPaper" required><option value="">Select paper</option>{% for paper in papers if paper.is_available %}<option value="{{ paper.id }}">{{ paper.title }} ({{ paper.paper_code }})</option>{% endfor %}</select></label>
+          <label class="checkbox-label"><input id="assignmentSendEmail" type="checkbox" checked> Send login email now</label>
+        </div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" onclick="closeDialog('assignmentDialog')">Cancel</button><button class="button blue" type="submit"><i class="fa-solid fa-paper-plane"></i> Create assignments</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="responsesDialog">
+    <div class="dialog-header"><h2 id="responsesTitle">Saved responses</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('responsesDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="dialog-body"><pre id="responsesContent"></pre></div>
+  </dialog>
+
+  <dialog id="paperUploadDialog">
+    <form id="paperUploadForm" enctype="multipart/form-data">
+      <div class="dialog-header"><h2 id="paperUploadTitle">Upload paper</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('paperUploadDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="dialog-body form-grid">
+        <label class="full">Question paper JSON<input id="paperFile" name="paper_file" type="file" accept=".json,application/json" required></label>
+        <p class="section-subtitle full">Filename: TESTTYPE_SUBJECT_YEAR-OR-LABEL.json. MCQ/MSQ questions use <span class="mono">text + options</span>; NAT questions use only <span class="mono">text</span>.</p>
+        <div id="paperUploadErrors" class="notice full" hidden></div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" onclick="closeDialog('paperUploadDialog')">Cancel</button><button class="button" type="submit"><i class="fa-solid fa-upload"></i> Validate and upload</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="paperPreviewDialog" class="wide">
+    <div class="dialog-header"><h2 id="paperPreviewTitle">Question paper</h2><div style="display:flex;gap:8px"><a id="paperPreviewPdfLink" class="button secondary small" target="_blank"><i class="fa-solid fa-file-pdf"></i> Save as PDF</a><button class="close-button" type="button" title="Close" onclick="closeDialog('paperPreviewDialog')"><i class="fa-solid fa-xmark"></i></button></div></div>
+    <div class="dialog-body"><div id="paperValidationNotice" class="notice" hidden></div><div id="paperPreviewContent" class="paper-preview"></div></div>
+  </dialog>
+
+  <dialog id="paperEditDialog" class="wide">
+    <form id="paperEditForm">
+      <div class="dialog-header"><h2 id="paperEditTitle">Edit paper JSON</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('paperEditDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="dialog-body">
+        <input id="paperEditId" type="hidden">
+        <textarea id="paperEditJson" rows="24" spellcheck="false" class="mono" required></textarea>
+        <div id="paperEditErrors" class="notice" hidden></div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" onclick="closeDialog('paperEditDialog')">Cancel</button><button class="button" type="submit"><i class="fa-solid fa-floppy-disk"></i> Validate and save</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="testTypeDialog" class="wide">
+    <form id="testTypeForm">
+      <div class="dialog-header"><h2 id="testTypeDialogTitle">New test type</h2><button class="close-button" type="button" title="Close" onclick="closeDialog('testTypeDialog')"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="dialog-body">
+        <input id="testTypeId" type="hidden">
+        <div class="form-grid">
+          <label>Code<input id="testTypeCode" required maxlength="30" placeholder="NEWTYPE"></label>
+          <label>Name<input id="testTypeName" required maxlength="100"></label>
+          <label>Duration in minutes<input id="testTypeDuration" type="number" required min="1"></label>
+          <label>Total questions<input id="testTypeQuestions" type="number" required min="1"></label>
+        </div>
+        <div class="editor-group">
+          <div class="editor-title"><h3>Sections</h3><button class="button secondary small" type="button" onclick="addSectionRow()"><i class="fa-solid fa-plus"></i> Add section</button></div>
+          <div id="sectionRows"></div>
+        </div>
+        <div class="editor-group">
+          <div class="editor-title"><h3>Question and marking rules</h3><button class="button secondary small" type="button" onclick="addRuleRow()"><i class="fa-solid fa-plus"></i> Add rule</button></div>
+          <div id="ruleRows"></div>
+        </div>
+      </div>
+      <div class="dialog-actions"><button class="button secondary" type="button" onclick="closeDialog('testTypeDialog')">Cancel</button><button class="button" type="submit"><i class="fa-solid fa-floppy-disk"></i> Save test type</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script>
+    const studentsById = {
+      {% for student in students %}
+        {{ student.id }}: {
+          id: {{ student.id }},
+          full_name: {{ student.full_name|tojson }},
+          email: {{ student.email|tojson }},
+          mobile: {{ student.mobile|tojson }},
+          grad_year: {{ student.grad_year|tojson }}
+        },
+      {% endfor %}
+    };
+
+    const attemptResponses = {
+      {% for attempt in attempts %}
+        {{ attempt.id }}: {{ attempt.response_summary.json|tojson }},
+      {% endfor %}
+    };
+
+    const testTypes = {{ test_types|tojson }};
+    let selectedStudentIds = [];
+    let currentPreview = null;
+    let toastTimer = null;
+
+    document.querySelectorAll('.nav-button').forEach((button) => {
+      button.addEventListener('click', () => showTab(button.dataset.tab));
+    });
+
+    document.querySelectorAll('.student-select').forEach((checkbox) => {
+      checkbox.addEventListener('change', updateSelectedCount);
+    });
+
+    document.getElementById('selectAllStudents').addEventListener('change', (event) => {
+      document.querySelectorAll('.student-select').forEach((checkbox) => {
+        checkbox.checked = event.target.checked;
+      });
+      updateSelectedCount();
+    });
+
+    function showTab(tabName) {
+      document.querySelectorAll('.nav-button').forEach((button) => button.classList.toggle('active', button.dataset.tab === tabName));
+      document.querySelectorAll('.tab-panel').forEach((panel) => panel.classList.toggle('active', panel.dataset.panel === tabName));
+      try { localStorage.setItem('jamAdminTab', tabName); } catch (error) { }
+    }
+
+    function closeDialog(dialogId) {
+      document.getElementById(dialogId).close();
+    }
+
+    function notify(message, isError = false) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.toggle('error', isError);
+      toast.classList.add('show');
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toast.classList.remove('show'), 4200);
+    }
+
+    async function apiRequest(url, options = {}) {
+      const response = await fetch(url, options);
+      let data;
+      try { data = await response.json(); } catch (error) { data = { status: 'error', message: 'The server returned an unreadable response.' }; }
+      if (!response.ok || data.status === 'error') {
+        const requestError = new Error(data.message || 'The request failed.');
+        requestError.details = data.errors || [];
+        throw requestError;
+      }
+      return data;
+    }
+
+    function jsonOptions(body) {
+      return { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
+    }
+
+    function filterTable(inputId, tableId) {
+      const query = document.getElementById(inputId).value.trim().toLowerCase();
+      document.querySelectorAll(`#${tableId} tbody tr`).forEach((row) => {
+        row.hidden = query && !row.textContent.toLowerCase().includes(query);
+      });
+    }
+
+    function filterPaperExplorer() {
+      const query = document.getElementById('paperSearch').value.trim().toLowerCase();
+      document.querySelectorAll('.file-group').forEach((group) => {
+        let visibleFiles = 0;
+        group.querySelectorAll('.file-row').forEach((row) => {
+          const visible = !query || row.dataset.fileName.includes(query);
+          row.hidden = !visible;
+          if (visible) visibleFiles++;
+        });
+        group.hidden = visibleFiles === 0;
+        if (query && visibleFiles) group.open = true;
+      });
+    }
+
+    function filterAttempts() {
+      const query = document.getElementById('attemptSearch').value.trim().toLowerCase();
+      const status = document.getElementById('attemptStatusFilter').value;
+      document.querySelectorAll('#attemptTable tbody tr').forEach((row) => {
+        const matchesText = !query || row.textContent.toLowerCase().includes(query);
+        const matchesStatus = !status || row.dataset.status === status;
+        row.hidden = !(matchesText && matchesStatus);
+      });
+    }
+
+    function viewStudentAttempts(studentName) {
+      showTab('attempts');
+      const searchInput = document.getElementById('attemptSearch');
+      document.getElementById('attemptStatusFilter').value = '';
+      searchInput.value = studentName;
+      filterAttempts();
+      searchInput.focus();
+      document.querySelector('[data-panel="attempts"]').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function updateSelectedCount() {
+      selectedStudentIds = Array.from(document.querySelectorAll('.student-select:checked')).map((checkbox) => Number(checkbox.value));
+      document.getElementById('selectedCount').textContent = `${selectedStudentIds.length} selected`;
+    }
+
+    function openStudentDialog(studentId = null) {
+      const student = studentId ? studentsById[studentId] : null;
+      document.getElementById('studentDialogTitle').textContent = student ? 'Edit student' : 'Add student';
+      document.getElementById('studentId').value = student ? student.id : '';
+      document.getElementById('studentName').value = student ? student.full_name : '';
+      document.getElementById('studentEmail').value = student ? student.email : '';
+      document.getElementById('studentMobile').value = student && student.mobile ? student.mobile : '';
+      document.getElementById('studentGradYear').value = student && student.grad_year ? student.grad_year : '';
+      document.getElementById('studentDialog').showModal();
+    }
+
+    document.getElementById('studentForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const payload = {
+        id: document.getElementById('studentId').value || null,
+        full_name: document.getElementById('studentName').value,
+        email: document.getElementById('studentEmail').value,
+        mobile: document.getElementById('studentMobile').value,
+        grad_year: document.getElementById('studentGradYear').value
+      };
+      try {
+        await apiRequest('/jam_admin/students/save', jsonOptions(payload));
+        notify('Student profile saved.');
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    });
+
+    async function deleteStudent(studentId) {
+      if (!window.confirm('Permanently delete this student and all of their test attempts?')) return;
+      try {
+        await apiRequest(`/jam_admin/students/${studentId}/delete`, jsonOptions({}));
+        notify('Student deleted.');
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    }
+
+    async function sendAccountCredentials(studentIds, button) {
+      if (button) button.disabled = true;
+      try {
+        const result = await apiRequest('/jam_admin/students/send-account-credentials', jsonOptions({ student_ids: studentIds }));
+        notify(result.message);
+      } catch (error) {
+        notify(error.message, true);
+      } finally {
+        if (button) button.disabled = false;
+      }
+    }
+
+    async function sendSelectedAccountCredentials(button) {
+      updateSelectedCount();
+      if (!selectedStudentIds.length) {
+        notify('Select at least one student.', true);
+        return;
+      }
+      if (!window.confirm(`Email account credentials to ${selectedStudentIds.length} selected student${selectedStudentIds.length === 1 ? '' : 's'}?`)) return;
+      await sendAccountCredentials(selectedStudentIds, button);
+    }
+
+    function openAssignmentDialog() {
+      updateSelectedCount();
+      if (!selectedStudentIds.length) {
+        notify('Select at least one student.', true);
+        return;
+      }
+      document.getElementById('assignmentSelection').textContent = `${selectedStudentIds.length} student${selectedStudentIds.length === 1 ? '' : 's'} selected`;
+      document.getElementById('assignmentDialog').showModal();
+    }
+
+    document.getElementById('assignmentForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const submitButton = event.submitter;
+      submitButton.disabled = true;
+      try {
+        const result = await apiRequest('/jam_admin/assignments', jsonOptions({
+          student_ids: selectedStudentIds,
+          paper_id: document.getElementById('assignmentPaper').value,
+          send_email: document.getElementById('assignmentSendEmail').checked
+        }));
+        const failedEmails = result.results.filter((item) => !item.email_sent && document.getElementById('assignmentSendEmail').checked);
+        notify(`${result.created} assignment${result.created === 1 ? '' : 's'} created${failedEmails.length ? `; ${failedEmails.length} email failed` : ''}.`, failedEmails.length > 0);
+        window.setTimeout(() => window.location.reload(), 900);
+      } catch (error) {
+        submitButton.disabled = false;
+        notify(error.message, true);
+      }
+    });
+
+    function showResponses(attemptId) {
+      document.getElementById('responsesTitle').textContent = `Saved responses - attempt ${attemptId}`;
+      document.getElementById('responsesContent').textContent = attemptResponses[attemptId] || 'No responses saved.';
+      document.getElementById('responsesDialog').showModal();
+    }
+
+    async function runButtonAction(button, url, body, successMessage) {
+      const original = button.innerHTML;
+      button.disabled = true;
+      button.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i>';
+      try {
+        const result = await apiRequest(url, jsonOptions(body));
+        button.innerHTML = '<i class="fa-solid fa-check"></i>';
+        notify(result.message || successMessage);
+      } catch (error) {
+        button.disabled = false;
+        button.innerHTML = original;
+        notify(error.message, true);
+      }
+    }
+
+    function sendAttemptEmail(attemptId, button) {
+      runButtonAction(button, '/jam_send_credentials', { attempt_id: attemptId }, 'Login email sent.');
+    }
+
+    async function resetAttempt(attemptId) {
+      if (!window.confirm('Reset this attempt and erase all saved answers and its score?')) return;
+      try {
+        await apiRequest(`/jam_admin/attempts/${attemptId}/reset`, jsonOptions({}));
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    }
+
+    async function deleteAttempt(attemptId) {
+      if (!window.confirm('Permanently delete this test attempt? The student profile will remain.')) return;
+      try {
+        await apiRequest(`/jam_admin/attempts/${attemptId}/delete`, jsonOptions({}));
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    }
+
+    function openPaperUpload() {
+      document.getElementById('paperUploadForm').reset();
+      document.getElementById('paperUploadTitle').textContent = 'Upload paper';
+      document.getElementById('paperUploadErrors').hidden = true;
+      document.getElementById('paperUploadDialog').showModal();
+    }
+
+    document.getElementById('paperUploadForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const submitButton = event.submitter;
+      const errorBox = document.getElementById('paperUploadErrors');
+      submitButton.disabled = true;
+      errorBox.hidden = true;
+      try {
+        await apiRequest('/jam_admin/papers/upload', { method: 'POST', body: new FormData(event.currentTarget) });
+        notify('Paper validated and uploaded.');
+        window.location.reload();
+      } catch (error) {
+        submitButton.disabled = false;
+        errorBox.textContent = [error.message, ...error.details].join(' ');
+        errorBox.hidden = false;
+      }
+    });
+
+    async function editPaper(paperId) {
+      try {
+        const data = await loadPaperContent(paperId);
+        document.getElementById('paperEditId').value = paperId;
+        document.getElementById('paperEditTitle').textContent = `Edit ${data.paper.paper_code}.json`;
+        document.getElementById('paperEditJson').value = data.raw_text;
+        document.getElementById('paperEditErrors').hidden = true;
+        document.getElementById('paperEditDialog').showModal();
+      } catch (error) { notify(error.message, true); }
+    }
+
+    document.getElementById('paperEditForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const errorBox = document.getElementById('paperEditErrors');
+      errorBox.hidden = true;
+      let paperData;
+      try {
+        paperData = JSON.parse(document.getElementById('paperEditJson').value);
+      } catch (error) {
+        errorBox.textContent = `Invalid JSON: ${error.message}`;
+        errorBox.hidden = false;
+        return;
+      }
+      try {
+        await apiRequest(
+          `/jam_admin/papers/${document.getElementById('paperEditId').value}/content`,
+          jsonOptions(paperData)
+        );
+        notify('Paper saved.');
+        window.location.reload();
+      } catch (error) {
+        errorBox.textContent = [error.message, ...error.details].join(' ');
+        errorBox.hidden = false;
+      }
+    });
+
+    async function deletePaper(paperId) {
+      if (!window.confirm('Delete this JSON paper file permanently?')) return;
+      try {
+        await apiRequest(`/jam_admin/papers/${paperId}/delete`, jsonOptions({}));
+        notify('Paper deleted.');
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    }
+
+    function formatAnswer(answer) {
+      if (Array.isArray(answer)) return answer.join(' to ');
+      return String(answer ?? '');
+    }
+
+    function buildPaperHtml(data) {
+      return data.questions.map((question, index) => {
+        const questionNumber = index + 1;
+        const rule = data.config.rules.find((item) => questionNumber >= item.start && questionNumber <= item.end) || {};
+        const options = rule.type !== 'NAT' && Array.isArray(question.options)
+          ? `<div class="question-options">${question.options.map((option, optionIndex) => `<div><strong>${String.fromCharCode(65 + optionIndex)}.</strong> ${option}</div>`).join('')}</div>`
+          : '';
+        return `<article class="preview-question"><div class="question-number">Question ${questionNumber}</div><div>${question.text}</div>${options}<div class="question-meta">${rule.type || 'Unknown'} | Correct: ${rule.correct_marks_label ?? rule.correct_marks ?? '-'} | Incorrect: ${rule.negative_label ?? '0'}</div><div class="answer-key">Answer: ${formatAnswer(data.answers[index])}</div></article>`;
+      }).join('');
+    }
+
+    async function loadPaperContent(paperId) {
+      return apiRequest(`/jam_admin/papers/${paperId}/content`);
+    }
+
+    async function previewPaper(paperId) {
+      try {
+        currentPreview = await loadPaperContent(paperId);
+        document.getElementById('paperPreviewTitle').textContent = currentPreview.paper.title;
+        document.getElementById('paperPreviewContent').innerHTML = buildPaperHtml(currentPreview);
+        const pdfLink = document.getElementById('paperPreviewPdfLink');
+        pdfLink.href = `/jam_admin/papers/${paperId}/print`;
+        pdfLink.hidden = currentPreview.validation_errors.length > 0;
+        const notice = document.getElementById('paperValidationNotice');
+        notice.hidden = !currentPreview.validation_errors.length;
+        notice.textContent = currentPreview.validation_errors.join(' ');
+        document.getElementById('paperPreviewDialog').showModal();
+        if (window.MathJax && MathJax.typesetPromise) await MathJax.typesetPromise([document.getElementById('paperPreviewContent')]);
+      } catch (error) { notify(error.message, true); }
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>'"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[character]);
+    }
+
+    function addSectionRow(section = {}) {
+      const row = document.createElement('div');
+      row.className = 'range-row section-row';
+      row.innerHTML = `<label>Code<input class="section-code" required value="${escapeHtml(section.id || '')}"></label><label>Name<input class="section-name" required value="${escapeHtml(section.name || '')}"></label><label>Start<input class="section-start" type="number" min="1" required value="${section.start || ''}"></label><label>End<input class="section-end" type="number" min="1" required value="${section.end || ''}"></label><button class="button danger small icon-button remove-row" type="button" title="Remove section" onclick="this.parentElement.remove()"><i class="fa-solid fa-trash"></i></button>`;
+      document.getElementById('sectionRows').appendChild(row);
+    }
+
+    function addRuleRow(rule = {}) {
+      const row = document.createElement('div');
+      row.className = 'range-row rule rule-row';
+      const type = rule.type || 'MCQ';
+      row.innerHTML = `<label>Start<input class="rule-start" type="number" min="1" required value="${rule.start || ''}"></label><label>End<input class="rule-end" type="number" min="1" required value="${rule.end || ''}"></label><label>Type<select class="rule-type"><option value="MCQ" ${type === 'MCQ' ? 'selected' : ''}>MCQ</option><option value="MSQ" ${type === 'MSQ' ? 'selected' : ''}>MSQ</option><option value="NAT" ${type === 'NAT' ? 'selected' : ''}>NAT</option></select></label><label>Correct response marks<input class="rule-correct" type="text" required placeholder="1 or 2/3" value="${escapeHtml(rule.correct_marks_input ?? rule.correct_marks ?? '')}"></label><label>Incorrect response marks<input class="rule-incorrect" type="text" required placeholder="0 or -1/3" value="${escapeHtml(rule.incorrect_marks ?? '0')}"></label><button class="button danger small icon-button remove-row" type="button" title="Remove rule" onclick="this.parentElement.remove()"><i class="fa-solid fa-trash"></i></button>`;
+      document.getElementById('ruleRows').appendChild(row);
+    }
+
+    function openTestTypeDialog(testTypeId = null) {
+      const config = testTypeId ? testTypes.find((item) => item.id === testTypeId) : null;
+      document.getElementById('testTypeDialogTitle').textContent = config ? `Edit ${config.name}` : 'New test type';
+      document.getElementById('testTypeId').value = config ? config.id : '';
+      document.getElementById('testTypeCode').value = config ? config.code : '';
+      document.getElementById('testTypeName').value = config ? config.name : '';
+      document.getElementById('testTypeDuration').value = config ? config.duration_minutes : 60;
+      document.getElementById('testTypeQuestions').value = config ? config.total_questions : 1;
+      document.getElementById('sectionRows').innerHTML = '';
+      document.getElementById('ruleRows').innerHTML = '';
+      (config ? config.sections : [{ id: 'A', name: 'Section A', start: 1, end: 1 }]).forEach(addSectionRow);
+      (config ? config.rules : [{ start: 1, end: 1, type: 'MCQ', correct_marks_input: '1', incorrect_marks: '0' }]).forEach(addRuleRow);
+      document.getElementById('testTypeDialog').showModal();
+    }
+
+    document.getElementById('testTypeForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const sections = Array.from(document.querySelectorAll('.section-row')).map((row) => ({
+        id: row.querySelector('.section-code').value,
+        name: row.querySelector('.section-name').value,
+        start: row.querySelector('.section-start').value,
+        end: row.querySelector('.section-end').value
+      }));
+      const rules = Array.from(document.querySelectorAll('.rule-row')).map((row) => ({
+        start: row.querySelector('.rule-start').value,
+        end: row.querySelector('.rule-end').value,
+        type: row.querySelector('.rule-type').value,
+        correct_marks: row.querySelector('.rule-correct').value,
+        incorrect_marks: row.querySelector('.rule-incorrect').value
+      }));
+      const payload = {
+        id: document.getElementById('testTypeId').value || null,
+        code: document.getElementById('testTypeCode').value,
+        name: document.getElementById('testTypeName').value,
+        duration_minutes: document.getElementById('testTypeDuration').value,
+        total_questions: document.getElementById('testTypeQuestions').value,
+        sections,
+        rules
+      };
+      try {
+        await apiRequest('/jam_admin/test-types/save', jsonOptions(payload));
+        notify('Test type saved.');
+        window.location.reload();
+      } catch (error) { notify(error.message, true); }
+    });
+
+    try {
+      const savedTab = localStorage.getItem('jamAdminTab');
+      if (savedTab && document.querySelector(`[data-panel="${savedTab}"]`)) showTab(savedTab);
+    } catch (error) { }
+  </script>
+</body>
+</html>

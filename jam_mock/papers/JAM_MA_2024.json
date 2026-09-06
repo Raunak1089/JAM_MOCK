@@ -1,0 +1,546 @@
+{
+  "questions": [
+    {
+      "text": "Let \\( y_{c}:\\mathbb{R}\\rightarrow(0,\\infty) \\) be the solution of the Bernoulli's equation \\( \\frac{dy}{dx}-y+y^{3}=0, \\) \\( y(0)=c > 0 \\) Then, for every \\( c > 0 \\) which one of the following is true?",
+      "options": [
+        "\\( lim_{x\\rightarrow\\infty}y_{c}(x)=0 \\)",
+        "\\( lim_{x\\rightarrow\\infty}y_{c}(x)=1 \\)",
+        "\\( lim_{x\\rightarrow\\infty}y_{c}(x)=e \\)",
+        "\\( lim_{x\\rightarrow\\infty}y_{c}(x) \\) does not exist"
+      ]
+    },
+    {
+      "text": "For a twice continuously differentiable function \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) define \\( u_{g}(x,y)=\\frac{1}{y}\\int_{-y}^{y}g(x+t)dt~for(x,y)\\in\\mathbb{R}^{2}, \\) \\( y > 0. \\) Which one of the following holds for all such g?",
+      "options": [
+        "\\( \\frac{\\partial^{2}u_{g}}{\\partial x^{2}}=\\frac{2}{y}\\frac{\\partial u_{g}}{\\partial y}+\\frac{\\partial^{2}u_{g}}{\\partial y^{2}} \\)",
+        "\\( \\frac{\\partial^{2}u_{g}}{\\partial x^{2}}=\\frac{1}{y}\\frac{\\partial u_{g}}{\\partial y}+\\frac{\\partial^{2}u_{g}}{\\partial y^{2}} \\)",
+        "\\( \\frac{\\partial^{2}u_{g}}{\\partial x^{2}}=\\frac{2}{y}\\frac{\\partial u_{g}}{\\partial y}-\\frac{\\partial^{2}u_{g}}{\\partial y^{2}} \\)",
+        "\\( \\frac{\\partial^{2}u_{g}}{\\partial x^{2}}=\\frac{1}{y}\\frac{\\partial u_{g}}{\\partial y}-\\frac{\\partial^{2}u_{g}}{\\partial y^{2}} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( y(x) \\) be the solution of the differential equation \\( \\frac{dy}{dx}=1+y~sec~x~for~x\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\) that satisfies \\( y(0)=0 \\) Then, the value of \\( y(\\frac{\\pi}{6}) \\) equals",
+      "options": [
+        "\\( \\sqrt{3}log(\\frac{3}{2}) \\)",
+        "\\( (\\frac{\\sqrt{3}}{2})log(\\frac{3}{2}) \\)",
+        "\\( (\\frac{\\sqrt{3}}{2})log~3 \\)",
+        "\\( \\sqrt{3}log~3 \\)"
+      ]
+    },
+    {
+      "text": "Let F be the family of curves given by \\( x^{2}+2hxy+y^{2}=1 \\), \\( -1 < h < 1 \\). Then, the differential equation for the family of orthogonal trajectories to F is",
+      "options": [
+        "\\( (x^{2}y-y^{3}+y)\\frac{dy}{dx}-(xy^{2}-x^{3}+x)=0 \\)",
+        "\\( (x^{2}y-y^{3}+y)\\frac{dy}{dx}+(xy^{2}-x^{3}+x)=0 \\)",
+        "\\( (x^{2}y+y^{3}+y)\\frac{dy}{dx}-(xy^{2}+x^{3}+x)=0 \\)",
+        "\\( (x^{2}y+y^{3}+y)\\frac{dy}{dx}+(xy^{2}+x^{3}+x)=0 \\)"
+      ]
+    },
+    {
+      "text": "Let G be a group of order 39 such that it has exactly one subgroup of order 3 and exactly one subgroup of order 13. Then, which one of the following statements is TRUE?",
+      "options": [
+        "G is necessarily cyclic",
+        "G is abelian but need not be cyclic",
+        "G need not be abelian",
+        "G has 13 elements of order 13"
+      ]
+    },
+    {
+      "text": "For a positive integer n, let \\( U(n)=\\{\\overline{r}\\in\\mathbb{Z}_{n}:gcd(r,n)=1\\} \\) be the group under multiplication modulo n. Then, which one of the following statements is TRUE?",
+      "options": [
+        "\\( U(5) \\) is isomorphic to \\( U(8) \\)",
+        "\\( U(10) \\) is isomorphic to \\( U(12) \\)",
+        "\\( U(8) \\) is isomorphic to \\( U(10) \\)",
+        "\\( U(8) \\) is isomorphic to \\( U(12) \\)"
+      ]
+    },
+    {
+      "text": "Which one of the following is TRUE for the symmetric group \\( S_{13} \\)?",
+      "options": [
+        "\\( S_{13} \\) has an element of order 42",
+        "\\( S_{13} \\) has no element of order 35",
+        "\\( S_{13} \\) has an element of order 27",
+        "\\( S_{13} \\) has no element of order 60"
+      ]
+    },
+    {
+      "text": "Let G be a finite group containing a non-identity element which is conjugate to its inverse. Then, which one of the following is TRUE?",
+      "options": [
+        "The order of G is necessarily even",
+        "The order of G is not necessarily even",
+        "G is necessarily cyclic",
+        "G is necessarily abelian but need not be cyclic"
+      ]
+    },
+    {
+      "text": "Consider the following statements. P: If a system of linear equations \\( Ax=b \\) has a unique solution, where A is an \\( m\\times n \\) matrix, then \\( m=n \\) Q: For a subspace W of a nonzero vector space V, whenever \\( u\\in V\\backslash W \\) and \\( v\\in V\\backslash W, \\) then \\( u+v\\in V\\backslash W \\) Which one of the following holds?",
+      "options": [
+        "Both P and Q are true",
+        "P is true but Q is false",
+        "P is false but Q is true",
+        "Both P and Q are false"
+      ]
+    },
+    {
+      "text": "Let \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a continuous function. Which one of the following is the solution of the differential equation \\( \\frac{d^{2}y}{dx^{2}}+y=g(x) \\) for \\( x\\in\\mathbb{R} \\), satisfying the conditions \\( y(0)=0 \\) \\( y^{\\prime}(0)=1 \\) ?",
+      "options": [
+        "\\( y(x)=sin~x-\\int_{0}^{x}sin(x-t)g(t)dt \\)",
+        "\\( y(x)=sin~x+\\int_{0}^{x}sin(x-t)g(t)dt \\)",
+        "\\( y(x)=sin~x-\\int_{0}^{x}cos(x-t)g(t)dt \\)",
+        "\\( y(x)=sin~x+\\int_{0}^{x}cos(x-t)g(t)dt \\)"
+      ]
+    },
+    {
+      "text": "Which one of the following groups has elements of order 1, 2, 3, 4, 5 but does not have an element of order greater than or equal to 6?",
+      "options": [
+        "The alternating group \\( A_{6} \\)",
+        "The alternating group \\( A_{5} \\)",
+        "\\( S_{6} \\)",
+        "\\( S_{5} \\)"
+      ]
+    },
+    {
+      "text": "Consider the group \\( G=\\{A\\in M_{2}(\\mathbb{R}); AA^{T}=I_{2}\\} \\) with respect to matrix multiplication. Let \\( Z(G)=\\{A\\in G:AB=BA, for all B\\in G\\} \\). Then, the cardinality of \\( Z(G) \\) is",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "Infinite"
+      ]
+    },
+    {
+      "text": "Let V be a nonzero subspace of the complex vector space \\( M_{7}(\\mathbb{C}) \\) such that every nonzero matrix in V is invertible. Then, the dimension of V over C is",
+      "options": [
+        "1",
+        "2",
+        "7",
+        "49"
+      ]
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\) let \\( a_{n}=\\frac{1}{(3n+2)(3n+4)} \\) and \\( b_{n}=\\frac{n^{3}+cos(3^{n})}{3^{n}+n^{3}} \\) Then, which one of the following is TRUE?",
+      "options": [
+        "\\( \\sum_{n=1}^{\\infty}a_{n} \\) is convergent but \\( \\sum_{n=1}^{\\infty}b_{n} \\) is divergent",
+        "\\( \\sum_{n=1}^{\\infty}a_{n} \\) is divergent but \\( \\sum_{n=1}^{\\infty}b_{n} \\) is convergent",
+        "Both \\( \\sum_{n=1}^{\\infty}a_{n} \\) and \\( \\sum_{n=1}^{\\infty}b_{n} \\) are divergent",
+        "Both \\( \\sum_{n=1}^{\\infty}a_{n} \\) and \\( \\sum_{n=1}^{\\infty}b_{n} \\) are convergent"
+      ]
+    },
+    {
+      "text": "Let \\( a=\\begin{pmatrix}\\frac{1}{\\sqrt{3}}\\\\ \\frac{-1}{\\sqrt{6}}\\\\ \\frac{1}{\\sqrt{6}}\\end{pmatrix} \\) Consider the following two statements. P: The matrix \\( I_{4}-aa^{T} \\) is invertible. Q: The matrix \\( I_{4}-2aa^{T} \\) is invertible. Then, which one of the following holds?",
+      "options": [
+        "P is false but Q is true",
+        "P is true but Q is false",
+        "Both P and Q are true",
+        "Both P and Q are false"
+      ]
+    },
+    {
+      "text": "Let A be a \\( 6\\times5 \\) matrix with entries in R and B be a \\( 5\\times4 \\) matrix with entries in R. Consider the following two statements. P: For all such nonzero matrices A and B, there is a nonzero matrix Z such that AZB is the \\( 6\\times4 \\) zero matrix. Q: For all such nonzero matrices A and B, there is a nonzero matrix Y such that BYA is the \\( 5\\times5 \\) zero matrix. Which one of the following holds?",
+      "options": [
+        "Both P and Q are true",
+        "P is true but Q is false",
+        "P is false but Q is true",
+        "Both P and Q are false"
+      ]
+    },
+    {
+      "text": "Let \\( P_{11}(x) \\) be the real vector space of polynomials, in the variable x with real coefficients and having degree at most 11, together with the zero polynomial. Let \\( E=\\{s_{0}(x),s_{1}(x),...,s_{11}(x)\\} \\), \\( F=\\{r_{0}(x),r_{1}(x),...,r_{11}(x)\\} \\) be subsets of \\( P_{11}(x) \\) having 12 elements each and satisfying \\( s_{0}(3)=s_{1}(3)=\\cdot\\cdot\\cdot=s_{11}(3)=0 \\), \\( r_{0}(4)=r_{1}(4)=\\cdot\\cdot\\cdot=r_{11}(4)=1 \\). Then, which one of the following is TRUE?",
+      "options": [
+        "Any such E is not necessarily linearly dependent and any such F is not necessarily linearly dependent",
+        "Any such E is necessarily linearly dependent but any such F is not necessarily linearly dependent",
+        "Any such E is not necessarily linearly dependent but any such F is necessarily linearly dependent",
+        "Any such E is necessarily linearly dependent and any such F is necessarily linearly dependent"
+      ]
+    },
+    {
+      "text": "For the differential equation \\( y(8x-9y)dx+2x(x-3y)dy=0 \\), which one of the following statements is TRUE?",
+      "options": [
+        "The differential equation is not exact and has \\( x^{2} \\) as an integrating factor",
+        "The differential equation is exact and homogeneous",
+        "The differential equation is not exact and does not have \\( x^{2} \\) as an integrating factor",
+        "The differential equation is not homogeneous and has \\( x^{2} \\) as an integrating factor"
+      ]
+    },
+    {
+      "text": "For \\( x\\in\\mathbb{R} \\), let \\( [x] \\) denote the greatest integer less than or equal to x. For x, \\( y\\in\\mathbb{R}, \\) define \\( min\\{x,y\\}=\\begin{cases}x&if~x\\le y,\\\\ y&otherwise\\end{cases} \\) . Let \\( f:[-2\\pi,2\\pi]\\rightarrow\\mathbb{R} \\) be defined by \\( f(x)=sin(min\\{x,x-\\lfloor x\\rfloor\\}) \\) for \\( x\\in[-2\\pi,2\\pi] \\) Consider the set \\( S=\\{x\\in[-2\\pi,2\\pi] \\): f is discontinuous at x}. Which one of the following statements is TRUE?",
+      "options": [
+        "S has 13 elements",
+        "S has 7 elements",
+        "S is an infinite set",
+        "S has 6 elements"
+      ]
+    },
+    {
+      "text": "Define the sequences \\( \\{a_{n}\\}_{n=3}^{\\infty} \\) and \\( \\{b_{n}\\}_{n=3}^{\\infty} \\) as \\( a_{n}=(log~n+log~log~n)^{log~n} \\) and \\( b_{n}=n^{(1+\\frac{1}{log~n})} \\). Which one of the following is TRUE?",
+      "options": [
+        "\\( \\sum_{n=3}^{\\infty}\\frac{1}{a_{n}} \\) is convergent but \\( \\sum_{n=3}^{\\infty}\\frac{1}{b_{n}} \\) is divergent",
+        "\\( \\sum_{n=3}^{\\infty}\\frac{1}{a_{n}} \\) is divergent but \\( \\sum_{n=3}^{\\infty}\\frac{1}{b_{n}} \\) is convergent",
+        "Both \\( \\sum_{n=3}^{\\infty}\\frac{1}{a_{n}} \\) and \\( \\sum_{n=3}^{\\infty}\\frac{1}{b_{n}} \\) are divergent",
+        "Both \\( \\sum_{n=3}^{\\infty}\\frac{1}{a_{n}} \\) and \\( \\sum_{n=3}^{\\infty}\\frac{1}{b_{n}} \\) are convergent"
+      ]
+    },
+    {
+      "text": "For p,q, \\( r\\in\\mathbb{R}, \\) \\( r\\ne0 \\) and \\( n\\in\\mathbb{N}. \\) let \\( a_{n}=p^{n}n^{q}(\\frac{n}{n+2})^{n^{2}} \\) and \\( b_{n}=\\frac{n^{n}}{n!r^{n}}(\\sqrt{\\frac{n+2}{n}}) \\) Then, which one of the following statements is TRUE?",
+      "options": [
+        "If \\( 1 < p < e^{2} \\) and \\( q > 1 \\) , then \\( \\sum_{n=1}^{\\infty}a_{n} \\) is convergent",
+        "If \\( e^{2} < p < e^{4} \\) and \\( q > 1 \\), then \\( \\sum_{n=1}^{\\infty}a_{n} \\) is convergent",
+        "If \\( 1 < r < e \\) then \\( \\sum_{n=1}^{\\infty}b_{n} \\) is convergent",
+        "If \\( \\frac{1}{e} < r < 1 \\) then \\( \\sum_{n=1}^{\\infty}b_{n}is~convergent \\)"
+      ]
+    },
+    {
+      "text": "Let \\( P_{7}(x) \\) be the real vector space of polynomials, in the variable x with real coefficients and having degree at most 7, together with the zero polynomial. Let T: \\( P_{7}(x)\\rightarrow P_{7}(x) \\) be the linear transformation defined by \\( T(f(x))=f(x)+\\frac{df(x)}{dx} \\) Then, which one of the following is TRUE?",
+      "options": [
+        "T is not a surjective linear transformation",
+        "There exists \\( k\\in\\mathbb{N} \\) such that \\( T^{k} \\) is the zero linear transformation",
+        "1 and 2 are the eigenvalues of T",
+        "There exists \\( r\\in\\mathbb{N} \\) such that \\( (T-I)^{r} \\) is the zero linear transformation, where I is the identity map on \\( P_{7}(x) \\)"
+      ]
+    },
+    {
+      "text": "For \\( \\alpha\\in\\mathbb{R}, \\) let \\( y_{\\alpha}(x) \\) be the solution of the differential equation \\( \\frac{dy}{dx}+2y=\\frac{1}{1+x^{2}} \\) for \\( x\\in\\mathbb{R} \\) satisfying \\( y(0)=\\alpha \\) Then, which one of the following is TRUE?",
+      "options": [
+        "\\( lim_{x\\rightarrow\\infty}y_{\\alpha}(x)=0 \\) for every \\( \\alpha\\in\\mathbb{R} \\)",
+        "\\( lim_{x\\rightarrow\\infty}y_{\\alpha}(x)=1 \\) for every \\( \\alpha\\in\\mathbb{R} \\)",
+        "There exists an \\( \\alpha\\in\\mathbb{R} \\) such that \\( lim_{x\\rightarrow\\infty}y_{\\alpha}(x) \\) exists but its value is different from 0 and 1",
+        "There is an \\( \\alpha\\in\\mathbb{R} \\) for which \\( lim_{x\\rightarrow\\infty}y_{\\alpha}(x) \\) does not exist"
+      ]
+    },
+    {
+      "text": "Consider the following two statements. P: There exist functions \\( f:\\mathbb{R}\\rightarrow\\mathbb{R}, \\) \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) such that f is continuous at \\( x=1 \\) and g is discontinuous at \\( x=1 \\) but \\( g\\circ f \\) is continuous at \\( x=1. \\) Q: There exist functions \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\), \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) such that both f and g are discontinuous at \\( x=1 \\) but \\( g\\circ f \\) is continuous at \\( x=1 \\). Which one of the following holds?",
+      "options": [
+        "Both P and Q are true",
+        "Both P and Q are false",
+        "P is true but Q is false",
+        "P is false but Q is true"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be defined by \\( f(x)=\\frac{(x^{2}+1)^{2}}{x^{4}+x^{2}+1} \\) for \\( x\\in\\mathbb{R} \\) Then, which one of the following is TRUE?",
+      "options": [
+        "f has exactly two points of local maxima and exactly three points of local minima",
+        "f has exactly three points of local maxima and exactly two points of local minima",
+        "f has exactly one point of local maximum and exactly two points of local minima",
+        "f has exactly two points of local maxima and exactly one point of local minimum"
+      ]
+    },
+    {
+      "text": "Let \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) be a solution of the differential equation \\( \\frac{d^{2}y}{dx^{2}}-2\\frac{dy}{dx}+y=2e^{x} \\) for \\( x\\in\\mathbb{R} \\). Consider the following statements. P: If \\( f(x) > 0 \\) for all \\( x\\in\\mathbb{R}, \\) then \\( f^{\\prime}(x) > 0 \\) for all \\( x\\in\\mathbb{R} \\) Q: If \\( f^{\\prime}(x) > 0 \\) for all \\( x\\in\\mathbb{R} \\), then \\( f(x) > 0 \\) for all \\( x\\in\\mathbb{R} \\) Then, which one of the following holds?",
+      "options": [
+        "P is true but Q is false",
+        "P is false but Q is true",
+        "Both P and Q are true",
+        "Both P and Q are false"
+      ]
+    },
+    {
+      "text": "For \\( a > b > 0 \\) consider \\( D=\\{(x,y,z)\\in\\mathbb{R}^{3}:x^{2}+y^{2}+z^{2}\\le a^{2}and~x^{2}+y^{2}\\ge b^{2}\\} \\). Then, the surface area of the boundary of the solid D is",
+      "options": [
+        "\\( 4\\pi(a+b)\\sqrt{a^{2}-b^{2}} \\)",
+        "\\( 4\\pi(a^{2}-b\\sqrt{a^{2}-b^{2}}) \\)",
+        "\\( 4\\pi(a-b)\\sqrt{a^{2}-b^{2}} \\)",
+        "\\( 4\\pi(a^{2}+b\\sqrt{a^{2}-b^{2}}) \\)"
+      ]
+    },
+    {
+      "text": "For \\( n\\ge3 \\), let a regular n-sided polygon \\( P_{n} \\) be circumscribed by a circle of radius \\( R_{n} \\) and let \\( r_{n} \\) be the radius of the circle inscribed in \\( P_{n} \\). Then \\( lim_{n\\rightarrow\\infty}(\\frac{R_{n}}{r_{n}})^{n^{2}} \\) equals",
+      "options": [
+        "\\( e^{(\\pi^{2})} \\)",
+        "\\( e^{(\\frac{\\pi^{2}}{2})} \\)",
+        "\\( e^{(\\frac{\\pi^{2}}{3})} \\)",
+        "\\( e^{(2\\pi^{2})} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( L_{1} \\) denote the line \\( y=3x+2 \\) and \\( L_{2} \\) denote the line \\( y=4x+3 \\) Suppose that \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) is a four times continuously differentiable function such that the line \\( L_{1} \\) intersects the curve \\( y=f(x) \\) at exactly three distinct points and the line \\( L_{2} \\) intersects the curve \\( y=f(x) \\) at exactly four distinct points. Then, which one of the following is TRUE?",
+      "options": [
+        "\\( \\frac{df}{dx} \\) does not attain the value 3 on R",
+        "\\( \\frac{d^{2}f}{dx^{2}} \\) vanishes at most once on R",
+        "\\( \\frac{d^{3}f}{dx^{3}} \\) vanishes at least once on R",
+        "\\( \\frac{df}{dx} \\) does not attain the value \\( \\frac{7}{2} \\)"
+      ]
+    },
+    {
+      "text": "Define the function \\( f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R} \\) by \\( f(x,y)=12xy~e^{-(2x+3y-2)} \\). If \\( (a,b) \\) is the point of local maximum of f, then \\( f(a,b) \\) equals",
+      "options": [
+        "2",
+        "6",
+        "12",
+        "0"
+      ]
+    },
+    {
+      "text": "Let \\( \\{a_{n}\\}_{n=1}^{\\infty} \\) be a sequence of real numbers. Then, which of the following statements is/are always TRUE?",
+      "options": [
+        "If \\( \\sum_{n=1}^{\\infty}a_{n} \\) converges absolutely, then \\( \\sum_{n=1}^{\\infty}a_{n}^{2} \\) converges absolutely",
+        "If \\( \\sum_{n=1}^{\\infty}a_{n} \\) converges absolutely, then \\( \\sum_{n=1}^{\\infty}a_{n}^{3} \\) converges absolutely",
+        "If \\( \\sum_{n=1}^{\\infty}a_{n} \\) converges, then \\( \\sum_{n=1}^{\\infty}a_{n}^{2} \\) converges",
+        "If \\( \\sum_{n=1}^{\\infty}a_{n} \\) converges, then \\( \\sum_{n=1}^{\\infty}a_{n}^{3} \\) converges"
+      ]
+    },
+    {
+      "text": "Which of the following statements is/are TRUE?",
+      "options": [
+        "\\( \\sum_{n=1}^{\\infty}n~log(1+\\frac{1}{n^{3}}) \\) is convergent",
+        "\\( \\sum_{n=1}^{\\infty}(1-cos(\\frac{1}{n}))log~n \\) is convergent",
+        "\\( \\sum_{n=1}^{\\infty}n^{2}log(1+\\frac{1}{n^{3}}) \\) is convergent",
+        "\\( \\sum_{n=1}^{\\infty}(1-cos(\\frac{1}{\\sqrt{n}}))log~n \\) is convergent"
+      ]
+    },
+    {
+      "text": "Which of the following statements is/are TRUE?",
+      "options": [
+        "The additive group of real numbers is isomorphic to the multiplicative group of positive real numbers",
+        "The multiplicative group of nonzero real numbers is isomorphic to the multiplicative group of nonzero complex numbers",
+        "The multiplicative group of nonzero complex numbers is isomorphic to the multiplicative group of nonzero real numbers",
+        "The multiplicative group of rational numbers is isomorphic to the multiplicative group of integers"
+      ]
+    },
+    {
+      "text": "Consider the function \\( f(n) \\) where \\( f:(1,\\infty)\\rightarrow(0,\\infty) \\). Which of the following statements is/are TRUE?",
+      "options": [
+        "\\( lim_{x\\rightarrow\\infty}f(x) \\) exists",
+        "\\( lim_{x\\rightarrow\\infty}f(x) \\) does not exist",
+        "The set of solutions to the equation \\( f(x)=2024 \\) is finite",
+        "The set of solutions to the equation \\( f(x)=2024 \\) is infinite"
+      ]
+    },
+    {
+      "text": "Let \\( S=\\{(x,y)\\in\\mathbb{R}^{2}:x > 0,y > 0\\} \\), and \\( f:S\\rightarrow\\mathbb{R} \\) be given by \\( f(x,y)=2x^{2}+3y^{2}-log~x-\\frac{1}{6}log~y. \\) Then, which of the following statements is/are TRUE?",
+      "options": [
+        "There is a unique point in S at which \\( f(x,y) \\) attains a local maximum",
+        "There is a unique point in S at which \\( f(x,y) \\) attains a local minimum",
+        "For each point \\( (x_{0},y_{0})\\in S \\) the set \\( \\{(x,y)\\in S:f(x,y)=f(x_{0},y_{0})\\} \\) is bounded",
+        "For each point \\( (x_{0},y_{0})\\in S, \\) the set \\( \\{(x,y)\\in S:f(x,y)=f(x_{0},y_{0})\\} \\) is unbounded"
+      ]
+    },
+    {
+      "text": "The center \\( Z(G) \\) of a group G is defined as \\( Z(G)=\\{x\\in G:xg=gx~for~all~g\\in G\\}. \\) Let |G| denote the order of G. Then, which of the following statements is/are TRUE for any group G?",
+      "options": [
+        "If G is non-abelian and \\( Z(G) \\) contains more than one element, then the center of the quotient group \\( G/Z(G) \\) contains only one element",
+        "If \\( |G|\\ge2 \\), then there exists a non-trivial homomorphism from Z to G",
+        "If \\( |G|\\ge2 \\) and G is non-abelian, then there exists a non-identity isomorphism from G to itself",
+        "If \\( |G|=p^{3} \\), where p is a prime number, then G is necessarily abelian"
+      ]
+    },
+    {
+      "text": "For a matrix M, let Rowspace(M) denote the linear span of the rows of M and Colspace(M) denote the linear span of the columns of M. Which of the following hold(s) for all A, B, \\( C\\in M_{10}(\\mathbb{R}) \\) satisfying \\( A=BC \\)?",
+      "options": [
+        "\\( Rowspace(A)\\subseteq Rowspace(B) \\)",
+        "\\( Rowspace(A)\\subseteq Rowspace(C) \\)",
+        "\\( Colspace(A)\\subseteq Colspace(B) \\)",
+        "\\( Colspace(A)\\subseteq Colspace(C) \\)"
+      ]
+    },
+    {
+      "text": "Define \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) and \\( g:\\mathbb{R}\\rightarrow\\mathbb{R} \\) as follows \\( f(x)=\\sum_{m=0}^{\\infty}\\frac{(-1)^{m}x^{2m}}{2^{2m}(m!)^{2}} \\) and \\( g(x)=\\frac{x}{2}\\sum_{m=0}^{\\infty}\\frac{(-1)^{m}x^{2m}}{2^{2m}(m+1)!m!} \\) for \\( x\\in\\mathbb{R}. \\) Let \\( x_{1} \\), \\( x_{2} \\), \\( x_{3} \\), \\( x_{4}\\in\\mathbb{R} \\) be such that \\( 0 < x_{1} < x_{2} \\), \\( 0 < x_{3} < x_{4} \\) \\( f(x_{1})=f(x_{2})=0 \\) \\( f(x)\\ne0 \\) when \\( x_{1} < x < x_{2} \\), \\( g(x_{3})=g(x_{4})=0 \\) and \\( g(x)\\ne0 \\) when \\( x_{3} < x < x_{4}. \\) Then, which of the following statements is/are TRUE?",
+      "options": [
+        "The function f does not vanish anywhere in the interval \\( (x_{3},x_{4}) \\)",
+        "The function f vanishes exactly once in the interval \\( (x_{3},x_{4}) \\)",
+        "The function g does not vanish anywhere in the interval \\( (x_{1},x_{2}) \\)",
+        "The function g vanishes exactly once in the interval \\( (x_{1},x_{2}) \\)"
+      ]
+    },
+    {
+      "text": "For \\( 0 < \\alpha < 4 \\) define the sequence \\( \\{x_{n}\\}_{n=1}^{\\infty} \\) of real numbers as follows: \\( x_{1}=\\alpha \\) and \\( x_{n+1}+2=-x_{n}(x_{n}-4) \\) for \\( n\\in\\mathbb{N}. \\) Which of the following is/are TRUE?",
+      "options": [
+        "\\( \\{x_{n}\\}_{n=1}^{\\infty} \\) converges for at least three distinct values of \\( \\alpha\\in(0,1) \\)",
+        "\\( \\{x_{n}\\}_{n=1}^{\\infty} \\) converges for at least three distinct values of \\( \\alpha\\in(1,2) \\)",
+        "\\( \\{x_{n}\\}_{n=1}^{\\infty} \\) converges for at least three distinct values of \\( \\alpha\\in(2,3) \\)",
+        "\\( \\{x_{n}\\}_{n=1}^{\\infty} \\) converges for at least three distinct values of \\( \\alpha\\in(3,4) \\)"
+      ]
+    },
+    {
+      "text": "Consider \\( G=\\{m+n\\sqrt{2}:m,n\\in\\mathbb{Z}\\} \\) as a group under addition. Which of the following is/are TRUE?",
+      "options": [
+        "G is isomorphic to \\( \\mathbb{Z} \\times \\mathbb{Z} \\)",
+        "G is isomorphic to a dense subgroup of \\( \\mathbb{R} \\)",
+        "G has a subgroup of finite index",
+        "G is isomorphic to the group \\( \\mathbb{Z}\\times\\mathbb{Z} \\) where the group operation in \\( \\mathbb{Z}\\times\\mathbb{Z} \\) is defined by \\( (m_{1},n_{1})+(m_{2},n_{2})=(m_{1}+m_{2},n_{1}+n_{2}) \\)"
+      ]
+    },
+    {
+      "text": "The area of the region \\( R=\\{(x,y)\\in\\mathbb{R}^{2}:0\\le x\\le 1,0\\le y\\le 1~and~\\frac{1}{4}\\le xy\\le\\frac{1}{2}\\} \\) is (rounded off to two decimal places)."
+    },
+    {
+      "text": "For \\( \\alpha > 0 \\), let \\( y_{\\alpha}(x) \\) be the solution to the differential equation \\( 2\\frac{d^{2}y}{dx^{2}}-\\frac{dy}{dx}-y=0 \\) satisfying the conditions \\( y(0)=1 \\) \\( y^{\\prime}(0)=\\alpha \\) Then, the smallest value of \\( \\alpha \\) for which \\( y_{\\alpha}(x) \\) has no critical points in R equals (rounded off to the nearest integer)."
+    },
+    {
+      "text": "[Question text not available in source]"
+    },
+    {
+      "text": "Consider the \\( 4\\times4 \\) matrix \\( M=\\begin{pmatrix}0&1&2&3\\\\ 1&0&1&2\\\\ 2&1&0&1\\\\ 3&2&1&0\\end{pmatrix}. \\) If \\( a_{i,j} \\) denotes the \\( (i,j)^{th} \\) entry of \\( M^{-1} \\) then \\( a_{4,1} \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\( P_{12}(x) \\) be the real vector space of polynomials in the variable x with real coefficients and having degree at most 12, together with the zero polynomial. Define \\( V=\\{f\\in P_{12}(x):f(-x)=f(x)for~all~x\\in\\mathbb{R}and~f(2024)=0\\}. \\) Then, the dimension of V is"
+    },
+    {
+      "text": "Let \\( S=\\{f:\\mathbb{R}\\rightarrow\\mathbb{R}:f~isa~polynomial~and~f(f(x))=(f(x))^{2024}for~x\\in\\mathbb{R}\\} \\) Then, the number of elements in S is"
+    },
+    {
+      "text": "Let \\( a_{1}=1 \\), \\( b_{1}=2 \\) and \\( c_{1}=3 \\) Consider the convergent sequences \\( \\{a_{n}\\}_{n=1}^{\\infty} \\), \\( \\{b_{n}\\}_{n=1}^{\\infty} \\) and \\( \\{c_{n}\\}_{n=1}^{\\infty} \\) defined as follows: \\( a_{n+1}=\\frac{a_{n}+b_{n}}{2} \\) \\( b_{n+1}=\\frac{b_{n}+c_{n}}{2} \\) and \\( c_{n+1}=\\frac{c_{n}+a_{n}}{2} \\) for \\( n\\ge1 \\). Then, \\( \\sum_{n=1}^{\\infty}b_{n}c_{n}(a_{n+1}-a_{n})+\\sum_{n=1}^{\\infty}(b_{n+1}c_{n+1}-b_{n}c_{n})a_{n+1} \\) equals (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( S=\\{(x,y,z)\\in\\mathbb{R}^{3}:x^{2}+y^{2}+z^{2}=4,(x-1)^{2}+y^{2}\\le 1,z\\ge 0\\}. \\) Then, the surface area of S equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\( P_{7}(x) \\) be the real vector space of polynomials in x with degree at most \\( 7, \\) together with the zero polynomial. For \\( r=1,2,...,7 \\) define \\( s_{r}(x)=x(x-1)\\cdot\\cdot\\cdot(x-(r-1)) \\) and \\( s_{0}(x)=1 \\). Consider the fact that \\( B=\\{s_{0}(x),s_{1}(x),...,s_{7}(x)\\} \\) is a basis of \\( P_{7}(x) \\). If \\( x^{5}=\\sum_{k=0}^{7}\\alpha_{5,k}s_{k}(x), \\) where \\( \\alpha_{5,k}\\in\\mathbb{R}, \\) then \\( \\alpha_{5,2} \\) equals (rounded off to two decimal places)"
+    },
+    {
+      "text": "Let \\( M=\\begin{pmatrix}0&0&0&0&-1\\\\ 2&0&0&0&-4\\\\ 0&2&0&0&0\\\\ 0&0&2&0&3\\\\ 0&0&0&2&2\\end{pmatrix}. \\) If \\( p(x) \\) is the characteristic polynomial of M, then \\( p(2)-1 \\) equals"
+    },
+    {
+      "text": "For \\( \\alpha\\in(-2\\pi,0) \\), consider the differential equation \\( x^{2}\\frac{d^{2}y}{dx^{2}}+\\alpha x\\frac{dy}{dx}+y=0 \\) for \\( x > 0 \\). Let D be the set of all \\( \\alpha\\in(-2\\pi,0) \\) for which all corresponding real solutions to the above differential equation approach zero as \\( x\\rightarrow 0^{+} \\) Then, the number of elements in \\( D\\cap\\mathbb{Z} \\) equals"
+    },
+    {
+      "text": "The value of \\( lim_{t\\rightarrow\\infty}((log(t^{2}+\\frac{1}{t^{2}}))^{-1}\\int_{1}^{\\pi t}\\frac{sin^{2}5x}{x}dx) \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let T be the planar region enclosed by the square with vertices at the points (0,1), (1,0), (0,-1) and (-1,0). Then, the value of \\( \\iint_{T}(cos(\\pi(x-y))-cos(\\pi(x+y)))^{2}dx~dy \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\( S=\\{(x,y,z)\\in\\mathbb{R}^{3}:x^{2}+y^{2}+z^{2} < 1\\} \\). Then, the value of \\( \\frac{1}{\\pi}\\iint_{S}((x-2y+z)^{2}+(2x-y-z)^{2}+(x-y+2z)^{2})dxdydz \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\) if \\( a_{n}=\\frac{1}{n^{3}+1}+\\frac{2^{2}}{n^{3}+2}+\\cdot\\cdot\\cdot+\\frac{n^{2}}{n^{3}+n} \\) then the sequence \\( \\{a_{n}\\}_{n=1}^{\\infty} \\) converges to (rounded off to two decimal places)"
+    },
+    {
+      "text": "Consider the function \\( f:\\mathbb{R}\\rightarrow\\mathbb{R} \\) given by \\( f(x)=x^{3}-4x^{2}+4x-6. \\) For \\( c\\in\\mathbb{R} \\), let \\( S(c)=\\{x\\in\\mathbb{R}:f(x)=c\\} \\) and \\( |S(c)| \\) denote the number of elements in S(c). Then, the value of \\( |S(-7)|+|S(-5)|+|S(3)| \\) equals"
+    },
+    {
+      "text": "Let \\( c > 0 \\) be such that \\( \\int_{0}^{c}e^{s^{2}}ds=3 \\) Then, the value of \\( \\int_{0}^{c}(\\int_{x}^{c}e^{x^{2}+y^{2}}dy)dx \\) (rounded off to one decimal place)."
+    },
+    {
+      "text": "For \\( k\\in\\mathbb{N}, \\) let \\( 0=t_{0} < t_{1} < \\cdot\\cdot\\cdot < t_{k} < t_{k+1}=1. \\) A function \\( f:[0,1]\\rightarrow\\mathbb{R} \\) is said to be piecewise linear with nodes \\( t_{1},...,t_{k}, \\) if for each \\( j=1,2,...,k+1 \\), there exist \\( a_{j}\\in\\mathbb{R} \\) \\( b_{j}\\in\\mathbb{R} \\) such that \\( f(t)=a_{j}+b_{j}t \\) for \\( t_{j-1} < t < t_{j} \\). Let V be the real vector space of all real valued continuous piecewise linear functions on [0,1] with nodes \\( \\frac{1}{4} \\) \\( \\frac{1}{2} \\) \\( \\frac{3}{4} \\) Then, the dimension of V equals"
+    },
+    {
+      "text": "For \\( n\\in\\mathbb{N} \\), let \\( a_{n}=\\frac{1}{n^{n-1}}\\sum_{k=0}^{n}\\frac{n!}{k!(n-k)!}\\frac{n^{k}}{k+1} \\) and \\( \\beta=lim_{n\\rightarrow\\infty}a_{n} \\) Then, the value of \\( log~\\beta \\) equals (rounded off to two decimal places)."
+    },
+    {
+      "text": "Define the function \\( f:(-1,1)\\rightarrow(-\\frac{\\pi}{2},\\frac{\\pi}{2}) \\) by \\( f(x)=sin^{-1}x \\) Let \\( a_{6} \\) denote the coefficient of \\( x^{6} \\) in the Taylor series of \\( (f(x))^{2} \\) about \\( x=0 \\) Then, the value of \\( 9a_{6} \\) equals (rounded off to two decimal places)."
+    }
+  ],
+  "answers": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "B",
+    "A",
+    "D",
+    "A",
+    "A",
+    "B",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "A",
+    "A,B",
+    "A,B",
+    "A",
+    "B,D",
+    "B,C",
+    "B,C",
+    "B,C",
+    "B,D",
+    "B,C",
+    "B,D",
+    [
+      0.24,
+      0.26
+    ],
+    [
+      0.19,
+      0.21
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.15,
+      0.18
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1.95,
+      2.05
+    ],
+    [
+      4.5,
+      4.6
+    ],
+    [
+      14.95,
+      15.05
+    ],
+    [
+      31,
+      31
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      0.24,
+      0.26
+    ],
+    [
+      1.95,
+      2.05
+    ],
+    [
+      4.7,
+      4.9
+    ],
+    [
+      0.3,
+      0.4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4.4,
+      4.6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      0.98,
+      1.02
+    ],
+    [
+      1.5,
+      1.7
+    ]
+  ]
+}

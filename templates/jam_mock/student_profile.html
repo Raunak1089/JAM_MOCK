@@ -1,0 +1,129 @@
+{% extends 'jam_mock/student_portal_base.html' %}
+{% block title %}My Profile | Mercury{% endblock %}
+{% block styles %}
+<style>
+  .profile-heading { margin-bottom: 28px; }
+  .profile-heading h1 { margin: 0 0 7px; font-size: clamp(38px, 5vw, 54px); line-height: 1; }
+  .profile-heading p { margin: 0; color: var(--muted); }
+  .profile-layout {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.85fr) minmax(360px, 1.15fr);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .profile-section { padding: clamp(28px, 5vw, 48px); }
+  .profile-section + .profile-section { border-left: 1px solid var(--line); }
+  .profile-section h2 { margin: 0 0 8px; font-size: 28px; }
+  .profile-section > p { margin: 0 0 25px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+  .profile-field { margin-bottom: 17px; }
+  .profile-field label { display: block; margin-bottom: 7px; }
+  .profile-field input[readonly] { color: #514e60; background: #f7f6fc; cursor: default; }
+  .password-display { font-family: Consolas, monospace; }
+  .change-button {
+    min-height: 43px;
+    padding: 9px 15px;
+    color: var(--brand-dark);
+    background: #f0eeff;
+    border: 1px solid #b8aef5;
+    border-radius: 4px;
+    font-weight: 700;
+  }
+  .change-button:disabled { cursor: wait; opacity: 0.62; }
+  .profile-reset-fields[hidden] { display: none; }
+  .profile-reset-fields { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .notice { margin-bottom: 22px; padding: 13px 16px; color: var(--brand-dark); background: #efedff; border-left: 4px solid var(--brand); }
+  @media (max-width: 760px) {
+    .profile-layout { grid-template-columns: 1fr; }
+    .profile-section + .profile-section { border-left: 0; border-top: 1px solid var(--line); }
+  }
+</style>
+{% endblock %}
+{% block content %}
+  <section class="profile-heading">
+    <p class="eyebrow" style="color:var(--brand);">Student account</p>
+    <h1>My profile</h1>
+    <p>Your identity details are fixed. Your password can be changed after email verification.</p>
+  </section>
+
+  {% if notice %}<div class="notice">{{ notice }}</div>{% endif %}
+  <div id="formMessage" class="form-message{% if error %} show error{% endif %}" role="status">{{ error or '' }}</div>
+
+  <section class="profile-layout">
+    <div class="profile-section">
+      <h2>Profile details</h2>
+      <p>Contact the administrator if any of these details need correction.</p>
+      <div class="profile-field">
+        <label for="profileName">Name</label>
+        <input id="profileName" type="text" value="{{ student.full_name }}" readonly aria-readonly="true">
+      </div>
+      <div class="profile-field">
+        <label for="profileMobile">Mobile</label>
+        <input id="profileMobile" type="text" value="{{ student.mobile or '' }}" readonly aria-readonly="true">
+      </div>
+      <div class="profile-field">
+        <label for="profileEmail">Email</label>
+        <input id="profileEmail" type="email" value="{{ student.email }}" readonly aria-readonly="true">
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <h2>Password</h2>
+      <p>Your current account password is shown below. Changing it requires an OTP sent to your registered email.</p>
+      <div class="profile-field">
+        <label for="currentPassword">Current password</label>
+        <input id="currentPassword" class="password-display" type="text" value="{{ student.password }}" readonly aria-readonly="true">
+      </div>
+      <button id="sendOtpButton" class="change-button" type="button"><i class="fa-solid fa-shield-halved"></i> Change password</button>
+
+      <form id="profilePasswordForm" method="POST" action="{{ url_for('jam_student_profile') }}">
+        <div id="resetFields" class="profile-reset-fields" {% if not otp_sent %}hidden{% endif %}>
+          <div class="field otp-field">
+            <label for="otp">6-digit OTP</label>
+            <input id="otp" name="otp" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" {% if otp_sent %}required{% endif %}>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="password">New password</label>
+              <input id="password" name="password" type="password" minlength="6" maxlength="255" autocomplete="new-password" {% if otp_sent %}required{% endif %}>
+            </div>
+            <div class="field">
+              <label for="confirmPassword">Confirm password</label>
+              <input id="confirmPassword" name="confirm_password" type="password" minlength="6" maxlength="255" autocomplete="new-password" {% if otp_sent %}required{% endif %}>
+            </div>
+          </div>
+          <button class="primary-button" type="submit">Save new password <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </form>
+    </div>
+  </section>
+{% endblock %}
+{% block scripts %}
+<script>
+  const sendOtpButton = document.getElementById('sendOtpButton');
+  const resetFields = document.getElementById('resetFields');
+  const formMessage = document.getElementById('formMessage');
+
+  function showMessage(message, isError) {
+    formMessage.textContent = message;
+    formMessage.className = `form-message show${isError ? ' error' : ''}`;
+  }
+
+  sendOtpButton.addEventListener('click', async () => {
+    sendOtpButton.disabled = true;
+    try {
+      const response = await fetch('{{ url_for('jam_student_profile_otp') }}', { method: 'POST' });
+      const result = await response.json();
+      if (!response.ok || result.status !== 'success') throw new Error(result.message || 'OTP could not be sent.');
+      resetFields.hidden = false;
+      resetFields.querySelectorAll('input').forEach((input) => { input.required = true; });
+      showMessage(result.message, false);
+      document.getElementById('otp').focus();
+    } catch (error) {
+      showMessage(error.message, true);
+    } finally {
+      sendOtpButton.disabled = false;
+    }
+  });
+</script>
+{% endblock %}

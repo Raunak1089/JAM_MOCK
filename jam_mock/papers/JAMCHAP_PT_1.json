@@ -1,0 +1,222 @@
+{
+  "questions": [
+    {
+      "text": "An integer \\( N \\) is chosen at random from the set \\( \\{1, 2, 3, \\dots, 150\\} \\) such that each choice is equally likely. The probability that the last digit of \\( N^2 \\) is \\( 9 \\) equals:",
+      "options": [
+        "0.10",
+        "0.15",
+        "0.20",
+        "0.25"
+      ]
+    },
+    {
+      "text": "Two fair 20-sided dice numbered \\( 1, 2, \\dots, 20 \\) are rolled independently. Let \\( X_1 \\) and \\( X_2 \\) denote the numbers appearing on the upper faces. The probability \\( P(X_1 + X_2 = 25) \\) equals:",
+      "options": [
+        "0.02",
+        "0.04",
+        "0.05",
+        "0.08"
+      ]
+    },
+    {
+      "text": "Three numbers are chosen at random without replacement from the set \\( \\{1, 2, \\dots, 12\\} \\). The probability that the minimum of the chosen numbers is \\( 4 \\) or their maximum is \\( 9 \\) equals:",
+      "options": [
+        "\\( \\frac{13}{55} \\)",
+        "\\( \\frac{17}{55} \\)",
+        "\\( \\frac{19}{55} \\)",
+        "\\( \\frac{23}{55} \\)"
+      ]
+    },
+    {
+      "text": "A statistics department survey reveals that 50% of students are proficient in Python, 40% are proficient in R, and 20% are proficient in both Python and R. A student is selected at random from this department. Given that the student is proficient in Python, the conditional probability that they are also proficient in R equals:",
+      "options": [
+        "0.20",
+        "0.30",
+        "0.40",
+        "0.50"
+      ]
+    },
+    {
+      "text": "Two integers \\( a \\) and \\( b \\) are chosen at random with replacement from the set \\( \\{1, 2, 3, \\dots, 12\\} \\). The probability that \\( a^2 - b^2 \\) is divisible by \\( 4 \\) equals:",
+      "options": [
+        "\\( \\frac{1}{4} \\)",
+        "\\( \\frac{1}{3} \\)",
+        "\\( \\frac{3}{8} \\)",
+        "\\( \\frac{1}{2} \\)"
+      ]
+    },
+    {
+      "text": "A closet contains \\( 8 \\) distinct pairs of shoes (\\( 16 \\) shoes in total). If \\( 4 \\) shoes are drawn at random without replacement, the probability that there is at least one complete pair of shoes among the drawn shoes equals:",
+      "options": [
+        "\\( \\frac{5}{13} \\)",
+        "\\( \\frac{6}{13} \\)",
+        "\\( \\frac{7}{13} \\)",
+        "\\( \\frac{8}{13} \\)"
+      ]
+    },
+    {
+      "text": "Two biased coins are tossed independently. The probability of obtaining a Head on the first coin is \\( 0.4 \\), and on the second coin is \\( 0.6 \\). Given that at least one of the two coins shows Heads, the conditional probability that the two coins show different faces (exactly one Head and one Tail) equals:",
+      "options": [
+        "\\( \\frac{11}{19} \\)",
+        "\\( \\frac{12}{19} \\)",
+        "\\( \\frac{13}{19} \\)",
+        "\\( \\frac{14}{19} \\)"
+      ]
+    },
+    {
+      "text": "Assuming all \\( 12 \\) months of a year are equally likely as birth months, a group of \\( 6 \\) people is chosen at random. The probability that at least two of these \\( 6 \\) people share the same birth month equals:",
+      "options": [
+        "\\( \\frac{385}{1728} \\)",
+        "\\( \\frac{1343}{1728} \\)",
+        "\\( \\frac{643}{1728} \\)",
+        "\\( \\frac{1085}{1728} \\)"
+      ]
+    },
+    {
+      "text": "A transmission channel sends one of three specific character sequences—AAAA, BBBB, or CCCC—with prior probabilities \\( p_1 = 0.50 \\), \\( p_2 = 0.25 \\), and \\( p_3 = 0.25 \\), respectively. During transmission, any single character is received correctly with probability \\( \\alpha = 0.80 \\), and is distorted into one of the other two characters with equal probability \\( \\frac{1}{2}(1-\\alpha) = 0.10 \\) independently of the other characters. Given that the sequence ABCA is received, the conditional probability that the sequence AAAA was sent equals:",
+      "options": [
+        "\\( \\frac{2}{3} \\)",
+        "\\( \\frac{4}{5} \\)",
+        "\\( \\frac{6}{7} \\)",
+        "\\( \\frac{8}{9} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( A \\) and \\( B \\) be two events in a probability space \\( (\\Omega, \\mathcal{F}, P) \\) such that \\( P(A) = 0.40 \\) and \\( P(B) = 0.90 \\). Let \\( L \\) and \\( U \\) denote the sharpest possible lower and upper bounds for the probability of their intersection, \\( P(A \\cap B) \\). Then, the pair \\( (L, U) \\) is:",
+      "options": [
+        "\\( (0.30, 0.40) \\)",
+        "\\( (0.30, 0.60) \\)",
+        "\\( (0.40, 0.60) \\)",
+        "\\( (0.40, 0.40) \\)"
+      ]
+    },
+    {
+      "text": "A quality control inspector tests components one by one without replacement from a batch of \\( 15 \\) components containing exactly \\( 4 \\) defective ones. The testing procedure terminates immediately as soon as the last defective component is found. The probability that the testing terminates exactly at the \\( 10^{\\text{th}} \\) component equals:",
+      "options": [
+        "\\( \\frac{3}{65} \\)",
+        "\\( \\frac{4}{65} \\)",
+        "\\( \\frac{6}{65} \\)",
+        "\\( \\frac{8}{65} \\)"
+      ]
+    },
+    {
+      "text": "A simple random sample of size \\( n \\) (\\( 2 < n < N \\)) is drawn without replacement from a population of \\( N \\) numbered units. The probability that both the \\( 1^{\\text{st}} \\) and \\( 2^{\\text{nd}} \\) population units are included in the sample equals:",
+      "options": [
+        "\\( \\frac{n}{N} \\)",
+        "\\( \\frac{n(N-n)}{N(N-1)} \\)",
+        "\\( \\frac{n(n-1)}{N(N-1)} \\)",
+        "\\( \\frac{(N-n)(N-n-1)}{N(N-1)} \\)"
+      ]
+    },
+    {
+      "text": "Let \\( A \\) and \\( B \\) be two events in a probability space \\( (\\Omega, \\mathcal{F}, P) \\). Which of the following statements is/are ALWAYS TRUE?",
+      "options": [
+        "If \\( P(A) = 0 \\), then \\( P(A \\cap B) = 0 \\).",
+        "If \\( P(A) = 1 \\) and \\( P(B) = 1 \\), then \\( P(A \\cap B) = 1 \\).",
+        "If \\( P(A) = P(B^c) \\), then \\( P(A^c) = P(B) \\).",
+        "If \\( P(A \\cap B) = 0 \\), then either \\( P(A) = 0 \\) or \\( P(B) = 0 \\)."
+      ]
+    },
+    {
+      "text": "Let \\( A \\) and \\( B \\) be disjoint sets containing \\( 4 \\) and \\( 6 \\) elements respectively, and let \\( C = A \\cup B \\). Let \\( S \\) be a subset of \\( C \\) chosen uniformly at random among all subsets of size \\( 5 \\). Which of the following statements is/are TRUE?",
+      "options": [
+        "The number of such subsets \\( S \\) such that \\( S \\cap A \\) contains exactly \\( 2 \\) elements is \\( 120 \\).",
+        "The number of such subsets \\( S \\) such that \\( S \\cap A \\) contains exactly \\( 3 \\) elements is \\( 60 \\).",
+        "The total number of possible subsets \\( S \\) of size \\( 5 \\) is \\( 252 \\).",
+        "The number of such subsets \\( S \\) such that \\( S \\cap A \\) contains exactly \\( 0 \\) elements is \\( 6 \\)."
+      ]
+    },
+    {
+      "text": "Let \\( A \\) and \\( B \\) be two events in a probability space such that \\( P(A) = 0.80 \\) and \\( P(B) = 0.70 \\). Which of the following inequalities is/are ALWAYS TRUE?",
+      "options": [
+        "\\( P(A \\cap B) \\ge 0.50 \\)",
+        "\\( P(A \\cup B) \\ge 0.80 \\)",
+        "\\( P(A \\cap B^c) \\le 0.30 \\)",
+        "\\( P(A^c \\cap B^c) \\ge 0.30 \\)"
+      ]
+    },
+    {
+      "text": "Suppose \\( 3 \\) distinct balls are distributed at random into \\( 3 \\) distinct cells such that each ball is independently and equally likely to be placed in any of the cells. Let \\( E_i \\) be the event that cell \\( i \\) contains exactly \\( 1 \\) ball (for \\( i = 1, 2, 3 \\)). Which of the following statements is/are TRUE?",
+      "options": [
+        "The total number of ways to distribute the balls is \\( 27 \\).",
+        "\\( P(E_1 \\cap E_2 \\cap E_3) = \\frac{2}{9} \\)",
+        "\\( P(E_1) = \\frac{4}{9} \\)",
+        "The events \\( E_1, E_2, E_3 \\) are mutually independent."
+      ]
+    },
+    {
+      "text": "Let \\( f \\) be a function from the set \\( \\{1, 2, 3, 4, 5\\} \\) to itself. The number of such functions \\( f \\) which are one-to-one (bijective) and satisfy \\( f(x) \\neq x \\) for all \\( x \\in \\{1, 2, 3, 4, 5\\} \\) is __________."
+    },
+    {
+      "text": "The number of ways to distribute \\( 10 \\) indistinguishable chocolates among \\( 4 \\) distinct children such that each child receives at least one chocolate is __________. (Answer in integer)"
+    },
+    {
+      "text": "Let \\( S = \\{1, 2, 3, 4, 5, 6\\} \\). The number of ordered pairs \\( (A, B) \\) where \\( A \\) and \\( B \\) are non-empty disjoint subsets of \\( S \\) is __________. (Answer in integer)"
+    },
+    {
+      "text": "The value of the double sum \\[ \\sum_{i=0}^{5} \\sum_{j=i}^{5} \\binom{5}{j} \\binom{j}{i} \\] is equal to __________. (Answer in integer)"
+    },
+    {
+      "text": "There are \\( 5 \\) urns, each containing \\( 4 \\) white balls and \\( 6 \\) black balls. Two urns are chosen at random. From each of the two chosen urns, one ball is drawn at random and transferred to the other urn. Following this exchange, one urn is selected at random from the \\( 5 \\) urns, and a single ball is drawn from it. The probability that this drawn ball is white equals __________."
+    },
+    {
+      "text": "A 3-volume encyclopedia is placed among a total of \\( 10 \\) books on a shelf arranged in a random order. If the probability that these \\( 3 \\) volumes stand in increasing order from left to right (not necessarily side-by-side) is \\( p \\), the value of \\( 60 \\times p \\) is __________."
+    },
+    {
+      "text": "From a bag containing \\( 10 \\) tickets numbered \\( 1, 2, \\dots, 10 \\), \\( 5 \\) tickets are drawn at random without replacement and arranged in increasing order of magnitude: \\( x_1 < x_2 < x_3 < x_4 < x_5 \\). If the probability that \\( x_3 = 6 \\) is \\( p \\), then the value of \\( 252 \\times p \\) is __________."
+    },
+    {
+      "text": "In an office department, there are \\( 3 \\) coffee machines. On a given morning, \\( 5 \\) employees independently select a coffee machine at random to use. If the probability that all \\( 3 \\) coffee machines are selected by at least one employee is \\( p \\), then the value of \\( 81 \\times p \\) is __________."
+    }
+  ],
+  "answers": [
+    "C",
+    "B",
+    "A",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "A",
+    "C",
+    "A,B,C",
+    "A,B,C,D",
+    "A,B,C",
+    "A,B,C",
+    [
+      44,
+      44
+    ],
+    [
+      84,
+      84
+    ],
+    [
+      602,
+      602
+    ],
+    [
+      243,
+      243
+    ],
+    [
+      0.4,
+      0.4
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      50,
+      50
+    ]
+  ]
+}
