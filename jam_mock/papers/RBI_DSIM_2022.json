@@ -30,7 +30,7 @@
     {
       "text": "Let \\( X_{1},X_{2},...,X_{n} \\) be i.i.d. r.v.s with \\( U(0,\\theta) \\). The asymptotic distribution of \\( X_{(n)}=max~X_{i} \\) is:",
       "options": [
-        "Degenerate at",
+        "Degenerate at \\( \\theta \\)",
         "Exponential",
         "Normal",
         "Poisson"
