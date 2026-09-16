@@ -6,6 +6,7 @@ import secrets
 import time
 from contextlib import contextmanager
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from decimal import Decimal
 from fractions import Fraction
 from pathlib import Path
@@ -47,6 +48,7 @@ PAPERS_DIR = BASE_DIR / 'jam_mock' / 'papers'
 ALLOWED_QUESTION_TYPES = {'MCQ', 'MSQ', 'NAT'}
 STUDENT_LOGIN_URL = 'https://raunak1089.pythonanywhere.com/jam_student_login'
 STUDENT_OTP_TTL_SECONDS = 10 * 60
+DISPLAY_TIMEZONE = ZoneInfo('Asia/Kolkata')
 
 
 @contextmanager
@@ -1407,7 +1409,7 @@ def jam_get_admin_data():
         file_path = jam_resolve_paper_path(paper['json_filename'])
         paper['file_exists'] = file_path.is_file()
         paper['modified_at'] = (
-            datetime.fromtimestamp(file_path.stat().st_mtime)
+            datetime.fromtimestamp(file_path.stat().st_mtime, DISPLAY_TIMEZONE)
             if paper['file_exists'] else None
         )
         if paper['file_exists']:

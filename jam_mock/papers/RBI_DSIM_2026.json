@@ -1,0 +1,206 @@
+{
+    "questions": [
+        {
+            "text": "Consider the properties of regression coefficients $b_{yx}$ and $b_{xy}$ and the correlation coefficient $r$. Evaluate the following statements:<br>Statement I: If $b_{yx} < b_{xy}$, then $b_{yx} < r < b_{xy}$.<br>Statement II: If $b_{yx} + b_{xy} = 2r$, then $b_{yx} = b_{xy}$.",
+            "options": [
+                "Both Statement I and Statement II are true",
+                "Only Statement I is true",
+                "Only Statement II is true",
+                "Neither Statement I nor Statement II is true"
+            ]
+        },
+        {
+            "text": "Consider the following system of simultaneous equations: $$\\begin{aligned} Y_1 &= \\beta_{12}Y_2 + \\gamma_{11}X_1 + u_1 \\\\ Y_2 &= \\beta_{21}Y_1 + \\gamma_{22}X_2 + \\gamma_{23}X_3 + u_2 \\end{aligned}$$ Here, $Y_1$ and $Y_2$ are endogenous variables, and $X_1$, $X_2$, and $X_3$ are exogenous variables. Evaluate the identification statements:<br>Statement I: The first equation is exactly identified by the order condition.<br>Statement II: The second equation is over-identified by the order condition.",
+            "options": [
+                "Both Statement I and Statement II are true",
+                "Only Statement I is true",
+                "Only Statement II is true",
+                "Neither Statement I nor Statement II is true"
+            ]
+        },
+        {
+            "text": "A binary classification model gives the following evaluation results on a test set: True Positive (TP) = 80, False Positive (FP) = 20, False Negative (FN) = 10, and True Negative (TN) = 90. Suppose the cost of a false negative misclassification is 3 times the cost of a false positive misclassification. Which evaluation metric would best reflect the performance of the model given these cost considerations?",
+            "options": [
+                "Recall",
+                "F1-score",
+                "Precision",
+                "Accuracy"
+            ]
+        },
+        {
+            "text": "Suppose $X$ and $Y$ are independently distributed continuous random variables, each following a standard normal distribution, $X, Y \\sim N(0,1)$. What is the probability $P(X^2 > Y^2)$?",
+            "options": [
+                "$\\frac{1}{2}$",
+                "$\\frac{1}{\\sqrt{2}}$",
+                "$\\frac{2}{\\pi}$",
+                "$\\frac{\\sqrt{2}}{\\pi}$"
+            ]
+        },
+        {
+            "text": "Let $Y_1$ and $Y_2$ be unbiased estimators of a parameter $\\theta$, such that $E(Y_1) = \\theta$ and $E(Y_2) = \\theta$. You are given $V(Y_1) = 5\\sigma^2$, $V(Y_2) = 2\\sigma^2$, and $\\operatorname{Cov}(Y_1,Y_2) = \\sigma^2$. Find the value of $c$ such that $T = cY_1 + (1-c)Y_2$ forms the most efficient estimator of $\\theta$.",
+            "options": [
+                "$\\frac{1}{2}$",
+                "$\\frac{1}{5}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{1}{4}$"
+            ]
+        },
+        {
+            "text": "Consider the ARMA(1,1) process: $X_t - \\phi X_{t-1} = \\epsilon_t + \\theta \\epsilon_{t-1}$, where $\\epsilon_t$ is white noise and $|\\phi| < 1$. Define $\\gamma(h) = \\operatorname{Cov}(X_t, X_{t-h})$ for $|h| \\ge 1$. Find the ratio $\\gamma(h+1)/\\gamma(h)$.",
+            "options": [
+                "$\\theta \\phi$",
+                "$\\theta + \\phi$",
+                "$\\theta$",
+                "$\\phi$"
+            ]
+        },
+        {
+            "text": "Let $X$ be a single sample observation from a Poisson distribution with parameter $\\lambda$. We wish to test $H_0: \\lambda = 1$ against $H_1: \\lambda = 2$. The decision rule is to reject $H_0$ if $X > 2$, and otherwise accept $H_0$. What are the probabilities of Type I error $(\\alpha)$ and Type II error $(\\beta)$?",
+            "options": [
+                "$\\alpha = \\frac{5}{2e}, \\beta = \\frac{5}{e^2}$",
+                "$\\alpha = 1 - \\frac{5}{2e}, \\beta = \\frac{3}{e^2}$",
+                "$\\alpha = 1 - \\frac{5}{2e}, \\beta = \\frac{5}{e^2}$",
+                "$\\alpha = \\frac{5}{2e}, \\beta = 1 - \\frac{5}{e^2}$"
+            ]
+        },
+        {
+            "text": "A single cluster in a K-means clustering algorithm contains four 2D points: P1(2,4), P2(4,6), P3(6,8), and P4(8,10). Consider the following statements: (I) The squared Euclidean distance from the centroid to the point (4,6) is less than 5. (II) Adding the point (10,12) decreases the within-cluster sum of squared distances from the centroid.",
+            "options": [
+                "Statement I and II both are correct",
+                "Only Statement I is correct",
+                "Only Statement II is correct",
+                "Both are incorrect"
+            ]
+        },
+        {
+            "text": "Consider the simple linear regression model $y_i = \\beta_0 + \\beta_1 x_i + \\epsilon_i$ for $i = 1,\\ldots,n$, where the errors are uncorrelated. Let $\\hat{\\beta}_0$ and $\\hat{\\beta}_1$ be the ordinary least squares estimators. Find the constant $c$ such that $\\hat{\\beta}_0 + c \\hat{\\beta}_1$ and $\\hat{\\beta}_1$ are uncorrelated. Let $\\bar{x} = \\frac{1}{n} \\sum x_i$.",
+            "options": [
+                "$\\bar{x}$",
+                "$-\\bar{x}$",
+                "$-\\frac{S_{xx}}{n}$",
+                "$\\frac{S_{xx}}{n}$"
+            ]
+        },
+        {
+            "text": "Given two tables: Employee(EmpID, DeptID) contains (101,D1), (102,D2), (103,D3), and (104,D2). Department(DeptID, Name) contains (D1,Sales) and (D2,Data Science). Consider the SQL query SELECT COUNT(*) FROM Employee E LEFT JOIN Department D ON E.DeptID = D.DeptID WHERE D.Name IS NULL; What will be the output?",
+            "options": [
+                "3",
+                "0",
+                "A",
+                "2"
+            ]
+        },
+        {
+            "text": "Consider the multiple linear regression model $y = X\\beta + \\epsilon$, where $X$ is the design matrix and $E(\\epsilon\\epsilon') = \\sigma^2 I$. Let $b$ be the ordinary least squares estimator of $\\beta$. Find $E[(b-\\beta)(b-\\beta)']/\\sigma^2$.",
+            "options": [
+                "$(X^\\prime X)^{-1}$",
+                "$X^\\prime X$",
+                "$(X^\\prime X)^\\prime$",
+                "$X(X^\\prime X)^{-1}$"
+            ]
+        },
+        {
+            "text": "Let $y$ follow a multivariate normal distribution $N(\\mu, \\Sigma)$, where $\\mu = (4,1,5)^\\prime$ and $\\Sigma = \\begin{bmatrix} 9 & -5 & -4 \\\\ -5 & 5 & 2 \\\\ -4 & 2 & 2 \\end{bmatrix}$. Define $Z_1 = 2y_1 + y_2 + 3y_3$ and $Z_2 = y_1 + y_2 - y_3$. Find $\\operatorname{Cov}(Z_1,Z_2)$.",
+            "options": [
+                "5",
+                "2",
+                "0",
+                "-1"
+            ]
+        },
+        {
+            "text": "Let $f: \\mathbb{R}^n \\to \\mathbb{R}$ be a function. Evaluate the following statements:<br>Statement I: If $f$ is coercive, $f$ attains a unique global minimum.<br>Statement II: If $f$ is strictly convex, $f$ attains a unique global minimum.",
+            "options": [
+                "Both statements are true",
+                "Only Statement I is true",
+                "Only Statement II is true",
+                "Neither statement is true"
+            ]
+        },
+        {
+            "text": "Let $N(t)$ be a pure death process with a constant death rate $\\mu$ per individual. If the initial population size is $N(0)=k_0$, what is the probability that exactly at time $t$ exactly 1 person is alive?",
+            "options": [
+                "$k_0 e^{-\\mu k_0 t}(1-e^{-\\mu k_0 t})$",
+                "$e^{-\\mu t}(1-e^{-\\mu t})^{k_0-1}$",
+                "$(1-e^{-\\mu t})^{k_0-1}$",
+                "$k_0 e^{-\\mu t}(1-e^{-\\mu t})^{k_0-1}$"
+            ]
+        },
+        {
+            "text": "Consider an ARCH(1,1) process defined by $X_t = \\sigma_t \\epsilon_t$, where $\\epsilon_t$ are iid with mean 0 and variance $\\sigma^2$, and $\\sigma_t^2 = \\alpha_0 + \\alpha_1 X_{t-1}^2$. Evaluate:<br>Statement I: $\\operatorname{Cov}(X_t,X_{t-1}) = 0$.<br>Statement II: $\\operatorname{Cov}(X_t^2,X_{t-1}^2) < 0$.<br>Statement III: $E(X_t^2)$ exists for all $t$ and is finite.",
+            "options": [
+                "All statements I, II and III are true",
+                "Statements I and II are true",
+                "Statements II and III are true",
+                "Statements I and III are true"
+            ]
+        },
+        {
+            "text": "Suppose there is a population with $N$ distinct units. You collect a sample of size $n=2$ using Simple Random Sampling With Replacement (SRSWR). Let $k$ and $l$ be two distinct and specified units in the population. What is the probability that exactly one of these two units appears in the sample?",
+            "options": [
+                "$\\frac{4N-6}{N(N-1)}$",
+                "$\\frac{4N-2}{N^2}$",
+                "$\\frac{4N-6}{N^2}$",
+                "$\\frac{4(N-1)}{N^2}$"
+            ]
+        },
+        {
+            "text": "In a given regression analysis, the calculated Durbin-Watson statistic is $d = 1.4$. What is the approximate value of the first-order autocorrelation coefficient $\\rho$?",
+            "options": [
+                "$0.3$",
+                "$-0.7$",
+                "$0.5$",
+                "$0.6$"
+            ]
+        },
+        {
+            "text": "Let $X_1,\\ldots,X_n$ be iid $U(\\theta,1)$ and let $X_{(1)} = \\min\\{X_1,\\ldots,X_n\\}$. Evaluate:<br>Statement I: $X_{(1)}$ is a consistent estimator of $\\theta$.<br>Statement II: $(n+1)X_{(1)}-1$ is an unbiased estimator of $\\theta$.",
+            "options": [
+                "Both statements are true",
+                "Only Statement I is true",
+                "Only Statement II is true",
+                "Neither statement is true"
+            ]
+        },
+        {
+            "text": "A grid search random forest algorithm checks 4 values for tree depth, 3 for minimum samples split, 2 for minimum samples leaf, and 2 for maximum features, and it performs 5-fold cross-validation. If a computational limit is set such that it stops after completing 60% of the total required model fits, how many model fits does it perform?",
+            "options": [
+                "24",
+                "144",
+                "72",
+                "240"
+            ]
+        },
+        {
+            "text": "A neural network has completed its training phase and achieved a training error of approximately 0. When evaluating the model, which of the following is the most appropriate next step?",
+            "options": [
+                "Bayesian estimation with Markov Chain Monte Carlo",
+                "Stochastic gradient descent may exhibit regularization",
+                "Cross-validation metrics",
+                "Increase the model parameters"
+            ]
+        }
+    ],
+    "answers": [
+        "A",
+        "D",
+        "A",
+        "A",
+        "B",
+        "D",
+        "C",
+        "B",
+        "B",
+        "C",
+        "A",
+        "B",
+        "D",
+        "D",
+        "D",
+        "C",
+        "A",
+        "B",
+        "B",
+        "C"
+    ]
+}
