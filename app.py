@@ -5,7 +5,7 @@ import re
 import secrets
 import time
 from contextlib import contextmanager
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from decimal import Decimal
 from fractions import Fraction
@@ -49,11 +49,52 @@ ALLOWED_QUESTION_TYPES = {'MCQ', 'MSQ', 'NAT'}
 STUDENT_LOGIN_URL = 'https://raunak1089.pythonanywhere.com/jam_student_login'
 STUDENT_OTP_TTL_SECONDS = 10 * 60
 DISPLAY_TIMEZONE = ZoneInfo('Asia/Kolkata')
+DATABASE_TIMEZONE = timezone(timedelta(hours=5, minutes=30))
+
+
+@app.template_filter('jam_datetime')
+def jam_datetime(value, format_string='%d %b %Y, %H:%M IST'):
+    if value in (None, ''):
+        return '-'
+
+    if isinstance(value, str):
+        value = value.strip()
+        if not value:
+            return '-'
+        try:
+            parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        except ValueError:
+            for pattern in (
+                '%Y-%m-%d %H:%M:%S.%f',
+                '%Y-%m-%d %H:%M:%S',
+                '%Y-%m-%d',
+            ):
+                try:
+                    parsed = datetime.strptime(value, pattern)
+                    break
+                except ValueError:
+                    continue
+            else:
+                return value
+        value = parsed
+
+    if isinstance(value, datetime):
+        dt = value
+    else:
+        try:
+            dt = datetime.combine(value, datetime.min.time())
+        except TypeError:
+            return str(value)
+
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=DATABASE_TIMEZONE)
+    return dt.astimezone(DISPLAY_TIMEZONE).strftime(format_string)
 
 
 @contextmanager
 def jam_database(dictionary=False):
     connection = mysql.connector.connect(**DB_CONFIG)
+    connection.cmd_query("SET time_zone = '+05:30'")
     cursor = connection.cursor(dictionary=dictionary)
     try:
         yield connection, cursor
@@ -1409,7 +1450,7 @@ def jam_get_admin_data():
         file_path = jam_resolve_paper_path(paper['json_filename'])
         paper['file_exists'] = file_path.is_file()
         paper['modified_at'] = (
-            datetime.fromtimestamp(file_path.stat().st_mtime, DISPLAY_TIMEZONE)
+            datetime.fromtimestamp(file_path.stat().st_mtime, tz=DISPLAY_TIMEZONE)
             if paper['file_exists'] else None
         )
         if paper['file_exists']:
