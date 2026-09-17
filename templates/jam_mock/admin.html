@@ -52,9 +52,11 @@
         --shadow: 0 12px 30px rgba(24, 35, 31, 0.08);
       }
 
+
       * {
         box-sizing: border-box;
       }
+
 
       body {
         margin: 0;
@@ -67,6 +69,7 @@
         font-family: "IBM Plex Sans", sans-serif;
         font-size: 14px;
       }
+
 
       button,
       input,
@@ -81,11 +84,13 @@
         opacity: 0.5;
       }
 
+
       .app-shell {
         min-height: 100vh;
         display: grid;
         grid-template-columns: 224px minmax(0, 1fr);
       }
+
 
       .sidebar {
         position: sticky;
@@ -97,12 +102,14 @@
         border-right: 1px solid #2f4038;
       }
 
+
       .brand {
         display: flex;
         align-items: center;
         gap: 12px;
         margin: 0 8px 30px;
       }
+
 
       .brand-mark {
         width: 38px;
@@ -114,6 +121,7 @@
         border-radius: 8px;
       }
 
+
       .brand strong {
         display: block;
         font-size: 17px;
@@ -123,10 +131,12 @@
         font-size: 12px;
       }
 
+
       .nav-list {
         display: grid;
         gap: 7px;
       }
+
 
       .nav-button {
         width: 100%;
@@ -142,6 +152,7 @@
         text-align: left;
       }
 
+
       .nav-button i {
         width: 18px;
         text-align: center;
@@ -156,10 +167,12 @@
         border-color: #416252;
       }
 
+
       main {
         min-width: 0;
         padding: 30px clamp(18px, 3vw, 42px) 60px;
       }
+
 
       .topbar {
         display: flex;
@@ -169,6 +182,7 @@
         margin-bottom: 22px;
       }
 
+
       .eyebrow {
         margin: 0 0 5px;
         color: var(--forest);
@@ -177,6 +191,7 @@
         font-weight: 600;
         text-transform: uppercase;
       }
+
 
       h1,
       h2,
@@ -202,12 +217,14 @@
         color: var(--muted);
       }
 
+
       .metrics {
         display: grid;
         grid-template-columns: repeat(5, minmax(135px, 1fr));
         gap: 12px;
         margin-bottom: 24px;
       }
+
 
       .metric {
         min-height: 92px;
@@ -217,6 +234,7 @@
         border-radius: 7px;
         box-shadow: 0 4px 14px rgba(24, 35, 31, 0.04);
       }
+
 
       .metric-label {
         display: block;
@@ -230,6 +248,7 @@
         font-weight: 600;
       }
 
+
       .notice {
         margin-bottom: 18px;
         padding: 12px 14px;
@@ -237,6 +256,7 @@
         border-left: 4px solid var(--red);
         color: #792c2c;
       }
+
 
       .tab-panel {
         display: none;
@@ -256,6 +276,7 @@
         }
       }
 
+
       .section-heading {
         display: flex;
         align-items: flex-end;
@@ -264,6 +285,7 @@
         margin-bottom: 15px;
       }
 
+
       .toolbar {
         display: flex;
         flex-wrap: wrap;
@@ -271,6 +293,7 @@
         gap: 9px;
         margin-bottom: 12px;
       }
+
 
       .search-box {
         position: relative;
@@ -288,6 +311,7 @@
         padding-left: 35px;
       }
 
+
       input,
       select,
       textarea {
@@ -301,12 +325,14 @@
         letter-spacing: 0;
       }
 
+
       input:focus,
       select:focus,
       textarea:focus {
         outline: 3px solid rgba(49, 95, 136, 0.14);
         border-color: var(--blue);
       }
+
 
       label {
         display: grid;
@@ -326,6 +352,7 @@
         min-height: 17px;
       }
 
+
       .button {
         min-height: 38px;
         display: inline-flex;
@@ -340,6 +367,7 @@
         text-decoration: none;
         white-space: nowrap;
       }
+
 
       .button:hover {
         filter: brightness(0.94);
@@ -368,6 +396,7 @@
         padding: 5px;
       }
 
+
       .table-wrap {
         overflow: auto;
         background: var(--surface);
@@ -375,6 +404,7 @@
         border-radius: 7px;
         box-shadow: var(--shadow);
       }
+
 
       table {
         width: 100%;
@@ -425,6 +455,7 @@
         text-align: center;
       }
 
+
       .status {
         display: inline-flex;
         align-items: center;
@@ -435,6 +466,7 @@
         font-weight: 700;
         text-transform: uppercase;
       }
+
 
       .status.assigned {
         color: #31516f;
@@ -455,6 +487,7 @@
         background: var(--red-soft);
       }
 
+
       dialog {
         width: min(620px, calc(100vw - 30px));
         max-height: calc(100vh - 40px);
@@ -465,6 +498,7 @@
         border-radius: 8px;
         box-shadow: 0 24px 70px rgba(11, 22, 17, 0.3);
       }
+
 
       dialog.wide {
         width: min(1080px, calc(100vw - 30px));
@@ -509,6 +543,7 @@
         font-size: 19px;
       }
 
+
       .form-grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -518,12 +553,14 @@
         grid-column: 1 / -1;
       }
 
+
       .selection-summary {
         margin-bottom: 15px;
         padding: 12px;
         background: var(--blue-soft);
         border-left: 4px solid var(--blue);
       }
+
 
       pre {
         max-height: 55vh;
@@ -537,6 +574,7 @@
         white-space: pre-wrap;
         word-break: break-word;
       }
+
 
       .paper-preview {
         max-width: 850px;
@@ -571,6 +609,7 @@
         font-weight: 700;
       }
 
+
       .file-explorer {
         overflow: hidden;
         background: #ffffff;
@@ -579,9 +618,11 @@
         box-shadow: var(--shadow);
       }
 
+
       .file-group + .file-group {
         border-top: 1px solid var(--line);
       }
+
 
       .file-group summary {
         min-height: 44px;
@@ -594,6 +635,7 @@
         font-weight: 700;
         list-style: none;
       }
+
 
       .file-group summary::-webkit-details-marker {
         display: none;
@@ -615,6 +657,7 @@
         font-weight: 500;
       }
 
+
       .file-header,
       .file-row {
         display: grid;
@@ -623,6 +666,7 @@
         gap: 12px;
         padding: 8px 13px;
       }
+
 
       .file-header {
         color: var(--muted);
@@ -633,6 +677,7 @@
         font-weight: 600;
         text-transform: uppercase;
       }
+
 
       .file-row {
         min-height: 48px;
@@ -677,6 +722,7 @@
         font-size: 12px;
       }
 
+
       .editor-group {
         margin-top: 20px;
       }
@@ -705,6 +751,7 @@
         min-width: 0;
       }
 
+
       .toast {
         position: fixed;
         right: 22px;
@@ -728,6 +775,7 @@
       .toast.error {
         background: #872f2f;
       }
+
 
       @media (max-width: 1000px) {
         .app-shell {
@@ -766,6 +814,7 @@
           padding-top: 22px;
         }
       }
+
 
       @media (max-width: 680px) {
         .topbar,
@@ -826,6 +875,7 @@
         </nav>
       </aside>
 
+
       <main>
         <header class="topbar">
           <div>
@@ -841,11 +891,13 @@
           >
         </header>
 
+
         {% if page_error %}
         <div class="notice">
           <strong>Dashboard error:</strong> {{ page_error }}
         </div>
         {% endif %}
+
 
         <section class="metrics" aria-label="Current totals">
           <div class="metric">
@@ -869,6 +921,7 @@
             ><strong class="metric-value">{{ stats.submitted }}</strong>
           </div>
         </section>
+
 
         <section class="tab-panel active" data-panel="students">
           <div class="section-heading">
@@ -950,16 +1003,16 @@
                     ><br /><span class="section-subtitle"
                       >{{ 'Verified' if student.email_verified_at else
                       'Unverified' }}{% if student.last_login_at %} / Last login
-                      {{ student.last_login_at.strftime('%d %b %Y') }}{% endif
-                      %}</span
+                      {{ student.last_login_at|jam_datetime('%d %b %Y IST') }}{%
+                      endif %}</span
                     >
                   </td>
                   <td>{{ student.mobile or '-' }}</td>
                   <td>{{ student.grad_year or '-' }}</td>
                   <td class="mono">{{ student.attempt_count }}</td>
                   <td>
-                    {{ student.latest_attempt_at.strftime('%d %b %Y, %H:%M') if
-                    student.latest_attempt_at else '-' }}
+                    {{ student.latest_attempt_at|jam_datetime('%d %b %Y, %H:%M
+                    IST') }}
                   </td>
                   <td class="actions">
                     <button
@@ -1007,6 +1060,7 @@
             </table>
           </div>
         </section>
+
 
         <section class="tab-panel" data-panel="attempts">
           <div class="section-heading">
@@ -1096,11 +1150,11 @@
                   </td>
                   <td class="wrap">
                     <span
-                      >Created {{ attempt.created_at.strftime('%d %b %Y, %H:%M')
-                      if attempt.created_at else '-' }}</span
+                      >Created {{ attempt.created_at|jam_datetime('%d %b %Y,
+                      %H:%M IST') }}</span
                     ><br /><span class="section-subtitle"
-                      >Last saved {{ attempt.last_saved_at.strftime('%d %b %Y,
-                      %H:%M') if attempt.last_saved_at else '-' }}</span
+                      >Last saved {{ attempt.last_saved_at|jam_datetime('%d %b
+                      %Y, %H:%M IST') }}</span
                     >
                   </td>
                   <td class="actions">
@@ -1146,6 +1200,7 @@
             </table>
           </div>
         </section>
+
 
         <section class="tab-panel" data-panel="papers">
           <div class="section-heading">
@@ -1201,8 +1256,7 @@
                     </div>
                   </div>
                   <div class="file-date">
-                    {{ paper.modified_at.strftime('%d %b %Y, %H:%M IST') if
-                    paper.modified_at else '-' }}
+                    {{ paper.modified_at|jam_datetime('%d %b %Y, %H:%M IST') }}
                   </div>
                   <div class="file-actions">
                     <button
@@ -1266,6 +1320,7 @@
           </div>
         </section>
 
+
         <section class="tab-panel" data-panel="types">
           <div class="section-heading">
             <div>
@@ -1322,6 +1377,7 @@
       </main>
     </div>
 
+
     <dialog id="studentDialog">
       <form id="studentForm">
         <div class="dialog-header">
@@ -1370,6 +1426,7 @@
       </form>
     </dialog>
 
+
     <dialog id="assignmentDialog">
       <form id="assignmentForm">
         <div class="dialog-header">
@@ -1416,6 +1473,7 @@
       </form>
     </dialog>
 
+
     <dialog id="responsesDialog">
       <div class="dialog-header">
         <h2 id="responsesTitle">Saved responses</h2>
@@ -1430,6 +1488,7 @@
       </div>
       <div class="dialog-body"><pre id="responsesContent"></pre></div>
     </dialog>
+
 
     <dialog id="paperUploadDialog">
       <form id="paperUploadForm" enctype="multipart/form-data">
@@ -1474,6 +1533,7 @@
       </form>
     </dialog>
 
+
     <dialog id="paperPreviewDialog" class="wide">
       <div class="dialog-header">
         <h2 id="paperPreviewTitle">Question paper</h2>
@@ -1498,6 +1558,7 @@
         <div id="paperPreviewContent" class="paper-preview"></div>
       </div>
     </dialog>
+
 
     <dialog id="paperEditDialog" class="wide">
       <form id="paperEditForm">
@@ -1536,6 +1597,7 @@
         </div>
       </form>
     </dialog>
+
 
     <dialog id="testTypeDialog" class="wide">
       <form id="testTypeForm">
@@ -1619,7 +1681,9 @@
       </form>
     </dialog>
 
+
     <div id="toast" class="toast" role="status"></div>
+
 
     <script>
       const studentsById = {
@@ -1634,24 +1698,29 @@
         {% endfor %}
       };
 
+
       const attemptResponses = {
         {% for attempt in attempts %}
           {{ attempt.id }}: {{ attempt.response_summary.json|tojson }},
         {% endfor %}
       };
 
+
       const testTypes = {{ test_types|tojson }};
       let selectedStudentIds = [];
       let currentPreview = null;
       let toastTimer = null;
 
+
       document.querySelectorAll('.nav-button').forEach((button) => {
         button.addEventListener('click', () => showTab(button.dataset.tab));
       });
 
+
       document.querySelectorAll('.student-select').forEach((checkbox) => {
         checkbox.addEventListener('change', updateSelectedCount);
       });
+
 
       document.getElementById('selectAllStudents').addEventListener('change', (event) => {
         document.querySelectorAll('.student-select').forEach((checkbox) => {
@@ -1660,15 +1729,18 @@
         updateSelectedCount();
       });
 
+
       function showTab(tabName) {
         document.querySelectorAll('.nav-button').forEach((button) => button.classList.toggle('active', button.dataset.tab === tabName));
         document.querySelectorAll('.tab-panel').forEach((panel) => panel.classList.toggle('active', panel.dataset.panel === tabName));
         try { localStorage.setItem('jamAdminTab', tabName); } catch (error) { }
       }
 
+
       function closeDialog(dialogId) {
         document.getElementById(dialogId).close();
       }
+
 
       function notify(message, isError = false) {
         const toast = document.getElementById('toast');
@@ -1678,6 +1750,7 @@
         window.clearTimeout(toastTimer);
         toastTimer = window.setTimeout(() => toast.classList.remove('show'), 4200);
       }
+
 
       async function apiRequest(url, options = {}) {
         const response = await fetch(url, options);
@@ -1691,9 +1764,11 @@
         return data;
       }
 
+
       function jsonOptions(body) {
         return { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
       }
+
 
       function filterTable(inputId, tableId) {
         const query = document.getElementById(inputId).value.trim().toLowerCase();
@@ -1701,6 +1776,7 @@
           row.hidden = query && !row.textContent.toLowerCase().includes(query);
         });
       }
+
 
       function filterPaperExplorer() {
         const query = document.getElementById('paperSearch').value.trim().toLowerCase();
@@ -1716,6 +1792,7 @@
         });
       }
 
+
       function filterAttempts() {
         const query = document.getElementById('attemptSearch').value.trim().toLowerCase();
         const status = document.getElementById('attemptStatusFilter').value;
@@ -1725,6 +1802,7 @@
           row.hidden = !(matchesText && matchesStatus);
         });
       }
+
 
       function viewStudentAttempts(studentName) {
         showTab('attempts');
@@ -1736,10 +1814,12 @@
         document.querySelector('[data-panel="attempts"]').scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
 
+
       function updateSelectedCount() {
         selectedStudentIds = Array.from(document.querySelectorAll('.student-select:checked')).map((checkbox) => Number(checkbox.value));
         document.getElementById('selectedCount').textContent = `${selectedStudentIds.length} selected`;
       }
+
 
       function openStudentDialog(studentId = null) {
         const student = studentId ? studentsById[studentId] : null;
@@ -1751,6 +1831,7 @@
         document.getElementById('studentGradYear').value = student && student.grad_year ? student.grad_year : '';
         document.getElementById('studentDialog').showModal();
       }
+
 
       document.getElementById('studentForm').addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -1768,6 +1849,7 @@
         } catch (error) { notify(error.message, true); }
       });
 
+
       async function deleteStudent(studentId) {
         if (!window.confirm('Permanently delete this student and all of their test attempts?')) return;
         try {
@@ -1776,6 +1858,7 @@
           window.location.reload();
         } catch (error) { notify(error.message, true); }
       }
+
 
       async function sendAccountCredentials(studentIds, button) {
         if (button) button.disabled = true;
@@ -1789,6 +1872,7 @@
         }
       }
 
+
       async function sendSelectedAccountCredentials(button) {
         updateSelectedCount();
         if (!selectedStudentIds.length) {
@@ -1799,6 +1883,7 @@
         await sendAccountCredentials(selectedStudentIds, button);
       }
 
+
       function openAssignmentDialog() {
         updateSelectedCount();
         if (!selectedStudentIds.length) {
@@ -1808,6 +1893,7 @@
         document.getElementById('assignmentSelection').textContent = `${selectedStudentIds.length} student${selectedStudentIds.length === 1 ? '' : 's'} selected`;
         document.getElementById('assignmentDialog').showModal();
       }
+
 
       document.getElementById('assignmentForm').addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -1828,11 +1914,13 @@
         }
       });
 
+
       function showResponses(attemptId) {
         document.getElementById('responsesTitle').textContent = `Saved responses - attempt ${attemptId}`;
         document.getElementById('responsesContent').textContent = attemptResponses[attemptId] || 'No responses saved.';
         document.getElementById('responsesDialog').showModal();
       }
+
 
       async function runButtonAction(button, url, body, successMessage) {
         const original = button.innerHTML;
@@ -1849,9 +1937,11 @@
         }
       }
 
+
       function sendAttemptEmail(attemptId, button) {
         runButtonAction(button, '/jam_send_credentials', { attempt_id: attemptId }, 'Login email sent.');
       }
+
 
       async function resetAttempt(attemptId) {
         if (!window.confirm('Reset this attempt and erase all saved answers and its score?')) return;
@@ -1861,6 +1951,7 @@
         } catch (error) { notify(error.message, true); }
       }
 
+
       async function deleteAttempt(attemptId) {
         if (!window.confirm('Permanently delete this test attempt? The student profile will remain.')) return;
         try {
@@ -1869,12 +1960,14 @@
         } catch (error) { notify(error.message, true); }
       }
 
+
       function openPaperUpload() {
         document.getElementById('paperUploadForm').reset();
         document.getElementById('paperUploadTitle').textContent = 'Upload paper';
         document.getElementById('paperUploadErrors').hidden = true;
         document.getElementById('paperUploadDialog').showModal();
       }
+
 
       document.getElementById('paperUploadForm').addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -1893,6 +1986,7 @@
         }
       });
 
+
       async function editPaper(paperId) {
         try {
           const data = await loadPaperContent(paperId);
@@ -1903,6 +1997,7 @@
           document.getElementById('paperEditDialog').showModal();
         } catch (error) { notify(error.message, true); }
       }
+
 
       document.getElementById('paperEditForm').addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -1929,6 +2024,7 @@
         }
       });
 
+
       async function deletePaper(paperId) {
         if (!window.confirm('Delete this JSON paper file permanently?')) return;
         try {
@@ -1938,10 +2034,12 @@
         } catch (error) { notify(error.message, true); }
       }
 
+
       function formatAnswer(answer) {
         if (Array.isArray(answer)) return answer.join(' to ');
         return String(answer ?? '');
       }
+
 
       function buildPaperHtml(data) {
         return data.questions.map((question, index) => {
@@ -1954,9 +2052,11 @@
         }).join('');
       }
 
+
       async function loadPaperContent(paperId) {
         return apiRequest(`/jam_admin/papers/${paperId}/content`);
       }
+
 
       async function previewPaper(paperId) {
         try {
@@ -1974,9 +2074,11 @@
         } catch (error) { notify(error.message, true); }
       }
 
+
       function escapeHtml(value) {
         return String(value ?? '').replace(/[&<>'"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[character]);
       }
+
 
       function addSectionRow(section = {}) {
         const row = document.createElement('div');
@@ -1985,6 +2087,7 @@
         document.getElementById('sectionRows').appendChild(row);
       }
 
+
       function addRuleRow(rule = {}) {
         const row = document.createElement('div');
         row.className = 'range-row rule rule-row';
@@ -1992,6 +2095,7 @@
         row.innerHTML = `<label>Start<input class="rule-start" type="number" min="1" required value="${rule.start || ''}"></label><label>End<input class="rule-end" type="number" min="1" required value="${rule.end || ''}"></label><label>Type<select class="rule-type"><option value="MCQ" ${type === 'MCQ' ? 'selected' : ''}>MCQ</option><option value="MSQ" ${type === 'MSQ' ? 'selected' : ''}>MSQ</option><option value="NAT" ${type === 'NAT' ? 'selected' : ''}>NAT</option></select></label><label>Correct response marks<input class="rule-correct" type="text" required placeholder="1 or 2/3" value="${escapeHtml(rule.correct_marks_input ?? rule.correct_marks ?? '')}"></label><label>Incorrect response marks<input class="rule-incorrect" type="text" required placeholder="0 or -1/3" value="${escapeHtml(rule.incorrect_marks ?? '0')}"></label><button class="button danger small icon-button remove-row" type="button" title="Remove rule" onclick="this.parentElement.remove()"><i class="fa-solid fa-trash"></i></button>`;
         document.getElementById('ruleRows').appendChild(row);
       }
+
 
       function openTestTypeDialog(testTypeId = null) {
         const config = testTypeId ? testTypes.find((item) => item.id === testTypeId) : null;
@@ -2007,6 +2111,7 @@
         (config ? config.rules : [{ start: 1, end: 1, type: 'MCQ', correct_marks_input: '1', incorrect_marks: '0' }]).forEach(addRuleRow);
         document.getElementById('testTypeDialog').showModal();
       }
+
 
       document.getElementById('testTypeForm').addEventListener('submit', async (event) => {
         event.preventDefault();
@@ -2038,6 +2143,7 @@
           window.location.reload();
         } catch (error) { notify(error.message, true); }
       });
+
 
       try {
         const savedTab = localStorage.getItem('jamAdminTab');
