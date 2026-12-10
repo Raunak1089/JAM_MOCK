@@ -1,0 +1,1206 @@
+{
+  "questions": [
+    {
+      "text": "Rounding off \\(4.58500001\\) to the second decimal place will give",
+      "options": [
+        "\\(4.6\\)",
+        "\\(4.58\\)",
+        "\\(4.59\\)",
+        "\\(4.585\\)"
+      ]
+    },
+    {
+      "text": "Two rectangular pieces of land both having all sides and diagonals in whole numbers in metres have areas in the ratio \\(4:3\\) and the smaller (in area) piece has diagonal 41m and one side 9m. However, the bigger piece has a smaller diagonal. The diagonal of the bigger piece is",
+      "options": [
+        "\\(25\\)",
+        "\\(29\\)",
+        "\\(32\\)",
+        "\\(34\\)"
+      ]
+    },
+    {
+      "text": "When an alarm goes off, policemen X and Y chase thief T, on foot and on a cycle, respectively, along the same straight road. Initially the distance between X and Y was 4 times that between T and X. If X runs twice as fast as T and Y rides twice as fast as X, then",
+      "options": [
+        "X and Y will catch up with T at the same time",
+        "X will catch T first",
+        "Y will catch T first",
+        "Y will cross X during the chase"
+      ]
+    },
+    {
+      "text": "In a grid puzzle, each row and column in the \\(9\\times9\\) grid, as well as each \\(3\\times3\\) sub-grid shown with heavy borders, must contain all the digits 1—9.\n<table style=\"border-collapse:collapse;table-layout:fixed;width:378px;max-width:100%;border:3px solid #000;text-align:center;font-family:Arial,sans-serif;font-size:20px;margin:18px auto;\">\n<colgroup>\n<col style=\"border-right:1px solid #000;\">\n<col style=\"border-right:1px solid #000;\">\n<col style=\"border-right:3px solid #000;\">\n<col style=\"border-right:1px solid #000;\">\n<col style=\"border-right:1px solid #000;\">\n<col style=\"border-right:3px solid #000;\">\n<col style=\"border-right:1px solid #000;\">\n<col style=\"border-right:1px solid #000;\">\n<col>\n</colgroup>\n<tbody>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td></td><td>8</td><td></td><td>4</td><td></td><td>9</td><td>6</td><td>5</td><td>3</td></tr>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td>6</td><td>4</td><td>2</td><td>8</td><td></td><td></td><td></td><td>7</td><td></td></tr>\n<tr style=\"height:40px;border-bottom:3px solid #000;\"><td></td><td></td><td></td><td></td><td></td><td style=\"color:#d00000;font-weight:bold;\">?</td><td>8</td><td></td><td></td></tr>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td></td><td></td><td>7</td><td></td><td></td><td>5</td><td></td><td>4</td><td>2</td></tr>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td></td><td></td><td></td><td>7</td><td></td><td>1</td><td></td><td></td><td></td></tr>\n<tr style=\"height:40px;border-bottom:3px solid #000;\"><td>8</td><td>5</td><td></td><td>6</td><td></td><td></td><td>1</td><td></td><td></td></tr>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td></td><td></td><td>6</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr style=\"height:40px;border-bottom:1px solid #000;\"><td></td><td>1</td><td></td><td></td><td></td><td>4</td><td>7</td><td>3</td><td>6</td></tr>\n<tr style=\"height:40px;\"><td>2</td><td>7</td><td>3</td><td>5</td><td>6</td><td>8</td><td></td><td>1</td><td></td></tr>\n</tbody>\n</table>\nIn the above partially filled grid, the square marked “?” contains",
+      "options": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(6\\)",
+        "\\(7\\)"
+      ]
+    },
+    {
+      "text": "Consider two 24-hour clocks A and B. Clock A gets faster by 8 min and clock B gets slower by 12 min every hour. They are synchronised to the correct time at 05:00 hrs. Within the following 24 hours at a certain instant clock A shows 15:12 hrs and clock B shows 12:12 hrs. What is the true time at that instant?",
+      "options": [
+        "13:48",
+        "14:00",
+        "14:12",
+        "14:36"
+      ]
+    },
+    {
+      "text": "Average monthly expenses (in rupees) incurred by a family are as shown in the chart.\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 400\" style=\"display:block;width:600px;max-width:100%;height:auto;margin:8px auto;\">\n<path d=\"M250 190 L250 35 A155 155 0 0 1 365.187 86.284 Z\" fill=\"#4776a8\"/>\n<path d=\"M250 190 L365.187 86.284 A155 155 0 0 1 402.645 163.084 Z\" fill=\"#b74c49\"/>\n<path d=\"M250 190 L402.645 163.084 A155 155 0 0 1 303.013 335.652 Z\" fill=\"#8dab4b\"/>\n<path d=\"M250 190 L303.013 335.652 A155 155 0 0 1 260.813 344.622 Z\" fill=\"#8064a2\"/>\n<path d=\"M250 190 L260.813 344.622 A155 155 0 0 1 228.427 343.492 Z\" fill=\"#4bacc6\"/>\n<path d=\"M250 190 L228.427 343.492 A155 155 0 0 1 134.813 293.716 Z\" fill=\"#ec8a30\"/>\n<path d=\"M250 190 L134.813 293.716 A155 155 0 0 1 106.286 248.065 Z\" fill=\"#8caad2\"/>\n<path d=\"M250 190 L106.286 248.065 A155 155 0 0 1 127.858 94.572 Z\" fill=\"#ce9194\"/>\n<path d=\"M250 190 L127.858 94.572 A155 155 0 0 1 177.232 53.143 Z\" fill=\"#b6cd8d\"/>\n<path d=\"M250 190 L177.232 53.143 A155 155 0 0 1 250 35 Z\" fill=\"#a99bc2\"/>\n<g fill=\"#111\" font-family=\"Arial,sans-serif\" font-size=\"14\">\n<text x=\"258\" y=\"91\">Food, 12000</text>\n<text x=\"338\" y=\"143\">Medicine, 8000</text>\n<text x=\"311\" y=\"218\" text-anchor=\"middle\">Education,<tspan x=\"311\" dy=\"18\">20000</tspan></text>\n<text x=\"296\" y=\"366\">Clothings, 4000</text>\n<text x=\"234\" y=\"388\" text-anchor=\"end\">Recreation, 3000</text>\n<text x=\"184\" y=\"299\" text-anchor=\"middle\">Tax, 10000</text>\n<text x=\"88\" y=\"270\">Pet, 5000</text>\n<text x=\"154\" y=\"188\" text-anchor=\"middle\">Savings, 15000</text>\n<text x=\"147\" y=\"65\" text-anchor=\"end\">Incidentals, 6000</text>\n<text x=\"213\" y=\"67\" text-anchor=\"middle\">Travel,<tspan x=\"213\" dy=\"18\">7000</tspan></text>\n</g>\n<g fill=\"none\" stroke=\"#111\" stroke-width=\"1\">\n<path d=\"M282 342 L288 361 H294\"/>\n<path d=\"M244 345 L244 382 H237\"/>\n</g>\n</svg>\nWhat is the value of the central angle corresponding to the amount spent on recreation?",
+      "options": [
+        "\\(12^\\circ\\)",
+        "\\(13^\\circ\\)",
+        "\\(14^\\circ\\)",
+        "\\(15^\\circ\\)"
+      ]
+    },
+    {
+      "text": "Train travel time between stations A and B is 39 hours. Every day a pair of trains leave from A to B and B to A at 6 AM. If the service starts on a Monday, on which earliest day will the same train rakes start the journeys again from their original stations?",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "text": "In a family of four, the engineer is the son of the chemist and the brother of the teacher. The chemist is the wife of the lawyer and the mother of the teacher. Which of the following conclusions is necessarily true?",
+      "options": [
+        "The teacher is the sister of the engineer.",
+        "The teacher is the son of the chemist.",
+        "The lawyer is the father of the teacher.",
+        "The lawyer is the brother of the teacher."
+      ]
+    },
+    {
+      "text": "In a queue each woman is preceded and followed by exactly two men. A particular woman is positioned, from among the women, fourth from the front. The woman’s position in the queue from the front is",
+      "options": [
+        "9<sup>th</sup>",
+        "10<sup>th</sup>",
+        "11<sup>th</sup>",
+        "12<sup>th</sup>"
+      ]
+    },
+    {
+      "text": "Sets \\(x_1,x_2,\\cdots,x_{100}\\) and \\(y_1,y_2,\\cdots,y_{150}\\) have means zero and the same standard deviations. Which of the following is the ratio of \\(\\sum_{1}^{100}x_i^2\\) to \\(\\sum_{1}^{150}y_i^2\\) closest to?",
+      "options": [
+        "\\(1:1\\)",
+        "\\(\\sqrt{2}:\\sqrt{3}\\)",
+        "\\(2:3\\)",
+        "\\(4:9\\)"
+      ]
+    },
+    {
+      "text": "From a two-digit number, the sum of its digits is subtracted. The resulting number is",
+      "options": [
+        "always divisible by 6",
+        "always divisible by 9",
+        "never divisible by 4",
+        "never divisible by 5"
+      ]
+    },
+    {
+      "text": "Which of the integers 10, 11, 12 and 13 can be written as the sum of squares of four integers (allowing repetition)?",
+      "options": [
+        "Only 10",
+        "Only 10 and 11",
+        "Only 10,11 and 12",
+        "All"
+      ]
+    },
+    {
+      "text": "Which of the following powers of 3 is the largest factor of \\(1\\times2\\times3\\times4\\times\\ldots\\times30\\) ?",
+      "options": [
+        "\\(3^{10}\\)",
+        "\\(3^{13}\\)",
+        "\\(3^{14}\\)",
+        "\\(3^{15}\\)"
+      ]
+    },
+    {
+      "text": "Four students Akash, Bikram, Ramesh and Dewan joined a college in 1991, 1992, 1993 and 1994 but not necessarily in that order. Each student joined one of the four departments, viz. Physics, Chemistry, Mathematics and Biology. No two students joined the same department. One of those who joined the college before 1993 joined Chemistry. No one joined the college after Ramesh. Dewan joined Physics. Akash joined one year after Dewan but didn’t join Chemistry. The student who joined in 1992, joined the department of",
+      "options": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Biology"
+      ]
+    },
+    {
+      "text": "In the following finite sequence of integers, how many terms are divisible by their immediately preceding terms?\n\\[8,3,4,9,3,5,9,5,9,9,9,4,5,6,3,3,5,7,2,3,9,9\\]",
+      "options": [
+        "\\(3\\)",
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)"
+      ]
+    },
+    {
+      "text": "In the figure \\(\\Delta ABC\\) and \\(\\Delta BDC\\) are similar.\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" style=\"display:block;width:440px;max-width:100%;height:auto;margin:10px auto;\">\n<path d=\"M40 130 L265 39 L217 130 Z M165 79.444 L217 130\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.3\"/>\n<g fill=\"#111\" font-family=\"Arial,sans-serif\" font-size=\"14\">\n<text x=\"29\" y=\"145\">A</text>\n<text x=\"218\" y=\"145\">B</text>\n<text x=\"261\" y=\"31\">C</text>\n<text x=\"152\" y=\"75\">D</text>\n<text x=\"128.5\" y=\"151\" text-anchor=\"middle\">AB = 15.0</text>\n<text x=\"155\" y=\"44\" text-anchor=\"middle\" transform=\"rotate(-22.02 155 44)\">AC = 20.0</text>\n<text x=\"242\" y=\"94\">BC = 8.0</text>\n</g>\n</svg>\nThen \\(BD=\\,?\\)",
+      "options": [
+        "\\(8.0\\)",
+        "\\(7.2\\)",
+        "\\(7.5\\)",
+        "\\(6.0\\)"
+      ]
+    },
+    {
+      "text": "Two cylindrical candles have unequal heights and diameters. The shorter lasts for 13 hours and the longer for 9 hours. They are lit at the same time and after 5 hours their heights are the same. What is the ratio of their original heights?",
+      "options": [
+        "\\(1:2\\)",
+        "\\(13:18\\)",
+        "\\(9:13\\)",
+        "\\(\\sqrt{5}:3\\)"
+      ]
+    },
+    {
+      "text": "Every day a child adds to her piggy bank the same number of coins as are already there in it. If she starts with one coin then the piggy-bank gets full in 8 days. The number of days it will take to fill if she starts with two coins, is",
+      "options": [
+        "\\(4\\)",
+        "\\(5\\)",
+        "\\(6\\)",
+        "\\(7\\)"
+      ]
+    },
+    {
+      "text": "The following 13 observations are molecular weights of 13 compounds (in amu):\n\\[65,61,63,65,61,60,65,83,65,84,61,65,62\\]\nWhich of the following is true of the molecular weights?",
+      "options": [
+        "\\(\\mathrm{Mean}=\\mathrm{Median}\\lt\\mathrm{Mode}\\)",
+        "\\(\\mathrm{Median}\\lt\\mathrm{Mode}=\\mathrm{Mean}\\)",
+        "\\(\\mathrm{Mode}=\\mathrm{Median}\\lt\\mathrm{Mean}\\)",
+        "\\(\\mathrm{Median}\\lt\\mathrm{Mean}\\lt\\mathrm{Mode}\\)"
+      ]
+    },
+    {
+      "text": "Consider the equation \\(3^x-3^y=3^4\\). A solution to this equation with \\(x\\) and \\(y\\) integers",
+      "options": [
+        "satisfies \\(x\\gt 4,\\ y\\gt 4\\)",
+        "satisfies \\(x\\gt 5,\\ y\\gt 3\\)",
+        "satisfies \\(x\\gt 6,\\ y\\gt 2\\)",
+        "is not possible"
+      ]
+    },
+    {
+      "text": "Consider the following subset of \\(\\mathbb{R}\\):\n\\[U=\\{x\\in\\mathbb{R}:x^2-9x+18\\leq0,\\ x^2-7x+12\\leq0\\}.\\]\nWhich one of the following statements is true?",
+      "options": [
+        "\\(\\inf U=5\\).",
+        "\\(\\inf U=4\\).",
+        "\\(\\inf U=3\\).",
+        "\\(\\inf U=2\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a non-empty finite set and\n\\[Y=\\{f^{-1}(0):f\\text{ is a real-valued function on }X\\}.\\]\nWhich one of the following statements is true?",
+      "options": [
+        "\\(Y\\) is an infinite set.",
+        "\\(Y\\) has \\(2^{|X|}\\) elements.",
+        "There is a bijective function from \\(X\\) to \\(Y\\).",
+        "There is a surjective function from \\(X\\) to \\(Y\\)."
+      ]
+    },
+    {
+      "text": "Consider the following infinite series:\n\\[\\text{(a)}\\ \\sum_{n=1}^{\\infty}\\frac{\\sin(n\\pi/2)}{\\sqrt{n}},\\qquad\\text{(b)}\\ \\sum_{n=1}^{\\infty}\\log\\left(1+\\frac{1}{n^2}\\right).\\]\nWhich one of the following statements is true?",
+      "options": [
+        "(a) is convergent, but (b) is not convergent.",
+        "(a) is not convergent, but (b) is convergent.",
+        "Both (a) and (b) are convergent.",
+        "Neither (a) nor (b) is convergent."
+      ]
+    },
+    {
+      "text": "Consider the sequence \\((a_n)_{n\\geq1}\\), where \\(a_n=\\cos\\left((-1)^n\\frac{n\\pi}{2}+\\frac{n\\pi}{3}\\right)\\). Which one of the following statements is true?",
+      "options": [
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}a_n=\\frac{\\sqrt{3}}{2}\\).",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}a_{2n}=1\\).",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}a_{2n}=\\frac{1}{2}\\).",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}a_{3n}=0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be a differentiable function such that \\(f\\) and its derivative \\(f'\\) have no common zeros in \\([0,1]\\). Which one of the following statements is true?",
+      "options": [
+        "\\(f\\) never vanishes in \\([0,1]\\).",
+        "\\(f\\) has at most finitely many zeros in \\([0,1]\\).",
+        "\\(f\\) has infinitely many zeros in \\([0,1]\\).",
+        "\\(f(1/2)=0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f(x)\\) be a cubic polynomial with real coefficients. Suppose that \\(f(x)\\) has exactly one real root and that this root is simple. Which one of the following statements holds for ALL antiderivatives \\(F(x)\\) of \\(f(x)\\)?",
+      "options": [
+        "\\(F(x)\\) has exactly one real root.",
+        "\\(F(x)\\) has exactly four real roots.",
+        "\\(F(x)\\) has at most two real roots.",
+        "\\(F(x)\\) has at most one real root."
+      ]
+    },
+    {
+      "text": "We denote by \\(I_n\\) the \\(n\\times n\\) identity matrix. Which one of the following statements is true?",
+      "options": [
+        "If \\(A\\) is a real \\(3\\times2\\) matrix and \\(B\\) is a real \\(2\\times3\\) matrix such that \\(BA=I_2\\), then \\(AB=I_3\\).",
+        "Let \\(A\\) be the real matrix \\(\\begin{pmatrix}3&3\\\\1&2\\end{pmatrix}\\). Then there is a matrix \\(B\\) with integer entries such that \\(AB=I_2\\).",
+        "Let \\(A\\) be the matrix \\(\\begin{pmatrix}3&1\\\\1&2\\end{pmatrix}\\) with entries in \\(\\mathbb{Z}/6\\mathbb{Z}\\). Then there is a matrix \\(B\\) with entries in \\(\\mathbb{Z}/6\\mathbb{Z}\\) such that \\(AB=I_2\\).",
+        "If \\(A\\) is a real non-zero \\(3\\times3\\) diagonal matrix, then there is a real matrix \\(B\\) such that \\(AB=I_3\\)."
+      ]
+    },
+    {
+      "text": "Let \\(A=(a_{i,j})\\) be the \\(n\\times n\\) real matrix with \\(a_{i,j}=ij\\) for all \\(1\\leq i,j\\leq n\\). If \\(n\\geq3\\), which one of the following is an eigenvalue of \\(A\\)?",
+      "options": [
+        "\\(1\\)",
+        "\\(n\\)",
+        "\\(n(n+1)/2\\)",
+        "\\(n(n+1)(2n+1)/6\\)"
+      ]
+    },
+    {
+      "text": "Which one of the following statements is FALSE?",
+      "options": [
+        "The product of two \\(2\\times2\\) real matrices of rank 2 is of rank 2.",
+        "The product of two \\(3\\times3\\) real matrices of rank 2 is of rank at most 2.",
+        "The product of two \\(3\\times3\\) real matrices of rank 2 is of rank at least 2.",
+        "The product of two \\(2\\times2\\) real matrices of rank 1 can be the zero matrix."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be an \\(n\\times n\\) matrix with complex entries. If \\(n\\geq4\\), which one of the following statements is true?",
+      "options": [
+        "\\(A\\) does not have any non-zero invariant subspace in \\(\\mathbb{C}^n\\).",
+        "\\(A\\) has an invariant subspace in \\(\\mathbb{C}^n\\) of dimension \\(n-3\\).",
+        "All eigenvalues of \\(A\\) are real numbers.",
+        "\\(A^2\\) does not have any invariant subspace in \\(\\mathbb{C}^n\\) of dimension \\(n-1\\)."
+      ]
+    },
+    {
+      "text": "Let \\((-,-)\\) be a symmetric bilinear form on \\(\\mathbb{R}^2\\) such that there exist nonzero \\(v,w\\in\\mathbb{R}^2\\) such that \\((v,v)\\gt 0\\gt (w,w)\\) and \\((v,w)=0\\). Let \\(A\\) be the \\(2\\times 2\\) real symmetric matrix representing this bilinear form with respect to the standard basis. Which one of the following statements is true?",
+      "options": [
+        "\\(A^2=0\\).",
+        "\\(\\operatorname{rank} A=1\\).",
+        "\\(\\operatorname{rank} A=0\\).",
+        "There exists \\(u\\in\\mathbb{R}^2,\\ u\\ne 0\\) such that \\((u,u)=0\\)."
+      ]
+    },
+    {
+      "text": "For \\(a\\in\\mathbb{R}\\), let \\(A_a=\\begin{pmatrix}2&-1&0\\\\-1&2&-1\\\\0&-1&a\\end{pmatrix}\\). Which one of the following statements is true?",
+      "options": [
+        "\\(A_a\\) is positive definite for all \\(a\\lt 3\\).",
+        "\\(A_a\\) is positive definite for all \\(a\\gt 3\\).",
+        "\\(A_a\\) is positive definite for all \\(a\\ge -2\\).",
+        "\\(A_a\\) is positive definite only for finitely many values of \\(a\\)."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbb{H}=\\{z\\in\\mathbb{C}:\\operatorname{Im}(z)\\gt 0\\}\\) denote the upper half plane and let \\(f:\\mathbb{C}\\to\\mathbb{C}\\) be defined by \\(f(z)=e^{iz}\\). Which one of the following statements is true?",
+      "options": [
+        "\\(f(\\mathbb{H})=\\mathbb{C}\\setminus\\{0\\}\\).",
+        "\\(f(\\mathbb{H})\\cap\\mathbb{H}\\) is countable.",
+        "\\(f(\\mathbb{H})\\) is bounded.",
+        "\\(f(\\mathbb{H})\\) is a convex subset of \\(\\mathbb{C}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f\\) be a meromorphic function on an open set containing the unit circle \\(C\\) and its interior. Suppose that \\(f\\) has no zeros and no poles on \\(C\\), and let \\(n_p\\) and \\(n_0\\) denote the number of poles and zeros of \\(f\\) inside \\(C\\), respectively. Which one of the following is true?",
+      "options": [
+        "\\(\\displaystyle\\frac{1}{2\\pi i}\\int_C\\frac{(zf)'}{zf}\\,dz=n_0-n_p+1\\).",
+        "\\(\\displaystyle\\frac{1}{2\\pi i}\\int_C\\frac{(zf)'}{zf}\\,dz=n_0-n_p-1\\).",
+        "\\(\\displaystyle\\frac{1}{2\\pi i}\\int_C\\frac{(zf)'}{zf}\\,dz=n_0-n_p\\).",
+        "\\(\\displaystyle\\frac{1}{2\\pi i}\\int_C\\frac{(zf)'}{zf}\\,dz=n_p-n_0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{C}\\to\\mathbb{C}\\) be a real-differentiable function. Define \\(u,v:\\mathbb{R}^2\\to\\mathbb{R}\\) by\n\\[u(x,y)=\\operatorname{Re}f(x+iy)\\ \\text{and}\\ v(x,y)=\\operatorname{Im}f(x+iy),\\quad x,y\\in\\mathbb{R}.\\]\nLet \\(\\nabla u=(u_x,u_y)\\) denote the gradient. Which one of the following is necessarily true?",
+      "options": [
+        "For \\(c_1,c_2\\in\\mathbb{C}\\), the level curves \\(u=c_1\\) and \\(v=c_2\\) are orthogonal whenever they intersect.",
+        "\\(\\nabla u\\cdot\\nabla v=0\\) at every point.",
+        "If \\(f\\) is an entire function, then \\(\\nabla u\\cdot\\nabla v=0\\) at every point.",
+        "If \\(\\nabla u\\cdot\\nabla v=0\\) at every point, then \\(f\\) is an entire function."
+      ]
+    },
+    {
+      "text": "How many roots does the polynomial\n\\[z^{100}-50z^{30}+40z^{10}+6z+1\\]\nhave in the open disc \\(\\{z\\in\\mathbb{C}:|z|\\lt 1\\}\\)?",
+      "options": [
+        "\\(100\\)",
+        "\\(50\\)",
+        "\\(30\\)",
+        "\\(0\\)"
+      ]
+    },
+    {
+      "text": "In any class of 50 students, which one of the following statements is necessarily true?",
+      "options": [
+        "Two students have the same birthday.",
+        "Every month has birthdays of at least five students.",
+        "There exists a month which has birthdays of at least five students.",
+        "The birthdays of at least 25 students are during the first six months (from January till June)."
+      ]
+    },
+    {
+      "text": "Let \\(G\\) be any finite group. Which one of the following is necessarily true?",
+      "options": [
+        "\\(G\\) is a union of proper subgroups.",
+        "\\(G\\) is a union of proper subgroups if \\(|G|\\) has at least two distinct prime divisors.",
+        "If \\(G\\) is abelian, then \\(G\\) is a union of proper subgroups.",
+        "\\(G\\) is a union of proper subgroups if and only if \\(G\\) is not cyclic."
+      ]
+    },
+    {
+      "text": "Which one of the following is equal to \\(1^{37}+2^{37}+3^{37}+\\cdots+88^{37}\\) in \\(\\mathbb{Z}/89\\mathbb{Z}\\)?",
+      "options": [
+        "\\(88\\)",
+        "\\(-88\\)",
+        "\\(-2\\)",
+        "\\(0\\)"
+      ]
+    },
+    {
+      "text": "Consider the field \\(\\mathbb{C}\\) together with the Euclidean topology. Let \\(K\\) be a proper subfield of \\(\\mathbb{C}\\) that is not contained in \\(\\mathbb{R}\\). Which one of the following statements is necessarily true?",
+      "options": [
+        "\\(K\\) is dense in \\(\\mathbb{C}\\).",
+        "\\(K\\) is an algebraic extension of \\(\\mathbb{Q}\\).",
+        "\\(\\mathbb{C}\\) is an algebraic extension of \\(K\\).",
+        "The smallest closed subset of \\(\\mathbb{C}\\) containing \\(K\\) is NOT a field."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be defined by\n\\[f(x)=\\begin{cases}(1-x)^2\\sin(x^2),&x\\in(0,1),\\\\0,&\\text{otherwise},\\end{cases}\\]\nand \\(f'\\) be its derivative. Let\n\\[S=\\{c\\in\\mathbb{R}:f'(x)\\le cf(x)\\ \\text{for all}\\ x\\in\\mathbb{R}\\}.\\]\nWhich one of the following is true?",
+      "options": [
+        "\\(S=\\emptyset\\)",
+        "\\(S\\ne\\emptyset\\) and \\(S\\) is a proper subset of \\((1,\\infty)\\)",
+        "\\((2,\\infty)\\) is a proper subset of \\(S\\)",
+        "\\(S\\cap(0,1)\\ne\\emptyset\\)"
+      ]
+    },
+    {
+      "text": "The smallest real number \\(\\lambda\\) for which the problem\n\\[-y''+3y=\\lambda y,\\qquad y(0)=0,\\qquad y(\\pi)=0\\]\nhas a non-trivial solution is",
+      "options": [
+        "\\(3\\)",
+        "\\(2\\)",
+        "\\(1\\)",
+        "\\(4\\)"
+      ]
+    },
+    {
+      "text": "The following partial differential equation\n\\[x^2\\frac{\\partial^2u}{\\partial x^2}-2xy\\frac{\\partial^2u}{\\partial x\\,\\partial y}-3y^2\\frac{\\partial^2u}{\\partial y^2}+\\frac{\\partial u}{\\partial x}-\\frac{\\partial u}{\\partial y}=0\\]\nis",
+      "options": [
+        "elliptic in \\(\\{(x,y)\\in\\mathbb{R}^2:y\\gt 0\\}\\)",
+        "parabolic in \\(\\{(x,y)\\in\\mathbb{R}^2:x\\gt 0,\\ y\\gt 0\\}\\)",
+        "hyperbolic in \\(\\{(x,y)\\in\\mathbb{R}^2:xy\\ne 0\\}\\)",
+        "parabolic in \\(\\{(x,y)\\in\\mathbb{R}^2:xy\\ne 0\\}\\)"
+      ]
+    },
+    {
+      "text": "Consider the Cauchy problem for the wave equation\n\\[\\frac{\\partial^2u}{\\partial t^2}-4\\frac{\\partial^2u}{\\partial x^2}=0,\\qquad-\\infty\\lt x\\lt\\infty,\\qquad t\\gt 0,\\]\n\\[u(x,0)=\\begin{cases}e^{\\left(-\\frac{1}{x^2}\\right)},&x\\ne 0,\\\\0,&x=0,\\end{cases}\\]\n\\[\\frac{\\partial u}{\\partial t}(x,0)=xe^{-x^2},\\qquad x\\in\\mathbb{R}.\\]\nWhich one of the following is true?",
+      "options": [
+        "\\(\\displaystyle\\lim_{t\\to\\infty}u(5,t)=1\\)",
+        "\\(\\displaystyle\\lim_{t\\to\\infty}u(5,t)=2\\)",
+        "\\(\\displaystyle\\lim_{t\\to\\infty}u(5,t)=\\frac{1}{2}\\)",
+        "\\(\\displaystyle\\lim_{t\\to\\infty}u(5,t)=0\\)"
+      ]
+    },
+    {
+      "text": "Using Euler’s method with the step size 0.05, the approximate value of the solution for the initial value problem\n\\[\\frac{dy}{dx}=\\sqrt{3x+2y+1},\\qquad y(1)=1,\\]\nat \\(x=1.1\\) (rounded off to two decimal places), is",
+      "options": [
+        "\\(1.50\\)",
+        "\\(1.65\\)",
+        "\\(1.25\\)",
+        "\\(1.15\\)"
+      ]
+    },
+    {
+      "text": "The cardinality of the set of extremals of\n\\[J[y]=\\int_0^1(y')^2\\,dx,\\]\nsubject to\n\\[y(0)=1,\\qquad y(1)=6,\\qquad\\int_0^1y\\,dx=3\\]\nis",
+      "options": [
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(2\\)",
+        "countably infinite"
+      ]
+    },
+    {
+      "text": "The value of \\(\\lambda\\) for which the integral equation\n\\[y(x)=\\lambda\\int_0^1x^2e^{x+t}y(t)\\,dt\\]\nhas a non-zero solution, is",
+      "options": [
+        "\\(\\displaystyle\\frac{4}{1+e^2}\\)",
+        "\\(\\displaystyle\\frac{2}{1+e^2}\\)",
+        "\\(\\displaystyle\\frac{4}{e^2-1}\\)",
+        "\\(\\displaystyle\\frac{2}{e^2-1}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(g\\) denote the acceleration due to gravity and \\(a\\gt 0\\). A particle of mass \\(m\\) glides (without friction) on the cycloid given by \\(x=a(\\theta-\\sin\\theta),\\ y=a(1+\\cos\\theta)\\), with \\(0\\le\\theta\\le 2\\pi\\). Then the equation of motion of the particle is",
+      "options": [
+        "\\(\\displaystyle(1-\\cos\\theta)\\ddot{\\theta}+\\frac{1}{2}(\\sin\\theta)(\\dot{\\theta})^2-\\frac{g}{2a}\\sin\\theta=0\\)",
+        "\\(\\displaystyle(1-2\\cos\\theta)\\ddot{\\theta}+(\\sin\\theta)(\\dot{\\theta})^2-\\frac{g}{a}\\sin\\theta=0\\)",
+        "\\(\\displaystyle m(1-2\\cos\\theta)\\ddot{\\theta}+(\\sin\\theta)(\\dot{\\theta})^2+\\frac{g}{a}\\sin\\theta=0\\)",
+        "\\(\\displaystyle m(1-2\\cos\\theta)\\ddot{\\theta}+\\frac{m}{2}(\\sin\\theta)(\\dot{\\theta})^2-\\frac{g}{a}\\sin\\theta=0\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) be a random vector with the joint moment generating function\n\\[M_{X,Y}(t_1,t_2)=\\left(\\frac{3}{4}+\\frac{1}{4}e^{t_1}\\right)^2\\left(\\frac{5}{6}+\\frac{1}{6}e^{t_2}\\right)^3,\\qquad(t_1,t_2)\\in\\mathbb{R}^2\\]\nThen \\(P(X+2Y\\gt 1)\\) is equal to",
+      "options": [
+        "\\(\\displaystyle\\frac{1581}{3456}\\)",
+        "\\(\\displaystyle\\frac{1875}{3456}\\)",
+        "\\(\\displaystyle\\frac{125}{3456}\\)",
+        "\\(\\displaystyle\\frac{3331}{3456}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n,\\ldots\\) be a sequence of independent and identically distributed (i.i.d.) random variables having the common cumulative distribution function (cdf)\n\\[F(x)=\\begin{cases}0,&\\text{if }x\\lt 5\\\\1-e^{5-x},&\\text{if }x\\ge 5\\end{cases}.\\]\nDefine \\(Y_n=\\min\\{X_1,X_2,\\ldots,X_n\\},\\quad Z_n=\\sqrt{n}(Y_n-5),\\ n=1,2,\\ldots,\\) and let \\(Z\\) be a standard normal random variable. Then which of the following statements is true?",
+      "options": [
+        "\\(\\displaystyle\\lim_{n\\to\\infty}P\\left(\\frac{1}{2}\\lt Y_n\\lt\\frac{3}{2}\\right)=1\\)",
+        "\\(Y_n\\xrightarrow{P}5\\) as \\(n\\to\\infty\\)",
+        "\\(Z_n\\xrightarrow{d}Z\\) as \\(n\\to\\infty\\)",
+        "\\(\\displaystyle\\lim_{n\\to\\infty}P(1\\lt Z_n\\lt 2)=\\Phi(2)-\\Phi(1)\\), where \\(\\Phi(\\cdot)\\) denotes the cdf of \\(Z\\)"
+      ]
+    },
+    {
+      "text": "Consider a homogeneous Markov chain with state space \\(\\{0,1,2\\}\\) and transition probability matrix (TPM) given by\n\\[P=\\begin{array}{cc}\n&\\begin{array}{ccc}0&1&2\\end{array}\\\\\n\\begin{array}{c}\\vphantom{\\frac{2}{3}}0\\\\\\vphantom{\\frac{1}{2}}1\\\\2\\end{array}\n&\\begin{pmatrix}\\frac{2}{3}&\\frac{1}{3}&0\\\\\\frac{1}{2}&\\frac{1}{2}&0\\\\0&0&1\\end{pmatrix}\n\\end{array}.\\]\nLet \\(P^{(n)}=\\left(\\left(P_{ij}^{(n)}\\right)\\right)\\) be the \\(n\\)-step TPM. Then which of the following statements is true?",
+      "options": [
+        "\\(\\displaystyle\\lim_{n\\to\\infty}P_{21}^{(n)}=1\\)",
+        "The unique stationary distribution of the chain is given by \\(\\left(\\frac{1}{2},\\frac{1}{2},0\\right)\\)",
+        "\\(\\{1,2\\}\\) forms a closed set of states",
+        "\\(\\displaystyle\\lim_{n\\to\\infty}P_{22}^{(n)}=1\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(X\\sim\\operatorname{Poisson}\\left(\\frac{3}{4}\\right)\\). Then which of the following statements is true?",
+      "options": [
+        "\\(\\displaystyle P(X\\gt 9)\\ge\\frac{11}{12}\\)",
+        "\\(\\displaystyle P(X\\lt 9)\\ge\\frac{11}{12}\\)",
+        "\\(\\displaystyle E\\left(X-\\frac{3}{4}\\right)^2\\ge\\frac{11}{12}\\)",
+        "\\(\\displaystyle\\frac{11}{9}X\\sim\\operatorname{Poisson}\\left(\\frac{11}{12}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_6\\) be a random sample from a gamma distribution with the probability density function\n\\[f(x|\\lambda)=\\begin{cases}\\dfrac{\\lambda^4}{6}e^{-\\lambda x}x^3,&\\text{if }x\\gt 0\\\\0,&\\text{if }x\\le 0\\end{cases},\\]\nwhere \\(\\lambda\\gt 0\\) is unknown. Let \\(T=\\sum_{i=1}^{6}X_i\\) and \\(\\psi\\) be the uniformly most powerful test of size \\(\\alpha=0.05\\) for testing null hypothesis \\(H_0:\\lambda=1\\) against alternative hypothesis \\(H_1:\\lambda\\gt 1\\). For any positive integer \\(\\nu\\), let \\(\\chi^2_{\\nu,\\alpha}\\) denote the \\((1-\\alpha)^{\\text{th}}\\) quantile of \\(\\chi^2_{\\nu}\\) distribution. Then the test \\(\\psi\\) rejects \\(H_0\\) if and only if",
+      "options": [
+        "\\(\\displaystyle T\\ge\\frac{1}{2}\\chi^2_{48,0.05}\\)",
+        "\\(\\displaystyle T\\le\\frac{1}{2}\\chi^2_{48,0.95}\\)",
+        "\\(\\displaystyle T\\ge\\frac{1}{2}\\chi^2_{24,0.05}\\)",
+        "\\(\\displaystyle T\\le\\frac{1}{2}\\chi^2_{24,0.95}\\)"
+      ]
+    },
+    {
+      "text": "For \\(n\\ge 2\\), let \\(\\epsilon_1,\\epsilon_2,\\ldots,\\epsilon_n\\) be independent and identically distributed (i.i.d.) \\(N(0,\\sigma^2)\\) random variables and\n\\[Y_i=i\\alpha+i^2\\alpha^2+\\epsilon_i,\\qquad i=1,\\ldots,n,\\]\nwhere \\(\\sigma\\gt 0\\) and \\(\\alpha\\in\\mathbb{R}\\) are unknown parameters. Then which one of the following is a jointly minimal sufficient statistic for \\((\\alpha,\\sigma)\\)?",
+      "options": [
+        "\\(\\displaystyle\\left(\\sum_{i=1}^{n}Y_i^2,\\ \\sum_{i=1}^{n}iY_i,\\ \\sum_{i=1}^{n}i^2Y_i\\right)\\)",
+        "\\(\\displaystyle\\left(\\sum_{i=1}^{n}Y_i^2,\\ \\sum_{i=1}^{n}iY_i,\\ \\sum_{i=1}^{n}i^2Y_i^2\\right)\\)",
+        "\\(\\displaystyle\\left(\\sum_{i=1}^{n}iY_i,\\ \\sum_{i=1}^{n}i^2Y_i^2\\right)\\)",
+        "\\(\\displaystyle\\left(\\sum_{i=1}^{n}Y_i,\\ \\sum_{i=1}^{n}iY_i\\right)\\)"
+      ]
+    },
+    {
+      "text": "For \\(n\\ge 2\\), let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from a distribution with the probability density function\n\\[f(x|\\theta)=\\begin{cases}\\theta x^{\\theta-1},&0\\lt x\\lt 1\\\\0,&\\text{otherwise}\\end{cases},\\]\nwhere \\(\\theta\\gt 0\\) is an unknown parameter. Then which of the following is the uniformly minimum variance unbiased estimator for \\(\\frac{1}{\\theta}\\)?",
+      "options": [
+        "\\(\\displaystyle-\\frac{1}{n}\\sum_{i=1}^{n}\\ln X_i\\)",
+        "\\(\\displaystyle-\\frac{n}{\\sum_{i=1}^{n}\\ln X_i}\\)",
+        "\\(\\displaystyle-\\frac{n-1}{\\sum_{i=1}^{n}\\ln X_i}\\)",
+        "\\(\\displaystyle-\\frac{2}{n}\\sum_{i=1}^{n}\\ln X_i\\)"
+      ]
+    },
+    {
+      "text": "The probability of getting a head in tossing of a coin is \\(p,\\ p\\in(0,1)\\). The coin is independently tossed 25 times and head appears 10 times. The Bayes estimate of \\(p\\), with respect to the prior \\(\\operatorname{Beta}(5,5)\\) and the squared error loss function, is",
+      "options": [
+        "\\(\\displaystyle\\frac{3}{7}\\)",
+        "\\(\\displaystyle\\frac{3}{5}\\)",
+        "\\(\\displaystyle\\frac{1}{2}\\)",
+        "\\(\\displaystyle\\frac{2}{5}\\)"
+      ]
+    },
+    {
+      "text": "Consider a linear regression model \\(Y=\\alpha+\\beta x+\\epsilon\\), where \\(\\alpha\\) and \\(\\beta\\) are unknown parameters, and \\(\\epsilon\\) is a random error with mean 0. Based on 10 independent observations \\((x_i,y_i),\\ i=1,\\ldots,10\\), the fitted model, using OLS is\n\\[\\widehat{y}_i=1.5+0.8x_i,\\qquad i=1,2,\\cdots,10.\\]\nSuppose that \\(\\displaystyle\\sum_{i=1}^{10}\\left(y_i-\\frac{1}{10}\\sum_{j=1}^{10}y_j\\right)^2=5\\) and \\(\\displaystyle\\sum_{i=1}^{10}\\left(x_i-\\frac{1}{10}\\sum_{j=1}^{10}x_j\\right)^2=6\\).\nThen the adjusted coefficient of determination (adjusted \\(R^2\\)) is equal to (after rounding off to two places of decimal)",
+      "options": [
+        "\\(0.74\\)",
+        "\\(0.83\\)",
+        "\\(0.77\\)",
+        "\\(0.84\\)"
+      ]
+    },
+    {
+      "text": "For \\(n\\ge p+1\\), let \\(\\underline{X}_1,\\underline{X}_2,\\ldots,\\underline{X}_n\\) be a random sample from \\(N_p\\left(\\underline{\\mu},\\Sigma\\right)\\), \\(\\underline{\\mu}\\in\\mathbb{R}^p\\) and \\(\\Sigma\\) is a positive definite matrix. Define \\(\\overline{\\underline{X}}=\\frac{1}{n}\\sum_{i=1}^{n}\\underline{X}_i\\) and \\(A=\\sum_{i=1}^{n}(\\underline{X}_i-\\overline{\\underline{X}})(\\underline{X}_i-\\overline{\\underline{X}})^T\\). Then the distribution of \\(\\operatorname{Trace}(A\\Sigma^{-1})\\) is",
+      "options": [
+        "\\(W_p(n-1,\\Sigma)\\)",
+        "\\(\\chi_p^2\\)",
+        "\\(\\chi_{np}^2\\)",
+        "\\(\\chi_{(n-1)p}^2\\)"
+      ]
+    },
+    {
+      "text": "In a Latin square design, the degrees of freedom for the sum of squares due to error is 42. Then the degrees of freedom for the sum of squares due to treatments is",
+      "options": [
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(8\\)",
+        "\\(9\\)"
+      ]
+    },
+    {
+      "text": "Consider the linear programming problem:\n\\[\\text{Maximize }z=3x+4y\\]\nsubject to \\(x+y\\le 12,\\ 2x+3y\\le 30,\\ x+4y\\le 36,\\ x\\ge 0,y\\ge 0\\).\nThen the optimal solution of the given problem is",
+      "options": [
+        "\\(x^*=6,\\ y^*=6\\)",
+        "\\(x^*=7,\\ y^*=5\\)",
+        "\\(x^*=3,\\ y^*=8\\)",
+        "\\(x^*=4,\\ y^*=8\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{A_n\\}_{n\\geq 1}\\) be a collection of non-empty subsets of \\(\\mathbb{Z}\\) such that \\(A_n\\cap A_m=\\varnothing\\) for \\(m\\neq n\\). If \\(\\mathbb{Z}=\\bigcup_{n\\geq 1}A_n\\), then which of the following statements are necessarily true?",
+      "options": [
+        "\\(A_n\\) is finite for every integer \\(n\\geq 1\\).",
+        "\\(A_n\\) is finite for some integer \\(n\\geq 1\\).",
+        "\\(A_n\\) is infinite for some integer \\(n\\geq 1\\).",
+        "\\(A_n\\) is countable (finite or infinite) for every integer \\(n\\geq 1\\)."
+      ]
+    },
+    {
+      "text": "Let \\(x\\) be a real number. Which of the following statements are true?",
+      "options": [
+        "There exists an integer \\(n\\geq 1\\) such that \\(n^2\\sin\\frac{1}{n}\\geq x\\).",
+        "There exists an integer \\(n\\geq 1\\) such that \\(n\\cos\\frac{1}{n}\\geq x\\).",
+        "There exists an integer \\(n\\geq 1\\) such that \\(ne^{-n}\\geq x\\).",
+        "There exists an integer \\(n\\geq 2\\) such that \\(n(\\log n)^{-1}\\geq x\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be a continuous function such that \\(|f(x)-f(y)|\\geq\\log(1+|x-y|)\\) for all \\(x,y\\in\\mathbb{R}\\). Which of the following statements are true?",
+      "options": [
+        "\\(f\\) is necessarily one-one.",
+        "\\(f\\) need not be one-one.",
+        "\\(f\\) is necessarily onto.",
+        "\\(f\\) need not be onto."
+      ]
+    },
+    {
+      "text": "Let \\(f:[0,\\infty)\\to\\mathbb{R}\\) be the periodic function of period \\(1\\) given by\n\\[\nf(x)=1-|2x-1|\\quad\\text{for }x\\in[0,1].\n\\]\nFurther, define \\(g:[0,\\infty)\\to\\mathbb{R}\\) by \\(g(x)=f(x^2)\\). Which of the following statements are true?",
+      "options": [
+        "\\(f\\) is continuous on \\([0,\\infty)\\).",
+        "\\(f\\) is uniformly continuous on \\([0,\\infty)\\).",
+        "\\(g\\) is continuous on \\([0,\\infty)\\).",
+        "\\(g\\) is uniformly continuous on \\([0,\\infty)\\)."
+      ]
+    },
+    {
+      "text": "Let \\((f_n)_{n\\geq 1}\\) be the sequence of functions defined on \\([0,1]\\) by\n\\[\nf_n(x)=x^n\\log\\left(\\frac{1+\\sqrt{x}}{2}\\right).\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\((f_n)\\) converges pointwise on \\([0,1]\\).",
+        "\\((f_n)\\) converges uniformly on compact subsets of \\([0,1)\\) but not on \\([0,1)\\).",
+        "\\((f_n)\\) converges uniformly on \\([0,1)\\) but not on \\([0,1]\\).",
+        "\\((f_n)\\) converges uniformly on \\([0,1]\\)."
+      ]
+    },
+    {
+      "text": "For a real number \\(\\lambda\\), consider the improper integrals\n\\[\nI_{\\lambda}=\\int_0^1\\frac{dx}{(1-x)^{\\lambda}},\\qquad K_{\\lambda}=\\int_1^{\\infty}\\frac{dx}{x^{\\lambda}}.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "There exists \\(\\lambda\\) such that \\(I_{\\lambda}\\) converges, but \\(K_{\\lambda}\\) does not converge.",
+        "There exists \\(\\lambda\\) such that \\(K_{\\lambda}\\) converges, but \\(I_{\\lambda}\\) does not converge.",
+        "There exists \\(\\lambda\\) such that \\(I_{\\lambda},K_{\\lambda}\\) both converge.",
+        "There exists \\(\\lambda\\) such that neither \\(I_{\\lambda}\\) nor \\(K_{\\lambda}\\) converges."
+      ]
+    },
+    {
+      "text": "Which of the following statements are true?",
+      "options": [
+        "The function \\(f:\\mathbb{R}\\to\\mathbb{R}\\) defined by\n\\[\nf(x)=\\begin{cases}\n[x]\\sin\\frac{1}{x}&\\text{for }x\\neq 0,\\\\\n0&\\text{for }x=0\n\\end{cases}\n\\]\nhas a discontinuity at \\(0\\) which is removable.",
+        "The function \\(f:[0,\\infty)\\to\\mathbb{R}\\) defined by\n\\[\nf(x)=\\begin{cases}\n\\sin(\\log x)&\\text{for }x\\neq 0,\\\\\n0&\\text{for }x=0\n\\end{cases}\n\\]\nhas a discontinuity at \\(0\\) which is NOT removable.",
+        "The function \\(f:\\mathbb{R}\\to\\mathbb{R}\\) defined by\n\\[\nf(x)=\\begin{cases}\ne^{1/x}&\\text{for }x\\lt 0,\\\\\ne^{1/(x+1)}&\\text{for }x\\geq 0\n\\end{cases}\n\\]\nhas a jump discontinuity at \\(0\\).",
+        "Let \\(f,g:[0,1]\\to\\mathbb{R}\\) be two functions of bounded variation. Then the product \\(fg\\) has at most countably many discontinuities."
+      ]
+    },
+    {
+      "text": "For real numbers \\(a,b,c,d,e,f\\), consider the function \\(F:\\mathbb{R}^2\\to\\mathbb{R}^2\\) given by\n\\[\nF(x,y)=(ax+by+c,dx+ey+f),\\quad\\text{for }x,y\\in\\mathbb{R}.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(F\\) is continuous.",
+        "\\(F\\) is uniformly continuous.",
+        "\\(F\\) is differentiable.",
+        "\\(F\\) has partial derivatives of all orders."
+      ]
+    },
+    {
+      "text": "For a differentiable surjective function \\(f:(0,1)\\to(0,1)\\), consider the function \\(F:(0,1)\\times(0,1)\\to(0,1)\\times(0,1)\\) given by \\(F(x,y)=(f(x),f(y)),\\ x,y\\in(0,1)\\). If \\(f'(x)\\neq 0\\) for every \\(x\\in(0,1)\\), then which of the following statements are true?",
+      "options": [
+        "\\(F\\) is injective.",
+        "\\(f\\) is increasing.",
+        "For every \\((x',y')\\in(0,1)\\times(0,1)\\), there exists a unique \\((x,y)\\in(0,1)\\times(0,1)\\) such that \\(F(x,y)=(x',y')\\).",
+        "The total derivative \\(DF(x,y)\\) is invertible for all \\((x,y)\\in(0,1)\\times(0,1)\\)."
+      ]
+    },
+    {
+      "text": "Suppose that \\(f:[-1,1]\\to\\mathbb{R}\\) is continuous. Which of the following imply that \\(f\\) is identically zero on \\([-1,1]\\)?",
+      "options": [
+        "\\(\\displaystyle\\int_{-1}^1 f(x)x^n\\,dx=0\\) for all \\(n\\geq 0\\).",
+        "\\(\\displaystyle\\int_{-1}^1 f(x)p(x)\\,dx=0\\) for all real polynomials \\(p(x)\\).",
+        "\\(\\displaystyle\\int_{-1}^1 f(x)x^n\\,dx=0\\) for all \\(n\\geq 0\\) odd.",
+        "\\(\\displaystyle\\int_{-1}^1 f(x)x^n\\,dx=0\\) for all \\(n\\geq 0\\) even."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbb{F}\\) be a finite field and \\(V\\) be a finite dimensional non-zero \\(\\mathbb{F}\\)-vector space. Which of the following can NEVER be true?",
+      "options": [
+        "\\(V\\) is the union of \\(2\\) proper subspaces.",
+        "\\(V\\) is the union of \\(3\\) proper subspaces.",
+        "\\(V\\) has a unique basis.",
+        "\\(V\\) has precisely two bases."
+      ]
+    },
+    {
+      "text": "Let \\(T:\\mathbb{R}^5\\to\\mathbb{R}^5\\) be a \\(\\mathbb{R}\\)-linear transformation. Suppose that \\((1,-1,2,4,0),(4,6,1,6,0)\\) and \\((5,5,3,9,0)\\) span the null space of \\(T\\). Which of the following statements are true?",
+      "options": [
+        "The rank of \\(T\\) is equal to \\(2\\).",
+        "Suppose that for every vector \\(v\\in\\mathbb{R}^5\\), there exists \\(n\\) such that \\(T^n v=0\\). Then \\(T^2\\) must be zero.",
+        "Suppose that for every vector \\(v\\in\\mathbb{R}^5\\), there exists \\(n\\) such that \\(T^n v=0\\). Then \\(T^3\\) must be zero.",
+        "\\((-2,-8,3,2,0)\\) is contained in the null space of \\(T\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X,Y\\) be two \\(n\\times n\\) real matrices such that\n\\[\nXY=X^2+X+I.\n\\]\nWhich of the following statements are necessarily true?",
+      "options": [
+        "\\(X\\) is invertible.",
+        "\\(X+I\\) is invertible.",
+        "\\(XY=YX\\).",
+        "\\(Y\\) is invertible."
+      ]
+    },
+    {
+      "text": "Consider \\(A=\\begin{bmatrix}1&4\\\\2&3\\end{bmatrix}\\). Suppose \\(A^5-4A^4-7A^3+11A^2-A-10I=aA+bI\\) for some \\(a,b\\in\\mathbb{Z}\\). Which of the following statements are true?",
+      "options": [
+        "\\(a+b\\gt 8\\).",
+        "\\(a+b\\lt 7\\).",
+        "\\(a+b\\) is divisible by \\(2\\).",
+        "\\(a\\gt b\\)."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be an \\(n\\times n\\) real symmetric matrix. Which of the following statements are necessarily true?",
+      "options": [
+        "\\(A\\) is diagonalizable.",
+        "If \\(A^k=I\\) for some positive integer \\(k\\), then \\(A^2=I\\).",
+        "If \\(A^k=0\\) for some positive integer \\(k\\), then \\(A^2=0\\).",
+        "All eigenvalues of \\(A\\) are real."
+      ]
+    },
+    {
+      "text": "Suppose a \\(7\\times 7\\) block diagonal complex matrix \\(A\\) has blocks\n\\[\n(0),\\quad (1),\\quad \\begin{pmatrix}0&1\\\\0&0\\end{pmatrix},\\quad\\text{and}\\quad \\begin{pmatrix}2\\pi i&1&0\\\\0&2\\pi i&0\\\\0&0&2\\pi i\\end{pmatrix}\n\\]\nalong the diagonal. Which of the following statements are true?",
+      "options": [
+        "The characteristic polynomial of \\(A\\) is \\(x^3(x-1)(x-2\\pi i)^3\\).",
+        "The minimal polynomial of \\(A\\) is \\(x^2(x-1)(x-2\\pi i)^3\\).",
+        "The dimensions of the eigenspaces for \\(0,1,2\\pi i\\) are \\(2,1,3\\) respectively.",
+        "The dimensions of the eigenspaces for \\(0,1,2\\pi i\\) are \\(2,1,2\\) respectively."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a real diagonal matrix with characteristic polynomial \\(\\lambda^3-2\\lambda^2-\\lambda+2\\). Define a bilinear form \\(\\langle v,w\\rangle=v^tAw\\) on \\(\\mathbb{R}^3\\). Which of the following statements are true?",
+      "options": [
+        "\\(A\\) is positive definite.",
+        "\\(A^2\\) is positive definite.",
+        "There exists a nonzero \\(v\\in\\mathbb{R}^3\\) such that \\(\\langle v,v\\rangle=0\\).",
+        "\\(\\operatorname{rank} A=2\\)."
+      ]
+    },
+    {
+      "text": "Consider the quadratic form \\(Q(x,y,z)=x^2+xy+y^2+xz+yz+z^2\\). Which of the following statements are true?",
+      "options": [
+        "There exists a non-zero \\(u\\in\\mathbb{Q}^3\\) such that \\(Q(u)=0\\).",
+        "There exists a non-zero \\(u\\in\\mathbb{R}^3\\) such that \\(Q(u)=0\\).",
+        "There exist a non-zero \\(u\\in\\mathbb{C}^3\\) such that \\(Q(u)=0\\).",
+        "The real symmetric \\(3\\times 3\\) matrix \\(A\\) which satisfies\n\\[\nQ(x,y,z)=\\begin{bmatrix}x&y&z\\end{bmatrix}A\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}\n\\]\nfor all \\(x,y,z\\in\\mathbb{R}\\) is invertible."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be an uncountable subset of \\(\\mathbb{C}\\) and let \\(f:\\mathbb{C}\\to\\mathbb{C}\\) be an entire function. Assume that for every \\(z\\in X\\), there exists an integer \\(n\\geq 1\\) such that \\(f^{(n)}(z)=0\\). Which of the following statements are necessarily true?",
+      "options": [
+        "\\(f=0\\).",
+        "\\(f\\) is a constant function.",
+        "There exists a compact subset \\(K\\) of \\(\\mathbb{C}\\) such that \\(f^{-1}(K)\\) is not compact.",
+        "\\(f\\) is a polynomial."
+      ]
+    },
+    {
+      "text": "Let \\(\\Omega_1=\\{z\\in\\mathbb{C}:|z|\\lt 1\\}\\) and \\(\\Omega_2=\\mathbb{C}\\). Which of the following statements are true?",
+      "options": [
+        "There exists a holomorphic surjective map \\(f:\\Omega_1\\to\\Omega_2\\).",
+        "There exists a holomorphic surjective map \\(f:\\Omega_2\\to\\Omega_1\\).",
+        "There exists a holomorphic injective map \\(f:\\Omega_1\\to\\Omega_2\\).",
+        "There exists a holomorphic injective map \\(f:\\Omega_2\\to\\Omega_1\\)."
+      ]
+    },
+    {
+      "text": "For an integer \\(k\\), consider the contour integral \\(I_k=\\displaystyle\\int_{|z|=1}\\frac{e^z}{z^k}\\,dz\\). Which of the following statements are true?",
+      "options": [
+        "\\(I_k=0\\) for every integer \\(k\\).",
+        "\\(I_k\\neq 0\\) if \\(k\\geq 1\\).",
+        "\\(|I_k|\\leq|I_{k+1}|\\) for every integer \\(k\\).",
+        "\\(\\displaystyle\\lim_{k\\to\\infty}|I_k|=\\infty\\)."
+      ]
+    },
+    {
+      "text": "For every \\(n\\geq 1\\), consider the entire function \\(p_n(z)=\\displaystyle\\sum_{k=0}^n\\frac{z^k}{k!}\\). Which of the following statements are true?",
+      "options": [
+        "The sequence of functions \\((p_n)_{n\\geq 1}\\) converges to an entire function uniformly on compact subsets of \\(\\mathbb{C}\\).",
+        "For all \\(n\\geq 1\\), \\(p_n\\) has a zero in the set \\(\\{z\\in\\mathbb{C}:|z|\\leq 2023\\}\\).",
+        "There exists a sequence \\((z_n)\\) of complex numbers such that \\(\\displaystyle\\lim_{n\\to\\infty}|z_n|=\\infty\\) and \\(p_n(z_n)=0\\) for all \\(n\\geq 1\\).",
+        "Let \\(S_n\\) denote the set of all the zeros of \\(p_n\\). If \\(a_n=\\displaystyle\\min_{z\\in S_n}|z|\\), then \\(a_n\\to\\infty\\) as \\(n\\to\\infty\\)."
+      ]
+    },
+    {
+      "text": "Which of the following statements are true?",
+      "options": [
+        "Let \\(G_1\\) and \\(G_2\\) be finite groups such that their orders \\(|G_1|\\) and \\(|G_2|\\) are coprime. Then any homomorphism from \\(G_1\\) to \\(G_2\\) is trivial.",
+        "Let \\(G\\) be a finite group. Let \\(f:G\\to G\\) be a group homomorphism such that \\(f\\) fixes more than half of the elements of \\(G\\). Then \\(f(x)=x\\) for all \\(x\\in G\\).",
+        "Let \\(G\\) be a finite group having exactly \\(3\\) subgroups. Then \\(G\\) is of order \\(p^2\\) for some prime \\(p\\).",
+        "Any finite abelian group \\(G\\) has at least \\(d(|G|)\\) subgroups in \\(G\\), where \\(d(m)\\) denotes the number of positive divisors of \\(m\\)."
+      ]
+    },
+    {
+      "text": "Let \\(n\\in\\mathbb{Z}\\) be such that \\(n\\) is congruent to \\(1\\) mod \\(7\\) and \\(n\\) is congruent to \\(4\\) mod \\(15\\). Which of the following statements are true?",
+      "options": [
+        "\\(n\\) is congruent to \\(1\\) mod \\(3\\).",
+        "\\(n\\) is congruent to \\(1\\) mod \\(35\\).",
+        "\\(n\\) is congruent to \\(1\\) mod \\(21\\).",
+        "\\(n\\) is congruent to \\(1\\) mod \\(5\\)."
+      ]
+    },
+    {
+      "text": "Let \\(G\\) be the group (under matrix multiplication) of \\(2\\times 2\\) invertible matrices with entries from \\(\\mathbb{Z}/9\\mathbb{Z}\\). Let \\(a\\) be the order of \\(G\\). Which of the following statements are true?",
+      "options": [
+        "\\(a\\) is divisible by \\(3^4\\).",
+        "\\(a\\) is divisible by \\(2^4\\).",
+        "\\(a\\) is not divisible by \\(48\\).",
+        "\\(a\\) is divisible by \\(3^6\\)."
+      ]
+    },
+    {
+      "text": "Let \\(R=\\mathbb{Z}[X]/(X^2+1)\\) and \\(\\psi:\\mathbb{Z}[X]\\to R\\) be the natural quotient map. Which of the following statements are true?",
+      "options": [
+        "\\(R\\) is isomorphic to a subring of \\(\\mathbb{C}\\).",
+        "For any prime number \\(p\\in\\mathbb{Z}\\), the ideal generated by \\(\\psi(p)\\) is a proper ideal of \\(R\\).",
+        "\\(R\\) has infinitely many prime ideals.",
+        "The ideal generated by \\(\\psi(X)\\) is a prime ideal in \\(R\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f(X)=X^2+X+1\\) and \\(g(X)=X^2+X-2\\) be polynomials in \\(\\mathbb{Z}[X]\\). Which of the following statements are true?",
+      "options": [
+        "For all prime numbers \\(p\\), \\(f(X)\\bmod p\\) is irreducible in \\(\\left(\\mathbb{Z}/p\\mathbb{Z}\\right)[X]\\).",
+        "There exists a prime number \\(p\\) such that \\(g(X)\\bmod p\\) is irreducible in \\(\\left(\\mathbb{Z}/p\\mathbb{Z}\\right)[X]\\).",
+        "\\(g(X)\\) is irreducible in \\(\\mathbb{Q}[X]\\).",
+        "\\(f(X)\\) is irreducible in \\(\\mathbb{Q}[X]\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f(X)=X^3-2\\in\\mathbb{Q}[X]\\) and let \\(K\\subset\\mathbb{C}\\) be the splitting field of \\(f(X)\\) over \\(\\mathbb{Q}\\). Let \\(\\omega=e^{2\\pi i/3}\\). Which of the following statements are true?",
+      "options": [
+        "The Galois group of \\(K\\) over \\(\\mathbb{Q}\\) is the symmetric group \\(S_3\\).",
+        "The Galois group of \\(K\\) over \\(\\mathbb{Q}(\\omega)\\) is the symmetric group \\(S_3\\).",
+        "The Galois group of \\(K\\) over \\(\\mathbb{Q}\\) is \\(\\mathbb{Z}/3\\mathbb{Z}\\).",
+        "The Galois group of \\(K\\) over \\(\\mathbb{Q}(\\omega)\\) is \\(\\mathbb{Z}/3\\mathbb{Z}\\)."
+      ]
+    },
+    {
+      "text": "Consider \\(\\mathbb{R}^2\\) with the Euclidean topology and consider \\(\\mathbb{Q}^2\\subset\\mathbb{R}^2\\) with the subspace topology. Which of the following statements are true?",
+      "options": [
+        "\\(\\mathbb{Q}^2\\) is connected.",
+        "If \\(A\\) is a non-empty connected subset of \\(\\mathbb{Q}^2\\), then \\(A\\) has exactly one element.",
+        "\\(\\mathbb{Q}^2\\) is Hausdorff.",
+        "\\(\\{(x,y)\\in\\mathbb{Q}^2\\mid x^2+y^2=1\\}\\) is compact in the subspace topology."
+      ]
+    },
+    {
+      "text": "Let \\(p:\\mathbb{R}^2\\to\\mathbb{R}\\) be the function defined by \\(p(x,y)=x\\). Which of the following statements are true?",
+      "options": [
+        "Let \\(A_1=\\{(x,y)\\in\\mathbb{R}^2\\mid x^2+y^2\\lt 1\\}\\). Then for each \\(\\gamma\\in p(A_1)\\), there exists a positive real number \\(\\varepsilon\\) such that \\((\\gamma-\\varepsilon,\\gamma+\\varepsilon)\\subseteq p(A_1)\\).",
+        "Let \\(A_2=\\{(x,y)\\in\\mathbb{R}^2\\mid x^2+y^2\\leq 1\\}\\). Then for each \\(\\gamma\\in p(A_2)\\), there exists a positive real number \\(\\varepsilon\\) such that \\((\\gamma-\\varepsilon,\\gamma+\\varepsilon)\\subseteq p(A_2)\\).",
+        "Let \\(A_3=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=0\\}\\). Then for each \\(\\gamma\\in p(A_3)\\), there exists a positive real number \\(\\varepsilon\\) such that \\((\\gamma-\\varepsilon,\\gamma+\\varepsilon)\\subseteq p(A_3)\\).",
+        "Let \\(A_4=\\{(x,y)\\in\\mathbb{R}^2\\mid xy=1\\}\\). Then for each \\(\\gamma\\in p(A_4)\\), there exists a positive real number \\(\\varepsilon\\) such that \\((\\gamma-\\varepsilon,\\gamma+\\varepsilon)\\subseteq p(A_4)\\)."
+      ]
+    },
+    {
+      "text": "Consider the problem\n\\[y'=(1-y^2)^{10}\\cos y,\\qquad y(0)=0.\\]\nLet \\(J\\) be the maximal interval of existence and \\(K\\) be the range of the solution of the above problem. Then which of the following statements are true?",
+      "options": [
+        "\\(J=\\mathbb{R}\\)",
+        "\\(K=(-1,1)\\)",
+        "\\(J=(-1,1)\\)",
+        "\\(K=[-1,1]\\)"
+      ]
+    },
+    {
+      "text": "Consider the following initial value problem\n\\[y'=y+\\frac{1}{2}\\lvert\\sin(y^2)\\rvert,\\qquad x\\gt 0,\\qquad y(0)=-1.\\]\nWhich of the following statements are true?",
+      "options": [
+        "there exists an \\(\\alpha\\in(0,\\infty)\\) such that \\(\\displaystyle\\lim_{x\\to\\alpha^-}\\lvert y(x)\\rvert=\\infty\\)",
+        "\\(y(x)\\) exists on \\((0,\\infty)\\) and it is monotone",
+        "\\(y(x)\\) exists on \\((0,\\infty)\\), but not bounded below",
+        "\\(y(x)\\) exists on \\((0,\\infty)\\), but not bounded above"
+      ]
+    },
+    {
+      "text": "Consider the initial value problem\n\\[x^2y''-2x^2y'+(4x-2)y=0,\\qquad y(0)=0.\\]\nSuppose \\(y=\\varphi(x)\\) is a polynomial solution satisfying \\(\\varphi(1)=1\\). Which of the following statements are true?",
+      "options": [
+        "\\(\\varphi(4)=16\\)",
+        "\\(\\varphi(2)=2\\)",
+        "\\(\\varphi(5)=25\\)",
+        "\\(\\varphi(3)=3\\)"
+      ]
+    },
+    {
+      "text": "Consider the Cauchy problem\n\\[\n\\begin{aligned}\nu\\frac{\\partial u}{\\partial x}+\\frac{\\partial u}{\\partial y}&=1,\\quad (x,y)\\in\\mathbb{R}\\times(0,\\infty),\\\\\nu(x,0)&=kx,\\quad x\\in\\mathbb{R},\n\\end{aligned}\n\\]\nwith a given real parameter \\(k\\). For which of the following values of \\(k\\) does the above problem have a solution defined on \\(\\mathbb{R}\\times(0,\\infty)\\)?",
+      "options": [
+        "\\(k=0\\)",
+        "\\(k=-2\\)",
+        "\\(k=4\\)",
+        "\\(k=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(B=\\{(x,y)\\in\\mathbb{R}^2:x^2+y^2\\lt 1\\}\\) be the open unit disc in \\(\\mathbb{R}^2\\), \\(\\partial B=\\{(x,y)\\in\\mathbb{R}^2:x^2+y^2=1\\}\\) be its boundary and \\(\\overline{B}=B\\cup\\partial B\\). For \\(\\lambda\\in(0,\\infty)\\), let \\(S_{\\lambda}\\) be the set of twice continuously differentiable functions in \\(B\\), that are continuous on \\(\\overline{B}\\) and satisfy\n\\[\n\\begin{aligned}\n\\left(\\frac{\\partial u}{\\partial x}\\right)^2+\\lambda\\left(\\frac{\\partial u}{\\partial y}\\right)^2&=1,\\quad\\text{in }B\\\\\nu(x,y)&=0\\quad\\text{on }\\partial B.\n\\end{aligned}\n\\]\nThen which of the following statements are true?",
+      "options": [
+        "\\(S_1=\\emptyset\\)",
+        "\\(S_2=\\emptyset\\)",
+        "\\(S_1\\) has exactly one element and \\(S_2\\) has exactly two elements.",
+        "\\(S_1\\) and \\(S_2\\) are both infinite."
+      ]
+    },
+    {
+      "text": "The coefficient of \\(x^3\\) in the interpolating polynomial for the data\n<table style=\"border-collapse:collapse;text-align:center;\"><tbody>\n<tr><th scope=\"row\" style=\"padding:6px 12px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;\">\\(x\\)</th><td style=\"padding:6px 12px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;\">0</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;\">1</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;\">2</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;\">3</td><td style=\"padding:6px 12px;border-bottom:1px solid currentColor;\">4</td></tr>\n<tr><th scope=\"row\" style=\"padding:6px 12px;border-right:1px solid currentColor;\">\\(y\\)</th><td style=\"padding:6px 12px;border-right:1px solid currentColor;\">1</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;\">2</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;\">1</td><td style=\"padding:6px 12px;border-right:1px solid currentColor;\">3</td><td style=\"padding:6px 12px;\">5</td></tr>\n</tbody></table>\nis",
+      "options": [
+        "\\(-\\dfrac{1}{3}\\)",
+        "\\(-\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{5}{6}\\)",
+        "\\(\\dfrac{17}{6}\\)"
+      ]
+    },
+    {
+      "text": "Consider the initial value problem\n\\[\\frac{dy}{dx}=f(x,y),\\quad y(x_0)=y_0,\\]\nwhere \\(f\\) is a twice continuously differentiable function on a rectangle containing the point \\((x_0,y_0)\\). With the step-size \\(h\\), let the first iterate of a second order scheme to approximate the solution of the above initial value problem be given by\n\\[y_1=y_0+Pk_1+Qk_2,\\]\nwhere \\(k_1=hf(x_0,y_0)\\), \\(k_2=hf(x_0+\\alpha_0h,y_0+\\beta_0k_1)\\) and \\(P,Q,\\alpha_0,\\beta_0\\in\\mathbb{R}\\).\n<p>Which of the following statements are correct?</p>",
+      "options": [
+        "If \\(\\alpha_0=2\\), then \\(\\beta_0=2,P=\\dfrac{3}{4},Q=\\dfrac{1}{4}\\)",
+        "If \\(\\beta_0=3\\), then \\(\\alpha_0=3,P=\\dfrac{5}{6},Q=\\dfrac{1}{6}\\)",
+        "If \\(\\alpha_0=2\\), then \\(\\beta_0=2,P=\\dfrac{1}{4},Q=\\dfrac{3}{4}\\)",
+        "If \\(\\beta_0=3\\), then \\(\\alpha_0=3,P=\\dfrac{1}{6},Q=\\dfrac{5}{6}\\)"
+      ]
+    },
+    {
+      "text": "Among the curves connecting the points \\((1,2)\\) and \\((2,8)\\), let \\(\\gamma\\) be the curve on which an extremal of the functional\n\\[J[y]=\\int_1^2(1+x^3y')y'\\,dx\\]\ncan be attained. Then which of the following points lie on the curve \\(\\gamma\\)?",
+      "options": [
+        "\\(\\left(\\sqrt{2},3\\right)\\)",
+        "\\(\\left(\\sqrt{2},6\\right)\\)",
+        "\\(\\left(\\sqrt{3},\\dfrac{22}{3}\\right)\\)",
+        "\\(\\left(\\sqrt{3},\\dfrac{23}{3}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Define\n\\[\n\\begin{aligned}\nS&=\\{y\\in C^1[0,\\pi]:y(0)=y(\\pi)=0\\}\\\\\n\\lVert f\\rVert_{\\infty}&=\\max_{x\\in[0,\\pi]}\\lvert f(x)\\rvert,\\quad\\text{for all }f\\in S\\\\\nB_0(f,\\varepsilon)&=\\{f\\in S:\\lVert f\\rVert_{\\infty}\\lt \\varepsilon\\}\\\\\nB_1(f,\\varepsilon)&=\\{f\\in S:\\lVert f\\rVert_{\\infty}+\\lVert f'\\rVert_{\\infty}\\lt \\varepsilon\\}\n\\end{aligned}\n\\]\nConsider the functional \\(J:S\\to\\mathbb{R}\\) given by\n\\[J[y]=\\int_0^{\\pi}(1-(y')^2)y^2\\,dx.\\]\nThen there exists \\(\\varepsilon\\gt 0\\) such that",
+      "options": [
+        "\\(J[y]\\le J[0]\\), for all \\(y\\in B_0(0,\\varepsilon)\\)",
+        "\\(J[y]\\le J[0]\\), for all \\(y\\in B_1(0,\\varepsilon)\\)",
+        "\\(J[y]\\ge J[0]\\), for all \\(y\\in B_0(0,\\varepsilon)\\)",
+        "\\(J[y]\\ge J[0]\\), for all \\(y\\in B_1(0,\\varepsilon)\\)"
+      ]
+    },
+    {
+      "text": "Consider the following Fredholm integral equation\n\\[y(x)-3\\int_0^1tx\\,y(t)\\,dt=f(x),\\]\nwhere \\(f(x)\\) is a continuous function defined on the interval \\([0,1]\\). Which of the following choices for \\(f(x)\\) have the property that the above integral equation admits at least one solution?",
+      "options": [
+        "\\(f(x)=x^2-\\dfrac{1}{2}\\)",
+        "\\(f(x)=e^x\\)",
+        "\\(f(x)=2-3x\\)",
+        "\\(f(x)=x-1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(y\\) be the solution to the Volterra integral equation\n\\[y(x)=e^x+\\int_0^x\\frac{1+x^2}{1+t^2}\\,y(t)\\,dt.\\]\nThen which of the following statements are true?",
+      "options": [
+        "\\(y(1)=\\left(1+\\dfrac{\\pi}{4}\\right)e\\)",
+        "\\(y(1)=\\left(1+\\dfrac{\\pi}{2}\\right)e\\)",
+        "\\(y(\\sqrt{3})=\\left(1+\\dfrac{3\\pi}{4}\\right)e^{\\sqrt{3}}\\)",
+        "\\(y(\\sqrt{3})=\\left(1+\\dfrac{4\\pi}{3}\\right)e^{\\sqrt{3}}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(q_1,q_2\\) be the generalized coordinates and \\(p_1,p_2\\) be the conjugate momenta, respectively. Let \\(a\\) and \\(b\\) be such that\n\\[\n\\begin{aligned}\nQ_1&=q_1,\\quad P_1=ap_1+16p_2\\\\\nQ_2&=p_2,\\quad P_2=2q_1+bq_2\n\\end{aligned}\n\\]\nis a canonical transformation. Then which of the following statements are true?",
+      "options": [
+        "\\(a^2+b^2=2\\)",
+        "\\(a-b=2\\)",
+        "\\(a+b=2\\)",
+        "\\(a=1,\\ b=1\\)"
+      ]
+    },
+    {
+      "text": "Consider two groups, say \\(G_1\\) and \\(G_2\\), comprising of 10 and 30 patients, respectively. Suppose that mean diastolic blood pressures of patients in groups \\(G_1\\) and \\(G_2\\) are \\(80\\,\\mathrm{mmHg}\\) and \\(100\\,\\mathrm{mmHg}\\), respectively, and the corresponding variances are \\(4\\,\\mathrm{mmHg}^2\\) and \\(2\\,\\mathrm{mmHg}^2\\), respectively. Let \\(\\bar{X},S^2,C\\) and \\(R\\), respectively, denote the mean (in \\(\\mathrm{mmHg}\\)), variance (in \\(\\mathrm{mmHg}^2\\)), coefficient of variation (in percentage) and range (in \\(\\mathrm{mmHg}\\)) of the diastolic blood pressures of the combined group (the two groups combined). Then which of the following statements are true?\n<p>(Note: For observations \\(x_1,x_2,\\ldots,x_n\\), variance is defined by \\(\\dfrac{1}{n}\\sum_{i=1}^{n}(x_i-\\bar{x})^2\\), where \\(\\bar{x}=\\dfrac{1}{n}\\sum_{j=1}^{n}x_j\\).)</p>",
+      "options": [
+        "\\(\\bar{X}=95\\)",
+        "\\(S^2=77\\)",
+        "\\(C\\gt \\dfrac{180}{19}\\)",
+        "\\(R\\gt 8\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a discrete random variable with the support \\(S=\\{-1,0,1\\}\\) and \\(P(X=0)=\\dfrac{1}{3}\\). Then which of the following statements are true?",
+      "options": [
+        "\\(E(X)\\le\\dfrac{2}{3}\\)",
+        "\\(E(X^2)=\\dfrac{2}{3}\\)",
+        "\\(E(\\lvert X\\rvert)=\\dfrac{2}{3}\\)",
+        "\\(\\operatorname{Var}(X)\\gt \\dfrac{2}{3}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(\\{X(t):t\\ge 0\\}\\) and \\(\\{Y(t):t\\ge 0\\}\\) are two independent homogenous Poisson processes having the same arrival rate \\(\\lambda=2\\). Let \\(W_n^X\\) and \\(W_n^Y\\) be the waiting times for the \\(n^{th}\\) arrival for the processes \\(\\{X(t):t\\ge 0\\}\\) and \\(\\{Y(t):t\\ge 0\\}\\), respectively, \\(n\\in\\mathbb{N}\\). Then which of the following statements are true?",
+      "options": [
+        "\\(P(W_2^X\\lt W_3^Y)=\\dfrac{11}{16}\\)",
+        "\\(P(W_1^X\\lt W_1^Y)=\\dfrac{1}{2}\\)",
+        "\\(P(W_2^X\\lt W_3^Y)=\\dfrac{13}{16}\\)",
+        "\\(P(W_1^X\\lt W_1^Y)=\\dfrac{1}{4}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a discrete random variable with support \\(S_X=\\{0,1,2,\\ldots,25\\}\\), and \\(P(X=x)=\\dbinom{25}{x}\\dfrac{1}{2^{25}}\\) for all \\(x\\in S_X\\). Then which of the following statements are true?",
+      "options": [
+        "The distributions of \\(X-12.5\\) and \\(12.5-X\\) are identical",
+        "\\(P(X\\le 4)=P(X\\ge 22)\\)",
+        "Coefficient of variation (in percentage) of \\(X\\) is 20",
+        "\\(P(X\\le 4.9)=P(X\\ge 20.1)\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(X\\) is a continuous random variable with probability density function\n\\[f(x)=\\frac{1}{\\pi}\\frac{1}{1+(x+1)^2},\\qquad -\\infty\\lt x\\lt \\infty.\\]\nDefine\n\\[\nY=\\begin{cases}\n\\dfrac{X}{\\lvert X\\rvert},&\\text{if }X\\ne 0,\\\\\n0,&\\text{if }X=0.\n\\end{cases}\n\\]\nThen which of the following statements are true?",
+      "options": [
+        "\\(E(Y)=0\\)",
+        "\\(P(Y\\gt 0)\\lt P(Y\\lt 0)\\)",
+        "\\(P(Y\\lt -1)\\lt P(Y\\gt 1)\\)",
+        "\\(E(Y^2)=1\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(U\\sim\\operatorname{Uniform}(0,1)\\), and \\(X=\\tan\\left(\\pi\\left(U-\\dfrac{1}{2}\\right)\\right)\\). Then which of the following statements are true?",
+      "options": [
+        "\\(E(X^4)=3\\)",
+        "\\(P(X\\in\\{1,2,5\\})=\\dfrac{1}{2}\\)",
+        "\\(E(e^X)\\) does not exist",
+        "\\(P(X\\le 0)=\\dfrac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,\\ldots,X_n\\) be a random sample from \\(N(\\mu,1)\\) distribution, where \\(\\mu\\in\\mathbb{R}\\) is unknown. In order to test \\(H_0:\\mu=\\mu_0\\) against \\(H_1:\\mu\\gt \\mu_0\\), where \\(\\mu_0\\in\\mathbb{R}\\) is some specified constant, consider the following two tests:\n<p>(A) Reject \\(H_0\\) if and only if \\(\\bar{X}_n\\gt c_1\\), where \\(c_1\\) is such that \\(P_{\\mu_0}(\\bar{X}_n\\gt c_1)=\\alpha\\in(0,1)\\) and \\(\\bar{X}_n=\\dfrac{1}{n}\\sum_{i=1}^{n}X_i\\).</p>\n<p>(B) Reject \\(H_0\\) if and only if \\(\\operatorname{Median}\\{X_1,\\ldots,X_n\\}\\gt c_2\\), where \\(c_2\\) is such that \\(P_{\\mu_0}(\\operatorname{Median}\\{X_1,\\ldots,X_n\\}\\gt c_2)=\\alpha\\in(0,1)\\).</p>\nThen which of the following statements are true?",
+      "options": [
+        "The test described in (A) is the uniformly most powerful test of size \\(\\alpha\\)",
+        "The test described in (B) is the uniformly most powerful test of size \\(\\alpha\\)",
+        "\\(P_{\\mu}(\\bar{X}_n\\gt c_1)\\to 1\\) as \\(n\\to\\infty\\) for all \\(\\mu\\gt \\mu_0\\)",
+        "\\(P_{\\mu_0}(\\operatorname{Median}\\{X_1,\\ldots,X_n\\}\\gt \\mu_0)=\\dfrac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{25}\\) be independent and identically distributed (i.i.d.) Bernoulli\\((p)\\) random variables, with \\(0\\lt p\\lt 1\\). Let \\(\\bar{X}=\\dfrac{1}{25}\\sum_{i=1}^{25}X_i\\),\n\\[\nT_1=\\begin{cases}\n\\dfrac{5(\\bar{X}-0.5)}{\\sqrt{\\bar{X}(1-\\bar{X})}},&\\text{if }0\\lt\\bar{X}\\lt 1\\\\\n-5,&\\text{if }\\bar{X}=0\\\\\n5,&\\text{if }\\bar{X}=1\n\\end{cases}\n\\]\nand \\(T_2=10(\\bar{X}-0.5)\\).\n<p>For testing \\(H_0:p=0.5\\) against \\(H_1:p\\gt 0.5\\), consider two tests \\(\\psi_1\\) and \\(\\psi_2\\) such that \\(\\psi_i\\) rejects \\(H_0\\) if and only if \\(T_i\\gt 2\\), \\(i=1\\) and \\(2\\). If observed \\(\\bar{X}\\in(0.5,0.75)\\), then which of the following statements are true?</p>",
+      "options": [
+        "If \\(\\psi_1\\) rejects \\(H_0\\), then \\(\\psi_2\\) also rejects \\(H_0\\)",
+        "If \\(\\psi_1\\) does not reject \\(H_0\\), then \\(\\psi_2\\) also does not reject \\(H_0\\)",
+        "If \\(\\psi_2\\) rejects \\(H_0\\), then \\(\\psi_1\\) also rejects \\(H_0\\)",
+        "If \\(\\psi_2\\) does not reject \\(H_0\\), then \\(\\psi_1\\) also does not reject \\(H_0\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from an absolutely continuous distribution with the probability density function\n\\[\nf(x\\mid\\theta)=\\begin{cases}\ne^{\\theta-x},&\\text{if }x\\ge\\theta\\\\\n0,&\\text{if }x\\lt\\theta\n\\end{cases},\n\\]\nwhere \\(\\theta\\in\\mathbb{R}\\) is unknown. Define \\(\\bar{X}=\\dfrac{1}{n}\\sum_{i=1}^{n}X_i\\) and \\(X_{(1)}=\\min\\{X_1,\\ldots,X_n\\}\\). Then which of the following statements are true?",
+      "options": [
+        "\\(\\bar{X}\\) is the method of moments estimator of \\(\\theta\\)",
+        "\\(X_{(1)}\\) is the maximum likelihood estimator of \\(\\theta\\)",
+        "\\(X_{(1)}-\\dfrac{1}{n}\\) is the uniformly minimum variance unbiased estimator of \\(\\theta\\)",
+        "\\(X_{(1)}\\) is a sufficient statistic for \\(\\theta\\)"
+      ]
+    },
+    {
+      "text": "For \\(n\\ge 2\\), let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from a \\(N(\\mu,\\sigma^2)\\) population, where \\(\\mu\\in(-\\infty,\\infty)\\) and \\(\\sigma\\gt 0\\) are unknown. Define \\(\\bar{X}=\\dfrac{1}{n}\\sum_{j=1}^{n}X_j\\) and \\(S^2=\\dfrac{1}{n-1}\\sum_{i=1}^{n}(X_i-\\bar{X})^2\\). For any \\(\\alpha\\in(0,1)\\) and any positive integer \\(m\\), let \\(z_{\\alpha}\\) denote the \\((1-\\alpha)^{th}\\) quantile of the standard normal distribution and \\(t_{m,\\alpha}\\) denote the \\((1-\\alpha)^{th}\\) quantile of \\(t\\)-distribution with \\(m\\) degrees of freedom. Then which of the following represent 90% confidence intervals for \\(\\mu\\)?",
+      "options": [
+        "\\(\\left(\\bar{X}-\\dfrac{S}{\\sqrt{n}}t_{n-1,0.05},\\ \\bar{X}+\\dfrac{S}{\\sqrt{n}}t_{n-1,0.05}\\right)\\)",
+        "\\(\\left(\\bar{X}-\\dfrac{\\sigma}{\\sqrt{n}}z_{0.05},\\ \\bar{X}+\\dfrac{\\sigma}{\\sqrt{n}}z_{0.05}\\right)\\)",
+        "\\(\\left[\\bar{X}-\\dfrac{S}{\\sqrt{n}}t_{n-1,0.9},\\infty\\right)\\)",
+        "\\(\\left(-\\infty,\\ \\bar{X}-\\dfrac{S}{\\sqrt{n}}t_{n-1,0.9}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X_1,Y_1),(X_2,Y_2)\\) and \\((X_3,Y_3)\\) be independent and identically distributed (i.i.d.) random vectors following a bivariate normal distribution with mean vector \\((0,0)\\) and correlation matrix \\(\\begin{pmatrix}1&\\rho\\\\\\rho&1\\end{pmatrix}\\), where \\(\\lvert\\rho\\rvert\\lt 1\\). Suppose that\n\\[S_{\\rho}=3\\,E\\bigl(\\operatorname{sgn}(X_1-X_2)(Y_1-Y_3)\\bigr),\\]\nwhere\n\\[\n\\operatorname{sgn}(x)=\\begin{cases}\n\\dfrac{x}{\\lvert x\\rvert},&\\text{if }x\\ne 0\\\\\n0,&\\text{if }x=0\n\\end{cases}.\n\\]\nThen which of the following statements are true?",
+      "options": [
+        "If \\(X_1\\) and \\(Y_1\\) are independent random variables, then \\(S_{\\rho}=0\\)",
+        "\\(S_{\\rho}=\\dfrac{6}{\\pi}\\sin^{-1}\\dfrac{\\rho}{2}\\)",
+        "If \\(S_{\\rho}=0\\), then \\(X_1\\) and \\(Y_1\\) are independent random variables",
+        "If \\(X_1\\) and \\(Y_1\\) are independent random variables, then \\(S_{\\rho}=\\dfrac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from an unknown distribution with absolutely continuous cumulative distribution function (cdf) \\(F\\). Let \\(F_0\\) be a specified absolutely continuous cdf. For testing \\(H_0:F(x)=F_0(x)\\) for all \\(x\\) against \\(H_1:F(x)\\ne F_0(x)\\) for some \\(x\\), consider the following two test statistics:\n\\[\nT_{1,n}=\\sup_{x\\in\\mathbb{R}}\\left\\lvert\\frac{1}{n}\\sum_{i=1}^{n}I_{\\{X_i\\le x\\}}-F_0(x)\\right\\rvert,\n\\quad\\text{and }T_{2,n}=\\sup_{x\\in\\mathbb{R}}n\\left\\lvert\\frac{1}{n}\\sum_{i=1}^{n}I_{\\{X_i\\le x\\}}-F_0(x)\\right\\rvert,\n\\]\nwhere \\(I_{\\{X_i\\le x\\}}=\\begin{cases}1,&\\text{if }X_i\\le x\\\\0,&\\text{if }X_i\\gt x\\end{cases}\\) for \\(i=1,2,\\ldots,n\\).\n<p>Then which of the following statements are true?</p>",
+      "options": [
+        "\\(T_{1,n}\\xrightarrow{P}0\\) as \\(n\\to\\infty\\) under \\(H_0\\)",
+        "\\(T_{2,n}\\xrightarrow{P}0\\) as \\(n\\to\\infty\\) under \\(H_0\\)",
+        "\\(\\displaystyle\\lim_{n\\to\\infty}P_F(T_{2,n}\\gt 1)=1\\) for all \\(F\\)",
+        "\\(T_{2,n}\\) converges in distribution to a degenerate real valued random variable under \\(H_0\\)"
+      ]
+    },
+    {
+      "text": "Consider the one-way fixed effects ANOVA model\n\\[Y_{ij}=\\mu+\\alpha_i+\\varepsilon_{ij},\\qquad j=1,\\ldots,n_i;\\ i=1,\\ldots,k,\\]\nwhere the errors \\(\\varepsilon_{ij}\\)'s are uncorrelated with mean 0 and finite variance \\(\\sigma^2\\ (\\gt 0)\\). Let \\(\\bar{Y}_i=\\dfrac{1}{n_i}\\sum_{j=1}^{n_i}Y_{ij}\\) for \\(i=1,\\ldots,k\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(\\dfrac{1}{\\sum_{i=1}^{k}n_i}\\sum_{i=1}^{k}\\sum_{j=1}^{n_i}Y_{ij}\\) is an unbiased estimator of \\(\\mu\\)",
+        "\\(2\\mu+\\alpha_1+\\alpha_2\\) is an estimable linear parametric function",
+        "\\(\\mu+\\alpha_1+\\alpha_2\\) is an estimable linear parametric function",
+        "\\(\\dfrac{1}{n_2}\\sum_{j=1}^{n_2}(Y_{2j}-\\bar{Y}_2)\\) is an unbiased estimator of \\(\\alpha_2\\)"
+      ]
+    },
+    {
+      "text": "Consider the multiple linear regression model \\(\\underline{Y}=X\\underline{\\beta}+\\underline{\\epsilon}\\), where \\(\\underline{Y}=(Y_1,\\ldots,Y_n)^T\\), \\(\\underline{\\epsilon}=(\\epsilon_1,\\ldots,\\epsilon_n)^T\\), \\(\\underline{\\beta}=(\\beta_0,\\beta_1,\\ldots,\\beta_p)^T\\), \\(X\\) is a fixed \\(n\\times(p+1)\\) matrix \\((n\\gt p+1)\\) of rank \\((p+1)\\), and \\(\\epsilon_1,\\ldots,\\epsilon_n\\) are independent and identically distributed (i.i.d.) \\(N(0,\\sigma^2)\\), \\((\\sigma\\gt 0)\\) variables. If \\(\\underline{\\hat{\\beta}}\\) is the OLS estimator of \\(\\underline{\\beta}\\), then which of the following statements are true?",
+      "options": [
+        "\\(\\dfrac{1}{\\sigma^2}\\underline{Y}^{T}X\\underline{\\hat{\\beta}}\\) has a central \\(\\chi^2_{p+1}\\) distribution",
+        "\\(\\dfrac{1}{\\sigma^2}\\left(\\underline{Y}-X\\underline{\\hat{\\beta}}\\right)^T\\left(\\underline{Y}-X\\underline{\\hat{\\beta}}\\right)\\) has a central \\(\\chi^2_{n-p-1}\\) distribution",
+        "\\(X\\underline{\\hat{\\beta}}\\) and \\(\\left(\\underline{Y}-X\\underline{\\hat{\\beta}}\\right)^T\\left(\\underline{Y}-X\\underline{\\hat{\\beta}}\\right)\\) are independently distributed",
+        "\\(\\dfrac{1}{\\sigma^2}\\sum_{i=1}^{n}(Y_i-\\bar{Y})^2\\) has a central \\(\\chi^2_{n-1}\\) distribution, where \\(\\bar{Y}=\\dfrac{1}{n}\\sum_{i=1}^{n}Y_i\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(A=((a_{ij}))\\sim W_3(5,\\Sigma)\\), where \\(\\Sigma=\\begin{pmatrix}2&1&1\\\\1&2&0\\\\1&0&2\\end{pmatrix}\\). Then which of the following statements are true?",
+      "options": [
+        "\\(a_{22}\\sim\\chi^2_3\\)",
+        "\\(\\dfrac{1}{2}a_{22}\\sim\\chi^2_5\\)",
+        "\\(\\dfrac{1}{33}(a_{11}-4a_{13}+4a_{33})\\sim\\chi^2_3\\)",
+        "\\(\\dfrac{1}{9}(a_{11}-4a_{13}+4a_{33})\\sim\\chi^2_5\\)"
+      ]
+    },
+    {
+      "text": "Consider a population of 3 units having values 2, 4 and 6. A simple random sample (without replacement) of 2 units is to be drawn from the population. Let \\(M\\) denote the sample mean of this sample. Then which of the following statements are true?",
+      "options": [
+        "\\(E(M)=4\\)",
+        "\\(E(M^2)=17\\)",
+        "\\(E(M^3)=72\\)",
+        "\\(\\operatorname{Var}(M)=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_i\\) be an absolutely continuous random variable having the probability density function\n\\[\nf_i(x)=\\begin{cases}\ni\\,e^{-ix},&\\text{if }x\\ge 0\\\\\n0,&\\text{if }x\\lt 0\n\\end{cases},\\quad i=1,2.\n\\]\nConsider a series system comprising of independent components having random lifetimes described by random variables \\(X_1\\) and \\(X_2\\). Let \\(X\\) denote the lifetime of the series system. Then which of the following statements are true?",
+      "options": [
+        "\\(P(X\\gt 4)=P(X\\gt 1)P(X\\gt 2)\\)",
+        "\\(P(X\\gt 4\\mid X\\gt 2)=P(X\\gt 2)\\)",
+        "\\(E(X)=\\dfrac{1}{3}\\)",
+        "\\(6X\\sim\\chi^2_3\\)"
+      ]
+    },
+    {
+      "text": "Consider an M/M/1 queuing model with arrival rate \\(\\lambda=15\\) per hour and service rate \\(\\mu=45\\) per hour. Let \\(N(t)\\) denote the number of customers in the system at time \\(t\\in(0,\\infty)\\). Also let \\(T_1\\) and \\(T_2\\) be the amounts of time a customer spends in the queue and in the system, respectively. Then which of the following statements are true?",
+      "options": [
+        "\\(\\displaystyle\\lim_{t\\to\\infty}P(N(t)=1)=\\dfrac{2}{9}\\)",
+        "\\(P(T_1\\gt 0)=\\dfrac{1}{3}\\)",
+        "\\(E(T_1)=\\dfrac{1}{90}\\)",
+        "\\(E(T_2)=\\dfrac{1}{35}\\)"
+      ]
+    }
+  ],
+  "answers": [
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "C",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "D",
+    "D",
+    "A",
+    "A",
+    "D",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "D",
+    "A,B,D",
+    "A,C",
+    "A,B,C",
+    "A,D",
+    "A,B,D",
+    "B,C,D",
+    "A,B,C,D",
+    "A,C,D",
+    "A,B",
+    "A",
+    "A,C,D",
+    "A,C",
+    "B,C",
+    "A,B,C,D",
+    "A,D",
+    "B,C",
+    "C,D",
+    "D",
+    "A,C",
+    "B",
+    "A,C,D",
+    "A,B,C,D",
+    "A,C",
+    "A,B",
+    "A,B,C",
+    "D",
+    "A,D",
+    "B,C",
+    "A,C,D",
+    "A,B",
+    "B,C",
+    "A,C",
+    "A,C,D",
+    "A,B",
+    "D",
+    "A,B",
+    "B,C",
+    "D",
+    "A,C",
+    "B,D",
+    "A,B",
+    "A,D",
+    "A,B,C",
+    "A,B",
+    "A,C,D",
+    "B,D",
+    "C,D",
+    "A,C,D",
+    "B,C",
+    "B,C,D",
+    "A,D",
+    "A,B,C",
+    "A,C",
+    "B",
+    "B,C",
+    "B",
+    "A,C",
+    "B,C",
+    "A,B,C"
+  ]
+}

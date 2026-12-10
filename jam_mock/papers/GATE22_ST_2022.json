@@ -1,0 +1,569 @@
+{
+  "questions": [
+    {
+      "text": "Mr. X speaks _________ Japanese _________ Chinese.",
+      "options": [
+        "neither / or",
+        "either / nor",
+        "neither / nor",
+        "also / but"
+      ]
+    },
+    {
+      "text": "A sum of money is to be distributed among P, Q, R, and S in the proportion \\(5:2:4:3\\), respectively.<br>If R gets ₹ 1000 more than S, what is the share of Q (in ₹)?",
+      "options": [
+        "500",
+        "1000",
+        "1500",
+        "2000"
+      ]
+    },
+    {
+      "text": "A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise). The side PQ is parallel to side SR.<br>Further, it is given that, \\(PQ=11\\) cm, \\(QR=4\\) cm, \\(RS=6\\) cm and \\(SP=3\\) cm.<br>What is the shortest distance between PQ and SR (in cm)?",
+      "options": [
+        "1.80",
+        "2.40",
+        "4.20",
+        "5.76"
+      ]
+    },
+    {
+      "text": "The figure shows a grid formed by a collection of unit squares. The unshaded unit square in the grid represents a hole.<br>\\[\\begin{array}{|c|c|c|c|}\\hline \\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\ \\hline \\blacksquare&\\square&\\blacksquare&\\blacksquare\\\\ \\hline \\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\ \\hline \\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\ \\hline\\end{array}\\]<br>Grid description: there are four rows and four columns of equal squares, each of width 1 unit and height 1 unit. Counting rows from the top and columns from the left, the square in row 2, column 2 is the only unshaded hole; the other fifteen squares are shaded. In the schematic, \\(\\blacksquare\\) denotes a shaded unit square and \\(\\square\\) denotes the hole.<br>What is the maximum number of squares without a “hole in the interior” that can be formed within the \\(4\\times4\\) grid using the unit squares as building blocks?",
+      "options": [
+        "15",
+        "20",
+        "21",
+        "26"
+      ]
+    },
+    {
+      "text": "An art gallery engages a security guard to ensure that the items displayed are protected. The diagram below represents the plan of the gallery where the boundary walls are opaque. The location the security guard posted is identified such that all the inner space (shaded region in the plan) of the gallery is within the line of sight of the security guard.<br>If the security guard does not move around the posted location and has a \\(360^\\circ\\) view, which one of the following correctly represents the set of ALL possible locations among the locations P, Q, R and S, where the security guard can be posted to watch over the entire inner space of the gallery.<br>Gallery-plan schematic (not to scale): \\[\\begin{array}{ccccccccc}A&&&&&&&&C\\\\ &\\diagdown&\\diagdown&&&&\\diagup&\\diagup&\\\\ &&\\bullet P&\\diagdown&&\\diagup&\\bullet R&&\\\\ &&\\diagdown&&B&&\\diagup&&\\\\ &&&\\diagdown&\\bullet Q&\\diagup&&&\\\\ &&&&\\bullet S&&&&\\\\ &&&&D&&&&\\end{array}\\]<br>Plan description: the shaded gallery is a downward-pointing, dart-shaped concave quadrilateral. Auxiliary labels A, B, C and D in this schematic identify the upper-left tip, inward reflex corner, upper-right tip and bottom tip, respectively; the four straight opaque walls are AB, BC, CD and DA. The V-shaped notch above AB and BC is unshaded and outside the gallery. P lies in the narrow upper-left arm between AB and AD, and R lies at the corresponding height in the upper-right arm between BC and CD; both are above B. Q lies centrally below B, and S lies below Q, nearer D. There are no internal walls or numerical dimensions marked in the source plan.",
+      "options": [
+        "P and Q",
+        "Q",
+        "Q and S",
+        "R and S"
+      ]
+    },
+    {
+      "text": "Mosquitoes pose a threat to human health. Controlling mosquitoes using chemicals may have undesired consequences. In Florida, authorities have used genetically modified mosquitoes to control the overall mosquito population. It remains to be seen if this novel approach has unforeseen consequences.<br>Which one of the following is the correct logical inference based on the information in the above passage?",
+      "options": [
+        "Using chemicals to kill mosquitoes is better than using genetically modified mosquitoes because genetic engineering is dangerous",
+        "Using genetically modified mosquitoes is better than using chemicals to kill mosquitoes because they do not have any side effects",
+        "Both using genetically modified mosquitoes and chemicals have undesired consequences and can be dangerous",
+        "Using chemicals to kill mosquitoes may have undesired consequences but it is not clear if using genetically modified mosquitoes has any negative consequence"
+      ]
+    },
+    {
+      "text": "Consider the following inequalities.<br>(i) \\(2x-1>7\\)<br>(ii) \\(2x-9\\lt 1\\)<br>Which one of the following expressions below satisfies the above two inequalities?",
+      "options": [
+        "\\(x\\le-4\\)",
+        "\\(-4\\lt x\\le4\\)",
+        "\\(4\\lt x\\lt 5\\)",
+        "\\(x\\ge5\\)"
+      ]
+    },
+    {
+      "text": "Four points \\(P(0,1)\\), \\(Q(0,-3)\\), \\(R(-2,-1)\\), and \\(S(2,-1)\\) represent the vertices of a quadrilateral.<br>What is the area enclosed by the quadrilateral?",
+      "options": [
+        "4",
+        "\\(4\\sqrt{2}\\)",
+        "8",
+        "\\(8\\sqrt{2}\\)"
+      ]
+    },
+    {
+      "text": "In a class of five students P, Q, R, S and T, only one student is known to have copied in the exam. The disciplinary committee has investigated the situation and recorded the statements from the students as given below.<br>Statement of P: R has copied in the exam.<br>Statement of Q: S has copied in the exam.<br>Statement of R: P did not copy in the exam.<br>Statement of S: Only one of us is telling the truth.<br>Statement of T: R is telling the truth.<br>The investigating team had authentic information that S never lies.<br>Based on the information given above, the person who has copied in the exam is",
+      "options": [
+        "R",
+        "P",
+        "Q",
+        "T"
+      ]
+    },
+    {
+      "text": "Consider the following square with the four corners and the center marked as P, Q, R, S and T respectively.<br>\\[\\begin{array}{ccccc}P&\\rule{1em}{0.4pt}&\\rule{1em}{0.4pt}&\\rule{1em}{0.4pt}&Q\\\\ \\vert&\\diagdown&&\\diagup&\\vert\\\\ \\vert&&T&&\\vert\\\\ \\vert&\\diagup&&\\diagdown&\\vert\\\\ S&\\rule{1em}{0.4pt}&\\rule{1em}{0.4pt}&\\rule{1em}{0.4pt}&R\\end{array}\\]<br>Figure description: P is the upper-left corner, Q the upper-right corner, R the lower-right corner, S the lower-left corner, and T the center. The diagonals PR and SQ are drawn and intersect at T.<br>Let X, Y and Z represent the following operations:<br>X: rotation of the square by 180 degree with respect to the S-Q axis.<br>Y: rotation of the square by 180 degree with respect to the P-R axis.<br>Z: rotation of the square by 90 degree clockwise with respect to the axis perpendicular, going into the screen and passing through the point T.<br>Consider the following three distinct sequences of operation (which are applied in the left to right order).<br>(1) XYZZ<br>(2) XY<br>(3) ZZZZ<br>Which one of the following statements is correct as per the information provided above?",
+      "options": [
+        "The sequence of operations (1) and (2) are equivalent",
+        "The sequence of operations (1) and (3) are equivalent",
+        "The sequence of operations (2) and (3) are equivalent",
+        "The sequence of operations (1), (2) and (3) are equivalent"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{M}\\) be a \\(2\\times2\\) real matrix such that \\((\\mathbf{I}+\\mathbf{M})^{-1}=\\mathbf{I}-\\alpha\\mathbf{M}\\), where \\(\\alpha\\) is a non-zero real number and \\(\\mathbf{I}\\) is the \\(2\\times2\\) identity matrix. If the trace of the matrix \\(\\mathbf{M}\\) is 3, then the value of \\(\\alpha\\) is",
+      "options": [
+        "\\(\\frac{3}{4}\\)",
+        "\\(\\frac{1}{3}\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{1}{4}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X(t)\\}_{t\\ge0}\\) be a linear pure death process with death rate \\(\\mu_i=5i,\\ i=0,1,\\ldots,N,\\ N\\ge1\\). Suppose that \\(p_i(t)=P(X(t)=i)\\). Then the system of forward Kolmogorov’s equations is",
+      "options": [
+        "\\(\\frac{dp_i(t)}{dt}=5(i+1)p_{i+1}(t)+5i\\,p_i(t)\\) and \\(\\frac{dp_N(t)}{dt}=5Np_N(t)\\)<br>for \\(i=0,1,2,\\ldots,N-1\\) with initial conditions \\(p_i(0)=0\\) for \\(i\\ne N\\), and \\(p_N(0)=1\\)",
+        "\\(\\frac{dp_i(t)}{dt}=5(i+1)p_{i+1}(t)-5i\\,p_i(t)\\) and \\(\\frac{dp_N(t)}{dt}=-5Np_N(t)\\)<br>for \\(i=0,1,2,\\ldots,N-1\\) with initial conditions \\(p_i(0)=0\\) for \\(i\\ne N\\), and \\(p_N(0)=1\\)",
+        "\\(\\frac{dp_i(t)}{dt}=5(i+1)p_{i+1}(t)+5i\\,p_i(t)\\) and \\(\\frac{dp_N(t)}{dt}=5Np_N(t)\\)<br>for \\(i=0,1,2,\\ldots,N-1\\) with initial conditions \\(p_i(0)=1\\) for \\(i\\ne N\\), and \\(p_N(0)=0\\)",
+        "\\(\\frac{dp_i(t)}{dt}=5(i+1)p_{i+1}(t)-5i\\,p_i(t)\\) and \\(\\frac{dp_N(t)}{dt}=-5Np_N(t)\\)<br>for \\(i=0,1,2,\\ldots,N-1\\) with initial conditions \\(p_i(0)=1\\) for \\(i\\ne N\\), and \\(p_N(0)=0\\)"
+      ]
+    },
+    {
+      "text": "Let \\(S^2\\) be the variance of a random sample of size \\(n>1\\) from a normal population with an unknown mean \\(\\mu\\) and an unknown finite variance \\(\\sigma^2>0\\). Consider the following statements:<br>(I) \\(S^2\\) is an unbiased estimator of \\(\\sigma^2\\), and \\(S\\) is an unbiased estimator of \\(\\sigma\\).<br>(II) \\(\\left(\\frac{n-1}{n}\\right)S^2\\) is a maximum likelihood estimator of \\(\\sigma^2\\), and \\(\\sqrt{\\frac{n-1}{n}}\\,S\\) is a maximum likelihood estimator of \\(\\sigma\\).<br>Which of the above statements is/are true?",
+      "options": [
+        "(I) only",
+        "(II) only",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) be a function defined by<br>\\[f(x,y)=\\begin{cases}\\dfrac{x^2y}{x^2+y^2},&(x,y)\\ne(0,0),\\\\0,&(x,y)=(0,0).\\end{cases}\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "\\(f\\) is bounded and \\(\\frac{\\partial f}{\\partial x}\\) is unbounded on \\(\\mathbb{R}^2\\)",
+        "\\(f\\) is unbounded and \\(\\frac{\\partial f}{\\partial x}\\) is bounded on \\(\\mathbb{R}^2\\)",
+        "Both \\(f\\) and \\(\\frac{\\partial f}{\\partial x}\\) are unbounded on \\(\\mathbb{R}^2\\)",
+        "Both \\(f\\) and \\(\\frac{\\partial f}{\\partial x}\\) are bounded on \\(\\mathbb{R}^2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from a distribution with cumulative distribution function \\(F(x)\\). Let the empirical distribution function of the sample be \\(F_n(x)\\). The classical Kolmogorov-Smirnov goodness of fit test statistic is given by<br>\\[T_n=\\sqrt{n}\\,D_n=\\sqrt{n}\\sup_{-\\infty\\lt x\\lt \\infty}|F_n(x)-F(x)|.\\]<br>Consider the following statements:<br>(I) The distribution of \\(T_n\\) is the same for all continuous underlying distribution functions \\(F(x)\\).<br>(II) \\(D_n\\) converges to 0 almost surely, as \\(n\\to\\infty\\).<br>Which of the above statements is/are true?",
+      "options": [
+        "(I) only",
+        "(II) only",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Consider the following transition matrices \\(\\mathbf{P}_1\\) and \\(\\mathbf{P}_2\\) of two Markov chains:<br>\\[\\mathbf{P}_1=\\begin{pmatrix}1&0&0\\\\1/3&1/2&1/6\\\\0&0&1\\end{pmatrix}\\quad\\text{and}\\quad\\mathbf{P}_2=\\begin{pmatrix}1/6&1/3&1/2\\\\1/4&0&3/4\\\\0&1&0\\end{pmatrix}.\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "Both \\(\\mathbf{P}_1\\) and \\(\\mathbf{P}_2\\) have unique stationary distributions",
+        "\\(\\mathbf{P}_1\\) has a unique stationary distribution, but \\(\\mathbf{P}_2\\) has infinitely many stationary distributions",
+        "\\(\\mathbf{P}_1\\) has infinitely many stationary distributions, but \\(\\mathbf{P}_2\\) has a unique stationary distribution",
+        "Neither \\(\\mathbf{P}_1\\) nor \\(\\mathbf{P}_2\\) has unique stationary distribution"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{X}_1,\\mathbf{X}_2,\\ldots,\\mathbf{X}_{20}\\) be a random sample of size 20 from \\(N_6(\\boldsymbol{\\mu},\\boldsymbol{\\Sigma})\\), with \\(\\det(\\boldsymbol{\\Sigma})\\ne0\\), and suppose both \\(\\boldsymbol{\\mu}\\) and \\(\\boldsymbol{\\Sigma}\\) are unknown. Let<br>\\[\\overline{\\mathbf{X}}=\\frac{1}{20}\\sum_{i=1}^{20}\\mathbf{X}_i\\quad\\text{and}\\quad\\mathbf{S}=\\frac{1}{19}\\sum_{i=1}^{20}(\\mathbf{X}_i-\\overline{\\mathbf{X}})(\\mathbf{X}_i-\\overline{\\mathbf{X}})^T.\\]<br>Consider the following two statements:<br>(I) The distribution of \\(19\\mathbf{S}\\) is \\(W_6(19,\\boldsymbol{\\Sigma})\\) (Wishart distribution of order 6 with 19 degrees of freedom).<br>(II) The distribution of \\((\\mathbf{X}_3-\\boldsymbol{\\mu})^T\\mathbf{S}^{-1}(\\mathbf{X}_3-\\boldsymbol{\\mu})\\) is \\(\\chi_6^2\\) (Chi-square distribution with 6 degrees of freedom).<br>Then which of the above statements is/are true?",
+      "options": [
+        "(I) only",
+        "(II) only",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{18}\\) be a random sample from the distribution<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{2x}{\\theta}e^{-x^2/\\theta},&x>0,\\\\0,&x\\le0.\\end{cases}\\]<br>Let \\(\\chi_{\\alpha,n}^2\\) denote the value of a Chi-square random variable \\(Y\\) with \\(n\\) degrees of freedom such that \\(P(Y>\\chi_{\\alpha,n}^2)=\\alpha\\). If \\(x_1,x_2,\\ldots,x_{18}\\) is a realization of this random sample, then, based on the sufficient statistic \\(\\sum_{i=1}^{18}X_i^2\\), which one of the following is a 98% confidence interval for \\(\\theta\\)?",
+      "options": [
+        "\\(\\left(\\frac{2\\sum_{i=1}^{18}x_i^2}{\\chi_{0.01,36}^2},\\frac{2\\sum_{i=1}^{18}x_i^2}{\\chi_{0.99,36}^2}\\right)\\)",
+        "\\(\\left(\\frac{2\\sum_{i=1}^{18}x_i^2}{\\chi_{0.01,18}^2},\\frac{2\\sum_{i=1}^{18}x_i^2}{\\chi_{0.99,18}^2}\\right)\\)",
+        "\\(\\left(\\frac{\\sum_{i=1}^{18}x_i^2}{\\chi_{0.01,36}^2},\\frac{\\sum_{i=1}^{18}x_i^2}{\\chi_{0.99,36}^2}\\right)\\)",
+        "\\(\\left(\\frac{\\sum_{i=1}^{18}x_i^2}{\\chi_{0.01,18}^2},\\frac{\\sum_{i=1}^{18}x_i^2}{\\chi_{0.99,18}^2}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from a population \\(f(x;\\theta)\\), where \\(\\theta\\) is a parameter. Then which one of the following statements is NOT true?",
+      "options": [
+        "\\(\\sum_{i=1}^{n}X_i\\) is a complete and sufficient statistic for \\(\\theta\\), if<br>\\[f(x;\\theta)=\\frac{e^{-\\theta}\\theta^x}{x!},\\quad x=0,1,2,\\ldots,\\quad\\text{and }\\theta>0.\\]",
+        "\\(\\left(\\sum_{i=1}^{n}X_i,\\sum_{i=1}^{n}X_i^2\\right)\\) is a complete and sufficient statistic for \\(\\theta\\), if<br>\\[f(x;\\theta)=\\frac{1}{\\sqrt{2\\pi}\\,\\theta}e^{-\\frac{1}{2\\theta^2}(x-\\theta)^2},\\quad-\\infty\\lt x\\lt \\infty,\\quad\\theta>0.\\]",
+        "\\(f(x;\\theta)=\\theta x^{\\theta-1},\\ 0\\lt x\\lt 1,\\ \\theta>0\\) has monotone likelihood ratio property in \\(\\prod_{i=1}^{n}X_i\\)",
+        "\\(X_{(n)}-X_{(1)}\\) is ancillary statistic for \\(\\theta\\) if \\(f(x;\\theta)=1,\\ 0\\lt \\theta\\lt x\\lt \\theta+1\\), where \\(X_{(1)}=\\min\\{X_1,X_2,\\ldots,X_n\\}\\) and \\(X_{(n)}=\\max\\{X_1,X_2,\\ldots,X_n\\}\\)"
+      ]
+    },
+    {
+      "text": "A random sample \\(X_1,X_2,\\ldots,X_6\\) of size 6 is taken from a Bernoulli distribution with the parameter \\(\\theta\\). The null hypothesis \\(H_0:\\theta=\\frac{1}{2}\\) is to be tested against the alternative hypothesis \\(H_1:\\theta>\\frac{1}{2}\\), based on the statistic \\(Y=\\sum_{i=1}^{6}X_i\\). If the value of \\(Y\\) corresponding to the observed sample values is 4, then the \\(p\\)-value of the test statistic is",
+      "options": [
+        "\\(\\frac{21}{32}\\)",
+        "\\(\\frac{9}{64}\\)",
+        "\\(\\frac{11}{32}\\)",
+        "\\(\\frac{7}{64}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{a_n\\}_{n=1}^{\\infty}\\) be a sequence of positive real numbers satisfying<br>\\[\\frac{8}{a_{n+1}}=\\frac{7}{a_n}+\\frac{a_n^2}{343},\\quad n\\ge1,\\]<br>with \\(a_1=3\\) and \\(a_n\\lt 7\\) for all \\(n\\ge2\\).<br>Consider the following statements:<br>(I) \\(\\{a_n\\}\\) is monotonically increasing.<br>(II) \\(\\{a_n\\}\\) converges to a value in the interval \\([3,7]\\).<br>Then which of the above statements is/are true?",
+      "options": [
+        "(I) only",
+        "(II) only",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{M}\\) be any square matrix of arbitrary order \\(n\\) such that \\(\\mathbf{M}^2=\\mathbf{0}\\) and the nullity of \\(\\mathbf{M}\\) is 6. Then the maximum possible value of \\(n\\) (in integer) is ______"
+    },
+    {
+      "text": "Consider the usual inner product in \\(\\mathbb{R}^4\\). Let \\(\\mathbf{u}\\in\\mathbb{R}^4\\) be a unit vector orthogonal to the subspace<br>\\[S=\\{(x_1,x_2,x_3,x_4)^T\\in\\mathbb{R}^4\\mid x_1+x_2+x_3+x_4=0\\}.\\]<br>If \\(\\mathbf{v}=(1,-2,1,1)^T\\), and the vectors \\(\\mathbf{u}\\) and \\(\\mathbf{v}-\\alpha\\mathbf{u}\\), \\(\\alpha\\in\\mathbb{R}\\), are orthogonal, then the value of \\(\\alpha^2\\) (rounded off to two decimal places) is equal to ______"
+    },
+    {
+      "text": "Let \\(\\{B(t)\\}_{t\\ge0}\\) be a standard Brownian motion and let \\(\\Phi(\\cdot)\\) be the cumulative distribution function of the standard normal distribution. If<br>\\[P\\bigl((B(2)+2B(3))>1\\bigr)=1-\\Phi\\left(\\frac{1}{\\sqrt{\\alpha}}\\right),\\quad\\alpha>0,\\]<br>then the value of \\(\\alpha\\) (in integer) is equal to ______"
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be two independent exponential random variables with \\(E(X^2)=\\frac{1}{2}\\) and \\(E(Y^2)=\\frac{2}{9}\\). Then \\(P(X\\lt 2Y)\\) (rounded off to two decimal places) is equal to ______"
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with the probability mass function \\(p_X(x)=\\left(\\frac{3}{4}\\right)^{x-1}\\left(\\frac{1}{4}\\right)\\), \\(x=1,2,3,\\ldots\\). Then the value of<br>\\[\\sum_{n=0}^{\\infty}P(n\\lt X\\le n+3)\\]<br>(rounded off to two decimal places) is equal to _______"
+    },
+    {
+      "text": "Let \\(X_i,\\ i=1,2,\\ldots,n\\), be i.i.d. random variables from a normal distribution with mean 1 and variance 4. Let \\(S_n=X_1^2+X_2^2+\\cdots+X_n^2\\). If \\(\\operatorname{Var}(S_n)\\) denotes the variance of \\(S_n\\), then the value of<br>\\[\\lim_{n\\to\\infty}\\left(\\frac{\\operatorname{Var}(S_n)}{n}-\\left(\\frac{E(S_n)}{n}\\right)^2\\right)\\]<br>(in integer) is equal to _______"
+    },
+    {
+      "text": "At a telephone exchange, telephone calls arrive independently at an average rate of 1 call per minute, and the number of telephone calls follows a Poisson distribution. Five time intervals, each of duration 2 minutes, are chosen at random. Let \\(p\\) denote the probability that in each of the five time intervals at most 1 call arrives at the telephone exchange. Then \\(e^{10}p\\) (in integer) is equal to _______"
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with the probability density function<br>\\[f(x)=\\begin{cases}c(x-[x]),&0\\lt x\\lt 3,\\\\0,&\\text{elsewhere},\\end{cases}\\]<br>where \\(c\\) is a constant and \\([x]\\) denotes the greatest integer less than or equal to \\(x\\). If \\(A=\\left[\\frac{1}{2},2\\right]\\), then \\(P(X\\in A)\\) (rounded off to two decimal places) is equal to ______"
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be two random variables such that the moment generating function of \\(X\\) is \\(M(t)\\) and the moment generating function of \\(Y\\) is<br>\\[H(t)=\\left(\\frac{3}{4}e^{2t}+\\frac{1}{4}\\right)M(t),\\]<br>where \\(t\\in(-h,h),\\ h>0\\). If the mean and the variance of \\(X\\) are \\(\\frac{1}{2}\\) and \\(\\frac{1}{4}\\), respectively, then the variance of \\(Y\\) (in integer) is equal to _______"
+    },
+    {
+      "text": "Let \\(X_i,\\ i=1,2,\\ldots,n\\), be i.i.d. random variables with the probability density function<br>\\[f_X(x)=\\begin{cases}\\dfrac{1}{\\sqrt{2}\\,\\Gamma(\\frac{1}{6})}x^{-5/6}e^{-x/8},&0\\lt x\\lt \\infty,\\\\0,&\\text{elsewhere},\\end{cases}\\]<br>where \\(\\Gamma(\\cdot)\\) denotes the gamma function. Also, let \\(\\overline{X}_n=\\frac{1}{n}(X_1+X_2+\\cdots+X_n)\\). If \\(\\sqrt{n}\\left(\\overline{X}_n(3-\\overline{X}_n)-\\frac{20}{9}\\right)\\) converges to \\(N(0,\\sigma^2)\\) in distribution, then \\(\\sigma^2\\) (rounded off to two decimal places) is equal to _______"
+    },
+    {
+      "text": "Consider a Poisson process \\(\\{X(t),\\ t\\ge0\\}\\). The probability mass function of \\(X(t)\\) is given by<br>\\[f(t)=\\frac{e^{-4t}(4t)^n}{n!},\\quad n=0,1,2,\\ldots\\]<br>If \\(C(t_1,t_2)\\) is the covariance function of the Poisson process, then the value of \\(C(5,3)\\) (in integer) is equal to ______"
+    },
+    {
+      "text": "A random sample of size 4 is taken from the distribution with the probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{2(\\theta-x)}{\\theta^2},&0\\lt x\\lt \\theta,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>If the observed sample values are 6, 5, 3, 6, then the method of moments estimate (in integer) of the parameter \\(\\theta\\), based on these observations, is ______"
+    },
+    {
+      "text": "A company sometimes stops payments of quarterly dividends. If the company pays the quarterly dividend, the probability that the next one will be paid is 0.7. If the company stops the quarterly dividend, the probability that the next quarterly dividend will not be paid is 0.5. Then the probability (rounded off to three decimal places) that the company will not pay quarterly dividend in the long run is ______"
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_8\\) be a random sample taken from a distribution with the probability density function<br>\\[f_X(x)=\\begin{cases}\\dfrac{x}{8},&0\\lt x\\lt 4,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>Let \\(F_8(x)\\) be the empirical distribution function of the sample. If \\(\\alpha\\) is the variance of \\(F_8(2)\\), then \\(128\\alpha\\) (in integer) is equal to ______"
+    },
+    {
+      "text": "Let \\(\\mathbf{M}\\) be a \\(3\\times3\\) real symmetric matrix with eigenvalues \\(-1,1,2\\) and the corresponding unit eigenvectors \\(\\mathbf{u},\\mathbf{v},\\mathbf{w}\\), respectively. Let \\(\\mathbf{x}\\) and \\(\\mathbf{y}\\) be two vectors in \\(\\mathbb{R}^3\\) such that<br>\\[\\mathbf{M}\\mathbf{x}=\\mathbf{u}+2(\\mathbf{v}+\\mathbf{w})\\quad\\text{and}\\quad\\mathbf{M}^2\\mathbf{y}=\\mathbf{u}-(\\mathbf{v}+2\\mathbf{w}).\\]<br>Considering the usual inner product in \\(\\mathbb{R}^3\\), the value of \\(\\lvert\\mathbf{x}+\\mathbf{y}\\rvert^2\\), where \\(\\lvert\\mathbf{x}+\\mathbf{y}\\rvert\\) is the length of the vector \\(\\mathbf{x}+\\mathbf{y}\\), is",
+      "options": [
+        "1.25",
+        "0.25",
+        "0.75",
+        "1"
+      ]
+    },
+    {
+      "text": "Consider the following infinite series:<br>\\[S_1:=\\sum_{n=0}^{\\infty}(-1)^n\\frac{n}{n^2+4}\\quad\\text{and}\\quad S_2:=\\sum_{n=0}^{\\infty}(-1)^n\\left(\\sqrt{n^2+1}-n\\right).\\]<br>Which of the above series is/are conditionally convergent?",
+      "options": [
+        "\\(S_1\\) only",
+        "\\(S_2\\) only",
+        "Both \\(S_1\\) and \\(S_2\\)",
+        "Neither \\(S_1\\) nor \\(S_2\\)"
+      ]
+    },
+    {
+      "text": "Let \\((3,6)^T\\), \\((4,4)^T\\), \\((5,7)^T\\) and \\((4,7)^T\\) be four independent observations from a bivariate normal distribution with the mean vector \\(\\boldsymbol{\\mu}\\) and the covariance matrix \\(\\boldsymbol{\\Sigma}\\). Let \\(\\widehat{\\boldsymbol{\\mu}}\\) and \\(\\widehat{\\boldsymbol{\\Sigma}}\\) be the maximum likelihood estimates of \\(\\boldsymbol{\\mu}\\) and \\(\\boldsymbol{\\Sigma}\\), respectively, based on these observations. Then \\(\\widehat{\\boldsymbol{\\Sigma}}\\widehat{\\boldsymbol{\\mu}}\\) is equal to",
+      "options": [
+        "\\(\\begin{pmatrix}3.5\\\\10\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}7.5\\\\4\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}4\\\\13.5\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}10\\\\3.5\\end{pmatrix}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{X}=\\begin{pmatrix}X_1\\\\X_2\\\\X_3\\end{pmatrix}\\) follow \\(N_3(\\boldsymbol{\\mu},\\boldsymbol{\\Sigma})\\) with<br>\\[\\boldsymbol{\\mu}=\\begin{pmatrix}2\\\\-3\\\\2\\end{pmatrix}\\quad\\text{and}\\quad\\boldsymbol{\\Sigma}=\\begin{pmatrix}4&-1&1\\\\-1&2&a\\\\1&a&2\\end{pmatrix},\\]<br>where \\(a\\in\\mathbb{R}\\). Suppose that the partial correlation coefficient between \\(X_2\\) and \\(X_3\\), keeping \\(X_1\\) fixed, is \\(\\frac{5}{7}\\). Then \\(a\\) is equal to",
+      "options": [
+        "1",
+        "\\(\\frac{3}{2}\\)",
+        "2",
+        "\\(\\frac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "If the line \\(y=\\alpha x,\\ \\alpha\\ge\\sqrt{2}\\), divides the area of the region<br>\\[R:=\\{(x,y)\\in\\mathbb{R}^2\\mid0\\le x\\le\\sqrt{y},\\ 0\\le y\\le2\\}\\]<br>into two equal parts, then the value of \\(\\alpha\\) is equal to",
+      "options": [
+        "\\(\\frac{3}{\\sqrt{2}}\\)",
+        "\\(2\\sqrt{2}\\)",
+        "\\(\\sqrt{2}\\)",
+        "\\(\\frac{5}{2\\sqrt{2}}\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y,Z)\\) be a random vector with the joint probability density function<br>\\[f_{X,Y,Z}(x,y,z)=\\begin{cases}\\dfrac{1}{3}(2x+3y+z),&0\\lt x\\lt 1,\\ 0\\lt y\\lt 1,\\ 0\\lt z\\lt 1,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>Then which one of the following points is on the regression surface of \\(X\\) on \\((Y,Z)\\)?",
+      "options": [
+        "\\(\\left(\\frac{4}{7},\\frac{1}{3},\\frac{1}{3}\\right)\\)",
+        "\\(\\left(\\frac{6}{7},\\frac{2}{3},\\frac{2}{3}\\right)\\)",
+        "\\(\\left(\\frac{1}{2},\\frac{1}{3},\\frac{2}{3}\\right)\\)",
+        "\\(\\left(\\frac{1}{2},\\frac{2}{3},\\frac{1}{3}\\right)\\)"
+      ]
+    },
+    {
+      "text": "A random sample \\(X\\) of size one is taken from a distribution with the probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{2x}{\\theta^2},&0\\lt x\\lt \\theta,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>If \\(\\frac{X}{\\theta}\\) is used as a pivot for obtaining the confidence interval for \\(\\theta\\), then which one of the following is an 80% confidence interval (confidence limits rounded off to three decimal places) for \\(\\theta\\) based on the observed sample value \\(x=10\\)?",
+      "options": [
+        "\\((10.541,31.623)\\)",
+        "\\((10.987,31.126)\\)",
+        "\\((11.345,30.524)\\)",
+        "\\((11.267,30.542)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_7\\) be a random sample from a normal population with mean 0 and variance \\(\\theta>0\\). Let<br>\\[K=\\frac{X_1^2+X_2^2}{X_1^2+X_2^2+\\cdots+X_7^2}.\\]<br>Consider the following statements:<br>(I) The statistics \\(K\\) and \\(X_1^2+X_2^2+\\cdots+X_7^2\\) are independent.<br>(II) \\(\\frac{7K}{2}\\) has an \\(F\\)-distribution with 2 and 7 degrees of freedom.<br>(III) \\(E(K^2)=\\frac{8}{63}\\).<br>Then which of the above statements is/are true?",
+      "options": [
+        "(I) and (II) only",
+        "(I) and (III) only",
+        "(II) and (III) only",
+        "(I) only"
+      ]
+    },
+    {
+      "text": "Consider the following statements:<br>(I) Let a random variable \\(X\\) have the probability density function<br>\\[f_X(x)=\\frac{1}{2}e^{-|x|},\\quad-\\infty\\lt x\\lt \\infty.\\]<br>Then there exist i.i.d. random variables \\(X_1\\) and \\(X_2\\) such that \\(X\\) and \\(X_1-X_2\\) have the same distribution.<br>(II) Let a random variable \\(Y\\) have the probability density function<br>\\[f_Y(y)=\\begin{cases}\\dfrac{1}{4},&-2\\lt y\\lt 2,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>Then there exist i.i.d. random variables \\(Y_1\\) and \\(Y_2\\) such that \\(Y\\) and \\(Y_1-Y_2\\) have the same distribution.<br>Then which of the above statements is/are true?",
+      "options": [
+        "(I) only",
+        "(II) only",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Suppose \\(X_1,X_2,\\ldots,X_n,\\ldots\\) are independent exponential random variables with the mean \\(\\frac{1}{2}\\). Let the notation \\(i.o.\\) denote ‘infinitely often’. Then which of the following is/are true?",
+      "options": [
+        "\\(P\\left(\\left\\{X_n>\\frac{\\epsilon}{2}\\log_e n\\right\\}\\ i.o.\\right)=1\\) for \\(0\\lt \\epsilon\\le1\\)",
+        "\\(P\\left(\\left\\{X_n\\lt \\frac{\\epsilon}{2}\\log_e n\\right\\}\\ i.o.\\right)=1\\) for \\(0\\lt \\epsilon\\le1\\)",
+        "\\(P\\left(\\left\\{X_n>\\frac{\\epsilon}{2}\\log_e n\\right\\}\\ i.o.\\right)=1\\) for \\(\\epsilon>1\\)",
+        "\\(P\\left(\\left\\{X_n\\lt \\frac{\\epsilon}{2}\\log_e n\\right\\}\\ i.o.\\right)=1\\) for \\(\\epsilon>1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\},\\ n\\ge1\\), be a sequence of random variables with the probability mass functions<br>\\[p_{X_n}(x)=\\begin{cases}\\dfrac{n}{n+1},&x=0,\\\\\\dfrac{1}{n+1},&x=n,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>Let \\(X\\) be a random variable with \\(P(X=0)=1\\). Then which of the following statements is/are true?",
+      "options": [
+        "\\(X_n\\) converges to \\(X\\) in distribution",
+        "\\(X_n\\) converges to \\(X\\) in probability",
+        "\\(E(X_n)\\longrightarrow E(X)\\)",
+        "There exists a subsequence \\(\\{X_{n_k}\\}\\) of \\(\\{X_n\\}\\) such that \\(X_{n_k}\\) converges to \\(X\\) almost surely"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{M}\\) be any \\(3\\times3\\) symmetric matrix with eigenvalues 1, 2 and 3. Let \\(\\mathbf{N}\\) be any \\(3\\times3\\) matrix with real eigenvalues such that \\(\\mathbf{M}\\mathbf{N}+\\mathbf{N}^T\\mathbf{M}=3\\mathbf{I}\\), where \\(\\mathbf{I}\\) is the \\(3\\times3\\) identity matrix. Then which of the following cannot be eigenvalue(s) of the matrix \\(\\mathbf{N}\\)?",
+      "options": [
+        "\\(\\frac{1}{4}\\)",
+        "\\(\\frac{3}{4}\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{7}{4}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{M}\\) be a \\(3\\times2\\) real matrix having a singular value decomposition as \\(\\mathbf{M}=\\mathbf{U}\\mathbf{S}\\mathbf{V}^T\\), where the matrix \\(\\mathbf{S}=\\begin{pmatrix}\\sqrt{3}&0&0\\\\0&1&0\\end{pmatrix}^{T}\\), \\(\\mathbf{U}\\) is a \\(3\\times3\\) orthogonal matrix, and \\(\\mathbf{V}\\) is a \\(2\\times2\\) orthogonal matrix. Then which of the following statements is/are true?",
+      "options": [
+        "The rank of the matrix \\(\\mathbf{M}\\) is 1",
+        "The trace of the matrix \\(\\mathbf{M}^T\\mathbf{M}\\) is 4",
+        "The largest singular value of the matrix \\((\\mathbf{M}^T\\mathbf{M})^{-1}\\mathbf{M}^T\\) is 1",
+        "The nullity of the matrix \\(\\mathbf{M}\\) is 1"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable such that<br>\\[P\\left(\\frac{a}{2\\pi}X\\in\\mathbb{Z}\\right)=1,\\quad a>0,\\]<br>where \\(\\mathbb{Z}\\) denotes the set of all integers. If \\(\\phi_X(t),\\ t\\in\\mathbb{R}\\), denotes the characteristic function of \\(X\\), then which of the following is/are true?",
+      "options": [
+        "\\(\\phi_X(a)=1\\)",
+        "\\(\\phi_X(\\cdot)\\) is periodic with period \\(a\\)",
+        "\\(|\\phi_X(t)|\\lt 1\\) for all \\(t\\ne a\\)",
+        "\\(\\int_0^{2\\pi}e^{-itn}\\phi_X(t)\\,dt=\\pi P\\left(X=\\frac{2\\pi n}{a}\\right),\\quad n\\in\\mathbb{Z},\\quad i=\\sqrt{-1}\\)"
+      ]
+    },
+    {
+      "text": "Which of the following real valued functions is/are uniformly continuous on \\([0,\\infty)\\)?",
+      "options": [
+        "\\(\\sin^2 x\\)",
+        "\\(x\\sin x\\)",
+        "\\(\\sin(\\sin x)\\)",
+        "\\(\\sin(x\\sin x)\\)"
+      ]
+    },
+    {
+      "text": "Two independent random samples, each of size 7, from two populations yield the following values:<br>\\[\\begin{array}{|c|c|c|c|c|c|c|c|}\\hline\\text{Population 1}&18&20&16&20&17&18&14\\\\ \\hline\\text{Population 2}&17&18&14&20&14&13&16\\\\ \\hline\\end{array}\\]<br>If Mann-Whitney \\(U\\) test is performed at 5% level of significance to test the null hypothesis \\(H_0\\): Distributions of the populations are same, against the alternative hypothesis \\(H_1\\): Distributions of the populations are not same, then the value of the test statistic \\(U\\) (in integer) for the given data, is ______"
+    },
+    {
+      "text": "Consider the multiple regression model<br>\\[Y=\\beta_0+\\beta_1X_1+\\beta_2X_2+\\beta_3X_3+\\epsilon,\\]<br>where \\(\\epsilon\\) is normally distributed with mean 0 and variance \\(\\sigma^2>0\\), and \\(\\beta_0,\\beta_1,\\beta_2,\\beta_3\\) are unknown parameters. Suppose 52 observations of \\((Y,X_1,X_2,X_3)\\) yield sum of squares due to regression as 18.6 and total sum of squares as 79.23. Then, for testing the null hypothesis \\(H_0:\\beta_1=\\beta_2=\\beta_3=0\\) against the alternative hypothesis \\(H_1:\\beta_i\\ne0\\) for some \\(i=1,2,3\\), the value of the test statistic (rounded off to three decimal places), based on one way analysis of variance, is _______"
+    },
+    {
+      "text": "Suppose a random sample of size 3 is taken from a distribution with the probability density function<br>\\[f(x)=\\begin{cases}2x,&0\\lt x\\lt 1,\\\\0,&\\text{elsewhere}.\\end{cases}\\]<br>If \\(p\\) is the probability that the largest sample observation is at least twice the smallest sample observation, then the value of \\(p\\) (rounded off to three decimal places) is ______"
+    },
+    {
+      "text": "Let a linear model \\(Y=\\beta_0+\\beta_1X+\\epsilon\\) be fitted to the following data, where \\(\\epsilon\\) is normally distributed with mean 0 and unknown variance \\(\\sigma^2>0\\).<br>\\[\\begin{array}{|c|c|c|c|c|c|}\\hline x_i&0&1&2&3&4\\\\ \\hline y_i&3&4&5&6&7\\\\ \\hline\\end{array}\\]<br>Let \\(\\widehat{Y}_0\\) denote the ordinary least-square estimator of \\(Y\\) at \\(X=6\\), and the variance of of \\(\\widehat{Y}_0=c\\sigma^2\\). Then the value of the real constant \\(c\\) (rounded off to one decimal place) is equal to ______"
+    },
+    {
+      "text": "Let 0, 1, 1, 2, 0 be five observations of a random variable \\(X\\) which follows a Poisson distribution with the parameter \\(\\theta>0\\). Let the minimum variance unbiased estimate of \\(P(X\\le1)\\), based on this data, be \\(\\alpha\\). Then \\(5^4\\alpha\\) (in integer) is equal to ______"
+    },
+    {
+      "text": "While calculating Spearman’s rank correlation coefficient, based on \\(n\\) observations \\(\\{(x_i,y_i),\\ i=1,2,\\ldots,n\\}\\) from a paired data, it is found that \\(x_i\\) are distinct for all \\(i\\ge2\\), \\(x_1=x_2\\), and \\(\\sum_{i=1}^{n}d_i^2=19.5\\), where \\(d_i=\\operatorname{rank}(x_i)-\\operatorname{rank}(y_i)\\). Then the minimum possible value of \\(n^3-n\\) (in integer) is ______"
+    },
+    {
+      "text": "In a laboratory experiment, the behavior of cats are studied for a particular food preference between two foods A and B. For an experiment, 70% of the cats that had food A will prefer food A, and 50% of the cats that had food B will prefer food A. The experiment is repeated under identical conditions. If 40% of the cats had food A in the first experiment, then the percentage (rounded off to one decimal place) of cats those will prefer food A in the third experiment, is ______"
+    },
+    {
+      "text": "A random sample of size 5 is taken from a distribution with the probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{3x^2}{\\theta^3},&0\\lt x\\lt \\theta,\\\\0,&\\text{elsewhere},\\end{cases}\\]<br>where \\(\\theta\\) is an unknown parameter. If the observed values of the random sample are 3, 6, 4, 7, 5, then the maximum likelihood estimate of the \\(\\frac{1}{8}\\) th quantile of the distribution (rounded off to one decimal place) is ______"
+    },
+    {
+      "text": "Consider a gamma distribution with the probability density function<br>\\[f(x;\\beta)=\\begin{cases}\\dfrac{1}{24\\beta^5}x^4e^{-x/\\beta},&x>0,\\\\0,&\\text{elsewhere},\\end{cases}\\]<br>with \\(\\beta>0\\). Then, for \\(\\beta=2\\), the value of the Cramer-Rao lower bound (rounded off to one decimal place) for the variance of any unbiased estimator of \\(\\beta^2\\), based on a random sample of size 8 from this distribution, is ______"
+    },
+    {
+      "text": "Let \\(X_1,X_2,X_3,X_4\\) be a random sample of size four from a Bernoulli distribution with the parameter \\(\\theta,\\ 0\\lt \\theta\\lt 1\\). Consider the null hypothesis \\(H_0:\\theta=\\frac{1}{4}\\) against the alternative hypothesis \\(H_1:\\theta>\\frac{1}{4}\\). Suppose \\(H_0\\) is rejected if and only if \\(X_1+X_2+X_3+X_4>2\\). If \\(\\alpha\\) is the probability of Type I error for the test and \\(\\gamma(\\theta)\\) is the power function of the test, then the value of \\(16\\alpha+7\\gamma\\left(\\frac{1}{2}\\right)\\) (in integer) is equal to ______"
+    },
+    {
+      "text": "Given that \\(\\Phi(1.645)=0.95\\) and \\(\\Phi(2.33)=0.99\\), where \\(\\Phi(\\cdot)\\) denotes the cumulative distribution function of a standard normal random variable. For a random sample \\(X_1,X_2,\\ldots,X_n\\) from a normal population \\(N(\\mu,2^2)\\), where \\(\\mu\\) is unknown, the null hypothesis \\(H_0:\\mu=10\\) is to be tested against the alternative hypothesis \\(H_1:\\mu=12\\). Suppose that a test that rejects \\(H_0\\) if the sample mean \\(\\overline{X}\\) is large, is used. Then the smallest value of \\(n\\) (in integer) such that Type I error is 0.05 and Type II error is at most 0.01, is ______"
+    },
+    {
+      "text": "Let \\(Y_1\\lt Y_2\\lt \\cdots\\lt Y_n\\) be the order statistics of a random sample of size \\(n\\) from a continuous distribution, which is symmetric about its mean \\(\\mu\\). Then the smallest value of \\(n\\) (in integer) such that \\(P(Y_1\\lt \\mu\\lt Y_n)\\ge0.99\\), is ______"
+    },
+    {
+      "text": "If \\(P(x,y,z)\\) is a point which is nearest to the origin and lies on the intersection of the surfaces \\(z=xy+5\\) and \\(x+y+z=1\\). Then the distance (in integer) between the origin and the point \\(P\\) is ______"
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be random variables such that \\(X\\) is uniformly distributed over \\((0,4)\\), and the conditional distribution of \\(Y\\) given \\(X=x\\) is uniformly distributed over \\(\\left(0,\\frac{x^2}{4}\\right)\\). Then \\(E(Y^2)\\) (rounded off to three decimal places) is equal to _____"
+    },
+    {
+      "text": "Let \\(\\mathbf{X}=(X_1,X_2,X_3)^T\\) be a random vector with the distribution \\(N_3(\\boldsymbol{\\mu},\\boldsymbol{\\Sigma})\\), where<br>\\[\\boldsymbol{\\mu}=\\begin{pmatrix}3\\\\2\\\\4\\end{pmatrix}\\quad\\text{and}\\quad\\boldsymbol{\\Sigma}=\\begin{pmatrix}4&2&1\\\\2&3&0\\\\1&0&2\\end{pmatrix}.\\]<br>Then \\(E(X_1\\mid(X_2=4,X_3=7))\\) (in integer) is equal to ______"
+    }
+  ],
+  "answers": [
+    "C",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "C",
+    "C",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "C",
+    [
+      12,
+      12
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      22,
+      22
+    ],
+    [
+      0.55,
+      0.59
+    ],
+    [
+      2.3,
+      2.32
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      243,
+      243
+    ],
+    [
+      0.57,
+      0.59
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1.18,
+      1.19
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      0.375,
+      0.375
+    ],
+    [
+      3,
+      3
+    ],
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A,B,D",
+    "A,B,D",
+    "A,D",
+    "B,C",
+    "A,B",
+    "A,C",
+    [
+      15,
+      15
+    ],
+    [
+      4.907,
+      4.909
+    ],
+    [
+      0.436,
+      0.439
+    ],
+    [
+      1.8,
+      1.8
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      61.5,
+      61.7
+    ],
+    [
+      3.5,
+      3.5
+    ],
+    [
+      1.6,
+      1.6
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1.065,
+      1.069
+    ],
+    [
+      6,
+      6
+    ]
+  ]
+}

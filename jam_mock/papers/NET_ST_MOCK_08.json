@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "text": "The following table shows the number of students in each of the five classes (A-E) of a school and the percentage (%) of students in these classes who like to play cricket, tennis, handball and football. Based on the data in the table, answer the questions. (A student can play one or more games or no game at all)<br><br>Class -wise students participation in sports.<br>\\[\\begin{gathered}\\text{Percentage (}\\%\\text{) of students who like} \\\\ \\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Class} & \\text{Number of students} & \\text{Cricket} & \\text{Tennis} & \\text{Handball} & \\text{Football} \\\\ \\hline \\text{A} & 240 & 60\\% & 70\\% & 50\\% & 60\\% \\\\ \\hline \\text{B} & 280 & 50\\% & 60\\% & 60\\% & 50\\% \\\\ \\hline \\text{C} & 320 & 40\\% & 65\\% & 55\\% & 45\\% \\\\ \\hline \\text{D} & 360 & 65\\% & 75\\% & 65\\% & 55\\% \\\\ \\hline \\text{E} & 480 & 70\\% & 80\\% & 75\\% & 45\\% \\\\ \\hline \\end{array}\\end{gathered}\\]<br>The number of students in the school who like to play cricket is",
+      "options": [
+        "\\(872\\)",
+        "\\(864\\)",
+        "\\(982\\)",
+        "\\(1022\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of students in each of the five classes (A-E) of a school and the percentage (%) of students in these classes who like to play cricket, tennis, handball and football. Based on the data in the table, answer the questions. (A student can play one or more games or no game at all)<br><br>Class -wise students participation in sports.<br>\\[\\begin{gathered}\\text{Percentage (}\\%\\text{) of students who like} \\\\ \\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Class} & \\text{Number of students} & \\text{Cricket} & \\text{Tennis} & \\text{Handball} & \\text{Football} \\\\ \\hline \\text{A} & 240 & 60\\% & 70\\% & 50\\% & 60\\% \\\\ \\hline \\text{B} & 280 & 50\\% & 60\\% & 60\\% & 50\\% \\\\ \\hline \\text{C} & 320 & 40\\% & 65\\% & 55\\% & 45\\% \\\\ \\hline \\text{D} & 360 & 65\\% & 75\\% & 65\\% & 55\\% \\\\ \\hline \\text{E} & 480 & 70\\% & 80\\% & 75\\% & 45\\% \\\\ \\hline \\end{array}\\end{gathered}\\]<br>The number of students who like to play Tennis in Class A is __________% less than those who like to play Handball in Class E.",
+      "options": [
+        "\\(40\\)",
+        "\\(50\\)",
+        "\\(53.33\\)",
+        "\\(56.67\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of students in each of the five classes (A-E) of a school and the percentage (%) of students in these classes who like to play cricket, tennis, handball and football. Based on the data in the table, answer the questions. (A student can play one or more games or no game at all)<br><br>Class -wise students participation in sports.<br>\\[\\begin{gathered}\\text{Percentage (}\\%\\text{) of students who like} \\\\ \\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Class} & \\text{Number of students} & \\text{Cricket} & \\text{Tennis} & \\text{Handball} & \\text{Football} \\\\ \\hline \\text{A} & 240 & 60\\% & 70\\% & 50\\% & 60\\% \\\\ \\hline \\text{B} & 280 & 50\\% & 60\\% & 60\\% & 50\\% \\\\ \\hline \\text{C} & 320 & 40\\% & 65\\% & 55\\% & 45\\% \\\\ \\hline \\text{D} & 360 & 65\\% & 75\\% & 65\\% & 55\\% \\\\ \\hline \\text{E} & 480 & 70\\% & 80\\% & 75\\% & 45\\% \\\\ \\hline \\end{array}\\end{gathered}\\]<br>The ratio of the number of students who like to play cricket in Class B to that of the number of students who like to play Football in Class C is",
+      "options": [
+        "\\(36:35\\)",
+        "\\(31:36\\)",
+        "\\(35:37\\)",
+        "\\(35:36\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of students in each of the five classes (A-E) of a school and the percentage (%) of students in these classes who like to play cricket, tennis, handball and football. Based on the data in the table, answer the questions. (A student can play one or more games or no game at all)<br><br>Class -wise students participation in sports.<br>\\[\\begin{gathered}\\text{Percentage (}\\%\\text{) of students who like} \\\\ \\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Class} & \\text{Number of students} & \\text{Cricket} & \\text{Tennis} & \\text{Handball} & \\text{Football} \\\\ \\hline \\text{A} & 240 & 60\\% & 70\\% & 50\\% & 60\\% \\\\ \\hline \\text{B} & 280 & 50\\% & 60\\% & 60\\% & 50\\% \\\\ \\hline \\text{C} & 320 & 40\\% & 65\\% & 55\\% & 45\\% \\\\ \\hline \\text{D} & 360 & 65\\% & 75\\% & 65\\% & 55\\% \\\\ \\hline \\text{E} & 480 & 70\\% & 80\\% & 75\\% & 45\\% \\\\ \\hline \\end{array}\\end{gathered}\\]<br>If \\(M\\) is the number of classes in which more than \\(180\\) students like to play handball, then \\(M=\\)",
+      "options": [
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(1\\)",
+        "\\(0\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of students in each of the five classes (A-E) of a school and the percentage (%) of students in these classes who like to play cricket, tennis, handball and football. Based on the data in the table, answer the questions. (A student can play one or more games or no game at all)<br><br>Class -wise students participation in sports.<br>\\[\\begin{gathered}\\text{Percentage (}\\%\\text{) of students who like} \\\\ \\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Class} & \\text{Number of students} & \\text{Cricket} & \\text{Tennis} & \\text{Handball} & \\text{Football} \\\\ \\hline \\text{A} & 240 & 60\\% & 70\\% & 50\\% & 60\\% \\\\ \\hline \\text{B} & 280 & 50\\% & 60\\% & 60\\% & 50\\% \\\\ \\hline \\text{C} & 320 & 40\\% & 65\\% & 55\\% & 45\\% \\\\ \\hline \\text{D} & 360 & 65\\% & 75\\% & 65\\% & 55\\% \\\\ \\hline \\text{E} & 480 & 70\\% & 80\\% & 75\\% & 45\\% \\\\ \\hline \\end{array}\\end{gathered}\\]<br>The maximum percentage of students in Class A who do not like to play any of the given four games can be",
+      "options": [
+        "\\(40\\%\\)",
+        "\\(10\\%\\)",
+        "\\(50\\%\\)",
+        "\\(30\\%\\)"
+      ]
+    },
+    {
+      "text": "Which of the following is outside the perview of characteristics of learning?",
+      "options": [
+        "Learning is a life long process",
+        "Learning is a temporary change in behaviour",
+        "Learning is prompted by individual needs",
+        "Learning is transferable"
+      ]
+    },
+    {
+      "text": "Which of the following operations comes under the pre-active phase of teaching according to Philip. W. Jackson?",
+      "options": [
+        "Diagnosis of the learners",
+        "Decision about the strategies",
+        "Actions and reactions",
+        "Selecting appropriate testing devices"
+      ]
+    },
+    {
+      "text": "Given below are two statements :<br>Statement I : In synchronous mode, both teacher and learners are present at the same time.<br>Statement II : Tutors in online spaces do not have the opportunity to show partiality and steadfastness towards knowledge.<br>In the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ]
+    },
+    {
+      "text": "Arrange the following five elements of 'Pedagogy' given by Herbert<br>(A) Generalization<br>(B) Association<br>(C) Presentation<br>(D) Application<br>(E) Preparation<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(E), (D), (B), (A), (C)",
+        "(E), (C), (B), (A), (D)",
+        "(C), (E), (B), (D), (A)",
+        "(B), (D), (E), (C), (A)"
+      ]
+    },
+    {
+      "text": "Match List I with List II :<br>\\[\\begin{array}{ll}\\begin{array}{c}\\text{List I} \\\\ \\text{(Learner attributes)}\\end{array} & \\begin{array}{c}\\text{List II} \\\\ \\text{(Meaning)}\\end{array} \\\\ \\text{(A) Problem-solving} & \\begin{array}{l}\\text{(I) The ability to reflect upon the meaning} \\\\ \\text{and analysing the facts}\\end{array} \\\\ \\text{(B) Creative thinking} & \\begin{array}{l}\\text{(II) The ability to address a problem for} \\\\ \\text{successful outcome}\\end{array} \\\\ \\text{(C) Critical thinking} & \\begin{array}{l}\\text{(III) The ability to look at things differently} \\\\ \\text{and find new ways of solving problems}\\end{array} \\\\ \\text{(D) Decision making} & \\begin{array}{l}\\text{(IV) The ability to select a course of action} \\\\ \\text{which would lead to desired outcome}\\end{array}\\end{array}\\]<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+        "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+        "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+        "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)"
+      ]
+    },
+    {
+      "text": "Coding paradigm is extensively used in",
+      "options": [
+        "Language analysis",
+        "Conversational analysis",
+        "Grounded theory research",
+        "Covert observation"
+      ]
+    },
+    {
+      "text": "The analytic - induction strategy is a method of",
+      "options": [
+        "Quantitative analysis",
+        "Qualitative analysis",
+        "Field observation",
+        "Participatory analysis"
+      ]
+    },
+    {
+      "text": "Which of the following are included in the positivist paradigm of research?<br>(A) Quantification<br>(B) Construction of hypotheses<br>(C) Use of objective measures<br>(D) Subjective analysis<br>(E) Rejection of theories<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (B), (C) only",
+        "(B), (C), (D) only",
+        "(C), (D), (E) only",
+        "(A), (D), (E) only"
+      ]
+    },
+    {
+      "text": "Given below are two statements : One is labelled as Assertion A and the other is labelled as Reason R.<br>Assertion (A) : Experimenter's bias is a real issue at different phases of research.<br>Reason (R) : A researcher can influence the results of a study by mistakes in observation and data entry, either intentionally or otherwise.<br>In the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)",
+        "(A) is correct but (R) is not correct",
+        "(A) is not correct but (R) is correct"
+      ]
+    },
+    {
+      "text": "Given below are two statements :<br>Statement I : A discrete variable can represent only finite set of values.<br>Statement II : A continuous variable can be broken into subparts including fractions.<br>In the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ]
+    },
+    {
+      "text": "In two-step flow of communication, messages pass through<br>(A) Mass Media<br>(B) Opinion leaders<br>(C) Bureaucracy<br>(D) Spiritual leaders<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A) and (B)",
+        "(B) and (C)",
+        "(C) and (D)",
+        "(A) and (C)"
+      ]
+    },
+    {
+      "text": "The real basis of communication is",
+      "options": [
+        "Peer pressure",
+        "Personal ambition",
+        "Common experience",
+        "Desire for divergence"
+      ]
+    },
+    {
+      "text": "What are the key features of transactional model of communication?<br>(A) Absence of noise<br>(B) Extensively used in interpersonal communication<br>(C) Feedback is a new message<br>(D) Role exchange by encoder and decoder<br>(E) Encoder and decoder discrimination is the order<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (B), (C) only",
+        "(B), (C), (D) only",
+        "(C), (D), (E) only",
+        "(A), (D), (E) only"
+      ]
+    },
+    {
+      "text": "Given below are two statements :<br>Statement I : The transmission view of communication is both hegemonic and mechanistic.<br>Statement II : The ritualistic view of communication emphasises the factors of commonality, communion and fraternity.<br>In the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ]
+    },
+    {
+      "text": "The sequence of zones in kinesics is<br>(A) Personal<br>(B) Intimate<br>(C) Public<br>(D) Social<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (B), (C), (D)",
+        "(B), (C), (D), (A)",
+        "(C), (D), (A), (B)",
+        "(B), (A), (D), (C)"
+      ]
+    },
+    {
+      "text": "A group consists of 3 males, 3 females and 5 children. The average age of the males is 50 years, that of females is 45 years and that of children is 10 years. What is approximate average age of the group?",
+      "options": [
+        "\\(32.5\\)",
+        "\\(30.45\\)",
+        "\\(28.45\\)",
+        "\\(31.45\\)"
+      ]
+    },
+    {
+      "text": "Find the next number in the series given below :<br>\\(7, 10, 15, 22, 33, 46, ?\\)",
+      "options": [
+        "\\(61\\)",
+        "\\(68\\)",
+        "\\(55\\)",
+        "\\(63\\)"
+      ]
+    },
+    {
+      "text": "The daily income of three persons A, B and C is in the ratio of \\(2:5:11\\) and the income of B is Rs. \\(291\\) more than that of A. Find the income of C",
+      "options": [
+        "Rs. \\(679\\)",
+        "Rs. \\(1{,}746\\)",
+        "Rs. \\(1{,}067\\)",
+        "Rs. \\(1{,}256\\)"
+      ]
+    },
+    {
+      "text": "Two numbers are, respectively, \\(28\\%\\) and \\(25\\%\\) less than a third number. What percent is the first number of the second number?",
+      "options": [
+        "\\(104.16\\%\\)",
+        "\\(90\\%\\)",
+        "\\(92\\%\\)",
+        "\\(96\\%\\)"
+      ]
+    },
+    {
+      "text": "A dealer sold three-forth (\\(\\dfrac{3}{4}^{\\mathrm{th}}\\)) of his articles at a gain of \\(20\\%\\) and the remaining articles at the cost price. Find the gain earned by him in the whole transaction.",
+      "options": [
+        "\\(20\\%\\)",
+        "\\(18\\%\\)",
+        "\\(16\\%\\)",
+        "\\(15\\%\\)"
+      ]
+    },
+    {
+      "text": "\"I think you will find that this bail out is the best option before our organization, especially because disagreement may indicate that this company is not the right place for you\" Which informal fallacy is committed in the above argument?",
+      "options": [
+        "False alternative",
+        "Circular argument",
+        "Appeal to force",
+        "Appeal to inappropriate authority"
+      ]
+    },
+    {
+      "text": "Which of the following statements are contraries?<br>(A) All men are mortal<br>(B) Some men are mortal<br>(C) Some men are not mortal<br>(D) No men are mortal<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(A) and (C) only",
+        "(B) and (C) only",
+        "(B) and (D) only",
+        "(A) and (D) only"
+      ]
+    },
+    {
+      "text": "Which of the following statements are logically equivalent?<br>(A) Some animals are birds.<br>(B) Some birds are animals.<br>(C) Some animals are not non-birds.<br>(D) Some animals are non-birds.<br>(E) Some non-birds are not non-animals.<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(A), (B) and (C) only",
+        "(A), (C) and (D) only",
+        "(B) and (C) only",
+        "(B), (C), (D) and (E) only"
+      ]
+    },
+    {
+      "text": "Given below are two statements :<br>Statement I : According to classical Indian School of Logic inference for oneself is called Svārtha Anumāna.<br>Statement II : Svārtha Anumāna is a syllogism and has to be presented in language.<br>In the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ]
+    },
+    {
+      "text": "According to classical Indian School of Logic which of the following steps of inference involve application of the universal concommitance to the present case?<br>(A) This hill has fire<br>(B) Because it has smoke<br>(C) Whatever has smoke has fire, e.g. an oven<br>(D) This hill has smoke which is invariably associated with fire<br>(E) Therefore the hill has fire<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(C) and (E) only",
+        "(B) and (C) only",
+        "(C) only",
+        "(D) only"
+      ]
+    },
+    {
+      "text": "Suppose that the class grade for a six-week period is based on three tests (\\(T_{1}, T_{2}, T_{3}\\)), each of which counts for \\(15\\%\\), four quizzes (\\(Q_{1}, Q_{2}, Q_{3}, Q_{4}\\)), each of which counts for \\(10\\%\\), and a homework note book (HW), which counts for \\(15\\%\\). The grades are recorded in a spreadsheet similar to the one below.<br>\\[\\begin{array}{|c|l|c|c|c|c|c|c|c|c|c|}\\hline & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} & \\text{F} & \\text{G} & \\text{H} & \\text{I} & \\text{J} \\\\ \\hline 1 & \\text{Name} & T_{1} & T_{2} & T_{3} & Q_{1} & Q_{2} & Q_{3} & Q_{4} & \\text{HW} & \\text{AVG} \\\\ \\hline 2 & \\text{Jatin} & 87 & 92 & 80 & 76 & 79 & 87 & 74 & 90 & \\\\ \\hline 3 & \\text{Amit} & 91 & 85 & 77 & 78 & 88 & 96 & 90 & 92 & \\\\ \\hline 4 & \\text{Anil} & 65 & 72 & 70 & 80 & 81 & 74 & 77 & 80 & \\\\ \\hline 5 & \\text{Anita} & 96 & 88 & 91 & 76 & 91 & 100 & 74 & 98 & \\\\ \\hline \\end{array}\\]<br>Which of the following formulae would NOT be a correct calculation of the six-week weighted average for Jatin?",
+      "options": [
+        "<code>=B2*0.15+C2*0.15+D2*0.15+E2*0.1+F2*0.1+G2*0.1+H2*0.1+I2*0.15</code>",
+        "<code>=(B2+C2+D2+I2)*0.15+(E2+F2+G2+H2)*0.1</code>",
+        "<code>=((B2+C2+D2+I2)*1.5+(E2+F2+G2+H2))/10</code>",
+        "<code>=(B2+C2+D2+I2)/15+(E2+F2+G2+H2)/10</code>"
+      ]
+    },
+    {
+      "text": "Which of the following devices from the list A – E given below are output devices only?<br>(A) Blu-Ray disc<br>(B) Buzzer<br>(C) Web-Cam<br>(D) SSD<br>(E) Laser printer<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(B) and (E) only",
+        "(A) and (D) only",
+        "(C) and (E) only",
+        "(E) only"
+      ]
+    },
+    {
+      "text": "Match List I with List II :<br>\\[\\begin{array}{ll}\\begin{array}{c}\\text{List I} \\\\ \\text{(Computer Term)}\\end{array} & \\begin{array}{c}\\text{List II} \\\\ \\text{(Description)}\\end{array} \\\\ \\text{(A) Arithmetic and Logic unit (ALU)} & \\begin{array}{l}\\text{(I) Stores part of the operating system} \\\\ \\text{currently in use}\\end{array} \\\\ \\text{(B) Control Unit (CU)} & \\begin{array}{l}\\text{(II) Carries out operations such as AND,} \\\\ \\text{OR, NOT}\\end{array} \\\\ \\text{(C) Random Access Memory (RAM)} & \\text{(III) Stores bootstrap loader and BIOS} \\\\ \\text{(D) Read Only Memory (ROM)} & \\begin{array}{l}\\text{(IV) Fetches and manages execution of} \\\\ \\text{each instruction in turn}\\end{array}\\end{array}\\]<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+        "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+        "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+        "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+      ]
+    },
+    {
+      "text": "Consider the following email fields in email software :<br>To : Ravi@gmail.com<br>Cc : Rajan@gmail.com, Raj@gmail.com<br>Bcc : Rakesh@gmail.com<br>Which recipient(s) is/are able to see all the other recipients?",
+      "options": [
+        "Rajan, Raj and Rakesh",
+        "Ravi",
+        "Rajan and Raj",
+        "Rakesh"
+      ]
+    },
+    {
+      "text": "Given below are two statements about online search :<br>Statement I : Google search results return the same information to anyone who enters the same keywords.<br>Statement II : Search engines are gathering vast amounts of information about our searches and ourselves.<br>In the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ]
+    },
+    {
+      "text": "Organochlorine pesticides such as DDT's human toxicity is comparatively lower. It is their impact on food chain that leads to acute human toxicity. Their properties that cause them to be impactful on food chain are<br>(A) Persistence<br>(B) Insolubility<br>(C) Solubility<br>(D) Polarity<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(A) and (B) only",
+        "(A) and (C) only",
+        "(A), (B) and (D) only",
+        "(A), (C) and (D) only"
+      ]
+    },
+    {
+      "text": "Which of the following are responsible for global cooling?<br>(A) Halocarbons<br>(B) Stratospheric ozone<br>(C) Tropospheric ozone<br>(D) Sulphate aerosols<br>(E) Black carbon<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(A), (B) and (D) only",
+        "(B) and (D) only",
+        "(B), (D) and (E) only",
+        "(C) and (D) only"
+      ]
+    },
+    {
+      "text": "Which of the following are Sustainable Development Goals (SDGs)?<br>(A) Life below water<br>(B) Life on land<br>(C) Zero deforestation<br>(D) Clean water<br>(E) Clean Air<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (C) and (D) only",
+        "(B), (C) and (E) only",
+        "(A), (B) and (D) only",
+        "(A), (B), (D) and (E) only"
+      ]
+    },
+    {
+      "text": "India's disaster management plan is based on",
+      "options": [
+        "Sendai Framework",
+        "Kyoto protocol",
+        "Rio summit",
+        "Montreal protocol"
+      ]
+    },
+    {
+      "text": "Blue hydrogen is produced by process of",
+      "options": [
+        "Electrolysis",
+        "Steam reforming of natural gas or methane",
+        "Steam reforming of Bituminous coal",
+        "Steam reforming of lignite"
+      ]
+    },
+    {
+      "text": "The NEP envisages the setting up of",
+      "options": [
+        "Regional Research councils",
+        "National Research Foundation",
+        "National Research Commission",
+        "National Research Regulatory Authority"
+      ]
+    },
+    {
+      "text": "Which of the following are the advantages of distance education system?<br>(A) Free education for all<br>(B) Flexible system of education<br>(C) Encourages earn and learn approach<br>(D) No regular attendance is required<br>(E) High and complex method of knowledge acquisition<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (B), (C) only",
+        "(B), (C), (D) only",
+        "(C), (D), (E) only",
+        "(A), (D), (E) only"
+      ]
+    },
+    {
+      "text": "Arrange the following in chronological sequences from the beginning to the last as per the year of their establishment<br>(A) Indira Gandhi National Open University<br>(B) Karnataka State Open University<br>(C) Yashwantrao Chavan Maharashtra Open University<br>(D) Nalanda Open University<br>(E) Dr. B.R. Ambedkar Open University (Andhra Pradesh)<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A), (C), (D), (B), (E)",
+        "(E), (A), (D), (C), (B)",
+        "(B), (C), (A), (E), (D)",
+        "(E), (D), (A), (B), (C)"
+      ]
+    },
+    {
+      "text": "Which of the following statements are true regarding Takshashila?<br>(A) Indian Grammarian Panini had studied there.<br>(B) Renowned Physician of ancient India Jivaka studied there.<br>(C) Xuan Zang studied Yogashastra at Takshashila.<br>(D) Chinese scholar I-Qing visited Takshashila in \\(7^{\\mathrm{th}}\\) Century CE.<br>Choose the most appropriate answer from the options given below :",
+      "options": [
+        "(B) and (C) only",
+        "(A) and (D) only",
+        "(A), (B), (C) and (D)",
+        "(A) and (B) only"
+      ]
+    },
+    {
+      "text": "Match List I with List II :<br>\\[\\begin{array}{ll}\\begin{array}{c}\\text{List I} \\\\ \\text{(Name of the subject)}\\end{array} & \\begin{array}{c}\\text{List II} \\\\ \\text{(Domain)}\\end{array} \\\\ \\text{(A) Shiksha} & \\text{(I) Metrics} \\\\ \\text{(B) Kalpa} & \\text{(II) Interpretation} \\\\ \\text{(C) Chandas} & \\text{(III) Phonetics} \\\\ \\text{(D) Mīmāmsā} & \\text{(IV) Rituals}\\end{array}\\]<br>Choose the correct answer from the options given below :",
+      "options": [
+        "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+        "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+        "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+        "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+      ]
+    },
+    {
+      "text": "Read the passage and answer below questions :<br><br>To end both mass poverty and political uncertainty, the newly liberated nations required economic development. Rapid economic growth was required not only to raise living standards, but also to sustain a spirit of national solidarity. Such was the broadly accepted consensus, which, however, admitted of variations in policies adopted or rejected by post-colonial governments. Where communists were in charge, there was a push to nationalise industries and eliminate private sector production units. In agriculture, family farms were discouraged. Yet even in non-communist countries the state assumed a pre-dominant role in industrial production. Yet agriculture remained in private hands. Some countries left feudal systems of landholding intact; others gave ownership rights to tenants or sharecroppers. There were also variations on the question of international trade and capital flows. Some countries rigorously protected their own industries from external competition, erecting high tariff barriers. Others adopted a more flexible trade regime, selectively permitting foreign goods and capital into their territory. An important factor in the history of modern Asian nations is that of foreign policy. Countries governed by communist parties were allied with the Soviet Union, while other Asian countries allied with the united States. The latter were attracted by Western financial and technical aid. Yet other countries chose to strike out on a path of non-alignment, choosing not to closely identify with either the Russians or the Americans.<br><br>The newly liberated nations needed economic development for",
+      "options": [
+        "A broad political consensus",
+        "Governmental control",
+        "Rejecting some policies",
+        "National integration"
+      ]
+    },
+    {
+      "text": "Read the passage and answer below questions :<br><br>To end both mass poverty and political uncertainty, the newly liberated nations required economic development. Rapid economic growth was required not only to raise living standards, but also to sustain a spirit of national solidarity. Such was the broadly accepted consensus, which, however, admitted of variations in policies adopted or rejected by post-colonial governments. Where communists were in charge, there was a push to nationalise industries and eliminate private sector production units. In agriculture, family farms were discouraged. Yet even in non-communist countries the state assumed a pre-dominant role in industrial production. Yet agriculture remained in private hands. Some countries left feudal systems of landholding intact; others gave ownership rights to tenants or sharecroppers. There were also variations on the question of international trade and capital flows. Some countries rigorously protected their own industries from external competition, erecting high tariff barriers. Others adopted a more flexible trade regime, selectively permitting foreign goods and capital into their territory. An important factor in the history of modern Asian nations is that of foreign policy. Countries governed by communist parties were allied with the Soviet Union, while other Asian countries allied with the united States. The latter were attracted by Western financial and technical aid. Yet other countries chose to strike out on a path of non-alignment, choosing not to closely identify with either the Russians or the Americans.<br><br>In communist regimes, the aims of their core policy were to<br>(A) Eliminate the private sector<br>(B) Support family farms<br>(C) Accept different politico-economic initiatives<br>(D) Nationalise the industries<br>Choose the correct option given below",
+      "options": [
+        "(A) and (B)",
+        "(B) and (C)",
+        "(A) and (D)",
+        "(C) and (A)"
+      ]
+    },
+    {
+      "text": "Read the passage and answer below questions :<br><br>To end both mass poverty and political uncertainty, the newly liberated nations required economic development. Rapid economic growth was required not only to raise living standards, but also to sustain a spirit of national solidarity. Such was the broadly accepted consensus, which, however, admitted of variations in policies adopted or rejected by post-colonial governments. Where communists were in charge, there was a push to nationalise industries and eliminate private sector production units. In agriculture, family farms were discouraged. Yet even in non-communist countries the state assumed a pre-dominant role in industrial production. Yet agriculture remained in private hands. Some countries left feudal systems of landholding intact; others gave ownership rights to tenants or sharecroppers. There were also variations on the question of international trade and capital flows. Some countries rigorously protected their own industries from external competition, erecting high tariff barriers. Others adopted a more flexible trade regime, selectively permitting foreign goods and capital into their territory. An important factor in the history of modern Asian nations is that of foreign policy. Countries governed by communist parties were allied with the Soviet Union, while other Asian countries allied with the united States. The latter were attracted by Western financial and technical aid. Yet other countries chose to strike out on a path of non-alignment, choosing not to closely identify with either the Russians or the Americans.<br><br>The post-colonial governments preferred",
+      "options": [
+        "Political uncertainty",
+        "Broad policy consensus",
+        "International trade",
+        "Rigorous external competition"
+      ]
+    },
+    {
+      "text": "Read the passage and answer below questions :<br><br>To end both mass poverty and political uncertainty, the newly liberated nations required economic development. Rapid economic growth was required not only to raise living standards, but also to sustain a spirit of national solidarity. Such was the broadly accepted consensus, which, however, admitted of variations in policies adopted or rejected by post-colonial governments. Where communists were in charge, there was a push to nationalise industries and eliminate private sector production units. In agriculture, family farms were discouraged. Yet even in non-communist countries the state assumed a pre-dominant role in industrial production. Yet agriculture remained in private hands. Some countries left feudal systems of landholding intact; others gave ownership rights to tenants or sharecroppers. There were also variations on the question of international trade and capital flows. Some countries rigorously protected their own industries from external competition, erecting high tariff barriers. Others adopted a more flexible trade regime, selectively permitting foreign goods and capital into their territory. An important factor in the history of modern Asian nations is that of foreign policy. Countries governed by communist parties were allied with the Soviet Union, while other Asian countries allied with the united States. The latter were attracted by Western financial and technical aid. Yet other countries chose to strike out on a path of non-alignment, choosing not to closely identify with either the Russians or the Americans.<br><br>In the case of foreign policy, Asian nations were",
+      "options": [
+        "Divided",
+        "United",
+        "Neutral",
+        "Unclear"
+      ]
+    },
+    {
+      "text": "Read the passage and answer below questions :<br><br>To end both mass poverty and political uncertainty, the newly liberated nations required economic development. Rapid economic growth was required not only to raise living standards, but also to sustain a spirit of national solidarity. Such was the broadly accepted consensus, which, however, admitted of variations in policies adopted or rejected by post-colonial governments. Where communists were in charge, there was a push to nationalise industries and eliminate private sector production units. In agriculture, family farms were discouraged. Yet even in non-communist countries the state assumed a pre-dominant role in industrial production. Yet agriculture remained in private hands. Some countries left feudal systems of landholding intact; others gave ownership rights to tenants or sharecroppers. There were also variations on the question of international trade and capital flows. Some countries rigorously protected their own industries from external competition, erecting high tariff barriers. Others adopted a more flexible trade regime, selectively permitting foreign goods and capital into their territory. An important factor in the history of modern Asian nations is that of foreign policy. Countries governed by communist parties were allied with the Soviet Union, while other Asian countries allied with the united States. The latter were attracted by Western financial and technical aid. Yet other countries chose to strike out on a path of non-alignment, choosing not to closely identify with either the Russians or the Americans.<br><br>The passage attempts to analyse in respect of newly liberated countries",
+      "options": [
+        "Their post-colonial politico-economic policies",
+        "The need for protectionism in the global market",
+        "The importance of non-alignment",
+        "The benefits of Western capital"
+      ]
+    },
+    {
+      "text": "A random variable X has probability mass function \\(P(X=k)=c(k+1)3^{-k}\\) for \\(k=0,1,2,\\ldots\\), and zero mass elsewhere, where c is the normalizing constant. What is \\(P(X\\le2)\\)?",
+      "options": [
+        "\\(\\dfrac{26}{27}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{7}{9}\\)",
+        "\\(\\dfrac{8}{9}\\)"
+      ]
+    },
+    {
+      "text": "Bernoulli random variables X and Y have \\(P(X=1)=\\dfrac{1}{3}\\) and \\(P(Y=1)=\\dfrac{2}{3}\\). Their joint distribution is otherwise unrestricted. What is the largest attainable correlation, together with \\(P(X=1\\mid Y=1)\\) at that maximum?",
+      "options": [
+        "\\((1,1)\\)",
+        "\\((\\dfrac{1}{2},\\dfrac{1}{2})\\)",
+        "\\((\\dfrac{1}{2},1)\\)",
+        "\\((\\dfrac{2}{3},\\dfrac{1}{3})\\)"
+      ]
+    },
+    {
+      "text": "X has exponential density \\(2e^{-2x}\\) for \\(x>0\\), and zero density otherwise; 2 is the rate. Which expression equals \\(E(X\\mid1\\lt X\\lt2)\\)?",
+      "options": [
+        "\\(\\dfrac{3}{2}-\\dfrac{1}{(e^{2}-1)}\\)",
+        "\\(\\dfrac{3}{2}\\)",
+        "\\(\\dfrac{1}{2}-\\dfrac{1}{(e^{2}-1)}\\)",
+        "\\(\\dfrac{3}{2}-\\dfrac{2}{(e^{2}-1)}\\)"
+      ]
+    },
+    {
+      "text": "Two samples of sizes 5 and 9 come from normal populations with arbitrary means and the same positive variance. Observations within each sample are iid, and the two samples are independent. Let \\(S_{X}^{2}\\) and \\(S_{Y}^{2}\\) be sample variances with denominators 4 and 8, respectively. What are the distribution and expectation of \\(\\dfrac{S_{X}^{2}}{S_{Y}^{2}}\\)? The subscripts of an F distribution give numerator and denominator degrees of freedom in that order.",
+      "options": [
+        "\\(F_{5,9}\\), with expectation \\(\\dfrac{9}{7}\\)",
+        "\\(F_{8,4}\\), with expectation 2",
+        "\\(F_{4,8}\\), with expectation \\(\\dfrac{4}{3}\\)",
+        "\\(F_{4,8}\\), with expectation 2"
+      ]
+    },
+    {
+      "text": "X has density \\(e^{-x}\\) on \\(x>0\\), zero elsewhere. Define \\(Y=X+\\dfrac{1}{X}\\). For \\(y>2\\), put \\(d=\\sqrt{y^{2}-4}\\) and \\(r_{\\pm}=\\dfrac{(y\\pm d)}{2}\\). Which is the density of Y on \\(y>2\\)? Its density is zero on \\(y\\lt2\\); the value at the single endpoint is immaterial.",
+      "options": [
+        "\\(\\dfrac{(e^{-r_{+}}+e^{-r_{-}})}{d}\\)",
+        "\\(\\dfrac{(r_{+}e^{-r_{+}}+r_{-}e^{-r_{-}})}{d}\\)",
+        "\\(\\dfrac{(r_{+}e^{-r_{+}}-r_{-}e^{-r_{-}})}{d}\\)",
+        "\\(\\dfrac{r_{+}e^{-r_{+}}}{d}\\)"
+      ]
+    },
+    {
+      "text": "A team is selected uniformly from all unordered pairs of six distinct people: three engineers, two statisticians and one designer. Given that the designer is selected, what is the probability that the other selected person is a statistician?",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{2}{5}\\)"
+      ]
+    },
+    {
+      "text": "For a real-valued random variable X, its characteristic function satisfies \\(\\phi_{X}(\\pi)=i\\). No moment assumptions are imposed. Define \\(L_{+}=\\{\\dfrac{1}{2}+2k:k\\in\\mathbb{Z}\\}\\) and \\(L_{-}=\\{\\dfrac{3}{2}+2k:k\\in\\mathbb{Z}\\}\\). Which ordered pair \\((P(X\\in L_{+}),P(X\\in L_{-}))\\) is forced?",
+      "options": [
+        "\\((0,1)\\)",
+        "\\((\\dfrac{1}{2},\\dfrac{1}{2})\\)",
+        "\\((1,0)\\)",
+        "\\((0,0)\\)"
+      ]
+    },
+    {
+      "text": "For each integer \\(n\\ge2\\), Xn equals \\((-1)^{n} n\\) with probability \\(\\dfrac{1}{n}\\) and equals zero otherwise. The variables are defined on one probability space, but no particular dependence across n is assumed. Which statement follows from these marginal distributions alone?",
+      "options": [
+        "Xn converges to zero in probability, while its expectations alternate between 1 and -1 and have no limit.",
+        "Xn converges to 1 in probability, and its expectations converge to 1.",
+        "Xn cannot converge to zero in probability because its nonzero magnitude increases.",
+        "Xn converges to zero in mean absolute error, and its expectations converge to zero."
+      ]
+    },
+    {
+      "text": "Let \\(Z_{1},Z_{2},\\ldots\\) be iid normal with mean 2 and variance 4. You may use \\(E[(Z_{i}-2)^{4}]=48\\). What is the limiting distribution of \\[\\displaystyle n^{-\\frac{1}{2}}\\sum_{i=1}^{n}\\{(Z_{i}-2)^{2}-4\\}\\]? In the options, N(m,v) denotes a normal law with mean m and variance v.",
+      "options": [
+        "N(0,16)",
+        "N(0,48)",
+        "N(0,8)",
+        "N(0,32)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},\\ldots\\) be iid with density \\(f(x)=\\dfrac{e^{-|x|}}{2}\\) on the real line. Define \\[\\displaystyle R_{n}=\\dfrac{\\displaystyle \\sum_{i=1}^{n}\\max(X_{i},0)}{\\displaystyle \\sum_{i=1}^{n}|X_{i}|}\\]; its denominator is positive almost surely. Which conclusion is correct?",
+      "options": [
+        "Rn converges to \\(\\dfrac{1}{2}\\) in probability, but almost-sure convergence to \\(\\dfrac{1}{2}\\) is not guaranteed under these assumptions.",
+        "Rn converges to \\(\\dfrac{1}{2}\\) almost surely, and consequently also in probability.",
+        "Rn converges to zero almost surely.",
+        "Rn converges to 1 almost surely."
+      ]
+    },
+    {
+      "text": "A bounded nondecreasing real function is defined on [0,1]. Which description of its discontinuities in (0,1) is correct?",
+      "options": [
+        "There can be only finitely many discontinuities.",
+        "The discontinuity set can be uncountable.",
+        "The discontinuity set is at most countable and can nevertheless be dense in (0,1).",
+        "Every discontinuity must be an isolated point of the discontinuity set."
+      ]
+    },
+    {
+      "text": "Consider the improper integral \\[\\displaystyle I=\\int_{0}^{\\infty} \\sin(\\log x)\\{x[1+(\\log x)^{2}]\\}^{-1}\\,dx\\], where log is the natural logarithm. Convergence is required separately at zero and infinity, not merely as a principal value. Which classification is correct?",
+      "options": [
+        "I converges absolutely and equals zero.",
+        "I converges conditionally and equals zero.",
+        "I diverges at at least one endpoint.",
+        "I converges absolutely and equals pi."
+      ]
+    },
+    {
+      "text": "For \\(|x|\\lt1\\), define the power series \\[\\displaystyle F(x)=\\sum_{n=1}^{\\infty}\\dfrac{x^{n}}{[n(n+1)]}\\]. What is \\(F''(\\dfrac{1}{2})\\)? All logarithms are natural.",
+      "options": [
+        "\\(8-16\\log2\\)",
+        "\\(12-8\\log2\\)",
+        "\\(4-16\\log2\\)",
+        "\\(12-16\\log2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(D=\\{(x,y,z):x^{2}+y^{2}\\le4,\\ 0\\le z\\le4-x^{2}-y^{2}\\}\\). Evaluate the first z-moment \\(\\displaystyle \\iiint_{D} z\\,dx\\,dy\\,dz\\). In cylindrical coordinates the bounds are \\(0\\le r\\le2\\), \\(0\\le\\theta\\le2\\pi\\), \\(0\\le z\\le4-r^{2}\\).",
+      "options": [
+        "\\(16\\pi\\)",
+        "\\(\\dfrac{32\\pi}{3}\\)",
+        "\\(\\dfrac{64\\pi}{3}\\)",
+        "\\(8\\pi\\)"
+      ]
+    },
+    {
+      "text": "Maximize \\(f(x,y)=2x+y-x^{2}-y^{2}\\) over \\(x\\ge0\\), \\(y\\ge0\\), \\(x+y\\le1\\). Which pair gives a maximizing point and the maximum value?",
+      "options": [
+        "\\((1,\\dfrac{1}{2})\\), with value \\(\\dfrac{5}{4}\\)",
+        "\\((1,0)\\), with value 1",
+        "\\((\\dfrac{3}{4},\\dfrac{1}{4})\\), with value \\(\\dfrac{9}{8}\\)",
+        "\\((\\dfrac{1}{2},\\dfrac{1}{2})\\), with value 1"
+      ]
+    },
+    {
+      "text": "In Euclidean \\(\\mathbb{R}^{4}\\), let \\(U=\\operatorname{span}\\{(1,1,0,0)^{\\top},(1,0,1,0)^{\\top}\\}\\). What is the squared distance of \\(x=(0,1,1,2)^{\\top}\\) from U? The two displayed spanning vectors are not orthogonal.",
+      "options": [
+        "\\(\\dfrac{16}{3}\\)",
+        "5",
+        "4",
+        "\\(\\dfrac{14}{3}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(u\\ne0\\) be a real five-dimensional column vector and \\(H=I_{5}-\\dfrac{2uu^{\\top}}{(u^{\\top} u)}\\). What are the rank, trace and determinant of this Householder reflection, in that order?",
+      "options": [
+        "\\((4,4,0)\\)",
+        "\\((5,3,-1)\\)",
+        "\\((1,-1,-1)\\)",
+        "\\((5,5,1)\\)"
+      ]
+    },
+    {
+      "text": "Consider the symmetric matrices \\(A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}\\) and \\(B=\\begin{pmatrix}2&-1\\\\-1&2\\end{pmatrix}\\). Which classification is correct? Positive definiteness refers to quadratic forms, not to the signs of individual entries.",
+      "options": [
+        "Both A and B are positive definite.",
+        "A is positive semidefinite and B is indefinite.",
+        "Both A and B are indefinite.",
+        "A is indefinite and B is positive definite."
+      ]
+    },
+    {
+      "text": "Let \\(A=\\operatorname{diag}(2,2,5)\\) and \\(B=\\begin{pmatrix}a&b&c\\\\b&d&e\\\\c&e&f\\end{pmatrix}\\), with all six parameters real. Which statement correctly characterizes simultaneous orthogonal diagonalization and the role of the standard coordinate basis?",
+      "options": [
+        "A and B are simultaneously orthogonally diagonalizable exactly when c=e=0; the standard coordinate basis need not be a common eigenbasis because b may be nonzero.",
+        "Simultaneous orthogonal diagonalization requires b=c=e=0.",
+        "The condition c=e=0 is necessary and sufficient, and it always makes the standard coordinate basis a common eigenbasis.",
+        "The condition c=0 alone is necessary and sufficient, regardless of e."
+      ]
+    },
+    {
+      "text": "A statistical quadratic form is \\(q(\\theta)=\\theta_{1}^{2}+\\theta_{2}^{2}-\\theta_{3}^{2}\\). Reparameterize by \\(\\theta=(\\eta_{1}+\\eta_{3},\\eta_{2},\\eta_{3})^{\\top}\\), an invertible linear map. An exact constraint \\(\\theta_{1}+\\theta_{2}=0\\) is translated to \\(\\eta_{1}+\\eta_{2}+\\eta_{3}=0\\). What are the inertias of the unrestricted form in eta coordinates and of its restriction to this two-dimensional constraint plane? Inertia is ordered as positive, negative, zero eigenvalue counts, using independent coordinates on each space.",
+      "options": [
+        "\\((2,1,0)\\) and \\((2,0,0)\\)",
+        "\\((1,2,0)\\) and \\((1,1,0)\\)",
+        "\\((2,1,0)\\) and \\((1,1,0)\\)",
+        "\\((2,1,0)\\) and \\((1,0,1)\\)"
+      ]
+    },
+    {
+      "text": "A fixed ordered population has \\(N=kn\\) values \\(y_{i}=a+bi\\), \\(i=1,\\ldots,N\\), where \\(k,n\\ge2\\) are integers and \\(b\\ne0\\). Choose R uniformly from \\(1,\\ldots,k\\), then sample positions \\(R,R+k,\\ldots,R+(n-1)k\\). Which statement gives the design unbiasedness and exact variance of the systematic sample mean?",
+      "options": [
+        "It is unbiased, with variance \\(\\dfrac{b^{2}(N^{2}-1)}{(12n)}\\).",
+        "It is unbiased, with variance \\(\\dfrac{b^{2}(k^{2}-1)}{12}\\).",
+        "It is biased, with variance \\(\\dfrac{b^{2}(k^{2}-1)}{12}\\).",
+        "It is unbiased, with variance \\(\\dfrac{b^{2}(k-1)}{12}\\)."
+      ]
+    },
+    {
+      "text": "A finite population has two strata of sizes 20 and 80. The first is completely enumerated. An SRSWOR of 16 units is drawn from the second, whose finite-population variance is \\[\\displaystyle S_{2}^{2}=\\sum_{i\\in U_{2}}\\dfrac{(y_{i}-\\bar{Y}_{2})^{2}}{79}=25\\], where U2 denotes the second stratum. What is the design variance of the population-weighted stratified mean?",
+      "options": [
+        "1",
+        "\\(\\dfrac{5}{4}\\)",
+        "\\(\\dfrac{16}{25}\\)",
+        "\\(\\dfrac{4}{5}\\)"
+      ]
+    },
+    {
+      "text": "For a planning population, known positive size measures are \\((1,4,9)\\), and the signed study values are \\((1,-2,3)\\), so their absolute values are the square roots of the sizes. Make m independent with-replacement draws with positive probabilities \\(p_{i}\\), and estimate the total by \\[\\displaystyle m^{-1}\\sum_{r=1}^{m}\\dfrac{y_{I_{r}}}{p_{I_{r}}}\\]. Which probability vector minimizes its design variance, and what is that minimum?",
+      "options": [
+        "\\((\\dfrac{1}{14},\\dfrac{4}{14},\\dfrac{9}{14})\\), with variance \\(\\dfrac{38}{m}\\)",
+        "\\((\\dfrac{1}{3},\\dfrac{1}{3},\\dfrac{1}{3})\\), with variance \\(\\dfrac{38}{m}\\)",
+        "\\((\\dfrac{1}{6},\\dfrac{1}{3},\\dfrac{1}{2})\\), with variance \\(\\dfrac{32}{m}\\)",
+        "\\((\\dfrac{1}{6},\\dfrac{1}{3},\\dfrac{1}{2})\\), with variance zero"
+      ]
+    },
+    {
+      "text": "A nested two-phase survey uses a continuous allocation approximation with \\(0\\lt n_{2}\\le n_{1}\\). After omitting an allocation-independent finite-population term, its first-order variance is \\(V=\\dfrac{9}{n_{2}}+\\dfrac{16}{n_{1}}\\). Phase one costs 1 per unit; phase two costs an additional 4 per subsampled unit. There is no overhead, and \\(n_{1}+4n_{2}=240\\). Which pair gives the minimizing \\((n_{1},n_{2})\\) and the minimum of this stated approximate V? Ignore integer rounding and population-size ceilings.",
+      "options": [
+        "\\((96,36)\\), with \\(V=\\dfrac{5}{12}\\)",
+        "\\((120,30)\\), with \\(V=\\dfrac{13}{30}\\)",
+        "\\((80,40)\\), with \\(V=\\dfrac{17}{40}\\)",
+        "\\((48,48)\\), with \\(V=\\dfrac{25}{48}\\)"
+      ]
+    },
+    {
+      "text": "The complete design distribution of an ordered estimator To is as follows. Ordered outcomes o11 and o12 lead to the same unordered set s1; o21 and o22 lead to another set s2. Their probabilities are \\(\\dfrac{1}{4},\\dfrac{1}{12},\\dfrac{1}{6},\\dfrac{1}{2}\\), and their To values are \\(0,8,4,0\\), respectively. Let \\(T_{u}=E(T_{o}\\mid S)\\), using the actual design probabilities. What is \\((\\operatorname{Var}(T_{u}),\\operatorname{Var}(T_{o})-\\operatorname{Var}(T_{u}))\\)?",
+      "options": [
+        "\\((\\dfrac{2}{9},6)\\)",
+        "\\((\\dfrac{1}{4},6)\\)",
+        "\\((\\dfrac{2}{9},\\dfrac{56}{9})\\)",
+        "\\((6,\\dfrac{2}{9})\\)"
+      ]
+    },
+    {
+      "text": "Two treatments and two blocks have observed replication counts \\(N=\\begin{pmatrix}2&1\\\\1&3\\end{pmatrix}\\), with rows indexing treatments and columns indexing blocks. Define observation vectors c and d by repeating treatment coefficients (1,-1) and block coefficients (1,-1), respectively, for every observed experimental unit. With equal observation weights, what is \\(c^{\\top} d\\), and are these two coded contrast vectors orthogonal?",
+      "options": [
+        "0; they are orthogonal.",
+        "1; they are not orthogonal.",
+        "3; they are not orthogonal.",
+        "-3; they are not orthogonal."
+      ]
+    },
+    {
+      "text": "A balanced \\(2^{3}\\) factorial has two independent observations per treatment combination. In the order \\((1),a,b,ab,c,ac,bc,abc\\), its cell means are \\(7,15,9,9,15,3,9,13\\). Factors have codes -1 and +1, and an interaction column is the product of its factor codes. For an interaction column D define \\[\\displaystyle C_{D}=\\sum_{j=1}^{8} D_{j}\\bar{y}_{j}\\] and \\(SS_{D}=\\dfrac{2C_{D}^{2}}{8}\\). What is \\(SS_{AB}+SS_{AC}+SS_{BC}\\), excluding the three-factor interaction?",
+      "options": [
+        "48",
+        "240",
+        "384",
+        "96"
+      ]
+    },
+    {
+      "text": "Design I uses four treatments and all six unordered treatment pairs as blocks of size 2, one observation per treatment in a block. It is a BIBD with r=3 and pair concurrence 1. Design II uses three complete blocks of the same four treatments. Thus both use 12 experimental units. Under their respective additive fixed-block models, independent plot errors have the same variance \\(\\sigma^{2}\\). What is the variance of an intra-block BLUE of a treatment difference under I divided by that of the corresponding BLUE under II?",
+      "options": [
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{3}{2}\\)",
+        "1",
+        "3"
+      ]
+    },
+    {
+      "text": "In a random-block experiment, blocks contain treatment labels (A,A), (A,B), and (B), respectively. The model is \\(Y_{bj}=\\mu_{t(bj)}+U_{b}+\\varepsilon_{bj}\\), with independent \\(U_{b}\\sim N(0,1)\\) and independent \\(\\varepsilon_{bj}\\sim N(0,1)\\), all mutually independent; 1 denotes variance. The observed block totals are (6,6,1). Using ONLY these three totals, fit the full-rank two-mean model by GLS with its known block-total covariance. What are the estimate of \\(\\mu_{A}-\\mu_{B}\\) and its variance?",
+      "options": [
+        "\\((2,\\dfrac{7}{2})\\)",
+        "\\((3,3)\\)",
+        "\\((\\dfrac{36}{19},\\dfrac{66}{19})\\)",
+        "\\((\\dfrac{36}{19},\\dfrac{33}{19})\\)"
+      ]
+    },
+    {
+      "text": "A fixed-effects two-way normal ANOVA has two levels of each factor and three independent observations per cell, with iid errors of variance \\(\\sigma^{2}\\). The cell-mean matrix is \\(\\begin{pmatrix}2&6\\\\6&2\\end{pmatrix}\\), and the full-model within-cell residual SS is 16. Which statement about the observed interaction F-statistic and equality of marginal means is correct?",
+      "options": [
+        "The interaction F-statistic is 24; equal marginal means do not imply absence of interaction.",
+        "The interaction F-statistic is zero because both pairs of marginal means are equal.",
+        "The interaction F-statistic is 12; equal marginal means imply absence of interaction.",
+        "The interaction F-statistic is 24, but the equal marginal means establish that the fitted interaction is zero."
+      ]
+    },
+    {
+      "text": "A binomial observation K has 4 trials and success probability restricted to \\(p\\in\\{\\dfrac{1}{10},\\dfrac{1}{5},\\dfrac{4}{5}\\}\\). The observed count is K=2. What is the complete set of maximum likelihood estimates, retaining every likelihood tie?",
+      "options": [
+        "\\(\\{\\dfrac{1}{5},\\dfrac{4}{5}\\}\\)",
+        "\\(\\{\\dfrac{1}{2}\\}\\)",
+        "\\(\\{\\dfrac{1}{5}\\}\\)",
+        "\\(\\{\\dfrac{4}{5}\\}\\)"
+      ]
+    },
+    {
+      "text": "An iid sample follows the Laplace location-scale density \\(f(x;\\mu,b)=(2b)^{-1}\\exp(-\\dfrac{|x-\\mu|}{b})\\), on the real line, with \\(\\mu\\in\\mathbb{R}\\) and \\(b>0\\). Its mean is mu and its variance is \\(2b^{2}\\). The sample raw moments using denominator n are \\(m_{1}=-1\\) and \\(m_{2}=9\\). What is the method-of-moments estimate of \\((\\mu,b)\\) from these two moments?",
+      "options": [
+        "\\((-1,\\sqrt{8})\\)",
+        "\\((-1,4)\\)",
+        "\\((-1,2)\\)",
+        "\\((-1,\\dfrac{3}{\\sqrt{2}})\\)"
+      ]
+    },
+    {
+      "text": "Three iid observations take values 0,1,2 with probabilities \\(\\dfrac{1}{Z},\\dfrac{\\theta}{Z},\\dfrac{\\theta^{3}}{Z}\\), respectively, where \\(Z=1+\\theta+\\theta^{3}\\) and \\(\\theta>0\\). Let N1 and N2 count the 1s and 2s. Compare ordered samples \\(x=(0,2,2)\\) and \\(y=(1,1,2)\\), and write Lx and Ly for their likelihoods. Which statement is correct?",
+      "options": [
+        "The raw sum of the observations is minimal sufficient, and Lx/Ly=1.",
+        "N1+3N2 is minimal sufficient, and Lx/Ly=theta.",
+        "The pair (N1,N2) is minimal sufficient, rather than a strictly coarser statistic, and Lx/Ly=theta.",
+        "N1+N2 is minimal sufficient, and Lx/Ly=1/theta."
+      ]
+    },
+    {
+      "text": "Let \\(T\\sim\\operatorname{Binomial}(2,p)\\), where the parameter is restricted to the OPEN interval \\(\\dfrac{1}{3}\\lt p\\lt\\dfrac{2}{3}\\). A real function g satisfies \\(E_{p}[g(T)]=0\\) for every p in this interval. Which vector \\((g(0),g(1),g(2))\\) can satisfy that condition?",
+      "options": [
+        "\\((1,-1,1)\\)",
+        "\\((-2,1,0)\\)",
+        "\\((0,1,-1)\\)",
+        "\\((0,0,0)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},X_{3}\\) be iid normal with known mean zero and unknown variance \\(\\sigma^{2}>0\\), and put \\(S=X_{1}^{2}+X_{2}^{2}+X_{3}^{2}\\). What is \\(P(X_{1}^{2}>\\dfrac{S}{4}\\mid S>9)\\)? The conditioning event has positive probability for every allowed variance.",
+      "options": [
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{3}{4}\\)",
+        "A value that necessarily varies with sigma-squared"
+      ]
+    },
+    {
+      "text": "Six iid normal observations have arbitrary unknown mean and unknown variance \\(\\sigma^{2}>0\\). Their residual sum of squares is \\(\\displaystyle \\sum_{i}(X_{i}-\\bar{X})^{2}=10\\). Define precision \\(\\tau=\\dfrac{1}{\\sigma^{2}}\\). Supplied lower-tail chi-square quantiles are \\(q_{5,0.025}=0.831\\) and \\(q_{5,0.975}=12.833\\). Which is the equal-tailed 95% confidence interval for tau, using these rounded quantiles?",
+      "options": [
+        "\\((\\dfrac{10}{12.833},\\dfrac{10}{0.831})\\)",
+        "\\((0.0831,1.2833)\\)",
+        "\\((\\dfrac{0.831}{12},\\dfrac{12.833}{12})\\)",
+        "\\((0.1662,2.5666)\\)"
+      ]
+    },
+    {
+      "text": "One hundred independent Bernoulli(p) trials produce 60 successes. Use the large-sample delta-method Wald interval for \\(\\eta=\\log[\\dfrac{p}{(1-p)}]\\), with its variance estimated at \\(\\hat{p}=0.6\\). The parameter is interior to (0,1); this is not an exact interval. Given \\(\\log(1.5)=0.4055\\) and \\(z_{0.975}=1.96\\), which expression gives the approximate 95% interval? The notation \\(c\\pm h\\) denotes its two endpoints.",
+      "options": [
+        "\\(0.4055\\pm\\dfrac{1.96}{\\sqrt{24}}\\)",
+        "\\(0.6\\pm1.96\\sqrt{\\dfrac{0.24}{100}}\\)",
+        "\\(0.4055\\pm\\dfrac{1.96\\sqrt{24}}{100}\\)",
+        "\\(0.4055\\pm\\dfrac{1.96}{\\sqrt{100}}\\)"
+      ]
+    },
+    {
+      "text": "For three iid Uniform(0,1) observations, define spacings \\(D_{0}=U_{(1)}\\), \\(D_{1}=U_{(2)}-U_{(1)}\\), \\(D_{2}=U_{(3)}-U_{(2)}\\), and \\(D_{3}=1-U_{(3)}\\). Let \\(S=D_{0}+D_{2}\\). Which pair gives its distribution and \\(E(\\dfrac{1}{S})\\)? Beta(a,b) has density proportional to \\(s^{a-1}(1-s)^{b-1}\\) on (0,1).",
+      "options": [
+        "Beta(1,3), with infinite reciprocal expectation",
+        "Beta(2,2), with reciprocal expectation 2",
+        "Beta(2,1), with reciprocal expectation 2",
+        "Beta(2,2), with reciprocal expectation 3"
+      ]
+    },
+    {
+      "text": "Let \\(X_{(3)}\\) be the third order statistic of eight iid observations from a continuous CDF F, and let \\(F_{8}\\) be their empirical CDF defined with indicators of \\(X_{i}\\le x\\). Which describes \\(F_{8}(X_{(3)})\\) and \\(F(X_{(3)})\\), respectively? Beta(a,b) uses density proportional to \\(u^{a-1}(1-u)^{b-1}\\) on (0,1).",
+      "options": [
+        "Both are the constant \\(\\dfrac{3}{8}\\) almost surely.",
+        "The first has Beta(3,6) distribution and the second is the constant \\(\\dfrac{3}{8}\\).",
+        "The first is the constant \\(\\dfrac{3}{9}\\) and the second has Beta(3,6) distribution.",
+        "The first is the constant \\(\\dfrac{3}{8}\\) almost surely and the second has Beta(3,6) distribution."
+      ]
+    },
+    {
+      "text": "An iid sample has odd size n and a continuous distribution with unique median m. Its density is continuous and positive near m, with \\(f(m)=\\dfrac{1}{4}\\). For the central sample median Mn, what is the leading large-sample variance, equivalently the variance of the limiting normal law for \\(\\sqrt{n}(M_{n}-m)\\) divided by n?",
+      "options": [
+        "\\(\\dfrac{1}{n}\\)",
+        "\\(\\dfrac{16}{n}\\)",
+        "\\(\\dfrac{4}{n}\\)",
+        "\\(\\dfrac{1}{(4n)}\\)"
+      ]
+    },
+    {
+      "text": "One scalar observation has density \\(f_{0}(x)=(2\\pi)^{-\\frac{1}{2}}e^{-\\frac{x^{2}}{2}}\\) under H0 and \\(f_{1}(x)=\\dfrac{e^{-|x|}}{2}\\) under H1, both on the real line. Rank the possible observed values 0,1,2,3 from strongest to weakest evidence for H1 using \\(\\dfrac{f_{1}}{f_{0}}\\), retaining any exact ties.",
+      "options": [
+        "3, then 2, then 1, then 0",
+        "1, then a tie between 0 and 2, then 3",
+        "0, then 1, then 2, then 3",
+        "3, then a tie between 0 and 2, then 1"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{4}\\) be iid exponential with rate \\(\\lambda>0\\), density \\(\\lambda e^{-\\lambda x}\\) on \\(x>0\\). Test \\(H_{0}:\\lambda\\ge2\\) against \\(H_{1}:\\lambda\\lt2\\) at level 0.05. If G has Gamma(shape 4, rate 1) distribution, its supplied lower-tail 0.95 quantile is 7.7537. Which rejection rule is the UMP rule using this rounded quantile?",
+      "options": [
+        "Reject when the sum of the four observations exceeds 3.87685.",
+        "Reject when the sum exceeds 7.7537.",
+        "Reject when the sum exceeds 15.5074.",
+        "Reject when the sum exceeds 1.938425."
+      ]
+    },
+    {
+      "text": "Let \\(K\\sim\\operatorname{Binomial}(3,p)\\). For \\(H_{0}:p\\le\\dfrac{1}{2}\\) versus \\(H_{1}:p>\\dfrac{1}{2}\\), an unrandomized rule rejects only at K=3. A second rule also rejects at K=2 with probability gamma, independently of K given that count, and never rejects at K=0 or 1. What are the size of the first rule and the gamma making the second rule have exact size \\(\\dfrac{1}{5}\\) over the composite null?",
+      "options": [
+        "\\((\\dfrac{1}{8},\\dfrac{1}{2})\\)",
+        "\\((\\dfrac{1}{4},\\dfrac{1}{5})\\)",
+        "\\((\\dfrac{1}{8},\\dfrac{1}{5})\\)",
+        "\\((\\dfrac{1}{5},\\dfrac{1}{5})\\)"
+      ]
+    },
+    {
+      "text": "A single vector \\(Y\\sim N_{3}(\\mu,\\Sigma)\\) has KNOWN covariance \\(\\Sigma=\\operatorname{diag}(1,4,1)\\). Test \\(H_{0}:\\mu_{1}=\\mu_{2}=\\mu_{3}\\) against unrestricted mu. For observed \\(y=(2,0,-2)^{\\top}\\), what are the value and exact null law of the likelihood-ratio statistic \\(-2\\log\\Lambda\\), where Lambda is the restricted-to-unrestricted maximized likelihood ratio?",
+      "options": [
+        "8, with chi-square(3) law",
+        "8, with chi-square(2) law",
+        "2, with chi-square(2) law",
+        "8, with chi-square(1) law"
+      ]
+    },
+    {
+      "text": "Two independent multinomial samples each have fixed size 50 and use the same three categories. Their observed counts are (30,15,5) and (20,15,15). Under the homogeneity null the category-probability vectors are identical, with no additional constraints; probabilities are fitted from pooled counts. What are Pearson's statistic and its usual asymptotic null law? All fitted expected counts are at least 10.",
+      "options": [
+        "7, with chi-square(3) law",
+        "3.5, with chi-square(2) law",
+        "5, with chi-square(2) law",
+        "7, with chi-square(2) law"
+      ]
+    },
+    {
+      "text": "Five independent paired differences have distinct, nonzero absolute values. Their positive signed-rank sum is Wplus=11, using ranks 1 through 5. Under the null, differences are iid continuous and symmetric about zero. Which pair gives the positive signed-rank sum after reversing every sign and the exact null probability \\(P_{0}(W^{+}\\ge11)\\)?",
+      "options": [
+        "\\((4,\\dfrac{5}{32})\\)",
+        "\\((4,\\dfrac{7}{32})\\)",
+        "\\((11,\\dfrac{7}{32})\\)",
+        "\\((5,\\dfrac{1}{4})\\)"
+      ]
+    },
+    {
+      "text": "Independent samples come from \\(X\\sim\\operatorname{Uniform}(0,1)\\) and \\(Y\\sim\\operatorname{Uniform}(\\delta,1+\\delta)\\), where \\(0\\le\\delta\\le1\\). A Mann-Whitney-based confidence procedure for \\(\\theta=P(X\\lt Y)\\) has returned the interval \\([\\dfrac{17}{25},\\dfrac{7}{8}]\\). Within this stated shift family, what interval for delta is obtained by monotonically inverting the relationship between theta and delta? No assertion about a particular finite-sample confidence calibration is required.",
+      "options": [
+        "\\([\\dfrac{1}{5},\\dfrac{1}{2}]\\)",
+        "\\([\\dfrac{17}{25},\\dfrac{7}{8}]\\)",
+        "\\([\\dfrac{9}{25},\\dfrac{3}{4}]\\)",
+        "\\([\\dfrac{1}{2},\\dfrac{4}{5}]\\)"
+      ]
+    },
+    {
+      "text": "A two-sample scale-rank statistic assigns positional scores (1,2,3,3,2,1) to six ascending pooled positions. When observations tie, EACH tied observation receives the arithmetic mean of the positional SCORES across its occupied positions, not the score evaluated at its average rank. The pooled values are (0,1,1,1,2,3), and sample A consists of one of the observations equal to 1 and the observation equal to 3. What is A's score sum?",
+      "options": [
+        "4",
+        "3",
+        "\\(\\dfrac{11}{3}\\)",
+        "\\(\\dfrac{8}{3}\\)"
+      ]
+    },
+    {
+      "text": "An SPRT for iid Bernoulli observations compares \\(H_{0}:p=\\dfrac{1}{4}\\) with \\(H_{1}:p=\\dfrac{3}{4}\\). Use \\(\\Lambda_{n}=\\dfrac{L_{1}}{L_{0}}\\), starting at 1; accept H0 when \\(\\Lambda_{n}\\le\\dfrac{1}{5}\\), reject H0 when \\(\\Lambda_{n}\\ge5\\), and otherwise continue. Let alpha and beta be its ACTUAL type-I and type-II errors. Which statement correctly gives non-asymptotic threshold inequalities and the actual errors, accounting for attainable terminal likelihood ratios?",
+      "options": [
+        "\\(\\alpha=\\dfrac{(1-\\beta)}{5}\\), \\(\\beta=\\dfrac{(1-\\alpha)}{5}\\), and both errors equal \\(\\dfrac{1}{6}\\).",
+        "Both errors equal \\(\\dfrac{1}{5}\\) because the nominal upper threshold is 5.",
+        "\\(\\alpha\\le\\dfrac{(1-\\beta)}{5}\\), \\(\\beta\\le\\dfrac{(1-\\alpha)}{5}\\), and both errors equal \\(\\dfrac{1}{10}\\).",
+        "\\(\\alpha\\ge\\dfrac{(1-\\beta)}{5}\\), \\(\\beta\\ge\\dfrac{(1-\\alpha)}{5}\\), and both errors equal \\(\\dfrac{1}{10}\\)."
+      ]
+    },
+    {
+      "text": "An SPRT accepts H0 at \\(\\Lambda=\\dfrac{L_{1}}{L_{0}}\\le\\dfrac{1}{6}\\) and rejects H0 at \\(\\Lambda\\ge8\\). Another implementation records the reciprocal \\(R=\\dfrac{L_{0}}{L_{1}}\\). At its current value R=\\(\\dfrac{1}{10}\\), which decision and reciprocal boundaries are correct?",
+      "options": [
+        "Accept H0; acceptance occurs when R is at most \\(\\dfrac{1}{6}\\).",
+        "Reject H0; the reciprocal rule rejects at R at most \\(\\dfrac{1}{8}\\) and accepts at R at least 6.",
+        "Continue; reciprocal boundaries have the same numerical values \\(\\dfrac{1}{6}\\) and 8 as the original boundaries.",
+        "Reject H0; the reciprocal rule rejects at R at most \\(\\dfrac{1}{6}\\) and accepts at R at least 8."
+      ]
+    },
+    {
+      "text": "In \\(y=X\\beta+\\varepsilon\\), the fixed full-rank design has columns \\((1,0,1,1)^{\\top}\\) and \\((0,1,1,-1)^{\\top}\\). Errors are jointly normal with mean zero and covariance \\(\\sigma^{2}I_{4}\\), \\(\\sigma^{2}>0\\). For observed \\(y=(2,1,0,1)^{\\top}\\), let H be the orthogonal projection onto the column space of X. Which statement about residual SS and the normal-model projection decomposition is correct?",
+      "options": [
+        "Residual SS is 6, and its ratio to sigma-squared is chi-square(2), independently of Hy.",
+        "Residual SS is 3, and its ratio to sigma-squared is chi-square(2), independently of Hy.",
+        "Residual SS is 3, but the residual vector and Hy are dependent under the stated normal model.",
+        "Residual SS is 1, and its ratio to sigma-squared is chi-square(2), independently of Hy."
+      ]
+    },
+    {
+      "text": "Consider fixed-design regression with \\(X=(1,0,0)^{\\top}\\), so \\(H=\\operatorname{diag}(1,0,0)\\). Errors are \\(\\varepsilon=(W,Z,\\dfrac{(Z^{2}-1)}{\\sqrt{2}})^{\\top}\\), where W and Z are independent N(0,1). Thus the error vector has mean zero and covariance \\(I_{3}\\), but is not jointly normal. For residuals \\(e=(I-H)\\varepsilon\\), which description of e2 and e3 is correct?",
+      "options": [
+        "Both have variance 1 and covariance zero, so they are independent.",
+        "Their variances are 1 and 2, and they are dependent.",
+        "Both have variance 1 and covariance zero, but they are dependent.",
+        "Both have variance 1 and covariance square-root of 2, and they are dependent."
+      ]
+    },
+    {
+      "text": "Two nested fixed-design normal regressions use the same 16 observations. The full model has rank 4 and adds exactly one coefficient to the reduced model. The usual full-model t-statistic for that coefficient being zero is -2.4. What is the partial F-statistic, and what is its exact null law under iid normal errors of common unknown variance?",
+      "options": [
+        "-2.4, with F(1,12) law",
+        "2.4, with F(1,12) law",
+        "5.76, with F(1,13) law",
+        "5.76, with F(1,12) law"
+      ]
+    },
+    {
+      "text": "Fit the through-origin least-squares regression of \\(y=(2,1)^{\\top}\\) on \\(x=(1,2)^{\\top}\\), with NO intercept. Define \\[\\displaystyle R_{c}^{2}=1-\\dfrac{SSE}{\\displaystyle \\sum_{i}(y_{i}-\\bar{y})^{2}}\\] and \\[\\displaystyle R_{u}^{2}=1-\\dfrac{SSE}{\\displaystyle \\sum_{i} y_{i}^{2}}\\], explicitly retaining these different centered and uncentered denominators. What is \\((R_{c}^{2},R_{u}^{2})\\)?",
+      "options": [
+        "\\((-\\dfrac{13}{5},\\dfrac{16}{25})\\)",
+        "\\((\\dfrac{16}{25},\\dfrac{16}{25})\\)",
+        "\\((-\\dfrac{3}{5},\\dfrac{16}{25})\\)",
+        "\\((-\\dfrac{13}{5},\\dfrac{9}{25})\\)"
+      ]
+    },
+    {
+      "text": "Two regression errors have covariance \\(\\sigma^{2}V\\), where \\(V=\\begin{pmatrix}4&2\\\\2&2\\end{pmatrix}\\) is known and positive definite. Which transformation, applied identically to the response and design rows, produces transformed errors with covariance \\(\\sigma^{2}I_{2}\\)? The options specify the resulting two error components.",
+      "options": [
+        "\\((\\dfrac{u_{1}}{2},\\dfrac{u_{2}}{\\sqrt{2}})^{\\top}\\)",
+        "\\((\\dfrac{u_{1}}{2},u_{2}-u_{1})^{\\top}\\)",
+        "\\((\\dfrac{u_{1}}{2},u_{2}-\\dfrac{u_{1}}{2})^{\\top}\\)",
+        "\\((u_{1},\\dfrac{u_{2}}{\\sqrt{2}})^{\\top}\\)"
+      ]
+    },
+    {
+      "text": "A full-rank regression supplies an unbiased estimate b of a two-component coefficient vector beta with known covariance \\(I_{2}\\). Independent stochastic information is \\(r=\\beta+v\\), with \\(E(v)=0\\) and \\(\\Omega=\\operatorname{Cov}(v)=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\). Both restriction rows are included; they are stochastic, not exact. For observed \\(b=(0,2)^{\\top}\\), \\(r=(3,1)^{\\top}\\), what is the mixed estimator minimizing \\((b-\\beta)^{\\top}(b-\\beta)+(r-\\beta)^{\\top}\\Omega^{-1}(r-\\beta)\\)?",
+      "options": [
+        "\\((\\dfrac{3}{2},\\dfrac{3}{2})^{\\top}\\)",
+        "\\((1,\\dfrac{5}{3})^{\\top}\\)",
+        "\\((3,1)^{\\top}\\)",
+        "\\((\\dfrac{5}{4},\\dfrac{5}{4})^{\\top}\\)"
+      ]
+    },
+    {
+      "text": "Across iid observations, the centered latent model is \\(Y=2X+u\\), but measured variables are \\(W=X+\\delta\\) and \\(Y^{*}=Y+\\eta\\). X and u are independent, with variances 4 and 1. The centered measurement-error pair (delta,eta) is independent of (X,u), has variances 1 and 2, and covariance 1; delta and eta are NOT independent of each other. All second moments exist. What is the probability limit of the OLS slope of measured Y-star on W with an intercept?",
+      "options": [
+        "\\(\\dfrac{8}{5}\\)",
+        "\\(\\dfrac{9}{5}\\)",
+        "2",
+        "\\(\\dfrac{9}{4}\\)"
+      ]
+    },
+    {
+      "text": "A centered structural equation is \\(Y=\\beta_{1}X_{1}+\\beta_{2}X_{2}+u\\). Three excluded instruments Z have \\(E(ZZ^{\\top})=I_{3}\\), \\(E(Zu)=0\\), and \\(E[Z(X_{1},X_{2})]=\\begin{pmatrix}1&0\\\\0&0\\\\2&0\\end{pmatrix}\\), while \\(E(ZY)=(4,0,8)^{\\top}\\). These moment restrictions are the ONLY identifying information. Compare beta=(4,0) and beta=(4,3), and the structural linear response at the regressor setting (0,1). Which statement is correct?",
+      "options": [
+        "Both coefficient vectors satisfy every stated IV moment; the linear response at (0,1) is not identified, despite having three instruments.",
+        "Only beta=(4,0) satisfies the moments, since the number of instruments exceeds the number of regressors.",
+        "Only beta=(4,3) satisfies the moments, and the response at (0,1) is identified as 3.",
+        "Neither coefficient vector satisfies the moments because the middle moment is zero."
+      ]
+    },
+    {
+      "text": "Let \\(Z=\\begin{pmatrix}1&0\\\\0&1\\\\0&0\\end{pmatrix}\\), \\(x=(1,1,1)^{\\top}\\), and \\(y=(1,-1,2)^{\\top}\\). In this no-intercept IV regression, \\(P_{Z}=Z(Z^{\\top} Z)^{-1}Z^{\\top}\\), the first-stage fitted regressor is \\(\\hat{x}=P_{Z}x\\), and its nonzero rank makes the scalar 2SLS coefficient well defined. With structural residual \\(r=y-x\\hat{\\beta}_{2SLS}\\), what is \\((\\hat{\\beta}_{2SLS},P_{Z}r)\\)?",
+      "options": [
+        "\\((\\dfrac{2}{3},(\\dfrac{1}{3},-\\dfrac{5}{3},0)^{\\top})\\)",
+        "\\((0,(0,0,0)^{\\top})\\)",
+        "\\((1,(0,-2,0)^{\\top})\\)",
+        "\\((0,(1,-1,0)^{\\top})\\)"
+      ]
+    },
+    {
+      "text": "A logistic regression with a dummy \\(d\\in\\{0,1\\}\\) and continuous predictor x specifies \\(\\log\\{\\dfrac{p(x,d)}{[1-p(x,d)]}\\}=\\log2+(\\log3)x+(\\log2)d-(\\log3)xd\\). What is \\((p(1,0),p(2,1))\\)? The interaction is part of the stated model.",
+      "options": [
+        "\\((\\dfrac{6}{7},\\dfrac{4}{5})\\)",
+        "\\((\\dfrac{6}{7},\\dfrac{36}{37})\\)",
+        "\\((\\dfrac{3}{4},\\dfrac{4}{5})\\)",
+        "\\((\\dfrac{6}{7},\\dfrac{2}{3})\\)"
+      ]
+    },
+    {
+      "text": "Fit a deterministic linear trend by ordinary least squares with an intercept to times \\(t=(-2,-1,0,1,2)\\) and observations \\(y=(3,2,5,6,9)\\). Let r be the detrended residual series. Next regress these five residuals through the origin on the same t values. What are the residual at t=1 and the slope of this second regression?",
+      "options": [
+        "\\((-\\dfrac{3}{5},0)\\)",
+        "\\((\\dfrac{3}{5},0)\\)",
+        "\\((-\\dfrac{3}{5},\\dfrac{8}{5})\\)",
+        "\\((0,0)\\)"
+      ]
+    },
+    {
+      "text": "A zero-mean weakly stationary process has autocovariance \\(\\gamma(h)=2(-1)^{h}+2^{-|h|}\\), \\(h\\in\\mathbb{Z}\\). This is a valid autocovariance: it can be generated by an independent random alternating component of variance 2 plus a stationary AR(1) component of variance 1 and coefficient \\(\\dfrac{1}{2}\\). For \\[\\displaystyle \\bar{X}_{n}=n^{-1}\\sum_{t=1}^{n}X_{t}\\], which statement is correct? Mean-square ergodicity here means \\(E(\\bar{X}_{n}^{2})\\to0\\).",
+      "options": [
+        "The process is not mean-square ergodic because the absolute autocovariances are not summable.",
+        "The variance of the average tends to 2, so the process is not mean-square ergodic.",
+        "The process is mean-square ergodic and \\(n\\operatorname{Var}(\\bar{X}_{n})\\to1\\).",
+        "The process is mean-square ergodic and \\(n\\operatorname{Var}(\\bar{X}_{n})\\to3\\)."
+      ]
+    },
+    {
+      "text": "A zero-mean causal AR(2) satisfies \\(X_{t}=(\\dfrac{2}{3})X_{t-1}-(\\dfrac{1}{9})X_{t-2}+\\varepsilon_{t}\\), with iid mean-zero innovations of variance 1. Its AR lag polynomial is \\((1-\\dfrac{z}{3})^{2}\\), whose repeated root 3 is outside the unit circle. In \\[\\displaystyle X_{t}=\\sum_{j=0}^{\\infty}\\psi_{j}\\varepsilon_{t-j}\\], what is the lag-four impulse-response coefficient \\(\\psi_{4}\\)?",
+      "options": [
+        "\\(\\dfrac{16}{81}\\)",
+        "\\(\\dfrac{5}{81}\\)",
+        "\\(\\dfrac{1}{81}\\)",
+        "\\(\\dfrac{4}{81}\\)"
+      ]
+    },
+    {
+      "text": "The invertible zero-mean MA(2) model is \\(X_{t}=\\varepsilon_{t}+(\\dfrac{1}{6})\\varepsilon_{t-1}-(\\dfrac{1}{6})\\varepsilon_{t-2}\\), with iid mean-zero innovations of variance 1. Its MA polynomial is \\((1+\\dfrac{z}{2})(1-\\dfrac{z}{3})\\), with roots -2 and 3. The infinite observed past through t determines \\(\\varepsilon_{t}=6\\) and \\(\\varepsilon_{t-1}=-3\\). What are the conditional-mean forecasts of \\(X_{t+1}\\) and \\(X_{t+2}\\), in that order?",
+      "options": [
+        "\\((\\dfrac{1}{2},-1)\\)",
+        "\\((\\dfrac{3}{2},0)\\)",
+        "\\((\\dfrac{3}{2},-1)\\)",
+        "\\((-\\dfrac{3}{2},1)\\)"
+      ]
+    },
+    {
+      "text": "A zero-mean causal, invertible ARMA(1,1) obeys \\(X_{t}=(\\dfrac{1}{2})X_{t-1}+\\varepsilon_{t}-(\\dfrac{1}{4})\\varepsilon_{t-1}\\), with iid mean-zero innovations of positive finite variance. AR and MA polynomials use the minus-AR/plus-MA convention, have roots 2 and 4, and have no common factor. What is its lag-one autocorrelation?",
+      "options": [
+        "\\(-\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{7}{26}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(-\\dfrac{7}{26}\\)"
+      ]
+    },
+    {
+      "text": "An ARIMA(0,2,0) level process satisfies \\(\\Delta^{2}Y_{t}=2+\\varepsilon_{t}\\), \\(t\\ge2\\), with \\(\\Delta Y_{t}=Y_{t}-Y_{t-1}\\), independent mean-zero innovations, and deterministic starting values \\(Y_{0}=1,Y_{1}=2\\). Which description of its mean is correct?",
+      "options": [
+        "\\(E(Y_{t})=1+t^{2}\\); a constant in the second-difference equation generates a quadratic level mean.",
+        "\\(E(Y_{t})=1+2t\\); the constant is a linear level drift of 2.",
+        "\\(E(Y_{t})=1+t\\); the constant has no effect after two integrations.",
+        "\\(E(Y_{t})=1+2t^{2}\\); the quadratic coefficient equals the second-difference constant."
+      ]
+    },
+    {
+      "text": "Let \\(D_{t}=A\\cos(\\dfrac{\\pi t}{2})+B\\sin(\\dfrac{\\pi t}{2})\\), where A and B are independent N(0,2), and let \\(X_{t}=D_{t}+\\varepsilon_{t}+(\\dfrac{1}{2})\\varepsilon_{t-1}\\), with independent iid \\(\\varepsilon_{t}\\sim N(0,1)\\), independent of A and B; normal second parameters are variances. In the closed L2 linear span of the infinite observed past, the sinusoidal component is perfectly recoverable and predictable. The MA polynomial has root -2 and is invertible. Which is the one-step linear innovation and its variance?",
+      "options": [
+        "\\(\\varepsilon_{t}+(\\dfrac{1}{2})\\varepsilon_{t-1}\\), with variance \\(\\dfrac{5}{4}\\)",
+        "Xt, with variance \\(\\dfrac{13}{4}\\)",
+        "\\(D_{t}+\\varepsilon_{t}\\), with variance 3",
+        "\\(\\varepsilon_{t}\\), with variance 1, while Dt remains a nonzero deterministic Wold component"
+      ]
+    },
+    {
+      "text": "Use \\[\\displaystyle \\gamma(h)=\\int_{-\\pi}^{\\pi}e^{ih\\omega}f(\\omega)\\,d\\omega\\]. For real a, consider \\(f_{a}(\\omega)=\\dfrac{[1+2a\\cos\\omega+(\\dfrac{1}{2})\\cos(2\\omega)]}{(2\\pi)}\\), \\(-\\pi\\le\\omega\\le\\pi\\). Exactly which a make this a nonnegative spectral density everywhere? Zeros at individual frequencies are allowed.",
+      "options": [
+        "\\([-\\dfrac{1}{2},\\dfrac{1}{2}]\\)",
+        "\\([-\\dfrac{3}{4},\\dfrac{3}{4}]\\)",
+        "\\([-1,1]\\)",
+        "\\([-\\dfrac{1}{\\sqrt{2}},\\dfrac{1}{\\sqrt{2}}]\\)"
+      ]
+    },
+    {
+      "text": "Eight independent zero-mean normal observations have variance 4. Define their uncentered periodogram by \\[\\displaystyle I_{8}(\\omega)=(2\\pi\\cdot8)^{-1}|\\sum_{t=1}^{8}X_{t}e^{-it\\omega}|^{2}\\]; the true mean zero is known. What are the marginal laws of \\(\\dfrac{2\\pi I_{8}(\\pi)}{4}\\) and \\(\\dfrac{2\\pi I_{8}(\\dfrac{\\pi}{2})}{4}\\), respectively? These are the Nyquist and a non-endpoint Fourier frequency.",
+      "options": [
+        "One-half chi-square(2) for each",
+        "Chi-square(1) for each",
+        "Chi-square(1), then one-half chi-square(2)",
+        "Twice chi-square(1), then chi-square(2)"
+      ]
+    },
+    {
+      "text": "Admissible zero-mean causal Gaussian AR models of orders 0,1,2 are fitted to the SAME 16 conditional responses, using a common fitting window and conditioning values. Their maximized conditional log likelihoods, in order, are (-18,-16,-15), and their total fitted-parameter counts are (1,2,3), including innovation variance. Use \\(AIC=-2\\ell+2k\\), \\(BIC=-2\\ell+k\\log n\\), supplied \\(\\log16=2.7726\\), and no unstated tie-breaking rule. Which order selection is correct?",
+      "options": [
+        "Both criteria uniquely choose order 2.",
+        "AIC ties orders 1 and 2, whereas BIC uniquely chooses order 1.",
+        "Both criteria tie orders 1 and 2.",
+        "AIC uniquely chooses order 0, whereas BIC uniquely chooses order 2."
+      ]
+    },
+    {
+      "text": "The jointly normal vector \\((X_{1},X_{2})^{\\top}\\) has mean \\((1,2)^{\\top}\\) and covariance \\(\\begin{pmatrix}4&1\\\\1&1\\end{pmatrix}\\). Let \\(U=X_{1}+X_{2}\\) and \\(V=X_{1}-X_{2}\\). What is the conditional distribution of U given V=2? In the options N(m,v) specifies mean and variance; conditioning is in the usual normal regular-conditional sense.",
+      "options": [
+        "N(3,7)",
+        "N(6,7)",
+        "N(6,4)",
+        "N(4,4)"
+      ]
+    },
+    {
+      "text": "Let \\(Z\\sim N_{3}(0,I_{3})\\), \\(P=I_{3}-\\dfrac{J_{3}}{3}\\), and \\(A_{c}=P+c(I_{3}-P)\\), where J3 is the all-ones matrix and c is real. For exactly which c does \\(Z^{\\top} A_{c}Z\\) have a CENTRAL chi-square distribution, and what are the corresponding degrees of freedom?",
+      "options": [
+        "Only c=1, with 3 degrees of freedom",
+        "c=0 with 2 degrees of freedom, or c=1 with 3 degrees of freedom",
+        "c=0 with 2 degrees of freedom, or c=2 with 4 degrees of freedom",
+        "Every nonnegative c, always with 3 degrees of freedom"
+      ]
+    },
+    {
+      "text": "Define \\(\\displaystyle W=\\sum_{j=1}^{5}Z_{j}Z_{j}^{\\top}\\), where the Z vectors are independent \\(N_{3}(0,\\Sigma)\\) and \\(\\Sigma=\\begin{pmatrix}2&1&1\\\\1&3&-1\\\\1&-1&2\\end{pmatrix}\\). This is the convention \\(W\\sim W_{3}(5,\\Sigma)\\). What is \\(\\operatorname{Cov}(W_{12},W_{13})\\), accounting for both normal fourth-product pairings?",
+      "options": [
+        "-5",
+        "0",
+        "-10",
+        "5"
+      ]
+    },
+    {
+      "text": "Iid observations of (Y,X1,X2) have finite second moments and positive-definite covariance. Their sample covariance, computed consistently with denominator n-1, is positive definite. Rescale Y by -2, X1 by 3, and X2 by \\(\\dfrac{1}{2}\\). Which statement about the sample squared multiple correlation of Y with (X1,X2), its consistency, and the sample covariance determinant is correct?",
+      "options": [
+        "Squared multiple correlation changes by a factor 4, while the determinant changes by a factor 9.",
+        "Squared multiple correlation is unchanged, while the determinant is unchanged.",
+        "Squared multiple correlation is unchanged but loses consistency because Y was multiplied by a negative number.",
+        "Squared multiple correlation is unchanged and remains consistent for its population target; the determinant is multiplied by 9."
+      ]
+    },
+    {
+      "text": "The three-variable equicorrelation matrix is \\(R(\\rho)=(1-\\rho)I_{3}+\\rho J_{3}\\), which is positive semidefinite for \\(-\\dfrac{1}{2}\\le\\rho\\le1\\). Take \\(\\rho=-\\dfrac{1}{4}\\). Which description of a first population principal component of standardized variables is correct? A first component uses a unit loading maximizing its variance.",
+      "options": [
+        "Its variance is \\(\\dfrac{5}{4}\\), its loading can be any unit vector whose coordinates sum to zero, and it explains \\(\\dfrac{5}{12}\\) of total variance.",
+        "Its variance is \\(\\dfrac{1}{2}\\), its loading is the normalized all-ones vector, and it explains \\(\\dfrac{1}{6}\\) of total variance.",
+        "Its variance is \\(\\dfrac{5}{4}\\), its loading is uniquely the normalized all-ones vector up to sign, and it explains \\(\\dfrac{5}{12}\\) of total variance.",
+        "Its variance is \\(\\dfrac{5}{4}\\), its maximizing loading space has dimension two, and it explains \\(\\dfrac{5}{8}\\) of total variance."
+      ]
+    },
+    {
+      "text": "Let U and V be independent N(0,1), define the block \\(X=(U,V)^{\\top}\\), and set \\(Y=UV\\). Within-block covariance matrices are nonsingular. Which statement about the canonical correlation between X and the scalar Y, and about the role of joint normality, is correct?",
+      "options": [
+        "The canonical correlation is 1 because Y is a deterministic function of X.",
+        "The canonical correlation is zero, so X and Y must be independent even in this construction.",
+        "The canonical correlation is zero although X and Y are dependent; zero canonical correlations would imply block independence under a jointly normal block model with nonsingular within-block covariances.",
+        "The canonical correlation is \\(\\dfrac{1}{2}\\), and joint normality is unnecessary for zero canonical correlations to imply independence."
+      ]
+    },
+    {
+      "text": "Two multivariate normal classes have common positive-definite covariance Sigma, equal priors and equal misclassification costs. Their squared Mahalanobis separation is \\((\\mu_{1}-\\mu_{2})^{\\top}\\Sigma^{-1}(\\mu_{1}-\\mu_{2})=9\\). Given \\(\\Phi(1.5)=0.9332\\) for the standard normal CDF, what is the Bayes overall misclassification probability?",
+      "options": [
+        "0.00135",
+        "0.1336",
+        "0.0668",
+        "0.3085"
+      ]
+    },
+    {
+      "text": "Two independent bivariate normal samples, each of size 10, have common unknown positive-definite covariance. Observations within each sample are iid. Their observed mean difference is \\(d=(\\dfrac{1}{2},-\\dfrac{1}{2})^{\\top}\\), and pooled covariance using denominator 18 is \\(S_{p}=\\begin{pmatrix}1&\\dfrac{4}{5}\\\\[0.4em]\\dfrac{4}{5}&1\\end{pmatrix}\\). Compare the usual two-sample Hotelling test at 5% with TWO SEPARATE unadjusted two-sided 5% marginal pooled t-tests. Use \\(T^{2}=5d^{\\top} S_{p}^{-1}d\\), \\(F=\\dfrac{17T^{2}}{36}\\), supplied \\(F_{2,17;0.95}=3.59\\), and \\(t_{18;0.975}=2.101\\). Which decisions result?",
+      "options": [
+        "Neither Hotelling nor either marginal test rejects.",
+        "Hotelling rejects, while neither marginal test rejects.",
+        "Both marginal tests reject, while Hotelling does not.",
+        "Hotelling and both marginal tests reject."
+      ]
+    },
+    {
+      "text": "Eight iid \\(N_{3}(\\mu,\\Sigma)\\) vectors, with arbitrary mu and positive-definite Sigma, are partitioned into four disjoint pairs. Let \\(M_{j}=\\dfrac{(X_{2j-1}+X_{2j})}{2}\\) and \\[\\displaystyle W=\\sum_{j=1}^{4}\\sum_{i=2j-1}^{2j}(X_{i}-M_{j})(X_{i}-M_{j})^{\\top}\\]. Let \\(\\bar{X}\\) be the mean of all eight vectors. What are the exact distribution of W and its relation to the global sample mean? Wishart \\(W_{p}(\\nu,\\Sigma)\\) means the sum of nu independent \\(N_{p}(0,\\Sigma)\\) outer products.",
+      "options": [
+        "W has W3(7,Sigma) distribution and is independent of the global mean.",
+        "W has W3(4,2 Sigma) distribution and is independent of the global mean.",
+        "W has W3(8,Sigma) distribution and is dependent on the global mean.",
+        "W has W3(4,Sigma) distribution and is independent of the global mean."
+      ]
+    },
+    {
+      "text": "A nonsingular jointly normal vector (Z1,Z2,Z3) has mean zero and a correlation matrix R whose inverse is \\[K=\\begin{pmatrix}2&-1&-1\\\\[0.4em]-1&\\dfrac{3}{2}&\\dfrac{1}{2}\\\\[0.4em]-1&\\dfrac{1}{2}&\\dfrac{3}{2}\\end{pmatrix}\\]. What is the conditional correlation of Z2 and Z3 given Z1, equivalently their partial correlation controlling Z1?",
+      "options": [
+        "\\(-\\dfrac{1}{3}\\)",
+        "0",
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(-\\dfrac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "A finite time-homogeneous Markov chain has state order 1,2,3,4,5 and transition matrix \\[P=\\begin{pmatrix}0&\\dfrac{1}{2}&\\dfrac{1}{2}&0&0\\\\[0.4em]1&0&0&0&0\\\\[0.4em]0&0&\\dfrac{1}{2}&\\dfrac{1}{2}&0\\\\[0.4em]0&0&1&0&0\\\\[0.4em]0&0&0&0&1\\end{pmatrix}\\]. Which statement correctly accounts for communication, one-way links and aperiodicity?",
+      "options": [
+        "All five states communicate because there is a path from state 1 to state 3.",
+        "The class {1,2} is closed and recurrent.",
+        "The class {3,4} has period 2 because transitions between its two states are possible.",
+        "States 1 and 2 are transient; {3,4} is a closed aperiodic class, and {5} is a separate absorbing class."
+      ]
+    },
+    {
+      "text": "A Markov chain has transient states s,t, a closed class {a1,a2}, and an absorbing state b. From s it moves to a1 with probability \\(\\dfrac{1}{4}\\) and to t with probability \\(\\dfrac{3}{4}\\). From t it moves to b or s with probability \\(\\dfrac{1}{2}\\) each. Inside {a1,a2}, both transition rows are (\\(\\dfrac{1}{4}\\),\\(\\dfrac{3}{4}\\)). These are all transitions. Starting from s, what is \\(\\displaystyle \\lim_{n\\to\\infty}P(X_{n}=a2)\\)?",
+      "options": [
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{3}{4}\\)",
+        "\\(\\dfrac{3}{10}\\)",
+        "\\(\\dfrac{1}{4}\\)"
+      ]
+    },
+    {
+      "text": "A simple symmetric random walk on {0,1,2,3} is absorbed at 0 or 3 and starts at 1. Let T be its absorption time, counted in steps. What is the discounted boundary payoff \\(E_{1}[(\\dfrac{1}{2})^{T}\\mathbf{1}\\{X_{T}=3\\}]\\)? The discount is per step, including every step before absorption.",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{1}{15}\\)",
+        "\\(\\dfrac{1}{12}\\)",
+        "\\(\\dfrac{1}{16}\\)"
+      ]
+    },
+    {
+      "text": "Let N(t) be a homogeneous Poisson process with rate 2 per hour and N(0)=0. Conditional on \\(N(2)=4\\) AND at least one arrival in (1,2], what is the expected number of arrivals in (1,3]? Arrivals at fixed endpoints have probability zero.",
+      "options": [
+        "\\(\\dfrac{62}{15}\\)",
+        "4",
+        "\\(\\dfrac{32}{15}\\)",
+        "6"
+      ]
+    },
+    {
+      "text": "Conditional on exactly two arrivals of a homogeneous Poisson process of positive rate in (0,1), denote the ordered times by T1 and T2. Include both boundary gaps and let \\(G=\\max\\{T1,T2-T1,1-T2\\}\\). What is \\(P(G\\le\\dfrac{2}{5}\\mid N(1)=2)\\)?",
+      "options": [
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{3}{25}\\)",
+        "\\(\\dfrac{2}{25}\\)",
+        "\\(\\dfrac{1}{25}\\)"
+      ]
+    },
+    {
+      "text": "A nonexplosive linear birth-death process on the nonnegative integers has rates \\(\\lambda_{n}=3n\\), \\(\\mu_{n}=2n\\), with state 0 absorbing. It starts with three individuals. Birth and death events follow the usual independent per-individual branching mechanism, with all rates in the same time unit. What is the probability of eventual extinction?",
+      "options": [
+        "\\(\\dfrac{8}{27}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "1",
+        "\\(\\dfrac{19}{27}\\)"
+      ]
+    },
+    {
+      "text": "A finite-capacity single-server queue holds at most 3 customers INCLUDING the one in service. Exogenous arrivals are Poisson of rate 2; independent service times are exponential of rate 1. Arrivals seeing 3 customers are blocked and do not change the state. Thus upward state-transition rates are 2 at states 0,1,2 and zero at state 3; downward rates are 1 at states 1,2,3. What are the stationary blocking probability and long-run admitted-arrival rate?",
+      "options": [
+        "\\((\\dfrac{1}{8},\\dfrac{7}{4})\\)",
+        "\\((\\dfrac{8}{15},2)\\)",
+        "\\((\\dfrac{8}{15},\\dfrac{14}{15})\\)",
+        "\\((\\dfrac{1}{15},\\dfrac{28}{15})\\)"
+      ]
+    },
+    {
+      "text": "A stationary FCFS M/M/1 queue has Poisson arrival rate 2 and independent exponential service times of rate 3, with unlimited capacity. Let Q count customers WAITING, excluding service, and let B indicate a busy server. What is \\(P(Q=0,B=1)\\) at a stationary time?",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{2}{9}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{5}{9}\\)"
+      ]
+    },
+    {
+      "text": "A stable stationary FCFS M/M/1 queue has Poisson arrival rate 3 per hour and independent exponential service times of rate 5 per hour. For an arriving customer's TOTAL time T in the system, including service, what is \\(E(T^{2})\\), in squared hours? Include customers with zero queueing wait.",
+      "options": [
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{2}{25}\\)",
+        "\\(\\dfrac{1}{5}\\)"
+      ]
+    },
+    {
+      "text": "For each \\(a\\in\\{1,2\\}\\), define a discrete-time birth-death chain on \\(0,1,2,\\ldots\\). At 0, \\(p_{01}=\\dfrac{1}{8}\\) and \\(p_{00}=\\dfrac{7}{8}\\). For \\(n\\ge1\\), \\(p_{n,n+1}=\\dfrac{1}{8}\\), \\(p_{n,n-1}=\\dfrac{(\\dfrac{(n+1)}{n})^{a}}{8}\\), and the remaining probability is a self-loop. All these probabilities are valid. Which statement correctly distinguishes an invariant measure from a stationary probability distribution? You may use \\[\\displaystyle \\sum_{k=1}^{\\infty}k^{-2}=\\dfrac{\\pi^{2}}{6}\\].",
+      "options": [
+        "Both chains have a stationary probability proportional to 1/(n+1), because invariance alone ensures normalization.",
+        "Neither chain has a stationary probability because both state spaces are infinite.",
+        "Only a=1 has a stationary probability, because its invariant weights have the heavier tail.",
+        "The invariant weights are proportional to 1/(n+1)^a; only a=2 can be normalized, giving probabilities 6/[pi-squared times (n+1)-squared]."
+      ]
+    },
+    {
+      "text": "A synthetic PLFS-style tabulation uses the SAME population, age group, reference period and classification basis for all rates. It reports labour-force participation of 60% and a worker-population ratio of 54%. The labour force comprises employed plus unemployed people; the worker-population ratio is employed divided by population. What is the unemployment rate, defined as unemployed divided by labour force, expressed as a percentage? These are illustrative figures, not published Indian estimates.",
+      "options": [
+        "6%",
+        "10%",
+        "11.11%",
+        "46%"
+      ]
+    },
+    {
+      "text": "In a simplified national-accounts exercise of the kind compiled by India's NSO, a farmer sells grain to a mill for 100, the mill sells flour to a bakery for 160, and the bakery sells final bread to households for 250. All production and intermediate use occur in the same period. There are no other intermediate inputs, imports, taxes or subsidies. Gross value added is output minus intermediate consumption at each stage. What is aggregate gross value added, avoiding double counting?",
+      "options": [
+        "250",
+        "510",
+        "150",
+        "410"
+      ]
+    },
+    {
+      "text": "To apply the Rao-Blackwell improvement associated with the work of C R Rao and David Blackwell, an analyst observes independent \\(X,Y\\sim\\operatorname{Poisson}(\\lambda)\\), \\(\\lambda>0\\), each supported on the nonnegative integers. The initial unbiased estimator of lambda is \\(T=2X-Y\\), and the conditioning statistic is \\(S=X+Y\\). Which pair gives \\(E(T\\mid S)\\) and the percentage reduction in variance relative to T?",
+      "options": [
+        "S, with an 80% reduction",
+        "S/2, with a 50% reduction",
+        "2S/3, with a 90% reduction",
+        "S/2, with a 90% reduction"
+      ]
+    },
+    {
+      "text": "Combinatorial experimental designs are a recognized area of R C Bose's work. Consider a GIVEN binary BIBD with seven treatments and seven blocks of size three, each treatment occurring in three blocks and each unordered treatment pair together in exactly one block. Delete one entire block. In the remaining design, what happens to pair concurrence and estimability under the additive fixed-treatment, fixed-block model? Treatments are adjacent in the comparison graph when they share a remaining block.",
+      "options": [
+        "Three pairs lose direct concurrence, so every treatment contrast becomes inestimable.",
+        "Six pairs lose direct concurrence, but the design remains pairwise balanced.",
+        "Three pairs lose their sole direct concurrence; the comparison graph remains connected, so every treatment contrast remains estimable although the BIBD balance is lost.",
+        "Three pairs lose direct concurrence, but the remaining design is still a BIBD with a common concurrence for every pair."
+      ]
+    },
+    {
+      "text": "What numeric vector is returned by the final expression of this complete base-R program?<pre><code>M &lt;- matrix(c(1, 2, 0, -1, 3, 1), nrow = 3)\nv &lt;- c(2, -1, 3)\nz &lt;- crossprod(M, v)\nG &lt;- crossprod(M)\nunname(c(drop(z), G[1, 2], sum(diag(G))))</code></pre>",
+      "options": [
+        "c(0, -2, 5, 11)",
+        "c(0, 2, 5, 16)",
+        "c(0, -2, 5, 16)",
+        "c(0, -2, 6, 16)"
+      ]
+    },
+    {
+      "text": "What integer vector is returned by the final expression of this complete base-R program?<pre><code>f &lt;- factor(c(\"north\", \"south\", \"north\", NA, \"east\"),\n            levels = c(\"east\", \"north\", \"south\", \"west\"))\ntab &lt;- table(f, useNA = \"ifany\")\nunname(c(as.integer(tab), nlevels(f)))</code></pre>",
+      "options": [
+        "c(1L, 2L, 1L, 1L, 4L)",
+        "c(1L, 2L, 1L, 0L, 1L, 4L)",
+        "c(1L, 2L, 1L, 0L, 0L, 4L)",
+        "c(1L, 2L, 1L, 0L, 1L, 5L)"
+      ]
+    },
+    {
+      "text": "What integer vector is returned by the final expression of this complete base-R program?<pre><code>x &lt;- c(-Inf, NA_real_, NaN, 0, Inf, 2)\nc(sum(is.finite(x)),\n  sum(is.na(x)),\n  sum(!is.na(x) &amp; !is.finite(x)))</code></pre>",
+      "options": [
+        "c(4L, 2L, 0L)",
+        "c(2L, 1L, 3L)",
+        "c(2L, 2L, 4L)",
+        "c(2L, 2L, 2L)"
+      ]
+    },
+    {
+      "text": "What integer vector is returned by the final expression of this complete base-R program? Use the explicitly supplied breakpoints and endpoint arguments; no plot file is created.<pre><code>x &lt;- c(0, 1, 1.5, 2, 3, 4, 4)\nh &lt;- hist(x, breaks = c(0, 1, 2, 4),\n          right = FALSE, include.lowest = TRUE, plot = FALSE)\nas.integer(h$counts)</code></pre>",
+      "options": [
+        "c(1L, 2L, 4L)",
+        "c(2L, 2L, 3L)",
+        "c(1L, 2L, 2L)",
+        "c(1L, 3L, 3L)"
+      ]
+    },
+    {
+      "text": "What integer vector is returned by the final expression of this complete base-R program?<pre><code>f &lt;- function(x) {\n  total &lt;- 0L\n  for (i in seq_along(x)) {\n    if (is.na(x[i])) next\n    if (x[i] &lt; 0) return(c(total, i))\n    total &lt;- total + x[i]\n  }\n  c(total, 0L)\n}\nv &lt;- c(2L, NA_integer_, 4L, -1L, 9L)\nf(v)</code></pre>",
+      "options": [
+        "c(5L, 4L)",
+        "c(6L, 4L)",
+        "c(15L, 0L)",
+        "c(6L, 3L)"
+      ]
+    },
+    {
+      "text": "A long word-processed statistical report needs a navigable table of contents that preserves heading hierarchy and can update page numbers when new sections are inserted. Which workflow directly supports this requirement?",
+      "options": [
+        "Make headings bold manually and type a fixed table of contents as ordinary body text.",
+        "Place every section title only in page headers and use those headers as a substitute for heading structure.",
+        "Apply built-in heading styles at the intended levels, insert an automatic table of contents from those styles, and update its fields after edits.",
+        "Insert a static picture of the current table of contents and rely on font changes to update its entries."
+      ]
+    }
+  ],
+  "answers": [
+    "C",
+    "C",
+    "D",
+    "A",
+    "D",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "D",
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "B",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "C",
+    "B",
+    "D",
+    "B",
+    "B",
+    "A",
+    "D",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "D",
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "A",
+    "D",
+    "C",
+    "C",
+    "B",
+    "D",
+    "A",
+    "B",
+    "C"
+  ]
+}

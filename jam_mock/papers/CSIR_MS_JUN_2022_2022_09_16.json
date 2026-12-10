@@ -1,0 +1,1206 @@
+{
+  "questions": [
+    {
+      "text": "In a test with multiple choice questions, candidates get 4 marks for a correct answer and lose 1 mark for an incorrect answer. Two candidates A and B attempting 18 and 13 questions, respectively, secure equal marks. How many more INCORRECT answers does A have compared to B?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "text": "A ranks 10<sup>th</sup> from both the top and the bottom in merit among the girls in her class. B ranks 6<sup>th</sup> from the top and 16<sup>th</sup> from the bottom among boys in the same class. If A is immediately ahead of B in merit order, her rank in the entire class would be",
+      "options": [
+        "16<sup>th</sup> from the top and 26<sup>th</sup> from the bottom",
+        "15<sup>th</sup> from the top and 26<sup>th</sup> from the bottom",
+        "15<sup>th</sup> from the top and 27<sup>th</sup> from the bottom",
+        "16<sup>th</sup> from the top and 27<sup>th</sup> from the bottom"
+      ]
+    },
+    {
+      "text": "Given figure represents pH, partial pressure of \\(\\mathrm{CO}_2\\) (\\(p\\mathrm{CO}_2\\)), and temperature (T) in an experiment conducted in a water sample over 20 days. Which of the following statements can definitely be made based on this experiment?<br>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 255\" width=\"920\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Three experimental panels of pCO2, pH and temperature against Day, each with observations at days 0 and 20\">\n<rect width=\"920\" height=\"255\" fill=\"white\"/>\n<g fill=\"none\" stroke=\"#888\" stroke-width=\"1.1\"><rect x=\"90\" y=\"20\" width=\"230\" height=\"160\"/><rect x=\"388\" y=\"20\" width=\"230\" height=\"160\"/><rect x=\"674\" y=\"20\" width=\"230\" height=\"160\"/>\n<path d=\"M86 20H90M86 73.33H90M86 126.67H90M86 180H90M109 180V184M205 180V184M300 180V184M384 20H388M384 60H388M384 100H388M384 140H388M384 180H388M407 180V184M503 180V184M598 180V184M670 20H674M670 73.33H674M670 126.67H674M670 180H674M693 180V184M789 180V184M884 180V184\"/></g>\n<g fill=\"black\"><circle cx=\"109\" cy=\"126.67\" r=\"4.8\"/><circle cx=\"300\" cy=\"46.67\" r=\"4.8\"/><circle cx=\"407\" cy=\"40\" r=\"4.8\"/><circle cx=\"598\" cy=\"140\" r=\"4.8\"/><circle cx=\"693\" cy=\"153.33\" r=\"4.8\"/><circle cx=\"884\" cy=\"73.33\" r=\"4.8\"/></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"black\" text-anchor=\"end\"><text x=\"80\" y=\"25\">500</text><text x=\"80\" y=\"78.33\">400</text><text x=\"80\" y=\"131.67\">300</text><text x=\"80\" y=\"185\">200</text><text x=\"378\" y=\"25\">8.6</text><text x=\"378\" y=\"65\">8.4</text><text x=\"378\" y=\"105\">8.2</text><text x=\"378\" y=\"145\">8.0</text><text x=\"378\" y=\"185\">7.8</text><text x=\"664\" y=\"25\">30</text><text x=\"664\" y=\"78.33\">28</text><text x=\"664\" y=\"131.67\">26</text><text x=\"664\" y=\"185\">24</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"black\" text-anchor=\"middle\"><text x=\"109\" y=\"205\">0</text><text x=\"205\" y=\"205\">10</text><text x=\"300\" y=\"205\">20</text><text x=\"407\" y=\"205\">0</text><text x=\"503\" y=\"205\">10</text><text x=\"598\" y=\"205\">20</text><text x=\"693\" y=\"205\">0</text><text x=\"789\" y=\"205\">10</text><text x=\"884\" y=\"205\">20</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"black\" text-anchor=\"middle\"><text x=\"205\" y=\"237\">Day</text><text x=\"503\" y=\"237\">Day</text><text x=\"789\" y=\"237\">Day</text><text x=\"100\" y=\"35\" transform=\"rotate(-90 100 100)\"><tspan font-style=\"italic\">p</tspan>CO<tspan baseline-shift=\"sub\" font-size=\"11\">2</tspan> (µatm)</text><g transform=\"translate(307 0)\"><text x=\"100\" y=\"35\" transform=\"rotate(-90 100 100)\">pH</text></g><g transform=\"translate(599 0)\"><text x=\"100\" y=\"35\" transform=\"rotate(-90 100 100)\">T (°C)</text></g></g>\n</svg>",
+      "options": [
+        "High \\(\\mathrm{CO}_2\\) causes global warming.",
+        "High temperature causes acidification.",
+        "There is a decrease in pH and an increase in both T and \\(p\\mathrm{CO}_2\\) over 20 days.",
+        "pH and \\(p\\mathrm{CO}_2\\) are positively correlated while pH and T are inversely correlated."
+      ]
+    },
+    {
+      "text": "A 360 ml aqueous solution contains 40% alcohol. How much will be the approximate percentage of alcohol if 3600 ml of water is added to the solution?",
+      "options": [
+        "2.6",
+        "3.6",
+        "4.0",
+        "1.0"
+      ]
+    },
+    {
+      "text": "A set of 27 similar looking coins has 26 identical coins and one dummy coin having less weight. What is the minimum number of weighings that will ensure identification of the dummy coin using a two-pan balance?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "text": "If 90 people are to be seated randomly in 15 rows of 6 seats each, what is the probability that a person gets a seat at either end of a row?",
+      "options": [
+        "\\(1/2\\)",
+        "\\(1/4\\)",
+        "\\(1/3\\)",
+        "\\(1/15\\)"
+      ]
+    },
+    {
+      "text": "An appropriate diagram showing the relationship between the categories FOOD, VEGETABLES, ROOTS and ICECREAMS is<br><br>Select the CORRECT option",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"A\">\n<text x=\"12\" y=\"61\" font-family=\"Arial, sans-serif\" font-size=\"20\">A.</text>\n<g fill=\"none\" stroke=\"#45555a\" stroke-width=\"1.8\">\n<ellipse cx=\"100\" cy=\"55\" rx=\"42\" ry=\"25\"/><ellipse cx=\"126\" cy=\"55\" rx=\"43\" ry=\"25\"/>\n<ellipse cx=\"171\" cy=\"55\" rx=\"43\" ry=\"25\"/><ellipse cx=\"197\" cy=\"55\" rx=\"43\" ry=\"25\"/>\n</g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"B\">\n<text x=\"12\" y=\"61\" font-family=\"Arial, sans-serif\" font-size=\"20\">B.</text>\n<g fill=\"none\" stroke=\"#45555a\" stroke-width=\"1.8\">\n<ellipse cx=\"115\" cy=\"49\" rx=\"43\" ry=\"25\"/><ellipse cx=\"184\" cy=\"43\" rx=\"43\" ry=\"25\"/>\n<ellipse cx=\"136\" cy=\"72\" rx=\"43\" ry=\"25\"/><ellipse cx=\"190\" cy=\"35\" rx=\"18\" ry=\"15\"/>\n</g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"C\">\n<text x=\"12\" y=\"61\" font-family=\"Arial, sans-serif\" font-size=\"20\">C.</text>\n<g fill=\"none\" stroke=\"#45555a\" stroke-width=\"1.8\">\n<ellipse cx=\"105\" cy=\"55\" rx=\"35\" ry=\"23\"/><ellipse cx=\"174\" cy=\"58\" rx=\"56\" ry=\"30\"/>\n<ellipse cx=\"148\" cy=\"56\" rx=\"23\" ry=\"17\"/><ellipse cx=\"200\" cy=\"56\" rx=\"20\" ry=\"17\"/>\n</g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 110\" width=\"300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"D\">\n<text x=\"12\" y=\"61\" font-family=\"Arial, sans-serif\" font-size=\"20\">D.</text>\n<g fill=\"none\" stroke=\"#45555a\" stroke-width=\"1.8\">\n<ellipse cx=\"112\" cy=\"55\" rx=\"57\" ry=\"31\"/><ellipse cx=\"196\" cy=\"55\" rx=\"58\" ry=\"31\"/>\n<ellipse cx=\"91\" cy=\"55\" rx=\"25\" ry=\"20\"/><ellipse cx=\"203\" cy=\"49\" rx=\"23\" ry=\"14\"/>\n</g></svg>"
+      ]
+    },
+    {
+      "text": "<p>Consider the following four statements.</p>\n<p>Statement 1: “Statement 3 is true.”<br>\nStatement 2: “Statement 1 is true”<br>\nStatement 3: “Statement 1 is true and Statement 2 is false”<br>\nStatement 4: “Statements 1, 2 and 3 are false”</p>\n<p>Which of the above statements must be true for the four statements to be mutually consistent?</p>",
+      "options": [
+        "Statement 1",
+        "Statement 2",
+        "Statement 3",
+        "Statement 4"
+      ]
+    },
+    {
+      "text": "On a track of 200 m length, S runs from the starting point and R starts 20 m ahead of S at the same time. Both reach the end of the track at the same time. S runs at a uniform speed of 10 m/s. If R also runs at a uniform speed, then how much more time would R take to run the entire course?",
+      "options": [
+        "0.5 second",
+        "1.0 second",
+        "1.5 second",
+        "2.2 seconds"
+      ]
+    },
+    {
+      "text": "The arithmetic mean of five numbers is zero. The numbers may not be distinct. Which of the following must be true?",
+      "options": [
+        "The product of the numbers is zero",
+        "At most two of these numbers are positive",
+        "There cannot be exactly one zero",
+        "There cannot be exactly one non-zero number"
+      ]
+    },
+    {
+      "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 295\" width=\"360\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Circle plotted against log base 10 of X and log base 10 of Y\">\n<defs><pattern id=\"p2022q11grid\" x=\"90\" y=\"20\" width=\"16\" height=\"16\" patternUnits=\"userSpaceOnUse\"><path d=\"M16 0H0V16\" fill=\"none\" stroke=\"#e7e7e7\" stroke-width=\"0.7\"/></pattern></defs>\n<rect x=\"90\" y=\"20\" width=\"208\" height=\"192\" fill=\"url(#p2022q11grid)\"/>\n<path d=\"M106 20V212M138 20V212M170 20V212M202 20V212M234 20V212M266 20V212M298 20V212M90 36H298M90 68H298M90 100H298M90 132H298M90 164H298M90 196H298\" fill=\"none\" stroke=\"#cdcdcd\" stroke-width=\"0.8\"/>\n<rect x=\"90\" y=\"20\" width=\"208\" height=\"192\" fill=\"none\" stroke=\"#666\" stroke-width=\"1\"/>\n<path d=\"M90 20V24M106 20V24M122 20V24M138 20V24M154 20V24M170 20V24M186 20V24M202 20V24M218 20V24M234 20V24M250 20V24M266 20V24M282 20V24M298 20V24M90 208V212M106 208V212M122 208V212M138 208V212M154 208V212M170 208V212M186 208V212M202 208V212M218 208V212M234 208V212M250 208V212M266 208V212M282 208V212M298 208V212M90 20H94M90 36H94M90 52H94M90 68H94M90 84H94M90 100H94M90 116H94M90 132H94M90 148H94M90 164H94M90 180H94M90 196H94M90 212H94M294 20H298M294 36H298M294 52H298M294 68H298M294 84H298M294 100H298M294 116H298M294 132H298M294 148H298M294 164H298M294 180H298M294 196H298M294 212H298\" fill=\"none\" stroke=\"#666\" stroke-width=\"0.7\"/>\n<circle cx=\"202\" cy=\"116\" r=\"80\" fill=\"none\" stroke=\"#000\" stroke-width=\"4.5\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000\" text-anchor=\"middle\">\n<text x=\"106\" y=\"240\">0.4</text><text x=\"138\" y=\"240\">0.6</text><text x=\"170\" y=\"240\">0.8</text><text x=\"202\" y=\"240\">1.0</text><text x=\"234\" y=\"240\">1.2</text><text x=\"266\" y=\"240\">1.4</text><text x=\"298\" y=\"240\">1.6</text>\n</g><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000\" text-anchor=\"end\">\n<text x=\"80\" y=\"201\">0.2</text><text x=\"80\" y=\"169\">0.4</text><text x=\"80\" y=\"137\">0.6</text><text x=\"80\" y=\"105\">0.8</text><text x=\"80\" y=\"73\">1.0</text><text x=\"80\" y=\"41\">1.2</text>\n</g><g font-family=\"Times New Roman, serif\" font-size=\"26\" fill=\"#000\" text-anchor=\"middle\">\n<text x=\"202\" y=\"280\">log<tspan baseline-shift=\"sub\" font-size=\"17\">10</tspan>(X)</text>\n<text x=\"116\" y=\"30\" transform=\"rotate(-90 116 116)\">log<tspan baseline-shift=\"sub\" font-size=\"17\">10</tspan>(Y)</text>\n</g></svg>\n<p>Which one of the following, drawn on a linear scale, represents the circle shown in the figure above?</p>\n<p>Select the CORRECT option</p>",
+      "options": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"A\">\n<text x=\"10\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"22\">A.</text>\n<path d=\"M136 20V210M228 20V210M90 67.5H274M90 162.5H274\" fill=\"none\" stroke=\"#eee\" stroke-width=\"0.8\"/>\n<path d=\"M182 20V210M90 115H274\" fill=\"none\" stroke=\"#d7d7d7\" stroke-width=\"1\"/>\n<rect x=\"90\" y=\"20\" width=\"184\" height=\"190\" fill=\"none\" stroke=\"#888\"/>\n<path d=\"M90 20H94M90 67.5H94M90 115H94M90 162.5H94M90 210H94M270 20H274M270 67.5H274M270 115H274M270 162.5H274M270 210H274M90 20V24M136 20V24M182 20V24M228 20V24M274 20V24M90 206V210M136 206V210M182 206V210M228 206V210M274 206V210\" fill=\"none\" stroke=\"#888\" stroke-width=\"0.7\"/>\n<path d=\"M106 191C102 179 110 145 121 137C133 126 152 140 175 150C202 162 226 175 234 183C251 199 148 204 117 200C110 199 107 196 106 191Z\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"90\" y=\"236\">0</text><text x=\"182\" y=\"236\">20</text><text x=\"274\" y=\"236\">40</text><text x=\"182\" y=\"266\">X</text><text x=\"54\" y=\"115\" transform=\"rotate(-90 54 115)\">Y</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"end\"><text x=\"80\" y=\"215\">0</text><text x=\"80\" y=\"120\">20</text><text x=\"80\" y=\"25\">40</text></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"B\">\n<text x=\"10\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"22\">B.</text>\n<path d=\"M136 20V210M228 20V210M90 67.5H274M90 162.5H274\" fill=\"none\" stroke=\"#eee\" stroke-width=\"0.8\"/>\n<path d=\"M182 20V210M90 115H274\" fill=\"none\" stroke=\"#d7d7d7\" stroke-width=\"1\"/>\n<rect x=\"90\" y=\"20\" width=\"184\" height=\"190\" fill=\"none\" stroke=\"#888\"/>\n<path d=\"M90 20H94M90 67.5H94M90 115H94M90 162.5H94M90 210H94M270 20H274M270 67.5H274M270 115H274M270 162.5H274M270 210H274M90 20V24M136 20V24M182 20V24M228 20V24M274 20V24M90 206V210M136 206V210M182 206V210M228 206V210M274 206V210\" fill=\"none\" stroke=\"#888\" stroke-width=\"0.7\"/>\n<path d=\"M100 166C100 144 116 130 140 130C176 128 221 141 234 159C251 183 220 195 183 199C141 204 103 196 100 171Z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linejoin=\"round\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"90\" y=\"236\">0</text><text x=\"182\" y=\"236\">20</text><text x=\"274\" y=\"236\">40</text><text x=\"182\" y=\"266\">X</text><text x=\"54\" y=\"115\" transform=\"rotate(-90 54 115)\">Y</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"end\"><text x=\"80\" y=\"215\">0</text><text x=\"80\" y=\"120\">20</text><text x=\"80\" y=\"25\">40</text></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"C\">\n<text x=\"10\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"22\">C.</text>\n<path d=\"M136 20V210M228 20V210M90 67.5H274M90 162.5H274\" fill=\"none\" stroke=\"#eee\" stroke-width=\"0.8\"/>\n<path d=\"M182 20V210M90 115H274\" fill=\"none\" stroke=\"#d7d7d7\" stroke-width=\"1\"/>\n<rect x=\"90\" y=\"20\" width=\"184\" height=\"190\" fill=\"none\" stroke=\"#888\"/>\n<path d=\"M90 20H94M90 67.5H94M90 115H94M90 162.5H94M90 210H94M270 20H274M270 67.5H274M270 115H274M270 162.5H274M270 210H274M90 20V24M136 20V24M182 20V24M228 20V24M274 20V24M90 206V210M136 206V210M182 206V210M228 206V210M274 206V210\" fill=\"none\" stroke=\"#888\" stroke-width=\"0.7\"/>\n<path d=\"M117 184C122 174 173 154 227 138Q244 168 227 198C179 197 118 194 117 186Z\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"90\" y=\"236\">0</text><text x=\"182\" y=\"236\">20</text><text x=\"274\" y=\"236\">40</text><text x=\"182\" y=\"266\">X</text><text x=\"54\" y=\"115\" transform=\"rotate(-90 54 115)\">Y</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"end\"><text x=\"80\" y=\"215\">0</text><text x=\"80\" y=\"120\">20</text><text x=\"80\" y=\"25\">40</text></g></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" width=\"320\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"D\">\n<text x=\"10\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"22\">D.</text>\n<path d=\"M136 20V210M228 20V210M90 67.5H274M90 162.5H274\" fill=\"none\" stroke=\"#eee\" stroke-width=\"0.8\"/>\n<path d=\"M182 20V210M90 115H274\" fill=\"none\" stroke=\"#d7d7d7\" stroke-width=\"1\"/>\n<rect x=\"90\" y=\"20\" width=\"184\" height=\"190\" fill=\"none\" stroke=\"#888\"/>\n<path d=\"M90 20H94M90 67.5H94M90 115H94M90 162.5H94M90 210H94M270 20H274M270 67.5H274M270 115H274M270 162.5H274M270 210H274M90 20V24M136 20V24M182 20V24M228 20V24M274 20V24M90 206V210M136 206V210M182 206V210M228 206V210M274 206V210\" fill=\"none\" stroke=\"#888\" stroke-width=\"0.7\"/>\n<ellipse cx=\"145\" cy=\"161\" rx=\"45\" ry=\"41\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"90\" y=\"236\">0</text><text x=\"182\" y=\"236\">20</text><text x=\"274\" y=\"236\">40</text><text x=\"182\" y=\"266\">X</text><text x=\"54\" y=\"115\" transform=\"rotate(-90 54 115)\">Y</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"end\"><text x=\"80\" y=\"215\">0</text><text x=\"80\" y=\"120\">20</text><text x=\"80\" y=\"25\">40</text></g></svg>"
+      ]
+    },
+    {
+      "text": "Of all the English magazines published in a country, magazine M is read by the highest number of readers. It necessarily follows that",
+      "options": [
+        "M is the most popular English magazine published in the country.",
+        "M is the most popular English magazine in the country.",
+        "M is the most popular magazine in the country.",
+        "The study has not considered the readership of English magazines published outside the country."
+      ]
+    },
+    {
+      "text": "The number of three digit PINs, in which the third digit is the sum of the first two digits, is",
+      "options": [
+        "55",
+        "9",
+        "45",
+        "11"
+      ]
+    },
+    {
+      "text": "Consider a right angled triangle BAC with medians CM and BL having the same length. The ratio of the length of BC to that of ML is<br>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 235\" width=\"260\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangle BAC, right angled at A, with medians CM and BL\">\n<g fill=\"none\" stroke=\"#333\" stroke-width=\"1.7\"><path d=\"M35 195L215 35V195Z\"/><path d=\"M35 195L215 115M215 35L125 195\"/><path d=\"M201 195V181H215\"/></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#000\"><text x=\"17\" y=\"202\">C</text><text x=\"222\" y=\"202\">A</text><text x=\"210\" y=\"27\">B</text><text x=\"222\" y=\"121\">M</text><text x=\"120\" y=\"219\">L</text></g></svg>",
+      "options": [
+        "2",
+        "\\(3/4\\)",
+        "\\(4/3\\)",
+        "1"
+      ]
+    },
+    {
+      "text": "A battalion consists of elephants, horses and soldiers totaling to 3500. There are twice as many horses as elephants and one-fourth of the soldiers are riding these animals. In the stand still position, number of feet on ground is 7500. The number of horses in the battalion is",
+      "options": [
+        "525",
+        "625",
+        "550",
+        "600"
+      ]
+    },
+    {
+      "text": "The graph shows number of employees, market share (as % by number of units sold), and sale (in Rs. crore) for five companies A, B, C, D, E.<br>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 360\" width=\"580\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Grouped bar graph for companies A, B, C, D, E\">\n<defs>\n<pattern id=\"p2022q16employees\" width=\"4\" height=\"4\" patternUnits=\"userSpaceOnUse\"><rect width=\"4\" height=\"4\" fill=\"#a8d7e7\"/><path d=\"M0 1H4\" stroke=\"#527887\" stroke-width=\"0.6\"/></pattern>\n<pattern id=\"p2022q16sale\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fff\"/><path d=\"M-1 1L1-1M0 6L6 0M5 7L7 5\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/></pattern>\n</defs>\n<rect x=\"10\" y=\"10\" width=\"560\" height=\"340\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1.6\"/>\n<path d=\"M65 50H540M65 100H540M65 150H540M65 200H540M65 250H540M65 300H540\" fill=\"none\" stroke=\"#777\" stroke-width=\"1\"/>\n<path d=\"M65 50V300H540M59 50H65M59 100H65M59 150H65M59 200H65M59 250H65M59 300H65\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.2\"/>\n<path d=\"M62 55H65M62 60H65M62 65H65M62 70H65M62 75H65M62 80H65M62 85H65M62 90H65M62 95H65M62 105H65M62 110H65M62 115H65M62 120H65M62 125H65M62 130H65M62 135H65M62 140H65M62 145H65M62 155H65M62 160H65M62 165H65M62 170H65M62 175H65M62 180H65M62 185H65M62 190H65M62 195H65M62 205H65M62 210H65M62 215H65M62 220H65M62 225H65M62 230H65M62 235H65M62 240H65M62 245H65M62 255H65M62 260H65M62 265H65M62 270H65M62 275H65M62 280H65M62 285H65M62 290H65M62 295H65\" fill=\"none\" stroke=\"#222\" stroke-width=\"0.8\"/>\n<g fill=\"url(#p2022q16employees)\" stroke=\"#222\" stroke-width=\"1.2\"><rect x=\"85\" y=\"240\" width=\"17\" height=\"60\"/><rect x=\"175\" y=\"150\" width=\"17\" height=\"150\"/><rect x=\"265\" y=\"125\" width=\"17\" height=\"175\"/><rect x=\"355\" y=\"200\" width=\"17\" height=\"100\"/><rect x=\"445\" y=\"75\" width=\"17\" height=\"225\"/></g>\n<g fill=\"#e00000\" stroke=\"#222\" stroke-width=\"1.2\"><rect x=\"106\" y=\"250\" width=\"17\" height=\"50\"/><rect x=\"196\" y=\"225\" width=\"17\" height=\"75\"/><rect x=\"286\" y=\"175\" width=\"17\" height=\"125\"/><rect x=\"376\" y=\"225\" width=\"17\" height=\"75\"/><rect x=\"466\" y=\"125\" width=\"17\" height=\"175\"/></g>\n<g fill=\"url(#p2022q16sale)\" stroke=\"#222\" stroke-width=\"1.2\"><rect x=\"127\" y=\"270\" width=\"17\" height=\"30\"/><rect x=\"217\" y=\"240\" width=\"17\" height=\"60\"/><rect x=\"307\" y=\"240\" width=\"17\" height=\"60\"/><rect x=\"397\" y=\"255\" width=\"17\" height=\"45\"/><rect x=\"487\" y=\"210\" width=\"17\" height=\"90\"/></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#000\"><text x=\"52\" y=\"305\">0</text><text x=\"52\" y=\"255\">10</text><text x=\"52\" y=\"205\">20</text><text x=\"52\" y=\"155\">30</text><text x=\"52\" y=\"105\">40</text><text x=\"52\" y=\"55\">50</text></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#000\"><text x=\"114\" y=\"331\">A</text><text x=\"204\" y=\"331\">B</text><text x=\"294\" y=\"331\">C</text><text x=\"384\" y=\"331\">D</text><text x=\"474\" y=\"331\">E</text></g>\n<rect x=\"79\" y=\"60\" width=\"11\" height=\"11\" fill=\"url(#p2022q16employees)\" stroke=\"#222\"/><rect x=\"79\" y=\"86\" width=\"11\" height=\"11\" fill=\"#e00000\" stroke=\"#222\"/><rect x=\"79\" y=\"112\" width=\"11\" height=\"11\" fill=\"url(#p2022q16sale)\" stroke=\"#222\"/>\n<g font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#000\"><text x=\"96\" y=\"70\">Number of Employees</text><text x=\"96\" y=\"96\">Market share</text><text x=\"96\" y=\"122\">Sale (in Crore)</text></g>\n</svg><p>Select the CORRECT statement</p>",
+      "options": [
+        "A has the highest market share per employee, C has the highest sale for its market share",
+        "C has the highest market share per employee, B has the highest sale for its market share",
+        "D has the highest market share per employee, E has the highest sale for its market share",
+        "A has the highest market share per employee, B has the highest sale for its market share"
+      ]
+    },
+    {
+      "text": "The wholesale price per unit of an item is \\(C_0\\) up to first 19 units. The unit price falls by 10% if 20 to 29 units are purchased and by another 10 % if 30 or more units are purchased. If 120 units are bought, the total price paid is approximately",
+      "options": [
+        "\\(99\\,C_0\\)",
+        "\\(97\\,C_0\\)",
+        "\\(91\\,C_0\\)",
+        "\\(81\\,C_0\\)"
+      ]
+    },
+    {
+      "text": "Two digital clocks show times 09h 13m and 09h 17m, respectively, at one instant. Exactly 30 seconds later the clocks show 09h14m and 09h17m, respectively. Which one of the following options is a possible difference between the times maintained by the two clocks?",
+      "options": [
+        "3m 00s",
+        "30s",
+        "4m 00s",
+        "4m 30s"
+      ]
+    },
+    {
+      "text": "There are two concentric circular tracks A and B of width 2 m each as shown in the figure. If \\(r=30\\mathrm{m}\\), what is the ratio of the areas of Track A to Track B?<br>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 260\" width=\"260\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Concentric shaded circular tracks A and B with radii marked r and r/2\">\n<defs><marker id=\"p2022q19arrow\" markerWidth=\"6\" markerHeight=\"6\" refX=\"5\" refY=\"3\" orient=\"auto\" markerUnits=\"userSpaceOnUse\"><path d=\"M0 0L6 3L0 6Z\" fill=\"#222\"/></marker></defs>\n<circle cx=\"130\" cy=\"130\" r=\"110\" fill=\"#d0d0d0\" stroke=\"#777\"/><circle cx=\"130\" cy=\"130\" r=\"94\" fill=\"#fff\" stroke=\"#777\"/>\n<circle cx=\"130\" cy=\"130\" r=\"63\" fill=\"#d0d0d0\" stroke=\"#777\"/><circle cx=\"130\" cy=\"130\" r=\"47\" fill=\"#fff\" stroke=\"#777\"/>\n<g fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#p2022q19arrow)\"><path d=\"M130 130L208 52\"/><path d=\"M130 130H193\"/></g>\n<g font-family=\"Arial, sans-serif\" font-size=\"21\" fill=\"#000\"><text x=\"21\" y=\"135\">A</text><text x=\"67\" y=\"135\">B</text><text x=\"169\" y=\"76\">r</text><text x=\"140\" y=\"153\">r/2</text></g></svg>",
+      "options": [
+        "\\(28/13\\)",
+        "\\(2/1\\)",
+        "\\(29/14\\)",
+        "\\(5/3\\)"
+      ]
+    },
+    {
+      "text": "A 5 kg watermelon contains 99% water by weight. Some of the water evaporates and the melon now contains 98% water by weight. What is the weight (in kg) of watermelon now?",
+      "options": [
+        "4.5",
+        "2.5",
+        "4.8",
+        "4.9"
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let \\(a_n=n+n^{-1}\\). Which of the following is true for the series</p>\\[\\sum_{n=1}^{\\infty}(-1)^{n+1}\\frac{a_{n+1}}{n!}\\;?\\]",
+      "options": [
+        "It does not converge.",
+        "It converges to \\(e^{-1}-1\\).",
+        "It converges to \\(e^{-1}\\).",
+        "It converges to \\(e^{-1}+1\\)."
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Consider the series</p>\\[\\sum_{n=3}^{\\infty}\\frac{a^n}{n^b(\\log_e n)^c}.\\]<p>For which values of \\(a,b,c\\in\\mathbb{R}\\), does the series <strong><em>NOT</em></strong> converge?</p>",
+      "options": [
+        "\\(|a|\\lt 1,\\ b,c\\in\\mathbb{R}\\)",
+        "\\(a=1,\\ b\\gt 1,\\ c\\in\\mathbb{R}\\)",
+        "\\(a=1,\\ 1\\ge b\\ge 0,\\ c\\lt 1\\)",
+        "\\(a=-1,\\ b\\ge 0,\\ c\\gt 0\\)"
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Suppose \\((a_n)_{n\\ge 1}\\) and \\((b_n)_{n\\ge 1}\\) are two bounded sequences of real numbers.</p><p>Which of the following is true?</p>",
+      "options": [
+        "\\(\\limsup_{n\\to\\infty}(a_n+(-1)^n b_n)=\\limsup_{n\\to\\infty}a_n+\\left|\\limsup_{n\\to\\infty}b_n\\right|\\)",
+        "\\(\\limsup_{n\\to\\infty}(a_n+(-1)^n b_n)\\le\\limsup_{n\\to\\infty}a_n+\\limsup_{n\\to\\infty}b_n\\)",
+        "\\(\\limsup_{n\\to\\infty}(a_n+(-1)^n b_n)\\le\\limsup_{n\\to\\infty}a_n+\\left|\\limsup_{n\\to\\infty}b_n\\right|+\\left|\\liminf_{n\\to\\infty}b_n\\right|\\)",
+        "\\(\\limsup_{n\\to\\infty}(a_n+(-1)^n b_n)\\) may not exist"
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let \\(X,Y\\) be defined by</p>\n\\[X=\\{(x_n)_{n\\ge 1}:\\limsup_{n\\to\\infty}x_n=1,\\ \\text{where }x_n\\in\\{0,1\\}\\}\\]\n<p>and</p>\n\\[Y=\\{(x_n)_{n\\ge 1}:\\lim_{n\\to\\infty}x_n\\text{ does not exist, where }x_n\\in\\{0,1\\}\\}.\\]\n<p>Which of the following is true?</p>",
+      "options": [
+        "\\(X,Y\\) are countable.",
+        "\\(X\\) is countable and \\(Y\\) is uncountable.",
+        "\\(X\\) is uncountable and \\(Y\\) is countable.",
+        "\\(X,Y\\) are uncountable."
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let \\(D\\) denote a proper dense subset of a metric space \\(X\\). Suppose that \\(f:D\\to\\mathbb{R}\\) is a uniformly continuous function. For \\(p\\in X\\), let \\(B_n(p)\\) denote the set</p>\n\\[\\left\\{x\\in D:d(x,p)\\lt\\frac{1}{n}\\right\\}.\\]\n<p>Consider \\(W_p=\\bigcap_n\\overline{f(B_n(p))}\\).</p>\n<p>Which of the following statements is true?</p>",
+      "options": [
+        "\\(W_p\\) may be empty for some \\(p\\) in \\(X\\).",
+        "\\(W_p\\) is not empty for every \\(p\\) in \\(X\\) and is contained in \\(f(D)\\).",
+        "\\(W_p\\) is a singleton for every \\(p\\).",
+        "\\(W_p\\) is empty for some \\(p\\) and singleton for some \\(p\\)."
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let \\(f_n:[0,1]\\to\\mathbb{R}\\) be given by</p>\n<p>\\(f_n(t)=(n+2)(n+1)t^n(1-t)\\), for all \\(t\\) in \\([0,1]\\).</p>\n<p>Which of the following is true?</p>",
+      "options": [
+        "The sequence \\((f_n)\\) converges uniformly.",
+        "The sequence \\((f_n)\\) converges pointwise but not uniformly.",
+        "The sequence \\((f_n)\\) diverges on \\([0,1)\\).",
+        "\\(\\displaystyle\\lim_{n\\to\\infty}\\int_0^1 f_n(t)\\,dt=\\int_0^1\\lim_{n\\to\\infty}f_n(t)\\,dt\\)."
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let us define a sequence \\((a_n)_{n\\in\\mathbb{N}}\\) of real numbers to be a <em>Fibonacci-like sequence</em> if \\(a_n=a_{n-1}+a_{n-2}\\) for \\(n\\ge 3\\). What is the dimension of the \\(\\mathbb{R}\\)-vector space of Fibonacci-like sequences?</p>",
+      "options": [
+        "1",
+        "2",
+        "infinite and countable",
+        "infinite and uncountable"
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Let \\(A\\) be an invertible \\(5\\times 5\\) matrix over a field \\(F\\). Suppose that characteristic polynomials of \\(A\\) and \\(A^{-1}\\) are the same.</p><p>Which of the following is necessarily true?</p>",
+      "options": [
+        "\\(\\det(A)^2=1\\)",
+        "\\(\\det(A)^5=1\\)",
+        "\\(\\operatorname{trace}(A)^2=1\\)",
+        "\\(\\operatorname{trace}(A)^5=1\\)"
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Suppose A and B are similar real matrices, that is, there exists an invertible matrix S such that \\(A=SBA^{-1}\\).<br>Which of the following need not be true?</p>",
+      "options": [
+        "Transpose of A is similar to the transpose of B.",
+        "The minimal polynomial of A is same as the minimal polynomial of B.",
+        "\\(\\operatorname{trace}(A)=\\operatorname{trace}(B)\\).",
+        "The range of A is same as the range of B."
+      ]
+    },
+    {
+      "text": "<p>UNIT - 1</p><p>Suppose \\(A\\) is a real \\(n\\times n\\) matrix of rank \\(r\\). Let \\(V\\) be the vector space of all real \\(n\\times n\\) matrices \\(X\\) such that \\(AX=0\\). What is the dimension of \\(V\\)?</p>",
+      "options": [
+        "\\(r\\)",
+        "\\(nr\\)",
+        "\\(n^2r\\)",
+        "\\(n^2-nr\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbb{R}\\) be the field of real numbers. Let \\(V\\) be the vector space of real polynomials of degree at most 1. Consider the bilinear form\n\\[\\langle\\, ,\\,\\rangle:V\\times V\\to\\mathbb{R},\\]\ngiven by\n\\[\\langle f,g\\rangle=\\int_0^1 f(x)g(x)\\,dx.\\]\nWhich of the following is true?",
+      "options": [
+        "For all nonzero real numbers \\(a,b\\), there exists a real number \\(c\\) such that the vectors \\(ax+b,x+c\\in V\\) are orthogonal to each other.",
+        "For all nonzero real numbers \\(b\\), there are infinitely many real numbers \\(c\\) such that the vectors \\(x+b,x+c\\in V\\) are orthogonal to each other.",
+        "For all positive real numbers \\(c\\), there exist infinitely many real numbers \\(a,b\\) such that the vectors \\(ax+b,x+c\\in V\\) are orthogonal to each other.",
+        "For all nonzero real numbers \\(b\\), there are infinitely many real numbers \\(c\\) such that the vectors \\(b,x+c\\in V\\) are orthogonal to each other."
+      ]
+    },
+    {
+      "text": "Let \\(A=(a_{i,j})\\) be a real symmetric \\(3\\times3\\) matrix. Consider the quadratic form \\(Q(x_1,x_2,x_3)=\\mathbf{x}^t A\\mathbf{x}\\) where \\(\\mathbf{x}=(x_1,x_2,x_3)^t\\). Which of the following is true?",
+      "options": [
+        "If \\(Q(x_1,x_2,x_3)\\) is positive definite, then \\(a_{i,j}\\gt 0\\) for all \\(i\\ne j\\).",
+        "If \\(Q(x_1,x_2,x_3)\\) is positive definite, then \\(a_{i,i}\\gt 0\\) for all \\(i\\).",
+        "If \\(a_{i,j}\\gt 0\\) for all \\(i\\ne j\\), then \\(Q(x_1,x_2,x_3)\\) is positive definite.",
+        "If \\(a_{i,i}\\gt 0\\) for all \\(i\\), then \\(Q(x_1,x_2,x_3)\\) is positive definite."
+      ]
+    },
+    {
+      "text": "For a positive integer \\(n\\), let \\(f^{(n)}\\) denote the \\(n^{\\mathrm{th}}\\) derivative of \\(f\\). Suppose an entire function \\(f\\) satisfies \\(f^{(2)}+f=0\\). Which of the following is correct?",
+      "options": [
+        "\\(\\bigl(f^{(n)}(0)\\bigr)_{n\\ge1}\\) is convergent.",
+        "\\(\\lim_{n\\to\\infty}f^{(n)}(0)=1\\).",
+        "\\(\\lim_{n\\to\\infty}f^{(n)}(0)=-1\\).",
+        "\\(\\bigl(\\lvert f^{(n)}(0)\\rvert\\bigr)_{n\\ge1}\\) has a convergent subsequence."
+      ]
+    },
+    {
+      "text": "If \\(\\lvert e^{e^z}\\rvert=1\\) for a complex number \\(z=x+iy,x,y\\in\\mathbb{R}\\), then which of the following is true?",
+      "options": [
+        "\\(x=n\\pi\\) for some integer \\(n\\).",
+        "\\(y=(2n+1)\\frac{\\pi}{2}\\) for some integer \\(n\\).",
+        "\\(y=n\\pi\\) for some integer \\(n\\).",
+        "\\(x=(2n+1)\\frac{\\pi}{2}\\) for some integer \\(n\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f(z)=(1-z)e^{(z+\\frac{z^2}{2})}=1+\\sum_{n=1}^{\\infty}a_n z^n\\). Which of the following is <strong>FALSE</strong>?",
+      "options": [
+        "\\(f'(z)=-z^2 e^{(z+\\frac{z^2}{2})}\\)",
+        "\\(a_1=a_2\\)",
+        "\\(a_n\\in(-\\infty,0]\\)",
+        "\\(\\sum_{n=3}^{\\infty}\\lvert a_n\\rvert\\lt 1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(f\\) be a non-constant entire function such that \\(\\lvert f(z)\\rvert=1\\) for \\(\\lvert z\\rvert=1\\). Let \\(U\\) denote the open unit disk around 0. Which of the following is <strong>FALSE</strong>?",
+      "options": [
+        "\\(f(\\mathbb{C})=\\mathbb{C}\\)",
+        "\\(f\\) has at least one zero in \\(U\\)",
+        "\\(f\\) has at most finitely many distinct zeros in \\(\\mathbb{C}\\)",
+        "\\(f\\) can have a zero outside \\(U\\)"
+      ]
+    },
+    {
+      "text": "Let \\(G\\) be a simple group of order 168. How many elements of order 7 does it have?",
+      "options": [
+        "\\(6\\)",
+        "\\(7\\)",
+        "\\(48\\)",
+        "\\(56\\)"
+      ]
+    },
+    {
+      "text": "Let \\(R\\) be a ring and \\(N\\) the set of nilpotent elements, i.e.\n\\[N=\\{x\\in R\\mid x^n=0\\text{ for some }n\\in\\mathbb{N}\\}.\\]\nWhich of the following is true?",
+      "options": [
+        "\\(N\\) is an ideal in \\(R\\).",
+        "\\(N\\) is never an ideal in \\(R\\).",
+        "If \\(R\\) is non-commutative, \\(N\\) is not an ideal.",
+        "If \\(R\\) is commutative, \\(N\\) is an ideal."
+      ]
+    },
+    {
+      "text": "Let \\(R\\) be a commutative ring with identity. Let \\(S\\) be a multiplicatively closed set such that \\(0\\notin S\\). Let \\(I\\) be an ideal which is maximal with respect to the condition that\n\\[S\\cap I=\\varnothing.\\]\nWhich of the following is necessarily true?",
+      "options": [
+        "\\(I\\) is a maximal ideal.",
+        "\\(I\\) is a prime ideal.",
+        "\\(I=(1)\\).",
+        "\\(I=(0)\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a connected metric space with at least two points. Which of the following is necessarily true?",
+      "options": [
+        "\\(X\\) has finitely many points.",
+        "\\(X\\) has countably many points but is not finite.",
+        "\\(X\\) has uncountably many points.",
+        "No such \\(X\\) exists."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) be continuous and\n\\[\\begin{aligned}\nf(t,x)\\lt 0&\\quad\\text{if }tx\\gt 0,\\\\\nf(t,x)\\gt 0&\\quad\\text{if }tx\\lt 0.\n\\end{aligned}\\]\nConsider the problem of solving the following:\n\\[\\dot{x}=f(t,x),\\quad x(0)=0\\]\nWhich of the following is true?",
+      "options": [
+        "There exists a unique local solution.",
+        "There exists a local solution but may not be unique.",
+        "There may not exist any solution.",
+        "If local solution exists then it is unique."
+      ]
+    },
+    {
+      "text": "Let \\(G:[0,1]\\times[0,1]\\to\\mathbb{R}\\) be defined as\n\\[G(t,x)=\\begin{cases}\nt(1-x)&\\text{if }t\\le x\\le1,\\\\\nx(1-t)&\\text{if }x\\le t\\le1.\n\\end{cases}\\]\nFor a continuous function \\(f\\) on \\([0,1]\\), define\n\\[I[f]=\\int_0^1\\int_0^1G(t,x)f(t)f(x)\\,dt\\,dx.\\]\nWhich of the following is true?",
+      "options": [
+        "\\(I[f]\\gt 0\\) if \\(f\\) is not identically zero.",
+        "There exists non-zero \\(f\\) such that \\(I[f]=0\\).",
+        "There is \\(f\\) such that \\(I[f]\\lt 0\\).",
+        "\\(I[\\sin(\\pi x)]=1\\)."
+      ]
+    },
+    {
+      "text": "Let \\(u(x,t)\\) be a smooth solution to the wave equation\n\\[(*)\\qquad\\frac{\\partial^2u}{\\partial t^2}-\\frac{\\partial^2u}{\\partial x^2}=0\\qquad\\text{for }(x,t)\\in\\mathbb{R}^2.\\]\nWhich of the following is FALSE?",
+      "options": [
+        "\\(u(x-\\theta,t)\\) also solves the wave equation \\((*)\\) for any fixed \\(\\theta\\in\\mathbb{R}\\).",
+        "\\(\\frac{\\partial u}{\\partial x}\\) also solves the wave equation \\((*)\\).",
+        "\\(u(3x,9t)\\) also solves the wave equation \\((*)\\).",
+        "\\(u(3x,3t)\\) also solves the wave equation \\((*)\\)."
+      ]
+    },
+    {
+      "text": "Consider the second order PDE\n\\[au_{xx}+bu_{xy}+au_{yy}=0\\quad\\text{in }\\mathbb{R}^2\\]\nfor \\(a,b\\in\\mathbb{R}\\). Which of the following is true?",
+      "options": [
+        "The PDE is hyperbolic for \\(b\\le2a\\).",
+        "The PDE is parabolic for \\(b\\le2a\\).",
+        "The PDE is elliptic for \\(\\lvert b\\rvert\\lt 2\\lvert a\\rvert\\).",
+        "The PDE is hyperbolic for \\(\\lvert b\\rvert\\lt 2\\lvert a\\rvert\\)."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be the following invertible matrix with real positive entries:\n\\[A=\\begin{pmatrix}1&2\\\\8&9\\end{pmatrix}.\\]\nLet \\(G\\) be the associated Gauss-Seidel iteration matrix. What are the two eigenvalues of \\(G\\)?",
+      "options": [
+        "\\(0\\) and \\(4/3\\)",
+        "\\(0\\) and \\(-4/3\\)",
+        "\\(0\\) and \\(16/9\\)",
+        "\\(4/3\\) and \\(-4/3\\)"
+      ]
+    },
+    {
+      "text": "What is the extremal of the functional\n\\[J[y]=\\int_{-1}^{0}\\bigl(12xy-(y')^2\\bigr)\\,dx\\]\nsubject to \\(y(0)=0\\) and \\(y(-1)=1\\)?",
+      "options": [
+        "\\(y=x^2\\)",
+        "\\(y=\\frac{2x^2+x^4}{3}\\)",
+        "\\(y=-x^3\\)",
+        "\\(y=\\frac{x^2+x^4}{2}\\)"
+      ]
+    },
+    {
+      "text": "For any two continuous functions \\(f,g:\\mathbb{R}\\to\\mathbb{R}\\), define\n\\[f\\star g(t)=\\int_0^t f(s)g(t-s)\\,ds.\\]\nWhich of the following is the value of \\(f\\star g(t)\\) when \\(f(t)=\\exp(-t)\\) and \\(g(t)=\\sin(t)\\)?",
+      "options": [
+        "\\(\\frac12[\\exp(-t)+\\sin(t)-\\cos(t)]\\).",
+        "\\(\\frac12[-\\exp(-t)+\\sin(t)-\\cos(t)]\\).",
+        "\\(\\frac12[\\exp(-t)-\\sin(t)-\\cos(t)]\\).",
+        "\\(\\frac12[\\exp(-t)+\\sin(t)+\\cos(t)]\\)."
+      ]
+    },
+    {
+      "text": "Assume that a particle of mass \\(m\\) is constrained to move on the hyperbola \\(xy=b\\) under gravity \\(g\\), with \\(b\\) being a non-zero constant; here \\(x\\) is the horizontal direction and \\(y\\) is the vertical direction. Which of the following is Lagrange’s equation of motion?",
+      "options": [
+        "\\(m\\ddot{x}\\left(1+\\frac{b^2}{x^4}\\right)-2\\frac{b^2m}{x^5}\\dot{x}^2-\\frac{mgb}{x^2}=0\\)",
+        "\\(m\\ddot{x}\\left(1+\\frac{b^2}{x^3}\\right)-2\\frac{b^2m}{x^5}\\dot{x}^2-\\frac{mgb}{x^2}=0\\)",
+        "\\(m\\ddot{x}\\left(1+\\frac{b^2}{x^4}\\right)-2\\frac{b^2m}{x^2}\\dot{x}^2-\\frac{mgb}{x^2}=0\\)",
+        "\\(m\\ddot{x}\\left(1+\\frac{b^2}{x^5}\\right)-2\\frac{b^2m}{x^3}\\dot{x}^2-\\frac{mgb}{x^2}=0\\)"
+      ]
+    },
+    {
+      "text": "In a random experiment a fair coin is tossed once. Then, an unbiased six faced die is rolled \\(N\\) times, where\n\\[N=\\begin{cases}\n100,&\\text{if Head appears}\\\\\n101,&\\text{if Tail appears}.\n\\end{cases}\\]\nLet \\(Y\\) denote the total number of times 6 appears out of \\(N\\). Then \\(P(\\mathrm{Head}\\mid Y=15)\\) equals",
+      "options": [
+        "\\(\\frac{516}{1021}\\)",
+        "\\(\\frac{505}{1021}\\)",
+        "\\(\\frac{201}{1021}\\)",
+        "\\(\\frac{1000}{1021}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X\\) is a random variable such that \\(P(X\\in\\{0,1,2\\})=1\\). If for some constant \\(c\\), \\(P(X=i)=cP(X=i-1),i=1,2\\), then \\(E[X]\\) is",
+      "options": [
+        "\\(\\frac{1}{1+c+c^2}\\).",
+        "\\(\\frac{c+2c^2}{1+c+c^2}\\)",
+        "\\(\\frac{c+c^2}{1+2c}\\)",
+        "\\(\\frac{3c}{1+2c}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be independent and identically distributed random variables with probability density function\n\\[f(x)=\\begin{cases}\ne^{-(x-\\theta)},&\\text{if }x\\gt\\theta,\\\\\n0,&\\text{otherwise}.\n\\end{cases}\\]\nIf \\(\\left(X_{(1)}-\\frac1n\\log_e10,X_{(1)}\\right)\\) is a \\(100\\beta\\%\\) confidence interval of \\(\\theta\\) where \\(X_{(1)}=\\min\\{X_i:1\\le i\\le n\\}\\), then the value of \\(\\beta\\) is",
+      "options": [
+        "\\(0.95\\)",
+        "\\(0.9\\)",
+        "\\(0.975\\)",
+        "\\(0.92\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(X\\sim\\operatorname{Binomial}(10,\\frac12),Y\\sim\\operatorname{Binomial}(11,\\frac12)\\), where \\(X\\) and \\(Y\\) are independent. Then, \\(P(X\\lt Y)\\) is",
+      "options": [
+        "less than \\(\\frac12\\).",
+        "equal to \\(\\frac12\\).",
+        "greater than \\(\\frac12\\) but less than or equal to \\(\\frac{10}{11}\\).",
+        "greater than \\(\\frac{10}{11}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent random variables with \\(X\\sim\\operatorname{Uniform}[0,\\theta+3],Y\\sim\\operatorname{Uniform}[-\\theta-5,0]\\), where \\(\\theta\\ge-3\\). Then the maximum likelihood estimator of \\(\\theta\\) based on \\((X,Y)\\) is",
+      "options": [
+        "\\((5+Y,X-3)\\).",
+        "\\((-5-Y,X-3)\\).",
+        "\\((5+Y,X-3)\\).",
+        "\\((-5-Y,X-3)\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_1,\\ldots,X_n\\) be a random sample from \\(N(\\theta,\\theta)\\) distribution, where \\(N(\\theta,\\theta)\\) denotes a normal distribution with mean \\(\\theta\\) and variance \\(\\theta\\); where \\(\\theta\\) satisfies \\(0\\lt\\theta\\lt\\infty\\) and is unknown. Then, the maximum likelihood estimate of \\(\\theta\\)",
+      "options": [
+        "is \\(\\displaystyle\\frac{-1-\\left(1+\\frac4n\\sum_{i=1}^{n}X_i^2\\right)^{\\frac12}}{2}\\)",
+        "is \\(\\displaystyle\\frac{-1+\\left(1+\\frac4n\\sum_{i=1}^{n}X_i^2\\right)^{\\frac12}}{2}\\)",
+        "does not exist",
+        "is \\(\\displaystyle\\max\\left(\\frac{\\sum_{i=1}^{n}X_i}{n},0\\right)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,\\ldots,X_n\\) be a random sample from a discrete distribution with probability mass function\n\\[P(X_1=1)=\\frac{2(1-\\theta)}{2-\\theta},\\quad P(X_1=2)=\\frac{\\theta}{2-\\theta}\\]\nwhere \\(\\theta\\in(0,1)\\) is unknown. Let \\(\\bar{X}=\\frac{\\sum_{i=1}^{n}x_i}{n}\\). Then, the method of moments estimator of \\(\\theta\\) is",
+      "options": [
+        "\\(\\bar{X}\\)",
+        "\\(2(1-\\bar{X})\\)",
+        "\\(2(1-\\bar{X}^{-1})\\)",
+        "\\(2(2-\\bar{X})^{-1}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with probability density function \\(f(\\cdot)\\). Then based on a single observation \\(X\\), the most powerful test of size 0.2 for testing\n\\[H_0:f(x)=\\begin{cases}\n4x^3,&\\text{if }0\\lt x\\lt1,\\\\\n0,&\\text{otherwise}\n\\end{cases}\\]\nagainst\n\\[H_1:f(x)=\\begin{cases}\n8x^7,&\\text{if }0\\lt x\\lt1,\\\\\n0,&\\text{otherwise},\n\\end{cases}\\]\nhas power",
+      "options": [
+        "\\(0.81\\)",
+        "\\(0.89\\)",
+        "\\(0.64\\)",
+        "\\(0.36\\)"
+      ]
+    },
+    {
+      "text": "For a given bivariate data \\((y_i,x_i),i=1,\\ldots,n\\), Analyst A fits \\(Y\\) on \\(X\\), i.e., \\(\\widehat{Y}_i=\\widehat{\\alpha}_0+\\widehat{\\alpha}_1x_i\\), while Analyst B fits \\(X\\) on \\(Y\\), i.e., \\(\\widehat{X}_i=\\widehat{\\beta}_0+\\widehat{\\beta}_1y_i\\), using the ordinary least squares estimation method. Which of the following pairs is a possible value for \\((\\widehat{\\alpha}_1,\\widehat{\\beta}_1)\\)?",
+      "options": [
+        "\\((-0.5,2.5)\\)",
+        "\\((0.5,2.5)\\)",
+        "\\((-2.0,0.4)\\)",
+        "\\((-2.0,-0.4)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(Y_1,Y_2,\\ldots,Y_{10}\\) be independent and identically distributed bivariate normal \\(N_2(0,\\Sigma)\\) where \\(\\Sigma=\\begin{bmatrix}3&0\\\\0&3\\end{bmatrix}\\). Let \\(a=(2\\;1)^{\\mathrm{T}}\\) and \\(A=\\sum_{i=1}^{10}Y_iY_i^{\\mathrm{T}}\\), then the distribution of \\(\\frac53(a^{\\mathrm{T}}A^{-1}a)^{-1}\\) is",
+      "options": [
+        "central chi-square with 8 degrees of freedom",
+        "not chi-square",
+        "central chi-square with 9 degrees of freedom",
+        "non-central chi-square"
+      ]
+    },
+    {
+      "text": "If the incidence matrix of a design is \\(N=aJ_{tb}\\), where \\(a\\) is a positive constant and \\(J_{tb}\\) is a \\(t\\times b\\) matrix with every element equal to 1, then the design is:",
+      "options": [
+        "Connected but not orthogonal",
+        "Orthogonal but not connected",
+        "Neither connected nor orthogonal",
+        "Both connected and orthogonal"
+      ]
+    },
+    {
+      "text": "Consider the following maximization problem:\n\\[\\text{maximize: }x_1+3x_2\\]\nsubject to the constraints \\(x_1\\ge0,x_2\\ge0\\) and\n\\[\\begin{aligned}\nx_1+x_2&\\le6\\\\\n2x_1+x_2&\\le8\\\\\nx_1+2x_2&\\le9.\n\\end{aligned}\\]\nWhich of the following is the dual problem?",
+      "options": [
+        "Minimize: \\(6y_1+8y_2+9y_3\\) subject to \\(y_1\\ge0,y_2\\ge0,y_3\\ge0,\\;y_1+2y_2+y_3\\ge1,y_1+y_2+2y_3\\ge3\\).",
+        "Minimize: \\(6y_1+8y_2+9y_3\\) subject to \\(y_1\\ge0,y_2\\ge0,y_3\\ge0,\\;y_1+2y_2+y_3\\ge3,y_1+y_2+2y_3\\ge1\\).",
+        "Minimize: \\(6y_1+8y_2+9y_3\\) subject to \\(y_1\\ge0,y_2\\ge0,y_3\\ge0,\\;y_1+2y_2+y_3\\le1,y_1+y_2+2y_3\\le3\\).",
+        "Minimize: \\(9y_1+8y_2+6y_3\\) subject to \\(y_1\\ge0,y_2\\ge0,y_3\\ge0,\\;y_1+2y_2+y_3\\ge1,y_1+y_2+2y_3\\ge3\\)."
+      ]
+    },
+    {
+      "text": "Which of the given sequences \\((a_n)\\) satisfy the following identity?\n\\[\\limsup_{n\\to\\infty} a_n=-\\liminf_{n\\to\\infty} a_n\\]",
+      "options": [
+        "\\(a_n=1/n\\) for all \\(n\\)",
+        "\\(a_n=(-1)^n(1+1/n)\\) for all \\(n\\)",
+        "\\(a_n=1+\\dfrac{(-1)^n}{n}\\) for all \\(n\\)",
+        "\\((a_n)\\) is an enumeration of all rational numbers in \\((-1,1)\\)"
+      ]
+    },
+    {
+      "text": "What is the largest positive real number \\(\\delta\\) such that whenever \\(|x-y|\\lt \\delta\\), we have \\(|\\cos x-\\cos y|\\lt \\sqrt{2}\\)?",
+      "options": [
+        "\\(\\sqrt{2}\\)",
+        "\\(3/2\\)",
+        "\\(\\pi/2\\)",
+        "\\(2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\Omega=\\bigcup_{i=1}^{5}(i,i+1)\\subset\\mathbb{R}\\) and \\(f:\\Omega\\to\\mathbb{R}\\) be a differentiable function such that \\(f'(x)=0\\) for all \\(x\\in\\Omega\\) and let \\(g:\\mathbb{R}\\to\\mathbb{R}\\) be any function.\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "If \\(g\\) is continuous, then \\((g\\circ f)(\\Omega)\\) is a compact set in \\(\\mathbb{R}\\).",
+        "If \\(g\\) is differentiable and \\(g'(x)\\gt 0\\) for all \\(x\\in\\mathbb{R}\\), then \\((g\\circ f)(\\Omega)\\) has precisely 5 elements.",
+        "If \\(g\\) is continuous and surjective, then \\((g\\circ f)(\\Omega)\\cap\\mathbb{Q}\\ne\\varnothing\\).",
+        "If \\(g\\) is differentiable, then \\(\\{e^x:x\\in(g\\circ f)(\\Omega)\\}\\) does not contain any non-empty open interval."
+      ]
+    },
+    {
+      "text": "Consider the following assertions:\n<p>S1: \\(e^{\\cos(t)}\\ne e^{2022\\sin(t)}\\) for all \\(t\\in(0,\\pi)\\).</p>\n<p>S2: For each \\(x\\gt 0\\), there exists a \\(t\\in(0,x)\\) such that \\(x=\\log_e(1+xe^t)\\).</p>\n<p>S3: \\(e^{|\\sin(x)|}\\le e^{|x|}\\) for all \\(x\\in(-1,1)\\).</p>\n<p>Which of the above assertions are correct?</p>",
+      "options": [
+        "Only S1.",
+        "Only S3.",
+        "Only S1 and S2.",
+        "Only S2 and S3."
+      ]
+    },
+    {
+      "text": "Let \\(a,b\\in\\mathbb{R}\\) such that \\(a\\lt b\\), and let \\(f:(a,b)\\to\\mathbb{R}\\) be a continuous function. Which of the following statements are true?",
+      "options": [
+        "If \\(f\\) is uniformly continuous then there exist \\(\\alpha\\ge 0\\) and \\(\\beta\\ge 0\\) satisfying \\(|f(x)-f(y)|\\le\\alpha|x-y|+\\beta\\), for all \\(x,y\\) in \\((a,b)\\).",
+        "For every \\(c,d\\) such that \\([c,d]\\subseteq(a,b)\\), if \\(f\\) restricted to \\([c,d]\\) is uniformly continuous then \\(f\\) is uniformly continuous.",
+        "If \\(f\\) is strictly increasing and bounded then \\(f\\) is uniformly continuous.",
+        "If \\(f\\) is uniformly continuous then it maps Cauchy sequences into convergent sequences."
+      ]
+    },
+    {
+      "text": "For \\(\\alpha\\ge 0\\), define\n\\[a_n=\\frac{1+2^\\alpha+\\cdots+n^\\alpha}{n^{\\alpha+1}}.\\]\nWhat is the value of \\(\\lim_{n\\to\\infty}a_n\\)?",
+      "options": [
+        "The limit does not exist.",
+        "\\(\\dfrac{1}{\\alpha^2+1}\\)",
+        "\\(\\dfrac{1}{\\alpha+1}\\)",
+        "\\(\\dfrac{1}{\\alpha^2+\\alpha+1}\\)"
+      ]
+    },
+    {
+      "text": "Let \\([x]\\) denote the integer part of \\(x\\) for any real number \\(x\\). Which of the following sets have non-zero Lebesgue measure?",
+      "options": [
+        "\\(\\left\\{x\\in[1,\\infty):\\lim_{n\\to\\infty}[x]^n\\text{ exists}\\right\\}\\)",
+        "\\(\\left\\{x\\in[1,\\infty):\\lim_{n\\to\\infty}[x^n]\\text{ exists}\\right\\}\\)",
+        "\\(\\left\\{x\\in[1,\\infty):\\lim_{n\\to\\infty}n[x]^n\\text{ exists}\\right\\}\\)",
+        "\\(\\left\\{x\\in[1,\\infty):\\lim_{n\\to\\infty}[1-x]^n\\text{ exists}\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "Consider the function \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) defined by\n\\[f(x,y)=x^{\\frac{1}{3}}y^{\\frac{1}{3}}\\qquad(x,y\\in\\mathbb{R}).\\]\nWhich of the following statements are true?",
+      "options": [
+        "The directional derivative of \\(f\\) exists at \\((0,0)\\) in some direction",
+        "The partial derivative \\(f_x\\) does not exist at \\((0,0)\\)",
+        "\\(f\\) is continuous at \\((0,0)\\)",
+        "\\(f\\) is not differentiable at \\((0,0)\\)"
+      ]
+    },
+    {
+      "text": "Consider the function \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) defined by\n\\[f(x,y)=\\begin{cases}\n(x-y)^2\\sin\\dfrac{1}{x-y} & \\text{if }x\\ne y,\\\\\n0 & \\text{if }x=y.\n\\end{cases}\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(f\\) is continuous at \\((0,0)\\).",
+        "The partial derivative \\(f_x\\) does not exist at \\((0,0)\\).",
+        "The partial derivative \\(f_x\\) is continuous at \\((0,0)\\).",
+        "\\(f\\) is differentiable at \\((0,0)\\)."
+      ]
+    },
+    {
+      "text": "Let \\((X,d)\\) be a finite non-singleton metric space. Which of the following statements are true?",
+      "options": [
+        "There exists \\(A\\subseteq X\\) such that \\(A\\) is not open in \\(X\\).",
+        "\\(X\\) is compact.",
+        "\\(X\\) is not connected.",
+        "There exists a function \\(f:X\\to\\mathbb{R}\\) such that \\(f\\) is not continuous."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be an \\(n\\times n\\) matrix with entries in \\(\\mathbb{R}\\) such that \\(A\\) and \\(A^2\\) are of the same rank. Consider the linear transformation \\(T:\\mathbb{R}^n\\to\\mathbb{R}^n\\) defined by \\(T(v)=Av\\) for all \\(v\\in\\mathbb{R}^n\\). Which of the following statements are true?",
+      "options": [
+        "The kernels of \\(T\\) and \\(T\\circ T\\) are the same.",
+        "The kernels of \\(T\\) and \\(T\\circ T\\) are of equal dimension.",
+        "\\(A\\) must be invertible.",
+        "\\(I_n+A\\) must be invertible, where \\(I_n\\) denotes the \\(n\\times n\\) identity matrix."
+      ]
+    },
+    {
+      "text": "For a positive integer \\(n\\ge 2\\), let \\(M_n(\\mathbb{R})\\) denote the vector space of \\(n\\times n\\) matrices with entries in \\(\\mathbb{R}\\). Which of the following statements are true?",
+      "options": [
+        "The vector space \\(M_n(\\mathbb{R})\\) can be expressed as the union of a finite collection of its proper subspaces.",
+        "Let \\(A\\) be an element of \\(M_n(\\mathbb{R})\\). Then, for any real number \\(x\\) and \\(\\varepsilon\\gt 0\\), there exists a real number \\(y\\in(x-\\varepsilon,x+\\varepsilon)\\) such that \\(\\det(yI+A)\\ne 0\\).",
+        "Suppose \\(A\\) and \\(B\\) are two elements of \\(M_n(\\mathbb{R})\\) such that their characteristic polynomials are equal. If \\(A=C^2\\) for some \\(C\\in M_n(\\mathbb{R})\\), then \\(B=D^2\\) for some \\(D\\in M_n(\\mathbb{R})\\).",
+        "For any subspace \\(W\\) of \\(M_n(\\mathbb{R})\\), there exists a linear transformation \\(T:M_n(\\mathbb{R})\\to M_n(\\mathbb{R})\\) with \\(W\\) as its image."
+      ]
+    },
+    {
+      "text": "For a positive integer \\(n\\ge 2\\), let \\(A\\) be an \\(n\\times n\\) matrix with entries in \\(\\mathbb{R}\\) such that \\(A^{n^2}\\) has rank zero. Let \\(0_n\\) denote the \\(n\\times n\\) matrix with all entries equal to 0.\n<p>Which of the following statements are equivalent to the statement that \\(A\\) has \\(n\\) linearly independent eigenvectors?</p>",
+      "options": [
+        "\\(A^n=0_n\\)",
+        "\\(A^{n^2}=0_n\\)",
+        "\\(A=0_n\\)",
+        "\\(A^2=0_n\\)"
+      ]
+    },
+    {
+      "text": "Let \\(U\\) and \\(V\\) be the subspaces of \\(\\mathbb{R}^3\\) defined by\n\\[\\begin{aligned}\nU&=\\left\\{\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\\in\\mathbb{R}^3\\mid 2x+3y+4z=0\\right\\},\\\\\nV&=\\left\\{\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}\\in\\mathbb{R}^3\\mid x+2y+5z=0\\right\\}.\n\\end{aligned}\\]\nWhich of the following statements are true?",
+      "options": [
+        "There exists an invertible linear transformation \\(T:\\mathbb{R}^3\\to\\mathbb{R}^3\\) such that \\(T(U)=V\\).",
+        "There does not exist any invertible linear transformation \\(T:\\mathbb{R}^3\\to\\mathbb{R}^3\\) such that \\(T(V)=U\\).",
+        "There exists a linear transformation \\(T:\\mathbb{R}^3\\to\\mathbb{R}^3\\) such that \\(T(U)\\cap V\\ne\\{0\\}\\) and the characteristic polynomial of \\(T\\) is not the product of linear polynomials with real coefficients.",
+        "There exists a linear transformation \\(T:\\mathbb{R}^3\\to\\mathbb{R}^3\\) such that \\(T(U)=V\\) and the characteristic polynomial of \\(T\\) vanishes at 1."
+      ]
+    },
+    {
+      "text": "Let \\(V\\) be the vector space of polynomials \\(f(X,Y)\\in\\mathbb{R}[X,Y]\\) with (total) degree less than 3. Let \\(T:V\\to V\\) be the linear transformation given by \\(\\dfrac{\\partial}{\\partial X}\\).\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "The nullity of \\(T\\) is at least 3.",
+        "The rank of \\(T\\) is at least 4.",
+        "The rank of \\(T\\) is at least 3.",
+        "\\(T\\) is invertible."
+      ]
+    },
+    {
+      "text": "Let \\(W\\) be the space of \\(\\mathbb{C}\\)-linear combinations of the following functions\n\\[\\begin{aligned}\nf_1(z)&=\\sin z, & f_2(z)&=\\cos z,\\\\\nf_3(z)&=\\sin(2z), & f_4(z)&=\\cos(2z).\n\\end{aligned}\\]\nLet \\(T\\) be the linear operator on \\(W\\) given by complex differentiation.\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "Dimension of \\(W\\) is 3.",
+        "The span of \\(f_1\\) and \\(f_2\\) is a Jordan block of \\(T\\).",
+        "\\(T\\) has two Jordan blocks.",
+        "\\(T\\) has four Jordan blocks."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathcal{P}_n\\) be the vector space of real polynomials with degree at most \\(n\\). Let \\(\\langle\\ ,\\ \\rangle\\) be an inner product on \\(\\mathcal{P}_n\\) with respect to which \\(\\{1,x,\\frac{1}{2!}x^2,\\ldots,\\frac{1}{n!}x^n\\}\\) is an orthonormal basis of \\(\\mathcal{P}_n\\). Let \\(f=\\sum_i\\alpha_i x^i,g=\\sum_i\\beta_i x^i\\in\\mathcal{P}_n\\). Which of the following statements are true?",
+      "options": [
+        "\\(\\langle f,g\\rangle=\\sum_i(i!)\\alpha_i\\beta_i\\) defines one such inner product, but there is another such inner product.",
+        "\\(\\langle f,g\\rangle=\\sum_i(i!)\\alpha_i\\beta_i\\)",
+        "\\(\\langle f,g\\rangle=\\sum_i(i!)^2\\alpha_i\\beta_i\\) defines one such inner product, but there is another such inner product.",
+        "\\(\\langle f,g\\rangle=\\sum_i(i!)^2\\alpha_i\\beta_i\\)"
+      ]
+    },
+    {
+      "text": "On the complex vector space \\(\\mathbb{C}^{100}\\) with standard basis \\(\\{e_1,e_2,\\ldots,e_{100}\\}\\), consider the bilinear form \\(B(x,y)=\\sum_i x_i y_i\\), where \\(x_i\\) and \\(y_i\\) are the coefficients of \\(e_i\\) in \\(x\\) and \\(y\\) respectively. Which of the following statements are true?",
+      "options": [
+        "\\(B\\) is nondegenerate.",
+        "Restriction of \\(B\\) to all nonzero subspaces is nondegenerate.",
+        "There is a 51 dimensional subspace \\(W\\) of \\(\\mathbb{C}^{100}\\) such that the restriction \\(B:W\\times W\\to\\mathbb{C}\\) is the zero map.",
+        "There is a 49 dimensional subspace \\(W\\) of \\(\\mathbb{C}^{100}\\) such that the restriction \\(B:W\\times W\\to\\mathbb{C}\\) is the zero map."
+      ]
+    },
+    {
+      "text": "For a bounded open connected subset \\(\\Omega\\) of \\(\\mathbb{C}\\), let \\(f:\\Omega\\to\\mathbb{C}\\) be holomorphic. Let \\((z_k)\\) be a sequence of distinct complex numbers in \\(\\Omega\\) converging to \\(z_0\\). If \\(f(z_k)=0\\) for all \\(k\\ge 1\\) then which of the following statements are necessarily true?",
+      "options": [
+        "If \\(f\\) is nonzero, then \\(z_0\\in\\partial\\Omega\\).",
+        "There exists \\(r\\gt 0\\) such that \\(f(z)=0\\) for every \\(z\\in\\Omega\\) satisfying \\(|z-z_0|\\le r\\).",
+        "If \\(z_0\\in\\Omega\\), there exists \\(r\\gt 0\\) such that \\(f(z)=0\\) on \\(|z-z_0|=r\\).",
+        "\\(z_0\\in\\partial\\Omega\\)."
+      ]
+    },
+    {
+      "text": "For an open subset \\(\\Omega\\) of \\(\\mathbb{C}\\) such that \\(0\\in\\Omega\\), which of the following statements are true?",
+      "options": [
+        "\\(\\{e^z:z\\in\\Omega\\}\\) is an open subset of \\(\\mathbb{C}\\).",
+        "\\(\\{|e^z|:z\\in\\Omega\\}\\) is an open subset of \\(\\mathbb{R}\\).",
+        "\\(\\{\\sin z:z\\in\\Omega\\}\\) is an open subset of \\(\\mathbb{C}\\).",
+        "\\(\\{|\\sin z|:z\\in\\Omega\\}\\) is an open subset of \\(\\mathbb{R}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f\\) be an entire function such that \\(f(z)^2+f'(z)^2=1\\). Consider the following sets\n\\[X=\\{z:f'(z)=0\\},\\quad Y=\\{z:f''(z)+f(z)=0\\}.\\]\nWhich of the following statements are true?",
+      "options": [
+        "Either \\(X\\) or \\(Y\\) has a limit point.",
+        "If \\(Y\\) has a limit point, then \\(f'\\) is constant.",
+        "If \\(X\\) has a limit point, then \\(f\\) is constant.",
+        "\\(f(z)\\in\\{1,-1\\}\\) for all \\(z\\in\\mathbb{C}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(U\\) be a bounded open set of \\(\\mathbb{C}\\) containing 0. Let \\(f:U\\to U\\) be holomorphic with \\(f(0)=0\\). For \\(n\\in\\mathbb{N}\\), let \\(f^n\\) denote the composition of \\(f\\) done \\(n\\) times, that is,\n\\[f^n=\\underbrace{f\\circ\\cdots\\circ f}_{n\\text{ times}}\\]\nwhile \\(f'\\) denotes the derivative of \\(f\\).\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\((f^n)'(0)=(f'(0))^n\\)",
+        "\\(f^n(U)\\subset U\\)",
+        "The sequence \\(\\bigl((f'(0))^n\\bigr)_n\\) is bounded",
+        "\\(|f'(0)|\\le 1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(a,b\\) be positive integers with \\(a\\gt b\\) and \\(a+b=24\\). Suppose that the following congruences have a common integer solution:\n\\[2x\\equiv 3a\\pmod{5},\\quad x\\equiv 4b\\pmod{5}.\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(10\\le a-b\\le 20\\).",
+        "\\(3b\\gt a\\gt 2b\\).",
+        "\\(a\\gt 3b\\).",
+        "\\(a-b\\) is divisible by 5."
+      ]
+    },
+    {
+      "text": "Consider the function \\(f(n)=n^5-2n^3+n\\), where \\(n\\) is a positive integer.\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "For every positive integer \\(k\\), there exists a positive integer \\(n\\) such that \\(f(n)\\) is divisible by \\(2^k\\).",
+        "\\(f(n)\\) is even for every integer \\(n\\ge 20\\).",
+        "For every integer \\(n\\ge 20\\), either \\(f(n)\\) is odd or \\(f(n)\\) is divisible by 4.",
+        "For every odd integer \\(n\\ge 21\\), \\(f(n)\\) is divisible by 64."
+      ]
+    },
+    {
+      "text": "Which of the following are class equations for a finite group?",
+      "options": [
+        "\\(1+3+3+3+3+13+13=39\\)",
+        "\\(1+1+2+2+2+2+2+2=14\\)",
+        "\\(1+3+3+7+7=21\\)",
+        "\\(1+1+1+2+5+5=15\\)"
+      ]
+    },
+    {
+      "text": "Which of the following statements are necessarily true regarding a group \\(G\\) of order 2022?",
+      "options": [
+        "Let \\(g\\) be an element of odd order in \\(G\\) and \\(s_g\\) the permutation of \\(G\\) given by \\(s_g(x)=gx\\) for \\(x\\in G\\). Then \\(s_g\\) is an even permutation.",
+        "The set \\(H=\\{g\\in G\\mid\\operatorname{order}(g)\\text{ is odd}\\}\\) is a normal subgroup of \\(G\\).",
+        "\\(G\\) has a normal subgroup of index 337.",
+        "\\(G\\) has only 2 normal subgroups."
+      ]
+    },
+    {
+      "text": "Let \\(A=\\mathbb{Z}[X]/(X^2+X+1,X^3+2X^2+2X+6)\\).\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(A\\) is an integral domain.",
+        "\\(A\\) is a finite ring.",
+        "\\(A\\) is a field.",
+        "\\(A\\) is a product of two rings."
+      ]
+    },
+    {
+      "text": "Let \\(p\\) be a prime number and let \\(\\overline{\\mathbb{F}}_p\\) denote an algebraic closure of the field \\(\\mathbb{F}_p\\). We define\n\\[S=\\{F\\subseteq\\overline{\\mathbb{F}}_p\\mid[F:\\mathbb{F}_p]\\lt \\infty\\}.\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(S\\) is an uncountable set.",
+        "\\(S\\) is a countable set.",
+        "For every positive integer \\(n\\gt 1\\), there exists a unique field \\(F\\in S\\) such that \\([F:\\mathbb{F}_p]=n\\).",
+        "Given any two fields \\(F_1,F_2\\in S\\), either \\(F_1\\subseteq F_2\\) or \\(F_2\\subseteq F_1\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X\\subset\\mathbb{R}^5\\) be given the subspace topology. Which of the following statements are correct?",
+      "options": [
+        "If \\(X\\) is finite, then every function \\(f:X\\to\\mathbb{R}\\) is continuous.",
+        "If every function \\(f:X\\to\\mathbb{R}\\) is continuous, then \\(X\\) is finite.",
+        "If \\(X\\) is compact and infinite, then \\(X\\) is uncountable.",
+        "If \\(X\\) is connected and has at least two elements, then \\(X\\) is uncountable."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbb{R}\\) denote the set of real numbers with euclidean topology. Let \\(\\mathbb{R}_l\\) denote the space of real numbers with lower limit topology. Recall that a basis of open sets for \\(\\mathbb{R}_l\\) is given by intervals of the form \\([a,b)\\) for all real numbers \\(a,b\\).\n<p>Which of the following statements are correct?</p>",
+      "options": [
+        "If \\(X\\) is a nonempty connected subspace of \\(\\mathbb{R}_l\\), then \\(X\\) contains only one element.",
+        "\\(\\mathbb{R}_l\\) contains a countable dense subset.",
+        "Any open cover of \\(\\mathbb{R}\\) has a countable subcover.",
+        "Any countable open cover of \\(\\mathbb{R}\\) has a finite subcover."
+      ]
+    },
+    {
+      "text": "<p>Let \\(A\\in M_3(\\mathbb{R})\\) be skew-symmetric and let \\(x:[0,\\infty)\\to\\mathbb{R}^3\\) be a solution of</p>\n\\[x'(t)=Ax(t),\\text{ for all }t\\in(0,\\infty).\\]\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(\\lVert x(t)\\rVert=\\lVert x(0)\\rVert\\), for all \\(t\\in(0,\\infty)\\).",
+        "For some \\(a\\in\\mathbb{R}^3\\setminus\\{0\\}\\), \\(\\lVert x(t)-a\\rVert=\\lVert x(0)-a\\rVert\\), for all \\(t\\in(0,\\infty)\\).",
+        "\\(x(t)-x(0)\\in\\operatorname{im}A\\), for all \\(t\\in(0,\\infty)\\).",
+        "\\(\\lim_{t\\to\\infty}x(t)\\) exists."
+      ]
+    },
+    {
+      "text": "<p>Consider the linear system \\(y'=Ay+h\\) where</p>\n\\[A=\\begin{pmatrix}1&1\\\\4&-2\\end{pmatrix}\\quad\\text{and}\\quad h=\\begin{pmatrix}3t+1\\\\2t+5\\end{pmatrix}.\\]\n<p>Suppose \\(y(t)\\) is a solution such that</p>\n\\[\\lim_{t\\to\\infty}\\frac{y(t)}{t}=d\\in\\mathbb{R}^2.\\]\n<p>What is the value of \\(d\\)?</p>",
+      "options": [
+        "\\(\\begin{pmatrix}-\\frac{4}{3}\\\\-\\frac{5}{3}\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}\\frac{4}{3}\\\\-\\frac{5}{3}\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}\\frac{2}{3}\\\\-\\frac{5}{3}\\end{pmatrix}\\)",
+        "\\(\\begin{pmatrix}-\\frac{2}{3}\\\\-\\frac{5}{3}\\end{pmatrix}\\)"
+      ]
+    },
+    {
+      "text": "<p>Consider the two following initial value problems:</p>\n\\[(I)\\quad\\begin{aligned}y'(x)&=y^{\\frac{1}{3}};\\\\y(0)&=0.\\end{aligned}\\qquad\n(II)\\quad\\begin{aligned}y'(x)&=-y^{\\frac{1}{3}};\\\\y(0)&=0.\\end{aligned}\\]\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(I\\) is uniquely solvable.",
+        "\\(II\\) is uniquely solvable.",
+        "\\(I\\) has multiple solutions.",
+        "\\(II\\) has multiple solutions."
+      ]
+    },
+    {
+      "text": "<p>Let \\(u\\) be a solution of the following PDE</p>\n\\[\\begin{aligned}u_x+xu_y&=0,\\\\u(x,0)&=e^x.\\end{aligned}\\]\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(u(2,1)=e^2\\).",
+        "\\(u(1,1/2)=1\\).",
+        "\\(u(-2,1)=e^{-\\sqrt{2}}\\).",
+        "\\(u(-2,1)=e^{\\sqrt{2}}\\)."
+      ]
+    },
+    {
+      "text": "<p>Let \\(u:\\mathbb{R}^3\\to\\mathbb{R}\\) satisfy \\(\\Delta u=0\\). Define \\(v(x)=u(Mx)\\), where \\(M\\) is the \\(3\\times3\\) matrix</p>\n\\[M=\\begin{pmatrix}0&-1&0\\\\1&0&0\\\\0&0&1\\end{pmatrix}\\]\n<p>Which of the following statements are necessarily true?</p>",
+      "options": [
+        "\\(\\Delta v=0\\)",
+        "\\(\\Delta v=v\\)",
+        "\\(\\operatorname{div}(M^tM\\nabla v)=0\\)",
+        "\\(\\operatorname{div}(M^tM\\nabla v)=v\\)"
+      ]
+    },
+    {
+      "text": "<p>Consider \\(\\alpha=\\frac{1+\\sqrt{5}}{2}\\) and \\(\\beta=\\frac{1-\\sqrt{5}}{2}\\). Define a sequence of numbers \\(F_n\\) as follows:</p>\n\\[F_n=\\frac{\\alpha^n-\\beta^n}{\\alpha-\\beta}\\qquad\\text{for }n=1,2,\\ldots\\]\n<p>Let \\(p:\\mathbb{R}\\to\\mathbb{R}\\) be a polynomial of degree at most 2 such that</p>\n\\[p(1)=F_1,\\quad p(3)=F_3,\\quad p(5)=F_5.\\]\n<p>Which of the following statements are TRUE?</p>",
+      "options": [
+        "\\(F_n=F_{n-1}+F_{n-2}\\) for \\(n\\ge3\\)",
+        "\\(p(7)=13\\)",
+        "\\(F_n=F_{n-1}+2F_{n-2}\\) for \\(n\\ge5\\)",
+        "\\(p(7)=10\\)"
+      ]
+    },
+    {
+      "text": "<p>Consider the ODE \\(\\dot{x}=f(t,x)\\) in \\(\\mathbb{R}\\), for a smooth function \\(f\\).</p>\n<p>Consider a general second order Runge-Kutta formula of the form</p>\n\\[x(t+h)=x(t)+w_1hf(t,x)+w_2hf(t+\\alpha h,x+\\beta hf)+O(h^3).\\]\n<p>Which of the following choices of \\((w_1,w_2,\\alpha,\\beta)\\) are correct?</p>",
+      "options": [
+        "\\(\\left(\\frac{1}{2},\\frac{1}{2},1,1\\right)\\)",
+        "\\(\\left(\\frac{1}{2},1,\\frac{1}{2},1\\right)\\)",
+        "\\(\\left(\\frac{1}{4},\\frac{3}{4},\\frac{2}{3},\\frac{2}{3}\\right)\\)",
+        "\\((0,1,1,1)\\)"
+      ]
+    },
+    {
+      "text": "<p>Let \\(X=\\{u\\in C^1[0,1]:u(0)=u(1)=0\\}\\). Let \\(I:X\\to\\mathbb{R}\\) be defined as</p>\n\\[I(u)=\\int_0^1e^{-u'(t)^2}\\,dt,\\text{ for all }u\\in X.\\]\n<p>Let \\(M=\\sup_{f\\in X}I[f]\\) and \\(m=\\inf_{f\\in X}I[f]\\).</p>\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(M=1,m=0\\).",
+        "\\(1=M\\gt m\\gt0\\).",
+        "\\(M\\) is attained.",
+        "\\(m\\) is attained."
+      ]
+    },
+    {
+      "text": "<p>If \\(y(t)\\) is a stationary function of</p>\n\\[\\mathcal{J}[y]=\\int_{-1}^1(1-x^2)(y')^2\\,dx,\\quad y(-1)=1,y(1)=1\\]\n<p>subject to</p>\n\\[\\int_{-1}^1y^2=1.\\]\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(y\\) is unique.",
+        "\\(y\\) is always a polynomial of even order.",
+        "\\(y\\) is always a polynomial of odd order.",
+        "No such \\(y\\) exists."
+      ]
+    },
+    {
+      "text": "<p>Consider the following system of integral equations</p>\n\\[\\begin{aligned}\n\\varphi_1(x)&=\\sin x+\\int_0^x\\varphi_2(t)\\,dt,\\\\\n\\varphi_2(x)&=1-\\cos x-\\int_0^x\\varphi_1(t)\\,dt.\n\\end{aligned}\\]\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(\\varphi_1\\) vanishes at atmost countably many points.",
+        "\\(\\varphi_1\\) vanishes at uncountably many points.",
+        "\\(\\varphi_2\\) vanishes at atmost countably many points.",
+        "\\(\\varphi_2\\) vanishes at uncountably many points."
+      ]
+    },
+    {
+      "text": "<p>Let \\(g\\) be the solution of the Volterra type integral equation</p>\n\\[g(s)=1+\\int_0^s(s-t)g(t)\\,dt;\\quad\\text{for all }s\\ge0.\\]\n<p>What are the possible values of \\(g(1)\\)?</p>",
+      "options": [
+        "\\(2e\\)",
+        "\\(e-\\frac{1}{e}\\)",
+        "\\(e+\\frac{1}{e}\\)",
+        "\\(\\frac{2}{e}\\)"
+      ]
+    },
+    {
+      "text": "<p>Let \\(P_1=(x_1,y_1)\\) and \\(P_2=(x_2,y_2)\\) be two points on the \\(xy\\)-plane with \\(x_1\\) different from \\(x_2\\) and \\(y_1\\gt y_2\\).</p>\n<p>Consider a curve \\(C=\\{z:z(x_1)=P_1,z(x_2)=P_2\\}\\). Suppose that a particle is sliding down along the curve \\(C\\) from the point \\(P_1\\) to \\(P_2\\) under the influence of gravity. Let \\(T\\) be the time taken to reach point \\(P_2\\) and \\(g\\) denote the gravitational constant.</p>\n<p>Which of the following statements are true?</p>",
+      "options": [
+        "\\(T=\\displaystyle\\int_{x_1}^{x_2}\\sqrt{\\frac{1+(z'(x))^2}{2gz(x)}}\\,dx\\)",
+        "\\(T=\\displaystyle\\int_{x_1}^{x_2}\\frac{\\sqrt{1+(z'(x))^2}}{2gz(x)}\\,dx\\)",
+        "\\(T\\) is minimized when \\(C\\) is a straight line.",
+        "The minimizer of \\(T\\) cannot be a straight line."
+      ]
+    },
+    {
+      "text": "<p>Let</p>\n\\[\\mathbf{P}=\\begin{bmatrix}\n\\frac{1}{2}&\\frac{1}{2}&0&0&0\\\\\n\\frac{1}{2}&\\frac{1}{2}&0&0&0\\\\\n\\frac{1}{5}&\\frac{1}{5}&\\frac{1}{5}&\\frac{1}{5}&\\frac{1}{5}\\\\\n\\frac{1}{4}&\\frac{1}{4}&\\frac{1}{4}&\\frac{1}{4}&0\\\\\n0&0&0&0&1\n\\end{bmatrix}\\]\n<p>be the one step transition probability matrix of a stationary Markov Chain. Which of the following statements are true?</p>",
+      "options": [
+        "All the states have same periods.",
+        "All the states are transient.",
+        "Some states are transient.",
+        "All the states are recurrent."
+      ]
+    },
+    {
+      "text": "<p>Let</p>\n\\[\\mathbf{P}=\\begin{bmatrix}0&1&0&0\\\\1&0&0&0\\\\0&0&0&1\\\\0&0&1&0\\end{bmatrix}\\]\n<p>be the one step transition probability matrix of a homogeneous Markov Chain. Which of the following statements are true?</p>",
+      "options": [
+        "It is an irreducible Markov Chain.",
+        "All the states are recurrent.",
+        "\\(\\lim_{n\\to\\infty}\\mathbf{P}^n\\) exists.",
+        "All the states have same period."
+      ]
+    },
+    {
+      "text": "Let \\(X_1\\) and \\(X_2\\) be independent and identically distributed standard normal variables. Then which of the following statements are correct?",
+      "options": [
+        "Expected value of \\(\\max(X_1,X_2)\\) is \\(\\frac{1}{\\sqrt{\\pi}}\\).",
+        "Conditional expectation of \\(X_1\\) given \\(X_1+X_2\\) is \\(0.5(X_1+X_2)\\).",
+        "\\(X_1-X_2\\) and \\(X_1+X_2\\) are independent.",
+        "\\(X_1^2+X_2^2\\) and \\(\\frac{X_1}{X_2}\\) are independent."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable whose distribution is symmetric about \\(-2\\). Which of the following are true?",
+      "options": [
+        "If \\(X\\) is discrete and \\(P(X=-2)=\\frac{2}{3}\\), then \\(P(X\\gt-2)=1/6\\).",
+        "If \\(X\\) is discrete and \\(P(X=-2)=\\frac{1}{2}\\), then \\(P(X\\gt-2)=1/2\\).",
+        "If \\(X\\) is absolutely continuous, then \\(P(X\\gt-2)=0\\).",
+        "If \\(X\\) is absolutely continuous, then \\(P(X\\gt-2)=1/2\\)."
+      ]
+    },
+    {
+      "text": "<p>The probability density function of a continuous random variable \\(X\\) is given by</p>\n\\[f(x)=\\begin{cases}e^{-x},&x\\gt0\\\\0,&\\text{otherwise.}\\end{cases}\\]\n<p>Let \\(Y=[X]\\), where \\([X]\\) denotes the largest integer not exceeding \\(X\\). Which of the following statements are CORRECT?</p>",
+      "options": [
+        "\\(P(Y=2)=0\\)",
+        "\\(P(Y\\lt1.2)=1-e^{-2}\\)",
+        "\\(E(Y^2)=\\frac{e+1}{(e-1)^2}\\)",
+        "\\(E(Y)=\\frac{1}{(e-1)}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{10}\\) be a random sample from \\(Uniform(0,1)\\) and \\(X_{(1)},X_{(2)},\\ldots,X_{(10)}\\) denote the corresponding order statistics. Which of the following statements are true?",
+      "options": [
+        "\\(X_{(2)}\\sim Beta(2,9)\\).",
+        "\\(X_{(10)}-X_{(1)}\\sim Beta(11,2)\\)",
+        "\\(E[X_{(2)}]=\\frac{2}{11}\\)",
+        "\\(Var[X_{(2)}]=\\frac{3}{242}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_i:i\\ge1\\}\\) be a sequence of independent and identically distributed Bernoulli random variables with \\(\\mathbb{P}(X_1=1)=p\\in(0,1)\\). Which of the following sequences of estimators are consistent for \\(p\\) as \\(n\\to\\infty\\)?",
+      "options": [
+        "\\(\\left\\{\\frac{1}{n}\\sum_{i=1}^nX_i:n\\ge1\\right\\}\\)",
+        "\\(\\{0.5(X_n+X_{n+1}):n\\ge1\\}\\)",
+        "\\(\\left\\{\\frac{1}{n}\\sum_{i=1}^nX_i^i:n\\ge1\\right\\}\\)",
+        "\\(\\left\\{\\frac{1}{n}\\sum_{i=1}^nX_{2i-1}X_{2i}:n\\ge1\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "<p>Let \\(\\{X_n:n\\ge1\\}\\) be a sequence of independent and identically distributed random variables and the probability mass function of \\(X_1\\) is the following;</p>\n\\[P(X_1=1)=P(X_1=3)=\\frac{1}{2}.\\]\n<p>If \\(Y_n=X_1+\\cdots+X_n\\), then which of the following statements are correct?</p>",
+      "options": [
+        "\\(\\frac{Y_n}{n}\\) converges to 2 in probability.",
+        "\\(\\operatorname{Variance}\\left(\\frac{Y_n}{n^{2/3}}\\right)\\) converges to 0, as \\(n\\to\\infty\\).",
+        "\\(\\frac{Y_n}{n^{2/3}}\\) converges to \\(c\\) in probability, where \\(0\\lt c\\lt\\infty\\).",
+        "\\(\\frac{Y_n}{n^2}\\) converges to 0 in probability."
+      ]
+    },
+    {
+      "text": "<p>Let \\(X_1,\\ldots,X_{10}\\) be a random sample of size 10 from a continuous distribution with probability density function</p>\n\\[f_\\theta(x)=\\begin{cases}e^{(\\theta-x)},&x\\ge\\theta\\\\0,&\\text{otherwise.}\\end{cases}\\]\n<p>\\(\\theta\\in\\mathcal{R}\\) is unknown.</p>\n<p>Consider the problem of testing the null hypothesis \\(H_0:\\theta\\le3\\) against the alternate hypothesis \\(H_1:\\theta\\gt3\\), based on \\(X_1,\\ldots,X_{10}\\). Let \\(L(\\theta)\\) denote the likelihood function and \\(x_{(1)}=\\min(x_1,\\ldots,x_{10})\\).</p>\n<p>Which of the following statements are correct?</p>",
+      "options": [
+        "\\(\\sup_{\\theta\\le3}L(\\theta)=e^{10x_{(1)}}e^{-\\sum_{i=1}^{10}x_i}\\), if \\(x_{(1)}\\le3\\)",
+        "\\(\\sup_{\\theta\\le3}L(\\theta)=e^{10x_{(1)}}e^{-\\sum_{i=1}^{10}x_i}\\), if \\(x_{(1)}\\gt3\\)",
+        "The critical region of the likelihood ratio test of size \\(\\alpha\\) \\((0\\lt\\alpha\\lt1)\\), for testing \\(H_0\\) against \\(H_1\\), is given by \\(\\left\\{(x_1,\\ldots,x_{10})\\in\\mathcal{R}^{10}:x_{(1)}\\ge\\frac{1}{3}-10\\log_e(\\alpha)\\right\\}\\)",
+        "The critical region of the likelihood ratio test of size \\(\\alpha\\) \\((0\\lt\\alpha\\lt1)\\), for testing \\(H_0\\) against \\(H_1\\), is given by \\(\\left\\{(x_1,\\ldots,x_{10})\\in\\mathcal{R}^{10}:x_{(1)}\\ge3-\\frac{1}{10}\\log_e(\\alpha)\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be independent and identically distributed normal random variables with mean \\(\\mu\\) and variance \\(\\sigma^2\\). Suppose \\((\\hat{\\mu},\\hat{\\sigma}^2)\\) is the maximum likelihood estimator of \\((\\mu,\\sigma^2)\\). Which of the following statements are correct?",
+      "options": [
+        "\\(\\frac{(n-1)\\hat{\\sigma}^2}{\\sigma^2}\\) is a chi-square random variable with \\((n-1)\\) degrees of freedom.",
+        "\\(\\hat{\\sigma}^2\\) is an unbiased estimator of \\(\\sigma^2\\).",
+        "Variance of \\(\\hat{\\sigma}^2\\) tends to 0 as \\(n\\to\\infty\\).",
+        "\\(\\frac{n^2\\hat{\\sigma}^4}{(n-1)(n+1)}\\) is an unbiased estimator of \\(\\sigma^4\\)."
+      ]
+    },
+    {
+      "text": "<p>Let \\(X\\) be a random variable whose probability mass functions under \\(H_0\\) and \\(H_1\\) are given by the following</p>\n<table style=\"border-collapse:collapse;max-width:100%;text-align:center\">\n<thead><tr style=\"border-bottom:1px solid currentColor\"><th style=\"padding:0.35em 0.7em;font-weight:normal\">\\(x\\)</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">1</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">2</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">3</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">4</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">5</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">6</th><th style=\"padding:0.35em 0.7em;font-weight:normal\">7</th></tr></thead>\n<tbody>\n<tr><th style=\"padding:0.35em 0.7em;font-weight:normal\">\\(f_{H_0}(x)\\)</th><td>0.01</td><td>0.01</td><td>0.01</td><td>0.01</td><td>0.01</td><td>0.01</td><td>0.94</td></tr>\n<tr><th style=\"padding:0.35em 0.7em;font-weight:normal\">\\(f_{H_1}(x)\\)</th><td>0.06</td><td>0.05</td><td>0.04</td><td>0.03</td><td>0.02</td><td>0.01</td><td>0.79</td></tr>\n</tbody></table>\n<p>where, \\(f_{H_0}(x)=P_{H_0}(X=x)\\) and \\(f_{H_1}(x)=P_{H_1}(X=x)\\). Which of the following statements are correct?</p>",
+      "options": [
+        "The critical region of most powerful test of size \\(\\alpha=0.04\\), for testing \\(H_0\\) against \\(H_1\\), is given by \\(\\{x:x\\le4\\}\\)",
+        "The critical region of most powerful test of size \\(\\alpha=0.04\\), for testing \\(H_0\\) against \\(H_1\\), is given by \\(\\{x:3\\le x\\le6\\}\\)",
+        "The power of the most powerful test of size \\(\\alpha=0.04\\), for testing \\(H_0\\) against \\(H_1\\), is 0.18",
+        "Most powerful test of size \\(\\alpha=0.04\\), for testing \\(H_0\\) against \\(H_1\\), does not exist"
+      ]
+    },
+    {
+      "text": "Suppose \\(X_1,\\ldots,X_n\\) are independent and identically distributed random variables from the Normal distribution with mean \\(\\theta\\) and known variance \\(\\sigma^2\\). If the prior distribution of \\(\\theta\\) is Normal with mean \\(\\mu\\) and variance \\(\\tau^2\\), then which of the following statements are correct?",
+      "options": [
+        "With respect to the squared error loss function, Bayes estimator is the mean of the posterior distribution.",
+        "With respect to the squared error loss function, Bayes estimator is the median of the posterior distribution.",
+        "With respect to the absolute error loss function, Bayes estimator is the median of the posterior distribution.",
+        "With respect to the absolute error loss function, Bayes estimator is the mean of the posterior distribution."
+      ]
+    },
+    {
+      "text": "<p>Consider the multiple linear regression model</p>\n<p>\\(Y_i=\\beta_1x_{i1}+\\cdots+\\beta_px_{ip}+\\epsilon_i\\), with \\(E(\\epsilon_i)=0\\), \\(Cov(\\epsilon_i,\\epsilon_k)=0\\), if \\(i\\ne k\\) and \\(Var(\\epsilon_i)=\\sigma^2\\), for \\(i,k=1,\\ldots,n\\).</p>\n<p>If \\(\\hat{y}_i\\) is the least squares fit of \\(y_i\\) and \\(\\hat{\\epsilon}_i\\) is the corresponding estimated residual for \\(i=1,\\ldots,n\\), then which of the following statements are always correct?</p>",
+      "options": [
+        "\\(\\sum_i\\hat{\\epsilon}_i=0\\) and \\(\\sum_i\\hat{y}_i\\hat{\\epsilon}_i=0\\).",
+        "\\(\\sum_i x_{ij}\\hat{\\epsilon}_i=0\\); for all \\(j=1,\\ldots,p\\).",
+        "\\(\\sum_i\\hat{\\epsilon}_i=0\\) and \\(\\sum_i x_{ij}\\hat{\\epsilon}_i=0\\); for all \\(j=1,\\ldots,p\\).",
+        "\\(\\sum_i\\hat{y}_i\\hat{\\epsilon}_i=0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(\\begin{pmatrix}X\\\\Y\\\\Z\\end{pmatrix}\\sim N_3\\left(\\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix},\\begin{pmatrix}1&\\rho&0\\\\\\rho&1&0\\\\0&0&1\\end{pmatrix}\\right)\\), where \\(|\\rho|\\lt1\\). Which of the following are TRUE?",
+      "options": [
+        "\\(\\operatorname{Cor}(X^2,Y^2)=\\rho^2\\).",
+        "\\(\\operatorname{Cor}(X^2,Y)=0\\).",
+        "\\(\\operatorname{Cor}(X^2,Z^2)=0\\).",
+        "\\(\\operatorname{Cor}(X^2,Y^2+Z^2)=\\rho^2\\)."
+      ]
+    },
+    {
+      "text": "If the hazard function of a lifetime random variable \\(X\\) is given by \\(r(x)=\\frac{2x}{1+x^2},x\\in(0,\\infty)\\), indicate the correct options.",
+      "options": [
+        "Survival function of the random variable \\(X\\) is \\(S(x)=\\frac{1}{1+x^2},x\\in(0,\\infty)\\).",
+        "Survival function of the random variable \\(X\\) is \\(S(x)=\\frac{x^2}{1+x^2},x\\in(0,\\infty)\\).",
+        "Survival function of the random variable \\(X\\) cannot be determined from the given information.",
+        "The survival function, density function and distribution function can be determined from the given information."
+      ]
+    },
+    {
+      "text": "The observation \\(X\\) has normal distribution with unknown mean \\(-\\infty\\lt\\mu\\lt\\infty\\) and variance 1. Consider the problem of estimation of \\(\\mu\\) based on \\(X\\) under the squared error loss. Which of the following statements are correct?",
+      "options": [
+        "The Bayes estimator of \\(\\mu\\) under a proper prior is always biased.",
+        "There is a proper prior for which the Bayes estimator of \\(\\mu\\) is unbiased.",
+        "The Bayes estimator of \\(\\mu\\) under an improper prior is always biased.",
+        "There is an improper prior for which the Bayes estimator of \\(\\mu\\) is unbiased."
+      ]
+    },
+    {
+      "text": "<p>Consider the simple linear model \\(Y_i=\\beta X_i+\\epsilon_i\\), for \\(i=1,\\ldots,n\\), where \\(\\epsilon_i\\)'s are i.i.d \\(N(0,\\sigma^2)\\) random variables and \\(X_i\\)'s are nonrandom, positive and distinct. Consider two estimates of \\(\\beta\\) given below</p>\n\\[\\hat{\\beta}_1=\\frac{\\displaystyle\\sum_{i=1}^n(Y_i-\\bar{Y})(X_i-\\bar{X})}{\\displaystyle\\sum_{i=1}^n(X_i-\\bar{X})^2}\\]\n\\[\\hat{\\beta}_2=\\frac{\\displaystyle\\sum_{i=1}^nY_iX_i}{\\displaystyle\\sum_{i=1}^nX_i^2}\\]\n<p>Which of the following are correct?</p>",
+      "options": [
+        "Both \\(\\hat{\\beta}_1\\) and \\(\\hat{\\beta}_2\\) are unbiased estimates for \\(\\beta\\).",
+        "\\(\\hat{\\beta}_1\\) has larger variance than \\(\\hat{\\beta}_2\\).",
+        "\\(\\hat{\\beta}_2\\) has larger variance than \\(\\hat{\\beta}_1\\).",
+        "\\(\\hat{\\beta}_1\\) has the same variance as that of \\(\\hat{\\beta}_2\\)."
+      ]
+    },
+    {
+      "text": "Consider the hierarchical single linkage agglomerative clustering algorithm for three points \\(X=(1,0)\\), \\(Y=(0,2)\\), \\(Z=(3,3)\\), and the squared Euclidean distance matrix. The clustering algorithm starts with three clusters. Then which of the following statements are correct.",
+      "options": [
+        "At the first step, after combining two nearest clusters, the single linkage distance between the two newly formed clusters is 10.",
+        "At the first step, \\(X\\) and \\(Y\\) are merged to form a new cluster.",
+        "At the first step, after combining two nearest clusters, the single linkage distance between the two newly formed clusters is 13.",
+        "At the first step, \\(X\\) and \\(Z\\) are merged to form a new cluster."
+      ]
+    }
+  ],
+  "answers": [
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "D",
+    "D",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "D",
+    "B",
+    "X",
+    "C",
+    "B",
+    "D",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "X",
+    "D",
+    "C",
+    "B",
+    "D",
+    "B",
+    "D",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "X",
+    "B",
+    "C",
+    "D",
+    "D",
+    "C",
+    "D",
+    "A",
+    "A,B,D",
+    "C",
+    "A,D",
+    "D",
+    "A,C,D",
+    "C",
+    "A",
+    "B,C,D",
+    "A,D",
+    "B,C",
+    "A,B",
+    "B,D",
+    "C",
+    "A,C,D",
+    "A,C",
+    "D",
+    "D",
+    "A,D",
+    "A,C",
+    "A,B,C",
+    "A,C",
+    "A,B,C,D",
+    "A,D",
+    "A,B,D",
+    "A,C",
+    "A,B",
+    "A,B,C",
+    "B,C",
+    "A,D",
+    "A,B,C",
+    "A,B,C",
+    "A",
+    "B,C",
+    "B,C",
+    "A,C",
+    "A,D",
+    "A,C",
+    "A,C",
+    "D",
+    "A,D",
+    "X",
+    "A,D",
+    "A,C",
+    "B,D",
+    "A,B,C,D",
+    "A,D",
+    "B,C,D",
+    "A,C,D",
+    "A,C",
+    "A,B,D",
+    "A,D",
+    "C,D",
+    "A,C",
+    "A,B,C,D",
+    "B,D",
+    "A,B,C",
+    "A,D",
+    "A,D",
+    "A,B",
+    "A,B"
+  ]
+}

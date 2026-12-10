@@ -1,0 +1,605 @@
+{
+  "questions": [
+    {
+      "text": "The antonym of the word protagonist is ________.",
+      "options": [
+        "agnostic",
+        "antagonist",
+        "arsonist",
+        "anarchist"
+      ]
+    },
+    {
+      "text": "The figure shows two 4-tile patterns.<br><br>\\[\\begin{array}{cc}\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\end{array}\\qquad\\begin{array}{c}\\blacksquare\\\\\\blacksquare\\\\\\blacksquare\\\\\\blacksquare\\end{array}\\]<br>The first pattern consists of four equal black square tiles forming a solid 2-row, 2-column square. The second consists of four equal black square tiles in a single vertical column. Adjacent tiles share complete edges; thin outlines distinguish the individual tiles.<br><br>Either one or both of the patterns can be used any number of times and in any orientation to construct a new pattern. Which one of the options below cannot be constructed by using only these two 4-tile patterns assuming there are no overlaps among them?",
+      "options": [
+        "\\[\\begin{array}{cccc}\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\] A solid rectangle of equal black square tiles, with 2 rows and 4 columns and no gaps.",
+        "\\[\\begin{array}{cccc}\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\] A solid rectangle of equal black square tiles, with 3 rows and 4 columns and no gaps.",
+        "\\[\\begin{array}{ccccc}\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\] A solid rectangle of equal black square tiles, with 3 rows and 5 columns and no gaps.",
+        "\\[\\begin{array}{ccccc}\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\] A solid rectangle of equal black square tiles, with 4 rows and 5 columns and no gaps."
+      ]
+    },
+    {
+      "text": "Consider a knock-out women’s badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament. Every player plays until she is defeated or remains the last undefeated player. The last undefeated player is declared the winner of the tournament. If there are 64 players in the beginning of the tournament, how many games should be played in total to declare the winner of the tournament?",
+      "options": [
+        "127",
+        "64",
+        "63",
+        "32"
+      ]
+    },
+    {
+      "text": "A student needs to enroll for a minimum of 60 credits. A student cannot enroll for more than 70 credits. The credits are divided amongst project and three distinct sets of courses namely, core courses, specialization courses, and elective courses. It is compulsory for a student to enroll for exactly 15 credits of core courses and exactly 20 credits of project. In addition, a student has to enroll for a minimum of 10 credits of specialization courses. The maximum credits of elective courses that a student can enroll for is ______",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25"
+      ]
+    },
+    {
+      "text": "‘When the teacher is in the room, all students stand silently.’<br><br>If the above statement is true, which one of the following statements is not necessarily true?",
+      "options": [
+        "If any student is not standing silently, then the teacher is not in the room.",
+        "When the teacher is in the room, all students are silent.",
+        "If all students are standing, then the teacher is in the room.",
+        "When the teacher is in the room, all students are standing."
+      ]
+    },
+    {
+      "text": "Combinatorics deals with problems involving counting. For example, “How many distinct arrangements of \\(N\\) distinct objects in \\(M\\) spaces on a circle are possible?” is a typical problem in combinatorics. This kind of counting is sometimes used in the modeling of several physical phenomena. Often, in such models, the different combinatorial possibilities are assigned probability values. Assigning probabilities enables the computation of the average values of physical quantities.<br><br>Consider the following statements:<br><br>P: Combinatorics is always invoked in the modeling of physical phenomena.<br><br>Q: Modeling some physical phenomena involves assigning probabilities to combinatorial possibilities in order to compute average values of physical quantities.<br><br>Based on the passage above, what can be inferred about statements P and Q?",
+      "options": [
+        "P is False and Q is False",
+        "P is False and Q is True",
+        "P is True and Q is False",
+        "P is True and Q is True"
+      ]
+    },
+    {
+      "text": "In Panel I of the figure below, the front view and top view of a structure are shown. Which one of the 3D structures shown in Panel II possesses the views shown in Panel I?<br><br>Panel I (filled cells indicate grey regions, not separate blocks):<br>\\[\\begin{array}{cc}\\text{Front View}&\\text{Top View}\\\\\\begin{array}{ccc}\\blacksquare&&\\\\\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}&\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\end{array}\\end{array}\\]<br>The front-view outline has three unit-width columns of heights 3, 2, 2 from left to right. Its internal lines are: a horizontal line across the left column at height 2; a horizontal line across the right two columns at height 1; a vertical line between the left and middle columns from height 1 to 2; and a vertical line between the middle and right columns from height 0 to 1. The top-view outline is a 3-by-3 square with its front-right unit square absent. Its internal lines separate the left column from the other columns along its full depth; separate the back row from the middle row across only the right two columns; and separate the middle row from the front row across only the left column.<br><br>Panel II places (i), (ii), (iii), (iv) at upper left, upper right, lower left, lower right, respectively. All four are grey stepped solids, with light top faces and darker vertical faces. Each has a downward arrow labelled Top View and an arrow pointing diagonally up-right towards its front labelled Front View. In the option schematics, rows run from back to front and columns from left to right relative to that front-view direction; entries give solid heights in equal step units and 0 denotes an absent square.",
+      "options": [
+        "(i)<br>\\[\\begin{array}{ccc}3&2&2\\\\3&1&1\\\\2&1&1\\end{array}\\]<br>A stepped solid on a complete 3-by-3 footprint: the left strip is three units high over its back two squares and two units high at the front; the back two squares to its right are two units high; the remaining four squares form a one-unit-high platform. Its front edge extends across all three columns.",
+        "(ii)<br>\\[\\begin{array}{ccc}3&2&2\\\\3&2&1\\\\2&1&0\\end{array}\\]<br>A stepped solid whose footprint lacks the front-right square. The left strip is three units high over its back two squares and two units high at the front. The back middle and back right squares are two units high, and the two-unit-high middle section projects one square forward into the central square; the other occupied squares are one unit high.",
+        "(iii)<br>\\[\\begin{array}{ccc}3&3&2\\\\3&1&1\\\\2&1&0\\end{array}\\]<br>A stepped solid whose footprint lacks the front-right square. The three-unit-high region occupies the back two squares of the left column and also the back square of the middle column, forming an L-shaped highest terrace. The front-left square and back-right square are two units high; the remaining occupied squares are one unit high.",
+        "(iv)<br>\\[\\begin{array}{ccc}3&2&2\\\\3&1&1\\\\2&1&0\\end{array}\\]<br>A stepped solid whose footprint lacks the front-right square. The left strip is three units high over its back two squares and two units high at the front. A straight two-unit-high back ledge extends across the middle and right columns; the central, middle-right, and front-middle squares form a one-unit-high lower platform."
+      ]
+    },
+    {
+      "text": "For positive real numbers \\(S\\) and \\(K\\), the function \\(H_K(S)\\) is defined as: \\(H_K(S)=\\max(S-K,0)\\). The max function is defined as:<br>\\[\\max(a,b)=\\begin{cases}a,&\\text{when }a>b\\\\b,&\\text{when }a\\le b.\\end{cases}\\]<br>The graph below shows the plot of a function \\(N(S)\\) versus \\(S\\).<br><br>\\(N(S)\\) can be expressed as _____.<br><br>Graph schematic (consecutive points are joined by straight line segments):<br>\\[(0,0)\\xrightarrow{\\text{horizontal}}(10,0)\\nearrow(20,10)\\xrightarrow{\\text{horizontal}}(30,10).\\]<br>The horizontal axis is labelled \\(S\\), with ticks 0, 10, 20, 30; the vertical axis is labelled \\(N(S)\\), with ticks 0, 2, 4, 6, 8, 10, 12. The plotted line lies on the horizontal axis from \\(S=0\\) to \\(S=10\\), rises linearly from \\((10,0)\\) to \\((20,10)\\), and remains horizontal at height 10 from \\(S=20\\) to \\(S=30\\). Light horizontal and vertical grid lines mark the labelled ticks.",
+      "options": [
+        "\\(H_{10}(S)-H_{20}(S)\\)",
+        "\\(H_{10}(S)-2H_{20}(S)\\)",
+        "\\(-H_{10}(S)+H_{20}(S)\\)",
+        "\\(H_{15}(S)-H_{20}(S)\\)"
+      ]
+    },
+    {
+      "text": "In the 2020 summer Olympics’ Javelin throw finals, Neeraj Chopra exhibited a spectacular performance to win the gold medal. The silver medal was won by Jakub Vadlejch and the bronze medal was won by Vitezlav Vesely. There were six rounds of throws with each athlete having one throw per round. The best of all the throws of each athlete is considered for the medal. Following were the observations about the throws:<br><br>i. The first and second rounds were dominated by Neeraj Chopra with a gold medal performance in his second throw, while the other two athletes did not have any medal winning throws in these rounds.<br><br>ii. The throws in the last round by both Jakub Vadlejch and Vitezlav Vesely were fouls and were not considered for scoring.<br><br>iii. After four rounds, Vitezlav Vesely was in the second position and could not improve upon his best throw in the succeeding rounds.<br><br>iv. In the fourth round, the throw by Jakub Vadlejch was the best in that round.<br><br>In which round did Vitezlav Vesely have his best throw?",
+      "options": [
+        "Third",
+        "Fourth",
+        "Fifth",
+        "Sixth"
+      ]
+    },
+    {
+      "text": "An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in succession and the number on the top face is recorded each time. The probability that the number appearing in the second roll is an integer multiple of the number appearing in the first roll is __________",
+      "options": [
+        "\\(\\frac{1}{6}\\)",
+        "\\(\\frac{5}{18}\\)",
+        "\\(\\frac{7}{18}\\)",
+        "\\(\\frac{5}{6}\\)"
+      ]
+    },
+    {
+      "text": "Consider the polynomial<br>\\[p(t)=t(t-1)(t-2)\\]<br>and define<br>\\[F(x)=\\int_{\\frac{1}{2}}^x\\frac{1}{p(t)}\\,dt,\\qquad x\\in\\left[\\frac{1}{2},1\\right).\\]<br>Which of the following statements is correct?",
+      "options": [
+        "\\(F\\) is strictly decreasing",
+        "\\(F\\) is strictly increasing",
+        "\\(\\lim_{x\\to1}F(x)\\) exists",
+        "\\(F'\\left(\\frac{3}{4}\\right)=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(f:(-1,1)\\to\\mathbb{R}\\) be a differentiable function. Consider the following statements:<br><br>(I) Suppose \\(f(0)\\ge0\\), and \\(f'(x)>0\\) whenever \\(f(x)=0\\), for any \\(x\\ge0\\). Then \\(f(x)>0\\), for any \\(x>0\\).<br><br>(II) Suppose \\(f(0)\\le0\\), and \\(f'(x)>0\\) whenever \\(f(x)=0\\), for any \\(x\\le0\\). Then \\(f(x)\\lt 0\\), for any \\(x\\lt 0\\).<br><br>Which of the following statements is correct?",
+      "options": [
+        "Only statement (I) is correct",
+        "Only statement (II) is correct",
+        "Both statements (I) and (II) are correct",
+        "Neither statement (I) nor statement (II) is correct"
+      ]
+    },
+    {
+      "text": "Consider the following two subspaces of \\(\\mathbb{R}^4\\)<br>\\[W_1=\\{(x_1,x_2,x_3,x_4):x_1+x_2+x_3+x_4=0\\}\\]<br>\\[W_2=\\{(x_1,x_2,x_3,x_4):x_1+2x_2+3x_3+4x_4=0\\}.\\]<br>Which of the following statements is correct?",
+      "options": [
+        "\\(\\dim(W_1\\cap W_2)=0\\)",
+        "\\(\\dim(W_1\\cap W_2)=1\\)",
+        "\\(\\dim(W_1\\cap W_2)=2\\)",
+        "\\(\\dim(W_1\\cap W_2)=3\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be two independent discrete random variables such that the moment generating functions of \\(X\\) and \\(X+Y\\) are given by<br>\\[M_X(t)=\\frac{1+2e^{-t}+3e^{2t}}{6},\\quad t\\in\\mathbb{R},\\]<br>and<br>\\[M_{X+Y}(t)=\\frac{2+e^t+3e^{3t}}{6},\\quad t\\in\\mathbb{R},\\]<br>respectively. Then which of the following statements is correct?",
+      "options": [
+        "\\(P(XY=0)=\\frac{1}{6}\\)",
+        "\\(P(XY=2)=\\frac{1}{6}\\)",
+        "\\(E(X)=0\\)",
+        "\\(\\operatorname{Var}(Y)=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be identically distributed random variables with variance \\(\\sigma^2\\in(0,\\infty)\\). Then the correlation coefficient between \\(X\\) and \\(Y\\) is",
+      "options": [
+        "\\(1-\\frac{E(X-Y)^2}{2\\sigma^2}\\)",
+        "\\(1-\\frac{2E(X-Y)^2}{\\sigma^2}\\)",
+        "\\(1-\\frac{E(X-Y)^2}{\\sigma^2}\\)",
+        "\\(1-\\frac{E(X+Y)^2}{\\sigma^2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent and identically distributed normal random variables. If<br>\\[P(X+2Y\\le3)=P(2X-Y\\ge4),\\]<br>then \\(E(X)\\) is",
+      "options": [
+        "\\(\\frac{7}{3}\\)",
+        "\\(\\frac{7}{4}\\)",
+        "\\(\\frac{3}{7}\\)",
+        "\\(\\frac{4}{7}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with the following probability density function<br>\\[f(x)=\\begin{cases}4x^2e^{-2x}&\\text{if }x>0\\\\0&\\text{otherwise.}\\end{cases}\\]<br>If \\(Y=\\ln X\\), then which of the following statements is correct?",
+      "options": [
+        "\\(E(Y)\\) is not finite",
+        "\\(E(Y)=\\ln\\frac{3}{2}\\)",
+        "\\(E(Y)>\\ln\\frac{3}{2}\\)",
+        "\\(E(Y)\\lt \\ln\\frac{3}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n:n\\ge0\\}\\) be a homogeneous Markov chain with state space \\(S=\\{1,2,\\ldots,7\\}\\) and transition probability matrix<br>\\[P=\\begin{pmatrix}\\frac{1}{3}&0&\\frac{2}{3}&0&0&0&0\\\\0&\\frac{1}{3}&0&\\frac{1}{3}&0&\\frac{1}{3}&0\\\\\\frac{1}{2}&0&\\frac{1}{2}&0&0&0&0\\\\0&\\frac{1}{2}&0&\\frac{1}{4}&0&\\frac{1}{4}&0\\\\\\frac{1}{2}&0&0&0&\\frac{1}{4}&\\frac{1}{4}&0\\\\0&\\frac{2}{3}&0&\\frac{1}{6}&0&\\frac{1}{6}&0\\\\\\frac{1}{3}&\\frac{1}{3}&0&0&0&0&\\frac{1}{3}\\end{pmatrix}.\\]<br>Then which of the following statements is correct?",
+      "options": [
+        "2 is a transient state",
+        "3 is a transient state",
+        "4 is a transient state",
+        "5 is a transient state"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2\\) be a random sample from the following probability density function<br>\\[f_\\alpha(x)=\\begin{cases}\\alpha x^{\\alpha-1}e^{-x^\\alpha}&\\text{if }x>0\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\alpha\\in(0,\\infty)\\) is an unknown parameter. Let<br>\\[X_{(1)}=\\min\\{X_1,X_2\\}\\quad\\text{and}\\quad X_{(2)}=\\max\\{X_1,X_2\\}.\\]<br>Then which of the following statements is correct?",
+      "options": [
+        "\\((X_1+X_2,X_{(1)})\\) is a minimal sufficient statistic",
+        "\\((X_1,X_{(2)})\\) is a minimal sufficient statistic",
+        "\\((X_1-X_2,X_{(1)})\\) is a sufficient statistic but not a minimal sufficient statistic",
+        "\\((X_1-X_2,X_{(2)})\\) is a complete sufficient statistic"
+      ]
+    },
+    {
+      "text": "Let \\(X_1\\) and \\(X_2\\) be independent and identically distributed random variables following normal distribution with mean \\(\\theta\\in(-\\infty,\\infty)\\) and variance 1. Then which of the following estimators of their expected values attains the Cramer-Rao lower bound?",
+      "options": [
+        "\\(X_1+X_2\\)",
+        "\\(\\frac{X_1^2+X_2^2+5}{2}\\)",
+        "\\((X_1+X_2)^2\\)",
+        "\\(2X_1-X_2\\)"
+      ]
+    },
+    {
+      "text": "For testing a null hypothesis \\(H_0\\) against an alternative hypothesis \\(H_1\\) at level of significance \\(\\alpha\\in(0,1)\\), which of the following statements is correct?",
+      "options": [
+        "A uniformly most powerful test always exists",
+        "If a uniformly most powerful test exists then its size is \\(\\alpha\\)",
+        "If a uniformly most powerful unbiased test exists then it is necessarily a uniformly most powerful test",
+        "If a uniformly most powerful test exists then it is necessarily an unbiased test"
+      ]
+    },
+    {
+      "text": "Let \\((X_1,Y_1),(X_2,Y_2),\\ldots,(X_n,Y_n)\\), \\(n\\ge2\\), be a random sample from a continuous bivariate distribution with joint distribution function \\(F_{X,Y}\\). Further, \\(F_X\\) and \\(F_Y\\) are the marginal distribution functions of \\(X\\) and \\(Y\\), respectively. If<br>\\[F_{X,Y}(x,y)=F_X(x)F_Y(y),\\quad\\forall(x,y),\\]<br>then, for any two independent pairs \\((X_i,Y_i)\\) and \\((X_j,Y_j)\\),<br>\\[P[(X_i-X_j)(Y_i-Y_j)>0]\\]<br>equals",
+      "options": [
+        "\\(\\frac{1}{4}\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{3}{4}\\)",
+        "\\(\\frac{3}{8}\\)"
+      ]
+    },
+    {
+      "text": "For a random sample \\(X_1,\\ldots,X_n\\), \\(n\\ge2\\), from a population with distribution function \\(F_X\\), let \\(Z_n(x)\\) be the proportion of sample values less than or equal to \\(x\\), \\(x\\in\\mathbb{R}\\). Which of the following statements is/are true?",
+      "options": [
+        "\\(E(Z_n(x))=F_X(x)\\)",
+        "\\(\\operatorname{Var}(Z_n(x))=\\frac{F_X(x)(1-F_X(x))}{n^2}\\)",
+        "\\(\\operatorname{Cov}(Z_n(x),Z_n(y))=0\\), for all \\(x\\ne y\\)",
+        "\\(Z_n(x)\\) is a consistent estimator of \\(F_X(x)\\)"
+      ]
+    },
+    {
+      "text": "The value of<br>\\[\\lim_{n\\to\\infty}n\\int_{1-\\frac{1}{2n}}^{1+\\frac{1}{2n}}e^{t^2-1}\\,dt\\]<br>equals __________ (answer in integer)."
+    },
+    {
+      "text": "Consider the system of linear equations<br>\\[\\begin{aligned}x+y+z&=1\\\\2x+y+3z&=6\\\\3x+2y+kz&=k+1\\end{aligned}\\]<br>If the above system has no solution, then the value of \\(k\\) equals _____________ (answer in integer)."
+    },
+    {
+      "text": "Consider the subspace<br>\\[U=\\{(x_1,x_2,x_3,x_4)\\in\\mathbb{R}^4:x_1+x_2+x_4=0,\\ x_3=0\\}.\\]<br>Let \\(U^\\perp\\) be its orthogonal complement. The value of \\(\\dim(U^\\perp)\\) equals __________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X\\) be a random variable such that<br>\\[P(X=i)=2P(X=i-1),\\quad i=2,3,\\ldots,n,\\quad n\\ge7,\\]<br>and \\(\\sum_{i=1}^nP(X=i)=1\\). Then \\((2^n-1)P(X=7)\\) equals ________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be two continuous random variables having the following joint probability density function<br>\\[f(x,y)=\\begin{cases}x+y&\\text{if }0\\lt x\\lt 1,\\ 0\\lt y\\lt 1\\\\0&\\text{otherwise.}\\end{cases}\\]<br>Then \\(72(\\operatorname{Var}(X)+\\operatorname{Var}(Y))\\) equals _____________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X_1,X_2\\) and \\(X_3\\) be three independent random variables such that \\(X_k\\) (\\(k=1,2,3\\)) has the following probability density function<br>\\[f_k(x)=\\begin{cases}ke^{-kx}&\\text{if }x>0\\\\0&\\text{otherwise.}\\end{cases}\\]<br>Let \\(Y=\\min\\{X_1,X_2,X_3\\}\\). Then the value of \\(E(3Y^2-Y)\\) equals ____________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X\\) be a continuous random variable having distribution function \\(F\\). If<br>\\[Y=-3\\ln F(X),\\]<br>then \\(E(Y)\\) equals _______________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(\\{W(t):t\\ge0\\}\\) be a standard Brownian motion, with \\(W(0)=0\\). Define<br>\\[Z_1=W(1)+W(2)\\quad\\text{and}\\quad Z_2=W(2)+W(3).\\]<br>Let \\(\\rho\\) be the correlation coefficient between \\(Z_1\\) and \\(Z_2\\). Then the value of \\(10\\rho\\) is __________ (round off to two decimal places)."
+    },
+    {
+      "text": "Let \\(x_1,x_2,\\ldots,x_n\\) (\\(n\\ge2\\)) be the observed values of a random sample from the following probability density function<br>\\[f(x)=\\begin{cases}\\frac{\\lambda^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\lambda x}&\\text{if }x>0\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\alpha\\in(0,\\infty)\\) and \\(\\lambda\\in(0,\\infty)\\) are unknown parameters. If<br>\\[\\frac{x_1+x_2+\\cdots+x_n}{n}=2\\quad\\text{and}\\quad\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}=5,\\]<br>then the method of moments estimate of \\(\\alpha\\) equals ________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{10}\\) be a random sample from the following probability density function<br>\\[f(x)=\\begin{cases}2(x-\\mu)e^{-(x-\\mu)^2}&\\text{if }x>\\mu\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\mu\\in(-\\infty,\\infty)\\) is an unknown parameter. It is given that the observed value of \\(\\min\\{X_1,X_2,\\ldots,X_{10}\\}\\) is 1. Using the pivot \\(\\min\\{X_1,X_2,\\ldots,X_{10}\\}-\\mu\\), suppose a 95% confidence interval of \\(\\mu\\) is of the form \\((c,1)\\), then \\(c\\) equals ______________ (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\(X\\) be a single observation from a distribution having the probability density function<br>\\[f_\\theta(x)=\\begin{cases}1&\\text{if }\\theta\\lt x\\lt \\theta+1\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\theta\\in(-\\infty,\\infty)\\). For testing \\(H_0:\\theta\\le0\\) against \\(H_1:\\theta>1\\), let \\(\\beta\\) be the power of the uniformly most powerful test of level 0.05. Then \\(225\\beta\\) equals __________ (answer in integer)."
+    },
+    {
+      "text": "Let \\((X_1,X_2,X_3)^T\\) follow a trivariate normal distribution with mean vector \\(\\mu\\) and covariance matrix \\(\\Sigma\\) given by<br>\\[\\mu=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\\quad\\text{and}\\quad\\Sigma=\\begin{pmatrix}2&1&1\\\\1&2&1\\\\1&1&2\\end{pmatrix}.\\]<br>Then \\(\\operatorname{Var}(X_1\\mid X_2=1,X_3=-1)\\) equals ____________ (rounded off to two decimal places)."
+    },
+    {
+      "text": "Consider the function \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) defined by<br>\\[f(x_1,x_2)=2x_1^4+x_2^2+x_2x_1^2.\\]<br>Which of the following statements is correct?",
+      "options": [
+        "There are two distinct stationary points of \\(f\\)",
+        "\\((0,0)\\) is a saddle point of \\(f\\)",
+        "\\((0,0)\\) is a local maximum of \\(f\\)",
+        "\\((0,0)\\) is a local minimum of \\(f\\)"
+      ]
+    },
+    {
+      "text": "Let \\(x_1\\in(0,4)\\) and consider the sequence \\(\\{x_n\\}_{n\\ge1}\\) defined iteratively by<br>\\[x_{n+1}=2-(4-x_n)^{\\frac{1}{2}},\\quad n\\ge1.\\]<br>Consider the following statements:<br><br>(I) \\(\\{x_n\\}\\) converges to 0.<br><br>(II) \\(\\left\\{\\frac{x_{n+1}}{x_n}\\right\\}\\) converges to \\(\\frac{1}{4}\\).<br><br>Which of the following statements is correct?",
+      "options": [
+        "Only statement (I) is correct",
+        "Only statement (II) is correct",
+        "Both statements (I) and (II) are correct",
+        "Neither statement (I) nor statement (II) is correct"
+      ]
+    },
+    {
+      "text": "Let \\(A\\in M_n(\\mathbb{R})\\) be an \\(n\\times n\\) real matrix, \\(n\\ge2\\). Consider the following two statements:<br><br>(I) If \\(\\lambda\\in\\mathbb{C}\\) is an eigenvalue of \\(A\\), then its complex conjugate \\(\\overline{\\lambda}\\) is also an eigenvalue.<br><br>(II) If \\(v=(v_1,v_2,\\ldots,v_n)\\in\\mathbb{C}^n\\) is an eigenvector corresponding to eigenvalue \\(\\lambda=x+iy\\), \\(y\\ne0\\), then<br>\\[\\operatorname{Re}(v)=(\\operatorname{Re}(v_1),\\ldots,\\operatorname{Re}(v_n))\\quad\\text{and}\\quad\\operatorname{Im}(v)=(\\operatorname{Im}(v_1),\\ldots,\\operatorname{Im}(v_n))\\]<br>are linearly independent vectors over \\(\\mathbb{R}\\).<br><br>Which of the following statements is correct?",
+      "options": [
+        "Only statement (I) is correct",
+        "Only statement (II) is correct",
+        "Both statements (I) and (II) are correct",
+        "Neither statement (I) nor statement (II) is correct"
+      ]
+    },
+    {
+      "text": "Consider the system of equations<br>\\[\\begin{aligned}x+2y-z&=a\\\\x+y+3z&=b\\\\2x+3y+2z&=c\\end{aligned}\\]<br>Consider the following statements:<br><br>(I) For every \\((a,b,c)\\in\\mathbb{R}^3\\), the above system has a solution.<br><br>(II) For \\((a,b,c)=(0,0,0)\\), the solution set is given by<br>\\[\\{(-7t,4t,t):t\\in\\mathbb{R}\\}.\\]<br>Which of the following statements is correct?",
+      "options": [
+        "Only statement (I) is correct",
+        "Only statement (II) is correct",
+        "Both statements (I) and (II) are correct",
+        "Neither statement (I) nor statement (II) is correct"
+      ]
+    },
+    {
+      "text": "Let \\((\\Omega,\\mathcal{F},P)\\) be a probability space, where for \\(A\\subset\\Omega\\), \\(A\\ne\\phi\\), \\(A\\ne\\Omega\\), \\(\\mathcal{F}=\\{\\Omega,\\phi,A,A^c\\}\\), and \\(P(\\Omega)=1\\), \\(P(\\phi)=0\\), \\(P(A)=\\frac{1}{2}=P(A^c)\\). Let \\(X\\) and \\(Y\\) be two random variables defined on \\(\\Omega\\) as follows:<br>\\[X(\\omega)=\\begin{cases}1&\\text{if }\\omega\\in A\\\\0&\\text{if }\\omega\\in A^c,\\end{cases}\\quad\\text{and}\\quad Y(\\omega)=\\begin{cases}1&\\text{if }\\omega\\in A^c\\\\0&\\text{if }\\omega\\in A.\\end{cases}\\]<br>Then which of the following statements is correct?",
+      "options": [
+        "\\(X\\) and \\(Y\\) have the same distribution function",
+        "\\(X=Y\\) almost everywhere",
+        "\\(X\\) and \\(Y\\) are independent",
+        "\\(E(XY)=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent and identically distributed geometric random variables having the following probability mass function<br>\\[P(X=x)=p(1-p)^x,\\quad x=0,1,2,\\ldots,\\]<br>where \\(p\\in(0,1)\\). Then which of the following statements is correct?",
+      "options": [
+        "\\(E(X\\mid X+Y)=\\frac{X+Y}{2}\\)",
+        "\\(P(X=Y)=1\\)",
+        "\\(P(X=Y)=\\frac{1-p}{1+p}\\)",
+        "\\(E(X\\mid X+Y)=\\frac{X+Y+2}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with support \\(S=\\{0,1,2,\\ldots\\}\\) and<br>\\[P(X\\ge k+1\\mid X\\ge k)=p,\\quad k\\in S,\\quad0\\lt p\\lt 1.\\]<br>Then which of the following statements is correct?",
+      "options": [
+        "\\(P(X\\ge k+m\\mid X\\ge k)=P(X\\ge m)\\), for all \\(m,k\\in S\\)",
+        "\\(E(X)>\\operatorname{Var}(X)\\)",
+        "\\(P(X\\le x)=1-p^x\\), for all \\(x\\in S\\)",
+        "\\(P(X\\le k+m\\mid X\\ge k)=1-p^m\\), for all \\(k,m\\in S\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,X_3\\) be a random sample from a distribution having probability mass function<br>\\[f_\\theta(x)=\\begin{cases}\\theta&\\text{if }x=1\\\\1-\\theta&\\text{if }x=2\\\\0,&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\theta\\in\\Theta=(0,1)\\). Let \\(\\underline{X}=(X_1,X_2,X_3)\\). Then which of the following is NOT a sufficient statistic for \\(\\theta\\)?",
+      "options": [
+        "\\(T_1(\\underline{X})=(X_1-X_2,X_1+X_2,X_1+X_3)\\)",
+        "\\(T_2(\\underline{X})=(X_1+X_2,X_1-X_3,X_2+X_3)\\)",
+        "\\(T_3(\\underline{X})=(X_1-X_2,X_2-X_3,X_3)\\)",
+        "\\(T_4(\\underline{X})=(X_1+X_2,X_3)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) (\\(n\\ge2\\)) be a random sample from the probability density function \\(f(x)\\). Consider the following hypotheses:<br>\\[\\begin{aligned}H_0: f(x)&=\\frac{1}{\\sqrt{2\\pi}}e^{-\\frac{x^2}{2}};\\quad-\\infty\\lt x\\lt \\infty\\\\H_1: f(x)&=\\frac{1}{2}e^{-|x|};\\quad-\\infty\\lt x\\lt \\infty.\\end{aligned}\\]<br>For testing \\(H_0\\) against \\(H_1\\), let \\(R\\) denote the critical region based on likelihood ratio test having level 0.05. Then, for some constant \\(c\\), the region \\(R\\) is",
+      "options": [
+        "\\(\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n(x_i-1)^2>c\\right\\}\\)",
+        "\\(\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n(x_i-1)^2\\lt c\\right\\}\\)",
+        "\\(\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n(|x_i|-1)^2>c\\right\\}\\)",
+        "\\(\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n(|x_i|-1)^2\\lt c\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) (\\(n>1\\)) be a random sample from the following probability density function<br>\\[f_\\beta(x)=\\begin{cases}\\beta e^{-x}(1-e^{-x})^{\\beta-1}&\\text{if }x>0\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\beta>0\\) is an unknown parameter. For testing the following hypotheses,<br>\\[H_0:\\beta=1\\quad\\text{against}\\quad H_1:\\beta>1,\\]<br>at level \\(\\alpha\\in(0,1)\\), which of the following statements is correct?",
+      "options": [
+        "The uniformly most powerful test does not exist",
+        "For some constant \\(a\\), the critical region of the uniformly most powerful test will be of the form \\(C=\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^nx_i>a\\right\\}\\)",
+        "For some constant \\(a\\), the critical region of the uniformly most powerful test will be of the form \\(C=\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n\\ln(1-e^{-x_i})>a\\right\\}\\)",
+        "For some constant \\(a\\), the critical region of the uniformly most powerful test will be of the form \\(C=\\left\\{(x_1,x_2,\\ldots,x_n):\\sum_{i=1}^n\\ln(1-e^{-x_i})\\lt a\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_5\\) be random observations from a continuous distribution. Let \\(\\theta_p\\) be \\(p\\)-th population quantile. Consider the following hypotheses<br>\\[H_0:\\theta_{\\frac{1}{2}}=2.5\\quad\\text{against}\\quad H_1:\\theta_{\\frac{1}{2}}>2.5.\\]<br>Let \\(X_{(r)}\\) denote the \\(r\\)-th order statistic of the given observations. Then which of the following is a critical region of a level 0.05 test?",
+      "options": [
+        "\\(X_{(1)}>2.5\\)",
+        "\\(X_{(2)}>2.5\\)",
+        "\\(X_{(3)}>2.5\\)",
+        "\\(X_{(4)}>2.5\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X\\) and \\(Y\\) are independent and identically distributed \\(N_p(\\mu,\\Sigma)\\) random vectors, where \\(\\mu\\in\\mathbb{R}^p\\) and \\(\\Sigma\\) is a positive definite matrix. Let \\(\\chi_m^2\\) denote chi-square distribution with \\(m\\)-degrees of freedom. Then which of the following statements is correct?",
+      "options": [
+        "\\(\\frac{1}{2}(X-Y)^T\\Sigma^{-1}(X-Y)\\) follows \\(\\chi_p^2\\)",
+        "\\(2(X-Y)^T\\Sigma(X-Y)\\) follows \\(\\chi_p^2\\)",
+        "\\(\\frac{1}{2}(X-Y)^T\\Sigma^{-1}(X-Y)\\) follows \\(\\chi_{2p}^2\\)",
+        "\\(2(X-Y)^T\\Sigma(X-Y)\\) follows \\(\\chi_{2p}^2\\)"
+      ]
+    },
+    {
+      "text": "Consider the multiple linear regression model<br>\\[Y_i=\\beta_0+\\beta_1x_{i1}+\\beta_2x_{i2}+\\beta_3x_{i3}+\\epsilon_i,\\quad i=1,2,\\ldots,31,\\]<br>where \\(\\epsilon_i\\) are independent and identically distributed \\(N(0,1)\\) variables. The \\(F\\)-test for testing significance of regression rejects the null hypothesis \\(H_0:\\beta_1=\\beta_2=\\beta_3=0\\) against the alternative \\(H_A:\\) at least one \\(\\beta_j\\) is not equal to 0, \\(j=1,2,3\\), at 5% level of significance. It is given that<br>\\[\\begin{aligned}F_{0.05;3,27}&=2.96,\\quad F_{0.05;3,30}=2.92,\\\\F_{0.025;3,27}&=4.01,\\quad F_{0.025;3,30}=3.91,\\end{aligned}\\]<br>where, for a random variable \\(F\\) following central \\(F\\)-distribution with \\((m,n)\\) degrees of freedom, \\(P(F>F_{\\alpha;m,n})=\\alpha\\), \\(\\alpha\\in(0,1)\\). Then the value of \\(R^2\\) cannot be equal to",
+      "options": [
+        "0.50",
+        "0.80",
+        "0.30",
+        "0.20"
+      ]
+    },
+    {
+      "text": "Consider the function \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) defined by<br>\\[f(x,y)=\\begin{cases}\\frac{x^3+y^3}{\\sqrt{x^2+2y^2}}&(x,y)\\ne0\\\\0&(x,y)=0.\\end{cases}\\]<br>Which of the following statements is/are correct?",
+      "options": [
+        "\\(f\\) is continuous at \\((0,0)\\)",
+        "Partial derivatives \\(f_x\\) and \\(f_y\\) exist at \\((0,0)\\) and \\(f_x(0,0)=0\\), \\(f_y(0,0)=0\\)",
+        "\\(f\\) is not differentiable at \\((0,0)\\)",
+        "\\(f\\) is differentiable"
+      ]
+    },
+    {
+      "text": "Consider the matrix<br>\\[A=\\begin{pmatrix}\\lambda_1&1&0\\\\0&\\lambda_2&1\\\\0&0&\\lambda_3\\end{pmatrix},\\qquad\\lambda_1,\\lambda_2,\\lambda_3\\in\\mathbb{R}.\\]<br>Which of the following statements is/are correct?",
+      "options": [
+        "\\(A\\) is never diagonalizable",
+        "\\(A\\) is diagonalizable if and only if \\(\\lambda_1,\\lambda_2,\\lambda_3\\) are distinct",
+        "The dimension of eigenspaces corresponding to each \\(\\lambda_i\\) is 1, \\(i=1,2,3\\)",
+        "For any \\(A\\), there exist real numbers \\(\\alpha\\) and \\(\\beta\\) such that \\(A^2+\\alpha A+\\beta I_3=0\\)"
+      ]
+    },
+    {
+      "text": "Consider the real symmetric matrix \\(A=(a_{ij})\\) given by<br>\\[A=\\begin{pmatrix}3&1&1\\\\1&0&2\\\\1&2&0\\end{pmatrix}.\\]<br>Consider the set<br>\\[S=\\left\\{x=(x_1,x_2,x_3)\\in\\mathbb{R}^3:\\sum_{j=1}^3\\sum_{i=1}^3a_{ij}x_ix_j=1\\right\\}.\\]<br>Which of the following statements is/are correct?",
+      "options": [
+        "\\(S\\) is empty set",
+        "Any line \\(L\\) in \\(\\mathbb{R}^3\\) has at most two points from \\(S\\)",
+        "\\(S\\) is bounded",
+        "\\(S\\) is unbounded"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a discrete random variable with support \\(S=\\{1,2,3,\\ldots\\}\\) such that \\(E(X^2)\\lt \\infty\\). Let \\(F\\) be the distribution function of \\(X\\). Then which of the following statements is/are correct?",
+      "options": [
+        "\\(E(X)=\\sum_{n=1}^{\\infty}(1-F(n-1))\\)",
+        "\\(F(X)\\) has discrete uniform distribution",
+        "There exists at least one such random variable \\(X\\) such that \\(X\\) and \\(\\frac{1}{X}\\) have the same distribution",
+        "\\(E(X^2)=\\sum_{n=1}^{\\infty}(2n-1)(1-F(n-1))\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of random variables having the following probability mass function<br>\\[P(X_n=x)=\\frac{1}{5n}\\left(1-\\frac{1}{5n}\\right)^x,\\quad x=0,1,2,\\ldots;\\ n\\in\\mathbb{N}.\\]<br>Define \\(Z_n=\\frac{X_n}{n}\\), \\(n\\in\\mathbb{N}\\), and let \\(V\\) be a random variable. If \\(Z_n\\xrightarrow{d}V\\), as \\(n\\to\\infty\\), then which of the following statements is/are correct?",
+      "options": [
+        "\\(V\\) has normal distribution with mean 5 and variance 25",
+        "\\(V\\) has chi-square distribution with 5 degrees of freedom",
+        "\\(V\\) has exponential distribution with mean 5",
+        "\\(e^{-\\frac{V}{5}}\\) has uniform distribution over \\((0,1)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_k\\}_{k\\ge1}\\) be a sequence of independent random variables such that<br>\\[X_{2k-1}\\sim\\operatorname{Bin}(1,\\theta),\\quad\\text{and}\\quad X_{2k}\\sim\\operatorname{Bin}(1,1-\\theta),\\quad k=1,2,3,\\ldots,\\]<br>where \\(\\theta\\in(0,1)\\). Let \\(\\{Y_k\\}_{k\\ge1}\\) be another sequence of independent and identically distributed random variables such that \\(Y_k\\sim\\operatorname{Poisson}(\\lambda)\\), \\(\\lambda>0\\). Define, for \\(n\\in\\mathbb{N}\\),<br>\\[S_{2n}=\\sum_{k=1}^n(X_{2k-1}-X_{2k}+1-2\\theta),\\quad W_n=\\sum_{k=1}^nY_k^2\\quad\\text{and}\\quad\\sigma_{2n}^2=2n\\theta(1-\\theta).\\]<br>Then which of the following statements is/are correct?",
+      "options": [
+        "\\(\\frac{nS_{2n}}{\\sigma_{2n}W_n}\\xrightarrow{d}N(0,1)\\), as \\(n\\to\\infty\\)",
+        "\\(\\frac{nS_{2n}}{\\sigma_{2n}W_n}\\xrightarrow{d}N\\left(0,\\frac{1}{\\lambda^2(1+\\lambda)^2}\\right)\\), as \\(n\\to\\infty\\)",
+        "\\(\\frac{nS_{2n}+\\sigma_{2n}W_n}{n\\sigma_{2n}}\\xrightarrow{d}N(\\lambda(1+\\lambda),1)\\), as \\(n\\to\\infty\\)",
+        "\\(\\frac{nS_{2n}+\\sigma_{2n}W_n}{n\\sigma_{2n}}\\xrightarrow{d}N\\left(0,\\frac{1}{\\lambda^2(1+\\lambda)^2}\\right)\\), as \\(n\\to\\infty\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{N(t);t\\ge0\\}\\) be a homogeneous Poisson process with rate 3, and let \\(T_1\\) denote the first arrival time. Then which of the following statements is/are correct?",
+      "options": [
+        "\\(E(T_1)=3\\)",
+        "\\(E(T_1)=\\frac{1}{3}\\)",
+        "\\(E(T_1\\mid N(2)=4)=\\frac{6}{5}\\)",
+        "\\(E(T_1\\mid N(3)=4)=\\frac{3}{5}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) (\\(n\\ge2\\)) be a random sample from the following probability density function<br>\\[f(x)=\\frac{1}{2}e^{-|x-\\mu|},\\quad-\\infty\\lt x\\lt \\infty,\\]<br>where \\(\\mu\\in(-\\infty,\\infty)\\) is an unknown parameter. Let \\(\\overline{X}=\\frac{1}{n}\\sum_{i=1}^nX_i\\) and \\(\\widehat{\\mu}\\) denote the maximum likelihood estimator of \\(\\mu\\), whenever it exists. Then which of the following statements is/are correct?",
+      "options": [
+        "\\(\\widehat{\\mu}\\) will always exist and \\(\\widehat{\\mu}=\\overline{X}\\)",
+        "\\(\\widehat{\\mu}\\) may not always exist",
+        "\\(\\widehat{\\mu}\\) always exists but it may not be unique",
+        "\\(\\widehat{\\mu}\\) is a consistent estimator of \\(\\mu\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a single observation from a distribution having a probability density function \\(f_\\theta\\), \\(\\theta\\in\\Theta\\). For testing \\(H_0:\\theta=1\\) against \\(H_1:\\theta\\ne1\\), under which of the following options a uniformly most powerful test of level 0.05 exists?",
+      "options": [
+        "\\[f_\\theta(x)=\\begin{cases}\\frac{1}{\\theta}&\\text{if }0\\lt x\\lt \\theta\\\\0&\\text{otherwise}\\end{cases};\\quad\\Theta=(0,\\infty)\\]",
+        "\\[f_\\theta(x)=\\begin{cases}e^{-(x-\\theta)}&\\text{if }x>\\theta\\\\0&\\text{otherwise}\\end{cases};\\quad\\Theta=(-\\infty,\\infty)\\]",
+        "\\[f_\\theta(x)=\\begin{cases}\\frac{1}{\\theta}e^{-\\frac{x}{\\theta}}&\\text{if }x>0\\\\0&\\text{otherwise}\\end{cases};\\quad\\Theta=(0,\\infty)\\]",
+        "\\[f_\\theta(x)=\\begin{cases}\\frac{1}{\\theta}e^{-\\frac{x-1}{\\theta}}&\\text{if }x>1\\\\0&\\text{otherwise}\\end{cases};\\quad\\Theta=(0,\\infty)\\]"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X=(X_1,\\ldots,X_p)^T\\) follows \\(N_p(\\mu,\\Sigma)\\), where \\(\\mu\\in\\mathbb{R}^p\\) and \\(\\Sigma\\) is a positive definite matrix. Let \\(A\\) be a \\(p\\times p\\) matrix such that \\(A^TA=I_p\\).<br><br>Let \\(Y=(Y_1,\\ldots,Y_p)^T=AX\\). Then which of the following statements is/are correct?",
+      "options": [
+        "\\(Y\\) follows \\(N_p(A\\mu,A^T\\Sigma A)\\)",
+        "\\(Y\\) follows \\(N_p(A\\mu,A\\Sigma A^T)\\)",
+        "\\(\\operatorname{Var}\\left(\\sum_{i=1}^pY_i\\right)=\\operatorname{Var}\\left(\\sum_{i=1}^pX_i\\right)\\)",
+        "\\(\\sum_{i=1}^p\\operatorname{Var}(Y_i)=\\sum_{i=1}^p\\operatorname{Var}(X_i)\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X=(X_1,\\ldots,X_p)^T\\) follows \\(N_p(0,\\Sigma)\\), where \\(\\Sigma\\) is a positive definite matrix. Then which of the following statements is/are correct?",
+      "options": [
+        "\\(X_1,\\ldots,X_p\\) are always independent normal random variables",
+        "\\(X_1,\\ldots,X_p\\) are normal random variables",
+        "\\(X_1^2+\\cdots+X_p^2\\) always follows a chi-square distribution",
+        "Any linear combination of \\(X_1,\\ldots,X_p\\) is a normal random variable"
+      ]
+    },
+    {
+      "text": "Let \\(Y=(Y_1,Y_2,Y_3)^T\\sim N_3(0,I_3)\\), where \\(I_3\\) denotes the identity matrix of order 3. Let<br>\\[A=\\begin{pmatrix}\\frac{1}{3}&\\frac{1}{3}&\\frac{1}{3}\\\\\\frac{1}{3}&\\frac{1}{3}&\\frac{1}{3}\\\\\\frac{1}{3}&\\frac{1}{3}&\\frac{1}{3}\\end{pmatrix}\\quad\\text{and}\\quad B=I_3-A.\\]<br>Let \\(\\chi_1^2\\) denote chi-square distribution with 1 degree of freedom. Then which of the following statements is/are correct?",
+      "options": [
+        "\\(Y^TAY\\sim\\chi_1^2\\)",
+        "\\(Y^TBY\\sim\\chi_1^2\\)",
+        "\\(Y^TAY\\) and \\(Y_1-2Y_2+Y_3\\) are independently distributed",
+        "\\(Y^TAY\\) and \\(Y_1+2Y_2+Y_3\\) are independently distributed"
+      ]
+    },
+    {
+      "text": "Let \\(D=\\{(x,y)\\in\\mathbb{R}^2:0\\lt x^2+y^2\\le1\\}\\). For \\(\\alpha\\ge0\\), consider the integral<br>\\[I_\\alpha=\\iint_D\\frac{1}{(x^2+y^2)^\\alpha}\\,dx\\,dy.\\]<br>Let<br>\\[N_0=\\sup\\{\\alpha\\ge0:I_\\alpha\\lt \\infty\\}.\\]<br>Then the value of \\(N_0\\) equals _______________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X\\) follow \\(N(3,1)\\). Then the value of \\(E(X^4(X-3))\\) equals ______________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(U_1,U_2,U_3\\) be three independent exponential random variables such that \\(U_k\\) has the following probability density function<br>\\[f_k(x)=\\begin{cases}ke^{-kx}&\\text{if }x>0\\\\0&\\text{otherwise,}\\end{cases}\\quad k=1,2,3.\\]<br>Let<br>\\[X=\\min\\{U_1,U_3\\}\\quad\\text{and}\\quad Y=\\min\\{U_2,U_3\\}.\\]<br>Then \\(P(X=Y)\\) equals ______________ (rounded off to two decimal places)."
+    },
+    {
+      "text": "Let \\(X_1,X_2\\) be a random sample from a distribution having the population density function<br>\\[f(x)=\\begin{cases}\\frac{1}{\\theta}&\\text{if }0\\lt x\\lt \\theta\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\theta\\in(0,\\infty)\\). Let \\(X_{(2)}=\\max\\{X_1,X_2\\}\\) and<br>\\[\\psi(\\theta)=P_\\theta(X_1+X_2\\lt 1),\\quad\\theta>0.\\]<br>Let \\(\\delta(X_{(2)})\\) be an unbiased estimator of \\(\\psi(\\theta)\\) that depends on observations \\(X_1\\) and \\(X_2\\) only through \\(X_{(2)}\\). If \\(\\delta(t)\\) is a continuous function on \\((0,\\infty)\\), then the value of \\(18\\delta\\left(\\frac{3}{4}\\right)\\) equals ______________ (answer in integer)."
+    },
+    {
+      "text": "Let \\(X\\) be a single observation from a distribution having probability density function<br>\\[f_\\theta(x)=\\begin{cases}\\frac{2x}{\\theta^2}&\\text{if }0\\lt x\\lt \\theta\\\\0&\\text{otherwise,}\\end{cases}\\]<br>where \\(\\theta\\in(0,\\infty)\\). For testing \\(H_0:\\theta\\le1\\) against \\(H_1:\\theta>1\\), at level of significance 0.05, let \\(\\beta_1\\) be the size of the uniformly most powerful test and \\(\\beta_2\\) be the power of the uniformly most powerful test at \\(\\theta=2\\). Then \\(10\\beta_1+40\\beta_2\\) equals ______________ (answer in integer)."
+    }
+  ],
+  "answers": [
+    "B",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "A",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A,D",
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      8.91,
+      8.97
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      0.42,
+      0.48
+    ],
+    [
+      225,
+      225
+    ],
+    [
+      1.3,
+      1.36
+    ],
+    "D",
+    "C",
+    "C",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "D",
+    "A,B,D",
+    "B,C",
+    "B,D",
+    "A,D",
+    "C,D",
+    "B,C",
+    "B,D",
+    "C,D",
+    "A,B",
+    "B,D",
+    "B,D",
+    "A,C",
+    [
+      1,
+      1
+    ],
+    [
+      144,
+      144
+    ],
+    [
+      0.47,
+      0.53
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      31,
+      31
+    ]
+  ]
+}

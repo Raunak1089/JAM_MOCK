@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "text": "The following table shows the percentage (%) of colleges offering the four IT courses on Python, Java, Multimedia and AI in four Indian States A-D, in a certain year. The table also persents the percetage-wise distribution of the number of Colleges in the four states. The total number of Colleges in the four states is \\(4000\\). Based on the data in the table, answer the questions 1-5.<br><br>State-wise Percentage of Colleges offering IT Courses<br>\\[\\begin{array}{|l|cccc|l|}\\hline \\text{State}&\\rlap{\\%\\text{ of Colleges offering}}&&&&\\%\\text{ Distribution of}\\\\ &\\text{Python}&\\text{Java}&\\text{Multimedia}&\\text{AI}&\\text{Number of Colleges}\\\\ \\hline \\text{A}&86\\%&74\\%&59\\%&56\\%&35\\%\\\\ \\hline \\text{B}&80\\%&92\\%&82\\%&84\\%&15\\%\\\\ \\hline \\text{C}&74\\%&88\\%&84\\%&86\\%&20\\%\\\\ \\hline \\text{D}&68\\%&64\\%&68\\%&70\\%&30\\%\\\\ \\hline \\end{array}\\]<br><br>The number of Colleges offering the Python course is more than \\(460\\) in",
+      "options": [
+        "All the four states",
+        "Only three states",
+        "Only two states",
+        "Only one state"
+      ]
+    },
+    {
+      "text": "The following table shows the percentage (%) of colleges offering the four IT courses on Python, Java, Multimedia and AI in four Indian States A-D, in a certain year. The table also persents the percetage-wise distribution of the number of Colleges in the four states. The total number of Colleges in the four states is \\(4000\\). Based on the data in the table, answer the questions 1-5.<br><br>State-wise Percentage of Colleges offering IT Courses<br>\\[\\begin{array}{|l|cccc|l|}\\hline \\text{State}&\\rlap{\\%\\text{ of Colleges offering}}&&&&\\%\\text{ Distribution of}\\\\ &\\text{Python}&\\text{Java}&\\text{Multimedia}&\\text{AI}&\\text{Number of Colleges}\\\\ \\hline \\text{A}&86\\%&74\\%&59\\%&56\\%&35\\%\\\\ \\hline \\text{B}&80\\%&92\\%&82\\%&84\\%&15\\%\\\\ \\hline \\text{C}&74\\%&88\\%&84\\%&86\\%&20\\%\\\\ \\hline \\text{D}&68\\%&64\\%&68\\%&70\\%&30\\%\\\\ \\hline \\end{array}\\]<br><br>The total number of Colleges offering AI in all the four states is",
+      "options": [
+        "\\(2784\\)",
+        "\\(2816\\)",
+        "\\(2864\\)",
+        "\\(2952\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the percentage (%) of colleges offering the four IT courses on Python, Java, Multimedia and AI in four Indian States A-D, in a certain year. The table also persents the percetage-wise distribution of the number of Colleges in the four states. The total number of Colleges in the four states is \\(4000\\). Based on the data in the table, answer the questions 1-5.<br><br>State-wise Percentage of Colleges offering IT Courses<br>\\[\\begin{array}{|l|cccc|l|}\\hline \\text{State}&\\rlap{\\%\\text{ of Colleges offering}}&&&&\\%\\text{ Distribution of}\\\\ &\\text{Python}&\\text{Java}&\\text{Multimedia}&\\text{AI}&\\text{Number of Colleges}\\\\ \\hline \\text{A}&86\\%&74\\%&59\\%&56\\%&35\\%\\\\ \\hline \\text{B}&80\\%&92\\%&82\\%&84\\%&15\\%\\\\ \\hline \\text{C}&74\\%&88\\%&84\\%&86\\%&20\\%\\\\ \\hline \\text{D}&68\\%&64\\%&68\\%&70\\%&30\\%\\\\ \\hline \\end{array}\\]<br><br>If \\(M\\) and \\(N\\) represent the total number of Colleges offering Python and Java, respectively, in all the four states, then \\(M-N=\\)",
+      "options": [
+        "\\(64\\)",
+        "\\(96\\)",
+        "\\(48\\)",
+        "\\(32\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the percentage (%) of colleges offering the four IT courses on Python, Java, Multimedia and AI in four Indian States A-D, in a certain year. The table also persents the percetage-wise distribution of the number of Colleges in the four states. The total number of Colleges in the four states is \\(4000\\). Based on the data in the table, answer the questions 1-5.<br><br>State-wise Percentage of Colleges offering IT Courses<br>\\[\\begin{array}{|l|cccc|l|}\\hline \\text{State}&\\rlap{\\%\\text{ of Colleges offering}}&&&&\\%\\text{ Distribution of}\\\\ &\\text{Python}&\\text{Java}&\\text{Multimedia}&\\text{AI}&\\text{Number of Colleges}\\\\ \\hline \\text{A}&86\\%&74\\%&59\\%&56\\%&35\\%\\\\ \\hline \\text{B}&80\\%&92\\%&82\\%&84\\%&15\\%\\\\ \\hline \\text{C}&74\\%&88\\%&84\\%&86\\%&20\\%\\\\ \\hline \\text{D}&68\\%&64\\%&68\\%&70\\%&30\\%\\\\ \\hline \\end{array}\\]<br><br>Ratio of the number of Colleges offering Multimedia in State C to that of State D is",
+      "options": [
+        "\\(2 : 3\\)",
+        "\\(11 : 13\\)",
+        "\\(14 : 17\\)",
+        "\\(13 : 16\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the percentage (%) of colleges offering the four IT courses on Python, Java, Multimedia and AI in four Indian States A-D, in a certain year. The table also persents the percetage-wise distribution of the number of Colleges in the four states. The total number of Colleges in the four states is \\(4000\\). Based on the data in the table, answer the questions 1-5.<br><br>State-wise Percentage of Colleges offering IT Courses<br>\\[\\begin{array}{|l|cccc|l|}\\hline \\text{State}&\\rlap{\\%\\text{ of Colleges offering}}&&&&\\%\\text{ Distribution of}\\\\ &\\text{Python}&\\text{Java}&\\text{Multimedia}&\\text{AI}&\\text{Number of Colleges}\\\\ \\hline \\text{A}&86\\%&74\\%&59\\%&56\\%&35\\%\\\\ \\hline \\text{B}&80\\%&92\\%&82\\%&84\\%&15\\%\\\\ \\hline \\text{C}&74\\%&88\\%&84\\%&86\\%&20\\%\\\\ \\hline \\text{D}&68\\%&64\\%&68\\%&70\\%&30\\%\\\\ \\hline \\end{array}\\]<br><br>Number of Colleges offering Java in State B is ----\\(\\%\\) of the number of Colleges offering AI in State C.",
+      "options": [
+        "\\(78.15\\)",
+        "\\(80.23\\)",
+        "\\(82.25\\)",
+        "\\(84.52\\)"
+      ]
+    },
+    {
+      "text": "Which of the following Developmental areas of individual differences will be effected, if a Child opts for frequent out bursts and throws tantrums?",
+      "options": [
+        "Social",
+        "Mental",
+        "Emotional",
+        "Physical"
+      ]
+    },
+    {
+      "text": "Which of the following is outside the Teacher-Centric Method?",
+      "options": [
+        "Demonstration",
+        "Team teaching",
+        "Inquiry approach",
+        "Lecture method"
+      ]
+    },
+    {
+      "text": "Which aspect indicates to be the most relevant in decision making process according to Kohlberg's theory of moral development ?",
+      "options": [
+        "The age of the Child",
+        "Knowledge of Law",
+        "Influence of friends and Siblings",
+        "How the child arrives at Conclusion"
+      ]
+    },
+    {
+      "text": "Which among the following are the MOOCs, Platforms ?<br>A. Google Meet<br>B. Coursera<br>C. Zoom<br>D. Future Learn<br>E. Turnitin<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, D and E only",
+        "B, D and E only",
+        "B and D only",
+        "C and D only"
+      ]
+    },
+    {
+      "text": "Match List I with List II<br>\\[\\begin{array}{l|l}\\begin{array}{l}\\text{List I}\\\\ \\text{Types of Learning}\\end{array}&\\begin{array}{l}\\text{List II}\\\\ \\text{Meaning}\\end{array}\\\\ \\hline \\text{A. Factual Learning}&\\begin{array}{l}\\text{I. This Learning is used to organize}\\\\ \\text{information in logical structure}\\end{array}\\\\ \\text{B. Association Learning}&\\begin{array}{l}\\text{II. This Learning is used to develop}\\\\ \\text{personality and think coherently}\\end{array}\\\\ \\text{C. Conceptual Learning}&\\begin{array}{l}\\text{III. This Learning is used to organize}\\\\ \\text{sequence of activities to achieve a goal}\\end{array}\\\\ \\text{D. Procedural Learning}&\\begin{array}{l}\\text{IV. This Learning is used to connect with}\\\\ \\text{information more deeply and accurately}\\end{array}\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A - II, B - IV, C - I, D - III",
+        "A - II, B - I, C - III, D - IV",
+        "A - II, B - III, C - IV, D - I",
+        "A - III, B - I, C - IV, D - II"
+      ]
+    },
+    {
+      "text": "One of the aims of qualitative data analysis is to",
+      "options": [
+        "Expand the Selected text or material",
+        "Analyse the researcher's credentials",
+        "Describe a phenomenon",
+        "Focus on binary dissection"
+      ]
+    },
+    {
+      "text": "Virtual ethnography is located in a/an",
+      "options": [
+        "Natural environment",
+        "Technical environment",
+        "Political environment",
+        "Economic environment"
+      ]
+    },
+    {
+      "text": "The major ethical aspects of survey based research are:<br>A. Protection of Participants from any kind of harm.<br>B. Publicise the engagement of participants<br>C. Distinguish between different Strata of People.<br>D. Not to affect individual Privacy.<br>E. Use individual Privacy for Private Profit.<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "A, C and E only",
+        "A and D only"
+      ]
+    },
+    {
+      "text": "Which of the following are advantages of content analysis?<br>It is a ;<br>A. Transparent research method<br>B. Non- reactive method<br>C. Flexible method<br>D. Method that does not need a coding manual<br>E. Method that is free of any kind of framework<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, D and E only"
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: Positivism Says that Sciences need not be free from Speculative and metaphysical approaches<br>Statement II: Positivism is Suitable for natural Sciences<br>In light of the above statements, choose the most appropriate answer from the options given below",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ]
+    },
+    {
+      "text": "Media messages consist of various layers of",
+      "options": [
+        "Rationalisation",
+        "Complex resistance",
+        "Polymorphic meaning",
+        "Restrictive rituals"
+      ]
+    },
+    {
+      "text": "A source of Communicative inefficiency is",
+      "options": [
+        "Desire for Personal gratification",
+        "Implications of familiar relations",
+        "Peer Pressure",
+        "Limited Knowledge"
+      ]
+    },
+    {
+      "text": "Which of the following are elements of congenial classroom atmosphere?<br>A. Creating a conducive atmosphere<br>B. Engaging in individual efforts<br>C. Supportive team work<br>D. Negotiable movement inside the classroom<br>E. Immersive listening<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B and E only",
+        "A, C and E only",
+        "B, C and D only",
+        "C, D and E only"
+      ]
+    },
+    {
+      "text": "Which of the following can be categorised as non-verbal communication?<br>A. Pleasant Voice<br>B. Postures<br>C. Gestures<br>D. Facial expressions<br>E. Vociferous greetings<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and E only",
+        "C, D and E only",
+        "B, C and D only"
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: Most of the time, communication is loaded with power value.<br>Statement II: Those who do not have the power of communication always seek to possess it.<br>In light of the above statements, choose the most appropriate answer from the options given below",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ]
+    },
+    {
+      "text": "One day a man left his home for a morning walk and went \\(12\\) km southwards. He then turned right and walked \\(8\\) km. Again turned right and walked \\(12\\) km, turned left and walked \\(10\\) km. How many Killometers the man has to walk to reach straight to his home?",
+      "options": [
+        "\\(22\\) km",
+        "\\(18\\) km",
+        "\\(20\\) km",
+        "\\(24\\) km"
+      ]
+    },
+    {
+      "text": "The price of a jewel, passing three hands, rises on the whole by \\(65\\%\\). If the first and second sellers earned \\(20\\%\\) and \\(25\\%\\) profit respectively, find percentage profit earned by the third seller.",
+      "options": [
+        "\\(10\\%\\)",
+        "\\(15\\%\\)",
+        "\\(16\\%\\)",
+        "\\(12\\%\\)"
+      ]
+    },
+    {
+      "text": "In an examination \\(42\\%\\) students failed in Mathematics and \\(52\\%\\) failed in Science. If \\(17\\%\\) failed in both the subjects, find the Percentage of those Who Passed in both the subjects.",
+      "options": [
+        "\\(23\\%\\)",
+        "\\(25\\%\\)",
+        "\\(27\\%\\)",
+        "\\(30\\%\\)"
+      ]
+    },
+    {
+      "text": "A \\(729\\) ml of a mixture contains milk and water in the ratio of \\(7 : 2\\). How much more water is to be added to get a new mixture containing milk and water in the ratio of \\(7 : 3\\)?",
+      "options": [
+        "\\(81\\) ml",
+        "\\(90\\) ml",
+        "\\(85\\) ml",
+        "\\(75\\) ml"
+      ]
+    },
+    {
+      "text": "Find the next term in the series given below.<br>\\(124, 148, 196, 268, 364, ?\\)",
+      "options": [
+        "\\(484\\)",
+        "\\(584\\)",
+        "\\(464\\)",
+        "\\(268\\)"
+      ]
+    },
+    {
+      "text": "Which of the following statements are logically equivalent?<br>A. No P is S<br>B. Some S are non-P<br>C. Some non-P are not non-S<br>D. Some S are not P<br>Choose the correct answer from the options given below:",
+      "options": [
+        "B and C only",
+        "C and D only",
+        "B, C and D only",
+        "A, B, C and D"
+      ]
+    },
+    {
+      "text": "\"Considering the Speech given by the School Principal today, I would conclude that he is not a good Public Speaker.\" Identify the informal fallacy committed in the above argument.",
+      "options": [
+        "Slippery Slope",
+        "Ad hominem",
+        "Appeal to force",
+        "Hasty Generalisation"
+      ]
+    },
+    {
+      "text": "Which of the following is true regarding Inductive argument?",
+      "options": [
+        "If all the premises are true, the conclusion must be true.",
+        "IT claims to support its conclusion only with some degree of probability",
+        "It claims to Support its conclusion conclusively",
+        "Conclusion is completely contained already in the premises"
+      ]
+    },
+    {
+      "text": "When inference is based not on causation but on uniformity of co-existence, what is it called as per Classical Indian School of Logic?",
+      "options": [
+        "Kevalānvayi",
+        "Sāmānyatodṛṣṭa",
+        "Pūrvavat",
+        "Śeṣavat"
+      ]
+    },
+    {
+      "text": "Which of following is true regarding Classical Indian School of Logic?<br>A. It is deductive<br>B. It is inductive<br>C. It is formal<br>D. It is material<br>E. It always leads from universal to particular only<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B, C and D only",
+        "B and C only",
+        "A and D only",
+        "A, B, C, D and E"
+      ]
+    },
+    {
+      "text": "MIDI is associated with the storage of music files. MIDI is an acronym for ________.",
+      "options": [
+        "Musical Interactive Digital Interface",
+        "Musical Instructions Device Interpreter",
+        "Mask Iterative Display Instance",
+        "Musical Instrument Digital Interface"
+      ]
+    },
+    {
+      "text": "Mohit has sent an email to Bobby, Danny and Ashok as shown below:<br><br>From : Mohit@gmail.com<br>To : Bobby@gmail.com<br>Cc : Danny@gmail.com<br>Bcc : Ashok@gmail.com<br>Subject : Important update<br>Dear<br>Colleague,<br>Please note that tomorrow's meeting has been cancelled.<br>Regards<br>Mohit<br><br>Which of the following statements is Correct?",
+      "options": [
+        "Bobby and Danny are aware that Ashok received the email",
+        "Danny is aware that Ashok and Bobby received the email",
+        "Ashok is aware that Bobby and Danny received the email",
+        "All recipients are aware that the others received the email."
+      ]
+    },
+    {
+      "text": "Which of the following are web search engines?<br>A. DuckDuckGo<br>B. Google<br>C. Yahoo search<br>D. Bing<br>E. Pinterest<br>Choose the correct answer from the options given below:",
+      "options": [
+        "B, C and D only",
+        "A, B, C and D only",
+        "B and E only",
+        "A, C, D and E only"
+      ]
+    },
+    {
+      "text": "Match List I with List II<br>\\[\\begin{array}{l|l}\\begin{array}{l}\\text{List I}\\\\ \\text{(Statement)}\\end{array}&\\begin{array}{l}\\text{List II}\\\\ \\text{(Value)}\\end{array}\\\\ \\hline \\text{A. The number of bits that make up a byte}&\\text{I. }5\\\\ \\begin{array}{l}\\text{B. Base - 10 (denary) value of the binary number :}\\\\ 001111\\end{array}&\\text{II. }8\\\\ \\begin{array}{l}\\text{C. Number of minutes to upload a 75 megabyte}\\\\ \\text{file at 2 Megabits per second upload speed}\\end{array}&\\text{III. }10\\\\ \\begin{array}{l}\\text{D. If there are }2^{P}\\text{ bytes in a Kilobyte then what is}\\\\ \\text{the Value of }P\\text{ ?}\\end{array}&\\text{IV. }15\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A - I, B - II, C - III, D - IV",
+        "A - II, B - IV, C - I, D - III",
+        "A - III, B - IV, C - I, D - II",
+        "A - II, B - I, C - IV, D - III"
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: ROM is temporary memory that can be written to or read from and the contents of the memory can be changed.<br>Statement II: RAM is permanent memory that can only be read from and contents of memory cannot be changed.<br>In light of the above statements, choose the most appropriate answer from the options given below",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: Concentration of Volatile Organic Chemicals is generally \\(100-1000\\) times higher in surface water than underground water.<br>Statement II: The most common method of treatment of Volatile Organic Chemicals is to aerate them to atmosphere.<br>In light of the above statements, choose the correct answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement II are true.",
+        "Both Statement I and Statement II are false.",
+        "Statement I is true but Statement II is false.",
+        "Statement I is false but Statement II is true."
+      ]
+    },
+    {
+      "text": "Pyrolysis helps in addressing the Problem of",
+      "options": [
+        "Air Pollution",
+        "Water Pollution",
+        "Municipal Solid Wastes",
+        "Electronic Wastes"
+      ]
+    },
+    {
+      "text": "The period of Sendai framework for disaster risk reduction is",
+      "options": [
+        "2015 - 2030",
+        "2020 - 2040",
+        "2015 - 2025",
+        "2020 - 2030"
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: To address problem of climate change it is essential for the world to have 'Net Zero' carbon emissions by the year 2050.<br>Statement II: There is zero carbon emission associated with the production of gray-hydrogen.<br>In light of the above statements, choose the correct answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement II are true.",
+        "Both Statement I and Statement II are false.",
+        "Statement I is true but Statement II is false.",
+        "Statement I is false but Statement II is true."
+      ]
+    },
+    {
+      "text": "Given below are two statements<br>Statement I: Acute exposure to a chemical is a long term continuous exposure by that chemical<br>Statement II: Chronic exposure to a chemical is a short term exposure to that chemical<br>In light of the above statements, choose the most appropriate answer from the options given below",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ]
+    },
+    {
+      "text": "Community Colleges are supposed to offer courses that are a mix of",
+      "options": [
+        "Fine Arts and Life Skills",
+        "School and College Education",
+        "Technical and Traditional Skills",
+        "Knowledge, Technical and Soft Skills"
+      ]
+    },
+    {
+      "text": "The major terms of reference for the National Knowledge Commission were<br>A. Challenge developed countries in Knowledge creation<br>B. Westernise the Indian educational system<br>C. Promote creation of Knowledge in science and technology laboratories<br>D. Promote Knowledge applications in agriculture and industry<br>E. Build excellence in education system to meet the challenges of the twenty-first century<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, B and E only"
+      ]
+    },
+    {
+      "text": "The acronym 'SANKALP', introduced by the Ministry of Skill Development and Entrepreneurship, stands for :-",
+      "options": [
+        "Skill Awareness and Knowledge Assessment of Livelihood Promotion",
+        "Skill Addition and Knowledge Assessment of Livelihood Promotion",
+        "Skill Acquisition and Knowledge Awareness of Livelihood Promotion",
+        "Skill Attainment and Knowledge Awareness of Livelihood Promotion"
+      ]
+    },
+    {
+      "text": "Where is Chanakya said to have composed his Arthashastra ?",
+      "options": [
+        "Sarnatha",
+        "Takshashila",
+        "Nalanda",
+        "Vikramshila"
+      ]
+    },
+    {
+      "text": "Match List I with List II<br>\\[\\begin{array}{l|l}\\begin{array}{l}\\text{List I}\\\\ \\text{Name of the Subject}\\end{array}&\\begin{array}{l}\\text{List II}\\\\ \\text{Domain and Subject Matter}\\end{array}\\\\ \\hline \\text{A. Kāvya}&\\begin{array}{l}\\text{I. Agriculture, trade, commerce, animal}\\\\ \\text{husbandry}\\end{array}\\\\ \\text{B. Aniviksiki}&\\text{II. Etymology}\\\\ \\text{C. Varta}&\\text{III. Logic}\\\\ \\text{D. Ntrukta}&\\text{IV. Imaginative and creative literature}\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A - II, B - III, C - IV, D - I",
+        "A - IV, B - III, C - I, D - II",
+        "A - III, B - IV, C - II, D - I",
+        "A - II, B - IV, C - I, D - III"
+      ]
+    },
+    {
+      "text": "Read the following passage and answer questions 46 to 50 :<br><br>Gandhi's speech in Banaras in February 1916 was, at one level, merely a statement of fact namely, that Indian nationalism was an elite phenomenon, a creation of lawyers and doctors and landlords. But, at another level, it was a statement of intent-the first public announcement of the returning expatriate's own desire to make Indian nationalism more properly representative of the Indian people. In the last month of that year, Gandhi was presented with an opportunity to put his precepts into practice. At a meeting held in Lucknow in December 1916, he was approached by a peasant from Champaran in Bihar. The peasant told him about the harsh treatment of peasants by British Indigo planters. Gandhi was to spend most of 1917 in Champaran. He was seeking to obtain for the peasants security of tenure as well as the freedom to cultivate the crops of their choice. In 1918, Gandhi was involved in two campaigns in his home State of Gujarat. First, he intervened in a labor dispute in Ahmedabad to better the conditions of textile mill workers. Then he joined peasants in Kheda for remission of taxes on peasants following the failure of their harvest. These initiatives marked Gandhi as a nationalist with sympathy for the poor. These were local struggles. During the World War I, the British had instituted press censorship and permitted detention without trial. The Rowlatt committee recommended the continuation of these tough measures. Gandhiji's call for a countrywide campaign brought life to standstill in north and west India.<br><br>Which was the Statement of fact in the Speech of Mahatma Gandhi at Banaras?",
+      "options": [
+        "Lawyers, doctors and landlords sided with the British.",
+        "The Indian nationalism was elitist",
+        "Nationalism was of another level in India",
+        "The existing Indian nationalism was highly effective"
+      ]
+    },
+    {
+      "text": "Read the following passage and answer questions 46 to 50 :<br><br>Gandhi's speech in Banaras in February 1916 was, at one level, merely a statement of fact namely, that Indian nationalism was an elite phenomenon, a creation of lawyers and doctors and landlords. But, at another level, it was a statement of intent-the first public announcement of the returning expatriate's own desire to make Indian nationalism more properly representative of the Indian people. In the last month of that year, Gandhi was presented with an opportunity to put his precepts into practice. At a meeting held in Lucknow in December 1916, he was approached by a peasant from Champaran in Bihar. The peasant told him about the harsh treatment of peasants by British Indigo planters. Gandhi was to spend most of 1917 in Champaran. He was seeking to obtain for the peasants security of tenure as well as the freedom to cultivate the crops of their choice. In 1918, Gandhi was involved in two campaigns in his home State of Gujarat. First, he intervened in a labor dispute in Ahmedabad to better the conditions of textile mill workers. Then he joined peasants in Kheda for remission of taxes on peasants following the failure of their harvest. These initiatives marked Gandhi as a nationalist with sympathy for the poor. These were local struggles. During the World War I, the British had instituted press censorship and permitted detention without trial. The Rowlatt committee recommended the continuation of these tough measures. Gandhiji's call for a countrywide campaign brought life to standstill in north and west India.<br><br>Gandhiji's speech expressed the intention of",
+      "options": [
+        "Making Indian nationalism more representative",
+        "Announcing the desire of expatriates to become politically active",
+        "Criticising the activities of Indian nationalists",
+        "Launching a new nationalist movement"
+      ]
+    },
+    {
+      "text": "Read the following passage and answer questions 46 to 50 :<br><br>Gandhi's speech in Banaras in February 1916 was, at one level, merely a statement of fact namely, that Indian nationalism was an elite phenomenon, a creation of lawyers and doctors and landlords. But, at another level, it was a statement of intent-the first public announcement of the returning expatriate's own desire to make Indian nationalism more properly representative of the Indian people. In the last month of that year, Gandhi was presented with an opportunity to put his precepts into practice. At a meeting held in Lucknow in December 1916, he was approached by a peasant from Champaran in Bihar. The peasant told him about the harsh treatment of peasants by British Indigo planters. Gandhi was to spend most of 1917 in Champaran. He was seeking to obtain for the peasants security of tenure as well as the freedom to cultivate the crops of their choice. In 1918, Gandhi was involved in two campaigns in his home State of Gujarat. First, he intervened in a labor dispute in Ahmedabad to better the conditions of textile mill workers. Then he joined peasants in Kheda for remission of taxes on peasants following the failure of their harvest. These initiatives marked Gandhi as a nationalist with sympathy for the poor. These were local struggles. During the World War I, the British had instituted press censorship and permitted detention without trial. The Rowlatt committee recommended the continuation of these tough measures. Gandhiji's call for a countrywide campaign brought life to standstill in north and west India.<br><br>Gandhiji could put his precept into practice during",
+      "options": [
+        "The Lucknow meeting",
+        "The talks with landlords",
+        "The Champaran campaign",
+        "The interaction with nationalist leaders"
+      ]
+    },
+    {
+      "text": "Read the following passage and answer questions 46 to 50 :<br><br>Gandhi's speech in Banaras in February 1916 was, at one level, merely a statement of fact namely, that Indian nationalism was an elite phenomenon, a creation of lawyers and doctors and landlords. But, at another level, it was a statement of intent-the first public announcement of the returning expatriate's own desire to make Indian nationalism more properly representative of the Indian people. In the last month of that year, Gandhi was presented with an opportunity to put his precepts into practice. At a meeting held in Lucknow in December 1916, he was approached by a peasant from Champaran in Bihar. The peasant told him about the harsh treatment of peasants by British Indigo planters. Gandhi was to spend most of 1917 in Champaran. He was seeking to obtain for the peasants security of tenure as well as the freedom to cultivate the crops of their choice. In 1918, Gandhi was involved in two campaigns in his home State of Gujarat. First, he intervened in a labor dispute in Ahmedabad to better the conditions of textile mill workers. Then he joined peasants in Kheda for remission of taxes on peasants following the failure of their harvest. These initiatives marked Gandhi as a nationalist with sympathy for the poor. These were local struggles. During the World War I, the British had instituted press censorship and permitted detention without trial. The Rowlatt committee recommended the continuation of these tough measures. Gandhiji's call for a countrywide campaign brought life to standstill in north and west India.<br><br>Which issue propelled Gandhiji to the national stage for a wider movement?",
+      "options": [
+        "Labour dispute of textile mill workers in Ahmedabad",
+        "Agitation peasants in Kheda",
+        "The revolt against British Indigo planters",
+        "The Rowlatt Act"
+      ]
+    },
+    {
+      "text": "Read the following passage and answer questions 46 to 50 :<br><br>Gandhi's speech in Banaras in February 1916 was, at one level, merely a statement of fact namely, that Indian nationalism was an elite phenomenon, a creation of lawyers and doctors and landlords. But, at another level, it was a statement of intent-the first public announcement of the returning expatriate's own desire to make Indian nationalism more properly representative of the Indian people. In the last month of that year, Gandhi was presented with an opportunity to put his precepts into practice. At a meeting held in Lucknow in December 1916, he was approached by a peasant from Champaran in Bihar. The peasant told him about the harsh treatment of peasants by British Indigo planters. Gandhi was to spend most of 1917 in Champaran. He was seeking to obtain for the peasants security of tenure as well as the freedom to cultivate the crops of their choice. In 1918, Gandhi was involved in two campaigns in his home State of Gujarat. First, he intervened in a labor dispute in Ahmedabad to better the conditions of textile mill workers. Then he joined peasants in Kheda for remission of taxes on peasants following the failure of their harvest. These initiatives marked Gandhi as a nationalist with sympathy for the poor. These were local struggles. During the World War I, the British had instituted press censorship and permitted detention without trial. The Rowlatt committee recommended the continuation of these tough measures. Gandhiji's call for a countrywide campaign brought life to standstill in north and west India.<br><br>The main intent of the passage is to describe",
+      "options": [
+        "The British atrocities in India",
+        "The different facets of Indian national movement",
+        "The various campaigns against the British in India",
+        "The emergence of Gandhiji as a representative national leader"
+      ]
+    },
+    {
+      "text": "Let U and V be independent, with U uniform on \\(0\\lt u\\lt 2\\) and V uniform on \\(0\\lt v\\lt 3\\). Which is the density of \\(W=UV\\)? Each proposed density is zero outside \\(0\\lt w\\lt 6\\).",
+      "options": [
+        "\\(f_{W}(w)=\\dfrac{1}{6}\\)",
+        "\\(f_{W}(w)=\\dfrac{w}{18}\\)",
+        "\\(f_{W}(w)=\\dfrac{(6-w)}{18}\\)",
+        "\\(f_{W}(w)=\\dfrac{\\log(\\dfrac{6}{w})}{6}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(P(N=n)=(\\dfrac{1}{3})(\\dfrac{2}{3})^{n}\\), \\(n=0,1,2,\\ldots\\). Independently of N, let the iid variables \\(X_{i}\\) equal 1 or 2 with probability \\(\\dfrac{1}{2}\\) each. Set \\(\\displaystyle S=\\sum_{i=1}^{N}X_{i}\\), with the empty sum equal to zero. Which pair gives the probability generating function \\(G_{S}(s)\\), \\(0\\le s\\le1\\), and \\(P(S=2\\mid S>0)\\)?",
+      "options": [
+        "\\(G_{S}(s)=\\dfrac{1}{(3-2s)}\\); conditional probability \\(\\dfrac{1}{3}\\).",
+        "\\(G_{S}(s)=\\dfrac{1}{(3-s-s^{2})}\\); conditional probability \\(\\dfrac{2}{9}\\).",
+        "\\(G_{S}(s)=\\dfrac{1}{(3-s-s^{2})}\\); conditional probability \\(\\dfrac{4}{27}\\).",
+        "\\(G_{S}(s)=\\dfrac{1}{(3-2s^{2})}\\); conditional probability 1."
+      ]
+    },
+    {
+      "text": "Independent variables satisfy \\(X\\sim N(0,4)\\) and \\(Y\\sim N(0,25)\\), where normal parameters denote mean and variance. What is the distribution of \\(\\dfrac{5X}{(2Y)}\\)? A Cauchy scale below refers to density \\(\\dfrac{a}{[\\pi(a^{2}+x^{2})]}\\) on the real line.",
+      "options": [
+        "Cauchy with location zero and scale 1.",
+        "Cauchy with location zero and scale \\(\\dfrac{5}{2}\\).",
+        "Standard normal.",
+        "Cauchy with location zero and scale \\(\\dfrac{2}{5}\\)."
+      ]
+    },
+    {
+      "text": "Eight independent categorical observations have probabilities \\((\\dfrac{1}{4},\\dfrac{1}{4},\\dfrac{1}{2})\\) for categories 1, 2 and 3. Condition on their total category counts being \\((3,2,3)\\). What is the conditional probability that the first three observations contain exactly two category-1 outcomes and one category-2 outcome, in any order?",
+      "options": [
+        "\\(\\dfrac{3}{56}\\)",
+        "\\(\\dfrac{9}{28}\\)",
+        "\\(\\dfrac{3}{28}\\)",
+        "\\(\\dfrac{3}{14}\\)"
+      ]
+    },
+    {
+      "text": "Let X be uniform on \\((0,2)\\) and Y be uniform on \\((1,3)\\), independently. What is \\(E|X-Y|\\)?",
+      "options": [
+        "1",
+        "\\(\\dfrac{13}{12}\\)",
+        "\\(\\dfrac{7}{6}\\)",
+        "\\(\\dfrac{4}{3}\\)"
+      ]
+    },
+    {
+      "text": "A variable X takes values \\(-\\sqrt{3},0,\\sqrt{3}\\) with probabilities \\(\\dfrac{1}{6},\\dfrac{2}{3},\\dfrac{1}{6}\\), respectively, while \\(Y\\sim N(0,1)\\). Both moment generating functions exist for every real argument. Which statement is correct? Raw moments of orders 1 through 4 are meant by the first four raw moments.",
+      "options": [
+        "Their first four raw moments agree, so their probability laws are equal.",
+        "Their second moments agree but their fourth moments differ.",
+        "Their MGFs agree on an open neighbourhood of zero, although their laws differ.",
+        "Their first four raw moments agree, but their MGFs cannot agree on any open neighbourhood of zero."
+      ]
+    },
+    {
+      "text": "For each integer \\(n\\ge3\\), let \\(G_{n}\\) have the geometric distribution \\(P(G_{n}=k)=(\\dfrac{2}{n})(1-\\dfrac{2}{n})^{k-1}\\), \\(k=1,2,\\ldots\\). Which pair gives the distributional limit of \\(\\dfrac{G_{n}}{n}\\) and the limit of \\(P(\\dfrac{G_{n}}{n}>1)\\)? Exponential distributions are parameterized by rate.",
+      "options": [
+        "Exponential rate \\(\\dfrac{1}{2}\\); \\(e^{-\\frac{1}{2}}\\).",
+        "Exponential rate 2; \\(1-e^{-2}\\).",
+        "Exponential rate 2; \\(e^{-2}\\).",
+        "A point mass at \\(\\dfrac{1}{2}\\); 0."
+      ]
+    },
+    {
+      "text": "A hidden fair bit H selects a binary pair: given \\(H=0\\), \\((X,Y)\\) is equally likely to be \\((0,1)\\) or \\((1,0)\\); given \\(H=1\\), it is equally likely to be \\((0,0)\\) or \\((1,1)\\). A binary signal Z is conditionally independent of the pair given H, with \\(P(Z=1\\mid H=1)=\\dfrac{3}{4}\\) and \\(P(Z=1\\mid H=0)=\\dfrac{1}{4}\\). What are \\(\\operatorname{Cov}(X,Y)\\) and \\(\\operatorname{Cov}(X,Y\\mid Z=1)\\), respectively?",
+      "options": [
+        "\\((0,\\dfrac{1}{8})\\)",
+        "\\((\\dfrac{1}{8},0)\\)",
+        "\\((0,0)\\)",
+        "\\((\\dfrac{1}{4},\\dfrac{1}{8})\\)"
+      ]
+    },
+    {
+      "text": "Let \\(U_{1},U_{2},\\ldots\\) be iid uniform on \\((0,1)\\), and write \\(\\displaystyle S_{n}=\\sum_{i=1}^{n}U_{i}(1-U_{i})\\). Which statistic converges in distribution to \\(N(0,1)\\)?",
+      "options": [
+        "\\(\\sqrt{\\dfrac{30}{n}}\\,(S_{n}-\\dfrac{n}{6})\\)",
+        "\\(\\sqrt{180n}\\,(S_{n}-\\dfrac{n}{6})\\)",
+        "\\(\\sqrt{\\dfrac{180}{n}}\\,(S_{n}-\\dfrac{n}{3})\\)",
+        "\\(\\sqrt{\\dfrac{180}{n}}\\,(S_{n}-\\dfrac{n}{6})\\)"
+      ]
+    },
+    {
+      "text": "An integer-valued variable has \\(P(X=k)=P(X=-k)=\\dfrac{3}{(\\pi^{2}k^{2})}\\) for every \\(k\\ge1\\), and no mass elsewhere. You may use \\[\\displaystyle \\sum_{k\\ge1}k^{-2}=\\dfrac{\\pi^{2}}{6}\\] and divergence of the harmonic series. Which statement about its characteristic function and absolute first moment is correct?",
+      "options": [
+        "\\(\\displaystyle \\varphi(t)=(\\dfrac{6}{\\pi^{2}})\\sum_{k\\ge1}\\dfrac{\\cos(kt)}{k^{2}}\\), real and even; \\(E|X|\\) is finite.",
+        "\\(\\displaystyle \\varphi(t)=(\\dfrac{6}{\\pi^{2}})\\sum_{k\\ge1}\\dfrac{\\cos(kt)}{k^{2}}\\), real and even; \\(E|X|=\\infty\\).",
+        "\\(\\displaystyle \\varphi(t)=(\\dfrac{3}{\\pi^{2}})\\sum_{k\\ge1}\\dfrac{\\cos(kt)}{k^{2}}\\), real and even; \\(E|X|=\\infty\\).",
+        "\\(\\displaystyle \\varphi(t)=(\\dfrac{6}{\\pi^{2}})\\sum_{k\\ge1}\\dfrac{\\sin(kt)}{k^{2}}\\), real and odd; \\(E|X|=\\infty\\)."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathcal{I}\\) be a family of pairwise disjoint nonempty open intervals in the real line; intervals may be unbounded. Which conclusion and justification are valid?",
+      "options": [
+        "The family must be finite because every interval has positive length.",
+        "The family can be uncountable because an interval contains uncountably many points.",
+        "The family is at most countable: choose a rational in each interval, obtaining distinct rationals.",
+        "Countability follows only if every interval has rational endpoints."
+      ]
+    },
+    {
+      "text": "A sequence is defined by \\(x_{1}=2\\) and \\(x_{n+1}=\\dfrac{x_{n}}{(1+2x_{n})}\\). Evaluate the second-order limit \\[\\displaystyle \\lim_{n\\to\\infty} n^{2}\\{x_{n}-\\dfrac{1}{(2n)}\\}\\].",
+      "options": [
+        "\\(\\dfrac{3}{8}\\)",
+        "0",
+        "\\(\\dfrac{3}{4}\\)",
+        "\\(-\\dfrac{3}{8}\\)"
+      ]
+    },
+    {
+      "text": "For \\(a_{n}=\\dfrac{n!}{n^{n}}\\), classify \\(\\displaystyle \\sum_{n=1}^{\\infty}a_{n}\\) and identify the consecutive-term ratio limit.",
+      "options": [
+        "It diverges because its terms tend to \\(e^{-1}\\).",
+        "It converges and \\(\\dfrac{a_{n+1}}{a_{n}}\\to0\\).",
+        "It diverges and \\(\\dfrac{a_{n+1}}{a_{n}}\\to1\\).",
+        "It converges and \\(\\dfrac{a_{n+1}}{a_{n}}\\to e^{-1}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f\\in C^{3}[0,\\dfrac{1}{5}]\\), with \\(f(0)=1\\), \\(f'(0)=-2\\), \\(f''(0)=6\\), and \\(|f'''(x)|\\le12\\) throughout this interval. Which pair gives the quadratic Taylor approximation to \\(f(\\dfrac{1}{5})\\) and the standard Lagrange absolute-remainder bound obtained from the supplied derivative bound?",
+      "options": [
+        "Approximation \\(\\dfrac{18}{25}\\); bound \\(\\dfrac{1}{125}\\).",
+        "Approximation \\(\\dfrac{18}{25}\\); bound \\(\\dfrac{2}{125}\\).",
+        "Approximation \\(\\dfrac{16}{25}\\); bound \\(\\dfrac{2}{125}\\).",
+        "Approximation \\(\\dfrac{18}{25}\\); bound \\(\\dfrac{12}{125}\\)."
+      ]
+    },
+    {
+      "text": "For the unconstrained function \\(f(x,y)=x^{2}+4xy+y^{2}+x^{3}\\) on \\(\\mathbb{R}^{2}\\), the gradient vanishes at the origin. How is this stationary point classified?",
+      "options": [
+        "A saddle point.",
+        "A strict local minimum.",
+        "A strict local maximum.",
+        "The Hessian test is inconclusive because the Hessian is singular."
+      ]
+    },
+    {
+      "text": "The linear map \\(T:\\mathbb{R}^{3}\\to\\mathbb{R}^{3}\\) is \\(T(x,y,z)=(x+2y,x+2y,z)\\). Let A be its matrix in the standard bases. Which pair correctly describes the column space and row space of A? In the options, a and b range independently over the real numbers.",
+      "options": [
+        "Column space \\(\\{(a,2a,b):a,b\\in\\mathbb{R}\\}\\); row space \\(\\{(a,a,b):a,b\\in\\mathbb{R}\\}\\).",
+        "Both spaces are \\(\\{(a,a,b):a,b\\in\\mathbb{R}\\}\\).",
+        "Column space \\(\\{(a,a,b):a,b\\in\\mathbb{R}\\}\\); row space \\(\\{(a,2a,b):a,b\\in\\mathbb{R}\\}\\).",
+        "Both spaces are \\(\\{(a,2a,b):a,b\\in\\mathbb{R}\\}\\)."
+      ]
+    },
+    {
+      "text": "A real matrix A has eigenvalue \\(2+3i\\) with nonzero complex eigenvector \\(u+iv\\), where u and v are real. Which statement is necessarily true? The displayed two-dimensional matrices use the ordered basis \\((u,v)\\).",
+      "options": [
+        "The vectors u and v are linearly dependent.",
+        "They are linearly independent, and the restriction of A to their span has matrix \\(\\begin{pmatrix}2&3\\\\-3&2\\end{pmatrix}\\).",
+        "They are linearly independent, and that restriction has matrix \\(\\begin{pmatrix}2&-3\\\\3&2\\end{pmatrix}\\).",
+        "They must be orthogonal and have equal Euclidean norms."
+      ]
+    },
+    {
+      "text": "In \\(\\mathbb{R}^{2}\\) with the usual inner product, first orthogonally project a vector onto the line \\(y=x\\), then reflect the resulting vector across the horizontal axis. Let T be this composition, with the projection applied first. Which operator identity is correct?",
+      "options": [
+        "\\(T=0\\).",
+        "\\(T^{2}=I_{2}\\).",
+        "\\(T^{2}=T\\ne0\\).",
+        "\\(T\\ne0\\) but \\(T^{2}=0\\)."
+      ]
+    },
+    {
+      "text": "For each real t, a real \\(3\\times3\\) matrix \\(A_{t}\\) has characteristic polynomial \\(\\chi_{t}(\\lambda)=\\lambda^{3}-2\\lambda^{2}+t\\lambda\\). Which statement correctly relates its singularity to the system \\((A_{t}-I_{3})x=b\\)? No particular eigenbasis is assumed.",
+      "options": [
+        "The matrix A is invertible exactly when t is nonzero, and the shifted system is always uniquely solvable.",
+        "The matrix A is singular for every t, so the shifted system can never have a unique solution for every b.",
+        "The matrix A is singular for every t, but the shifted system has a unique solution for every b exactly when \\(t\\ne1\\).",
+        "The matrix A is invertible exactly when \\(t\\ne1\\), while the shifted system is uniquely solvable for every b exactly when \\(t\\ne0\\)."
+      ]
+    },
+    {
+      "text": "Let A and B be real symmetric positive-semidefinite \\(2\\times2\\) matrices, and let \\(v\\ne0\\) satisfy \\(v^{\\mathsf{T}}Av=v^{\\mathsf{T}}Bv\\). Consider the assertions.<br>(I) This equality alone always implies \\(Av=Bv\\).<br>(II) If \\(B-A\\) is also positive semidefinite, the equality implies \\(Av=Bv\\).<br>Which assertion or assertions are valid?",
+      "options": [
+        "Only (II).",
+        "Both (I) and (II).",
+        "Only (I).",
+        "Neither (I) nor (II)."
+      ]
+    },
+    {
+      "text": "A fixed population has \\(N=6\\) clusters, each containing \\(M=4\\) elements. Select \\(n=2\\) clusters by SRSWOR, then independently select \\(m=2\\) elements by SRSWOR within each selected cluster. Let \\(\\bar{Y}_{i}\\) be the true cluster means and \\[\\displaystyle S_{i}^{2}=\\sum_{j=1}^{4}\\dfrac{(y_{ij}-\\bar{Y}_{i})^{2}}{3}\\]. Suppose \\[\\displaystyle S_{b}^{2}=\\sum_{i=1}^{6}\\dfrac{(\\bar{Y}_{i}-\\bar{Y})^{2}}{5}=9\\] and \\[\\displaystyle \\bar{S}_{w}^{2}=\\sum_{i}\\dfrac{S_{i}^{2}}{6}=4\\]. What is the design variance of the average of the two sampled cluster means?",
+      "options": [
+        "3",
+        "\\(\\dfrac{7}{2}\\)",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "text": "A population of eight fixed values is divided into two strata of four. Both stratum means are 3, and both stratum variances are 4 using denominator \\(4-1=3\\). Compare an SRSWOR of four elements with independent SRSWOR samples of two elements per stratum, using equal population weights for the stratified mean. Retaining the exact finite-population corrections and denominator \\(N-1\\) for the overall variance, what is \\(\\dfrac{\\operatorname{Var}(\\bar{y}_{st})}{\\operatorname{Var}(\\bar{y}_{SRS})}\\)?",
+      "options": [
+        "\\(\\dfrac{1}{2}\\)",
+        "1",
+        "\\(\\dfrac{6}{7}\\)",
+        "\\(\\dfrac{7}{6}\\)"
+      ]
+    },
+    {
+      "text": "Under a probability-sampling design, \\(\\bar{x}\\) and \\(\\bar{y}\\) are design-unbiased sample means with \\(\\operatorname{Var}(\\bar{x})=4\\), \\(\\operatorname{Var}(\\bar{y})=16\\), and \\(\\operatorname{Cov}(\\bar{x},\\bar{y})=6\\). The population auxiliary mean \\(\\bar{X}\\) is known. For the fixed-coefficient regression estimator \\(T_{b}=\\bar{y}+b(\\bar{X}-\\bar{x})\\), which pair gives the variance-minimizing real b and the resulting variance?",
+      "options": [
+        "\\((\\dfrac{2}{3},7)\\)",
+        "\\((\\dfrac{3}{2},16)\\)",
+        "\\((\\dfrac{3}{2},7)\\)",
+        "\\((-\\dfrac{3}{2},7)\\)"
+      ]
+    },
+    {
+      "text": "Three population units have size measures \\((1,2,3)\\). Select two distinct units successively, with each draw proportional to the sizes remaining. What are the final inclusion probability of unit 3 and its Horvitz-Thompson expansion weight in a total estimator, respectively? These are not asking for its first-draw probability or its inverse.",
+      "options": [
+        "\\((\\dfrac{17}{20},\\dfrac{20}{17})\\)",
+        "\\((\\dfrac{1}{2},2)\\)",
+        "\\((\\dfrac{3}{4},\\dfrac{4}{3})\\)",
+        "\\((\\dfrac{5}{6},\\dfrac{6}{5})\\)"
+      ]
+    },
+    {
+      "text": "A fixed-size design selects two of four units. Its unordered-sample probabilities are \\(P(12)=P(34)=\\dfrac{2}{5}\\) and \\(P(13)=P(14)=P(23)=P(24)=\\dfrac{1}{20}\\), where 12 denotes the set \\(\\{1,2\\}\\). The fixed values are \\(y=(0,1,0,1)\\). For an HT total use \\(\\pi_{i}=P(i\\in s)\\), \\(\\pi_{ij}=P(i,j\\in s)\\), and the SYG variance estimate \\[\\displaystyle v=\\sum_{i\\lt j,\\ i,j\\in s}(\\pi_{i}\\pi_{j}-\\pi_{ij})\\pi_{ij}^{-1}(\\dfrac{y_{i}}{\\pi_{i}}-\\dfrac{y_{j}}{\\pi_{j}})^{2}\\], counting each unordered pair once. If sample 12 is observed, which pair gives this variance estimate and the true design variance of the HT total?",
+      "options": [
+        "\\((-\\dfrac{3}{2},\\dfrac{2}{5})\\)",
+        "\\((\\dfrac{3}{2},\\dfrac{2}{5})\\)",
+        "\\((-\\dfrac{3}{2},-\\dfrac{3}{2})\\)",
+        "\\((\\dfrac{2}{5},\\dfrac{2}{5})\\)"
+      ]
+    },
+    {
+      "text": "In a completely randomized normal experiment, three treatments have independent replication counts \\((2,3,5)\\) and observed means \\((4,7,3)\\). Errors have common unknown variance. The residual mean square is 6 with 7 degrees of freedom. Test \\(H_{0}:\\mu_{1}+\\mu_{2}-2\\mu_{3}=0\\) against a two-sided alternative at 5%, using the supplied critical value \\(t_{7,0.975}=2.365\\). Which observed t-statistic and decision are correct?",
+      "options": [
+        "\\(t=\\dfrac{5}{\\sqrt{6}}\\); do not reject.",
+        "\\(t=\\dfrac{5\\sqrt{5}}{7}\\); reject.",
+        "\\(t=\\dfrac{5\\sqrt{5}}{7}\\); do not reject.",
+        "\\(t=5\\); reject."
+      ]
+    },
+    {
+      "text": "A \\(2^{3}\\) factorial has two complete replicates, each split into two blocks of four. Lowercase labels indicate factors at their high levels; \\((1)\\) has all factors low. Replicate I has blocks \\(\\{(1),ab,c,abc\\}\\) and \\(\\{a,b,ac,bc\\}\\). Replicate II has blocks \\(\\{(1),b,ac,abc\\}\\) and \\(\\{a,ab,c,bc\\}\\). Fit common factorial effects and separate fixed block effects, with independent plot errors of variance \\(\\sigma^{2}\\). Define the AB effect as the mean at AB sign +1 minus the mean at AB sign -1, using factor coding \\(\\{-1,+1\\}\\). Without inter-block recovery, which replicate supplies intra-block information for AB, and what is the variance of its BLUE?",
+      "options": [
+        "Both replicates; \\(\\dfrac{\\sigma^{2}}{4}\\).",
+        "Replicate I only; \\(\\dfrac{\\sigma^{2}}{2}\\).",
+        "Replicate II only; \\(\\dfrac{\\sigma^{2}}{4}\\).",
+        "Replicate II only; \\(\\dfrac{\\sigma^{2}}{2}\\)."
+      ]
+    },
+    {
+      "text": "An incomplete-block experiment has four treatments and four blocks: two blocks contain treatments \\(\\{1,2\\}\\), and two contain \\(\\{3,4\\}\\), with one independent observation on each listed treatment in each block. Under the additive fixed-treatment, fixed-block model, which contrast is estimable without additional restrictions connecting the two components?",
+      "options": [
+        "\\(\\tau_{1}-\\tau_{3}\\)",
+        "\\(\\tau_{1}-\\tau_{2}+2\\tau_{3}-2\\tau_{4}\\)",
+        "\\(\\tau_{1}+\\tau_{2}-\\tau_{3}-\\tau_{4}\\)",
+        "\\(\\tau_{1}-2\\tau_{2}+\\tau_{3}\\)"
+      ]
+    },
+    {
+      "text": "In a planned \\(4\\times4\\) Latin square, delete the response at row 1, column 1, assigned treatment A. On the observed cells define vector a to have entry +1 for treatment A, -1 for treatment B, and zero otherwise. Define vector b to have entry +1 in row 1, -1 in row 2, and zero otherwise. The additive row-column-treatment model retains its usual identifiable rank. Which pair correctly gives \\(a^{\\mathsf{T}}b\\) and the treatment-test principle?",
+      "options": [
+        "Inner product 0; inserting a fitted response restores an ordinary orthogonal treatment test.",
+        "Inner product -1; use observed-data treatment sums of squares adjusted for rows and columns.",
+        "Inner product -1; the ordinary completed-table treatment sum of squares is automatically the exact adjusted numerator.",
+        "Inner product +1; use observed-data treatment sums of squares adjusted for rows and columns."
+      ]
+    },
+    {
+      "text": "Under a specified random-block model, intra-block and recovered inter-block analyses give unbiased estimates \\(T_{I},T_{B}\\) of the same treatment contrast, with variances 1 and 4 and covariance \\(\\dfrac{3}{2}\\). An analyst ignores the covariance and uses inverse-variance weights, \\(T=(\\dfrac{4}{5})T_{I}+(\\dfrac{1}{5})T_{B}\\). What is its actual variance, and is it more or less precise than \\(T_{I}\\) alone?",
+      "options": [
+        "Variance \\(\\dfrac{4}{5}\\); more precise.",
+        "Variance \\(\\dfrac{32}{25}\\); more precise.",
+        "Variance \\(\\dfrac{32}{25}\\); less precise.",
+        "Variance \\(\\dfrac{4}{5}\\); less precise."
+      ]
+    },
+    {
+      "text": "Four independent positive observations are lognormal: \\(\\log X_{i}\\sim N(\\mu,4)\\), where 4 is the known log-variance and \\(\\mu\\in\\mathbb{R}\\). Their observed logarithms are \\((-1,0,2,3)\\). What is the likelihood MLE of the normal-location parameter \\(\\mu\\), not of \\(e^{\\mu}\\)?",
+      "options": [
+        "1",
+        "\\(e\\)",
+        "\\(\\dfrac{(e^{-1}+1+e^{2}+e^{3})}{4}\\)",
+        "2"
+      ]
+    },
+    {
+      "text": "Let \\(T\\sim N(\\theta,4)\\), with \\(\\theta\\in\\mathbb{R}\\), and consider T and the deliberately biased estimator \\(S=\\dfrac{T}{2}\\) for estimating \\(\\theta\\) under squared-error loss. At \\(\\theta=3\\), what are their mean squared errors, in the order T, S?",
+      "options": [
+        "\\((4,1)\\)",
+        "\\((4,\\dfrac{25}{4})\\)",
+        "\\((4,\\dfrac{13}{4})\\)",
+        "\\((4,4)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},X_{3}\\) be iid Bernoulli with unknown \\(0\\lt p\\lt 1\\). The total \\(\\displaystyle T=\\sum_{i}X_{i}\\) is sufficient. Coarsen it to \\(C=\\mathbf{1}\\{T\\ge1\\}\\). Which conclusion together with its stated sufficiency argument is valid?",
+      "options": [
+        "C is sufficient because every function of a sufficient statistic remains sufficient.",
+        "C is not sufficient: \\(P(T=1\\mid C=1)=\\dfrac{3p(1-p)^{2}}{[1-(1-p)^{3}]}\\) depends on p.",
+        "C is not sufficient merely because \\(P(C=1)=1-(1-p)^{3}\\) depends on p.",
+        "C is sufficient because \\(P(X_{1}=1\\mid T=1)=\\dfrac{1}{3}\\) is free of p."
+      ]
+    },
+    {
+      "text": "One observes \\(X\\sim\\operatorname{Poisson}(\\theta)\\), where the parameter set is the finite set \\(\\{1,3\\}\\). The statistic \\(T=X\\) is sufficient. Which nonzero function has expectation zero at both allowed parameter values, proving that T is not complete?",
+      "options": [
+        "\\(g(T)=T-2\\)",
+        "\\(g(T)=(T-1)(T-3)\\)",
+        "\\(g(T)=T(T-1)-4T+4\\)",
+        "\\(g(T)=T(T-1)-4T+3\\)"
+      ]
+    },
+    {
+      "text": "Four iid observations have density \\(f_{\\theta}(x)=\\theta e^{-\\theta x}\\), \\(x>0\\), with rate \\(\\theta>0\\). Write \\(\\displaystyle S=\\sum_{i}X_{i}\\), \\(T=\\dfrac{3}{S}\\), and note that T is unbiased for \\(\\theta\\) with finite variance. The score is \\(U_{\\theta}=\\dfrac{4}{\\theta}-S\\), and Fisher information is \\(I(\\theta)=\\dfrac{4}{\\theta^{2}}\\). Under the regular Cramer-Rao equality criterion, what decides whether T attains the variance bound \\(\\dfrac{\\theta^{2}}{4}\\)?",
+      "options": [
+        "It attains the bound because it is unbiased.",
+        "It attains the bound because S is sufficient.",
+        "It does not attain the bound: the required identity \\(\\dfrac{3}{S}-\\theta=(\\dfrac{\\theta^{2}}{4})(\\dfrac{4}{\\theta}-S)\\) cannot hold almost surely on the continuous support of S.",
+        "The regular bound cannot apply because the support of each observation depends on the rate."
+      ]
+    },
+    {
+      "text": "Two independent normal samples have sizes 4 and 9, known population variances 16 and 9, and observed sample means 3 and 1, respectively. For \\(\\eta=2\\mu_{1}-3\\mu_{2}\\), which is the exact 95% confidence interval? Use \\(z_{0.975}=1.960\\); \\(c\\pm h\\) denotes endpoints \\(c-h,c+h\\).",
+      "options": [
+        "\\(3\\pm9.8\\)",
+        "\\(3\\pm1.960\\sqrt{11}\\)",
+        "\\(3\\pm1.960\\sqrt{5}\\)",
+        "\\(9\\pm9.8\\)"
+      ]
+    },
+    {
+      "text": "Thirteen independent identically distributed bivariate normal pairs \\((X_{i},Y_{i})\\) have unknown means and unknown nonsingular covariance. Observed \\(\\bar{X}-\\bar{Y}=2\\), \\(s_{X}^{2}=9\\), \\(s_{Y}^{2}=16\\), and \\(s_{XY}=6\\), all three sample second-moment quantities using denominator 12. Given \\(t_{12,0.975}=2.179\\) and \\(z_{0.975}=1.960\\), which is the exact paired 95% interval for \\(\\mu_{X}-\\mu_{Y}\\)?",
+      "options": [
+        "\\(2\\pm1.960\\)",
+        "\\(2\\pm2.179\\sqrt{\\dfrac{25}{13}}\\)",
+        "\\(2\\pm2.179\\sqrt{\\dfrac{37}{13}}\\)",
+        "\\(2\\pm2.179\\)"
+      ]
+    },
+    {
+      "text": "Let \\(U_{1},\\ldots,U_{4}\\) be iid uniform on \\((0,\\theta)\\), with \\(\\theta>0\\). For \\(m=\\min_{i}U_{i}\\) and \\(M=\\max_{i}U_{i}\\), which is the joint density of \\((m,M)\\)? Each proposed density is zero outside \\(0\\lt u\\lt v\\lt \\theta\\).",
+      "options": [
+        "\\(\\dfrac{12(v-u)^{2}}{\\theta^{4}}\\)",
+        "\\(\\dfrac{6(v-u)^{2}}{\\theta^{4}}\\)",
+        "\\(\\dfrac{12u^{2}}{\\theta^{4}}\\)",
+        "\\(\\dfrac{12(\\theta-v)^{2}}{\\theta^{4}}\\)"
+      ]
+    },
+    {
+      "text": "Five paired observations have no ties. If \\(R_{i},S_{i}\\) are their two rank vectors, the squared-rank-distance sum is \\(\\displaystyle D=\\sum_{i}(R_{i}-S_{i})^{2}=8\\). Replace every first coordinate by a strictly decreasing function and every second coordinate by a strictly increasing function. What is the new squared-rank-distance sum, with both coordinates ranked in increasing order again?",
+      "options": [
+        "8",
+        "16",
+        "24",
+        "32"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},\\ldots\\) be iid \\(N(\\mu,4)\\), with 4 denoting variance, and define \\(T_{n}=\\bar{X}_{n}+\\dfrac{2}{\\sqrt{n}}\\). Which pair correctly describes consistency for \\(\\mu\\) and the limiting distribution of \\(\\sqrt{n}(T_{n}-\\mu)\\)?",
+      "options": [
+        "Consistent; \\(N(0,4)\\).",
+        "Consistent; \\(N(2,4)\\).",
+        "Inconsistent; \\(N(2,4)\\).",
+        "Consistent; a point mass at 2."
+      ]
+    },
+    {
+      "text": "A single observation is uniform on \\((0,\\theta)\\), \\(\\theta>0\\). Test \\(H_{0}:\\theta=1\\) against every \\(\\theta\\ne1\\) by rejecting when \\(X\\le\\dfrac{1}{4}\\) or \\(X>1\\). Over all tests of size at most \\(\\dfrac{1}{4}\\), which statement about uniform most powerful status and powers at \\(\\theta=\\dfrac{1}{2}\\) and \\(\\theta=2\\) is correct?",
+      "options": [
+        "It is not UMP; the powers are \\((\\dfrac{1}{2},\\dfrac{5}{8})\\).",
+        "It is UMP; the powers are \\((\\dfrac{1}{4},\\dfrac{1}{2})\\).",
+        "It is UMP; the powers are \\((\\dfrac{1}{2},\\dfrac{5}{8})\\).",
+        "It is UMP; the powers are \\((1,\\dfrac{3}{4})\\)."
+      ]
+    },
+    {
+      "text": "For \\(X\\sim\\operatorname{Binomial}(4,p)\\), test \\(H_{0}:p=\\dfrac{1}{2}\\) against \\(p>\\dfrac{1}{2}\\). Reject at \\(X=4\\), reject with independent probability r at \\(X=3\\), and accept otherwise. Which pair gives r for exact size \\(\\dfrac{3}{16}\\) and the resulting power at \\(p=\\dfrac{3}{4}\\)?",
+      "options": [
+        "\\(r=\\dfrac{1}{2}\\); power \\(\\dfrac{189}{256}\\).",
+        "\\(r=\\dfrac{1}{2}\\); power \\(\\dfrac{135}{256}\\).",
+        "\\(r=\\dfrac{1}{4}\\); power \\(\\dfrac{108}{256}\\).",
+        "\\(r=\\dfrac{3}{4}\\); power \\(\\dfrac{162}{256}\\)."
+      ]
+    },
+    {
+      "text": "Two independent normal samples have sizes 4 and 9 and known, unequal population variances 8 and 9, respectively. Their observed sample-mean difference is 3. For testing equality of the population means, set \\[\\displaystyle \\Lambda=\\dfrac{\\displaystyle \\sup_{H_{0}}L}{\\displaystyle \\sup_{\\mu_{1},\\mu_{2}}L}\\]. Which pair gives the observed \\(-2\\log\\Lambda\\) and its exact null law?",
+      "options": [
+        "9; \\(\\chi^{2}_{1}\\).",
+        "3; \\(\\chi^{2}_{2}\\).",
+        "\\(\\dfrac{3}{2}\\); \\(\\chi^{2}_{1}\\).",
+        "3; \\(\\chi^{2}_{1}\\)."
+      ]
+    },
+    {
+      "text": "A multinomial goodness-of-fit problem has 120 observations in categories 0, 1 and 2, with observed counts \\((24,72,24)\\). Under the null the probabilities are \\(((1-p)^{2},2p(1-p),p^{2})\\), \\(0\\lt p\\lt 1\\); p is fitted by grouped multinomial maximum likelihood. The fitted value is \\(\\dfrac{1}{2}\\). Which pair gives Pearson's statistic and its usual asymptotic null law under the regular model?",
+      "options": [
+        "\\(\\dfrac{24}{5}\\); \\(\\chi^{2}_{1}\\).",
+        "\\(\\dfrac{24}{5}\\); \\(\\chi^{2}_{2}\\).",
+        "\\(\\dfrac{12}{5}\\); \\(\\chi^{2}_{1}\\).",
+        "\\(\\dfrac{48}{5}\\); \\(\\chi^{2}_{1}\\)."
+      ]
+    },
+    {
+      "text": "Five iid observations have a continuous strictly increasing CDF F. Let q be its population lower quartile, so \\(F(q)=\\dfrac{1}{4}\\). Independently of the sample, a randomizer reports \\([X_{(1)},X_{(5)}]\\) with probability r and \\([X_{(1)},X_{(4)}]\\) with probability \\(1-r\\). Which value of r makes the unconditional coverage probability for q exactly \\(\\dfrac{3}{4}\\)?",
+      "options": [
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{4}{5}\\)",
+        "\\(\\dfrac{3}{4}\\)"
+      ]
+    },
+    {
+      "text": "Recorded paired differences are \\((1,-1,3,-4)\\). Rank absolute values using average ranks for ties, and let \\(W^{+}\\) sum ranks with positive signs. For null calibration, explicitly assume that conditional on the recorded nonzero absolute values, the four signs are independent fair signs; ties can result from recording. Which pair gives the observed \\(W^{+}\\) and its conditional null variance?",
+      "options": [
+        "\\((4,\\dfrac{15}{2})\\)",
+        "\\((\\dfrac{9}{2},\\dfrac{15}{2})\\)",
+        "\\((\\dfrac{9}{2},\\dfrac{59}{8})\\)",
+        "\\((5,\\dfrac{59}{8})\\)"
+      ]
+    },
+    {
+      "text": "Under a two-sample permutation null, randomly assign three of six pooled observations to sample A. The pooled values are \\((1,1,2,2,3,3)\\). Use average ranks and define \\(U=R_{A}-\\dfrac{3(4)}{2}\\), where \\(R_{A}\\) is sample A's rank sum. What is the exact conditional null variance of U, accounting for all three ties of size 2?",
+      "options": [
+        "\\(\\dfrac{24}{5}\\)",
+        "\\(\\dfrac{21}{4}\\)",
+        "\\(\\dfrac{12}{5}\\)",
+        "\\(\\dfrac{9}{2}\\)"
+      ]
+    },
+    {
+      "text": "For eight pooled observations with no ties, sample A has size 3 and a linear-rank location statistic \\(\\displaystyle T=\\sum_{i\\in A}a_{R_{i}}\\) with positive null variance. Replace each score by \\(b_{r}=5+3a_{r}\\), and standardize both resulting statistics by their own exact permutation-null means and standard deviations. If the original standardized statistic is Z, what is the new one?",
+      "options": [
+        "\\(3Z\\)",
+        "\\(Z+15\\)",
+        "\\(-Z\\)",
+        "\\(Z\\)"
+      ]
+    },
+    {
+      "text": "An SPRT compares two simple hypotheses using \\(\\Lambda_{n}=\\dfrac{L_{1}}{L_{0}}\\) and the same data-based stopping rule under both hypotheses. At an observed stopped sample path, the terminal ratio is 12. Which interpretation follows from this number alone?",
+      "options": [
+        "The p-value is exactly \\(\\dfrac{1}{12}\\).",
+        "The posterior probability of the alternative is \\(\\dfrac{12}{13}\\), regardless of prior probabilities.",
+        "The observed stopped path has likelihood 12 times as large under the alternative as under the null.",
+        "The test's type-I error probability is exactly \\(\\dfrac{1}{12}\\)."
+      ]
+    },
+    {
+      "text": "An SPRT uses iid Bernoulli observations to test \\(p_{0}=\\dfrac{1}{4}\\) against \\(p_{1}=\\dfrac{3}{4}\\), with \\(\\Lambda_{n}=\\dfrac{L_{1}}{L_{0}}\\), \\(\\Lambda_{0}=1\\). Accept the null at \\(\\Lambda_{n}\\le\\dfrac{1}{3}\\), reject it at \\(\\Lambda_{n}\\ge27\\), and otherwise continue. What are the exact errors \\(\\alpha=P_{p_{0}}(\\text{reject})\\) and \\(\\beta=P_{p_{1}}(\\text{accept})\\)? These boundaries are attainable; do not substitute a nominal-error or overshoot approximation.",
+      "options": [
+        "\\((\\dfrac{1}{40},\\dfrac{13}{40})\\)",
+        "\\((\\dfrac{1}{27},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{1}{16},\\dfrac{9}{16})\\)",
+        "\\((\\dfrac{1}{40},\\dfrac{27}{40})\\)"
+      ]
+    },
+    {
+      "text": "An OLS regression with an intercept and a nonconstant predictor x has fitted line \\(\\widehat{y}=2+3x\\). Refit the same responses using an intercept and the predictor \\(z=4-2x\\). Which pair gives the new intercept and slope?",
+      "options": [
+        "\\((2,-\\dfrac{3}{2})\\)",
+        "\\((8,\\dfrac{3}{2})\\)",
+        "\\((-4,-\\dfrac{3}{2})\\)",
+        "\\((8,-\\dfrac{3}{2})\\)"
+      ]
+    },
+    {
+      "text": "A full-column-rank OLS fit has observation \\(y_{i}=10\\), fitted value \\(\\widehat{y}_{i}=7\\), and leverage \\(h_{ii}=\\dfrac{2}{5}\\). Deleting this observation leaves the design full column rank. Using the leave-one-out residual identity \\(e_{i,(-i)}=\\dfrac{e_{i}}{(1-h_{ii})}\\), what are the leave-one-out residual and the prediction of \\(y_{i}\\) from the deleted fit, respectively?",
+      "options": [
+        "\\((5,5)\\)",
+        "\\((3,7)\\)",
+        "\\((\\dfrac{9}{5},\\dfrac{41}{5})\\)",
+        "\\((5,15)\\)"
+      ]
+    },
+    {
+      "text": "In \\(Y=X\\beta+u\\), X is fixed and full column rank, \\(E(u)=0\\), and \\(\\operatorname{Cov}(u)=I\\). Suppose \\(X^{\\mathsf{T}}X=\\operatorname{diag}(1,2)\\) and \\(X^{\\mathsf{T}}Y=(1,4)^{\\mathsf{T}}\\). There is a true exact restriction \\(\\beta_{1}+\\beta_{2}=1\\), and independent stochastic information \\(r=\\beta_{1}-\\beta_{2}+v\\), with observed \\(r=3\\), \\(E(v)=0\\), \\(\\operatorname{Var}(v)=1\\). The mixed restricted estimate minimizes \\(\\|Y-X\\beta\\|^{2}+(3-\\beta_{1}+\\beta_{2})^{2}\\) subject to the exact restriction. What is it?",
+      "options": [
+        "\\((2,-1)^{\\mathsf{T}}\\)",
+        "\\((1,0)^{\\mathsf{T}}\\)",
+        "\\((-\\dfrac{1}{3},\\dfrac{4}{3})^{\\mathsf{T}}\\)",
+        "\\((1,2)^{\\mathsf{T}}\\)"
+      ]
+    },
+    {
+      "text": "For three observations in an intercept-only model \\(Y_{i}=\\beta+u_{i}\\), assume \\(E(u)=0\\) and the known conditional error covariance \\(V=\\begin{pmatrix}2&1&0\\\\1&2&0\\\\0&0&1\\end{pmatrix}\\). Which pair gives the variance of the OLS intercept and that of the GLS intercept, in that order?",
+      "options": [
+        "\\((\\dfrac{5}{9},\\dfrac{3}{5})\\)",
+        "\\((\\dfrac{7}{9},\\dfrac{1}{2})\\)",
+        "\\((\\dfrac{7}{9},\\dfrac{3}{5})\\)",
+        "\\((\\dfrac{3}{5},\\dfrac{7}{9})\\)"
+      ]
+    },
+    {
+      "text": "For two iid observations, let \\(X_{i}\\) be uniform on \\((-1,1)\\), \\(u_{i}=X_{i}^{2}-\\dfrac{1}{3}\\), and \\(Y_{i}=\\alpha+\\beta X_{i}+u_{i}\\). Fit an intercept and slope by OLS; \\(X_{1}\\ne X_{2}\\) almost surely. Which conclusion correctly distinguishes zero covariance from conditional exogeneity, without incorrectly inferring finite-sample bias?",
+      "options": [
+        "Since \\(\\operatorname{Cov}(X_{i},u_{i})=0\\), it follows that \\(E(u_{i}\\mid X_{i})=0\\).",
+        "Nonzero conditional error means force the OLS slope to be unconditionally biased in every finite sample.",
+        "Here \\(E(u_{i}\\mid X_{i})=-\\dfrac{1}{3}\\), while the slope is unconditionally unbiased.",
+        "Here \\(\\operatorname{Cov}(X_{i},u_{i})=0\\) but \\(E(u_{i}\\mid X_{i})=X_{i}^{2}-\\dfrac{1}{3}\\); nevertheless the two-point OLS slope is \\(\\beta+X_{1}+X_{2}\\), so it is unconditionally unbiased."
+      ]
+    },
+    {
+      "text": "A fixed-design regression has two columns with Gram matrix \\(X^{\\mathsf{T}}X=\\begin{pmatrix}4&2\\\\2&9\\end{pmatrix}\\), and mean-zero errors with covariance \\(\\sigma^{2} I\\), \\(\\sigma^{2}>0\\). What is the correlation between the two OLS coefficient estimators?",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(-\\dfrac{1}{3}\\)",
+        "\\(-\\dfrac{1}{4}\\)",
+        "\\(-\\dfrac{2}{9}\\)"
+      ]
+    },
+    {
+      "text": "Consider the centred structural equation \\(Y_{1}=aY_{2}+bY_{3}+u\\), with two endogenous regressors and two excluded instruments \\(Z=(Z_{1},Z_{2})^{\\mathsf{T}}\\). Assume all second moments exist, \\(\\operatorname{Cov}(Z)=I_{2}\\), \\(E(Zu)=0\\), and a nonsingular regressor covariance. The reduced-form cross-moments are \\(E[Z(Y_{2},Y_{3})]=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}\\) and \\(E(ZY_{1})=(5,4)^{\\mathsf{T}}\\). These instrument moments are the only identifying restrictions. Which conclusion is correct?",
+      "options": [
+        "\\((a,b)=(2,1)\\); the equation is exactly identified.",
+        "\\((a,b)=(1,2)\\); the equation is overidentified because there are two instruments.",
+        "\\((a,b)=(1,2)\\); the equation is exactly identified, with the rank condition verified.",
+        "The coefficients cannot be identified because both regressors are endogenous."
+      ]
+    },
+    {
+      "text": "A 2SLS calculation uses a full-column-rank instrument matrix with columns \\(z_{1},z_{2}\\), and \\(X^{\\mathsf{T}}P_{Z}X\\) is nonsingular. Replace its columns by \\(z_{1}+z_{2}\\) and \\(z_{1}-z_{2}\\), keeping X and the response unchanged. Which statement holds?",
+      "options": [
+        "Every 2SLS coefficient is doubled.",
+        "The first-stage fitted regressor matrix and the 2SLS coefficient vector are both unchanged.",
+        "The 2SLS coefficient vector is unchanged, but first-stage fitted regressors can change.",
+        "Invariance requires the recoding matrix to be orthogonal, so it fails here."
+      ]
+    },
+    {
+      "text": "For one regressor x and an instrument projection \\(P_{Z}\\), set \\(M_{Z}=I-P_{Z}\\) and define the k-class convention \\(b_{k}=[x^{\\mathsf{T}}(I-kM_{Z})x]^{-1}x^{\\mathsf{T}}(I-kM_{Z})y\\) whenever the scalar inverse exists. Suppose \\(x^{\\mathsf{T}}x=10\\), \\(x^{\\mathsf{T}}P_{Z}x=4\\), \\(x^{\\mathsf{T}}y=8\\), and \\(x^{\\mathsf{T}}M_{Z}y=3\\). Which single real k must be excluded from this formula's domain? No positive-definiteness requirement beyond this scalar nonsingularity is imposed.",
+      "options": [
+        "\\(\\dfrac{5}{3}\\)",
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{3}{5}\\)",
+        "\\(\\dfrac{5}{2}\\)"
+      ]
+    },
+    {
+      "text": "Independent Bernoulli responses have logistic probabilities \\(p_{i}(\\beta)=\\dfrac{e^{\\beta x_{i}}}{(1+e^{\\beta x_{i}})}\\), with no intercept and one unknown real coefficient. The data are \\(x=(1,2)\\), \\(y=(0,1)\\). Starting from \\(\\beta^{(0)}=0\\), what is \\(\\beta^{(1)}\\) after one Newton-Raphson step maximizing the log likelihood?",
+      "options": [
+        "\\(-\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{4}{5}\\)",
+        "\\(\\dfrac{2}{5}\\)"
+      ]
+    },
+    {
+      "text": "An ARIMA(0,2,0) level process satisfies \\(Y_{t}-2Y_{t-1}+Y_{t-2}=e_{t}\\), with iid mean-zero innovations of variance 2 and no drift term. Future innovations are independent of all information through time t. If \\(Y_{t}=10\\) and \\(Y_{t-1}=7\\), what are the three-step conditional-mean level forecast and its forecast-error variance?",
+      "options": [
+        "\\((19,6)\\)",
+        "\\((19,28)\\)",
+        "\\((13,28)\\)",
+        "\\((19,18)\\)"
+      ]
+    },
+    {
+      "text": "For all integer t, \\(X_{t}=e_{t}+(\\dfrac{1}{3})e_{t-1}\\), where innovations are iid with mean zero and variance 1. Under this invertible plus-sign MA convention, which expansion recovers \\(e_{t}\\) from the infinite observed present and past, with convergence in mean square?",
+      "options": [
+        "\\(\\displaystyle e_{t}=\\sum_{j=0}^{\\infty}(\\dfrac{1}{3})^{j}X_{t-j}\\)",
+        "\\(e_{t}=X_{t}-\\dfrac{X_{t-1}}{3}\\) exactly, with no remaining terms.",
+        "\\(\\displaystyle e_{t}=\\sum_{j=0}^{\\infty}(-\\dfrac{1}{3})^{j}X_{t-j}\\)",
+        "\\(\\displaystyle e_{t}=\\sum_{j=0}^{\\infty}(-3)^{j}X_{t-j}\\)"
+      ]
+    },
+    {
+      "text": "A deterministic linear trend \\(a+bt\\) is estimated by ordinary least squares from observations \\((t,y_{t})=(0,1),(1,2),(2,2),(3,5)\\). Which pair gives \\((\\widehat{a},\\widehat{b})\\)?",
+      "options": [
+        "\\((\\dfrac{7}{10},\\dfrac{6}{5})\\)",
+        "\\((1,1)\\)",
+        "\\((\\dfrac{7}{10},\\dfrac{3}{5})\\)",
+        "\\((\\dfrac{5}{2},\\dfrac{6}{5})\\)"
+      ]
+    },
+    {
+      "text": "For an AR(1) conditional Gaussian likelihood, fix \\(x_{0}=2\\), use \\(x_{t}=(\\dfrac{1}{2})x_{t-1}+e_{t}\\), and take innovations independent \\(N(0,2)\\), with 2 denoting variance. The observations are \\(x_{1}=0,x_{2}=1,x_{3}=-1\\). What is the conditional innovation sum of squares \\[\\displaystyle \\sum_{t=1}^{3}(x_{t}-\\dfrac{x_{t-1}}{2})^{2}\\], without adding a density term for the fixed initial observation?",
+      "options": [
+        "\\(\\dfrac{5}{2}\\)",
+        "\\(\\dfrac{13}{4}\\)",
+        "\\(\\dfrac{9}{4}\\)",
+        "\\(\\dfrac{17}{4}\\)"
+      ]
+    },
+    {
+      "text": "A causal stationary AR(1) process satisfies \\(X_{t}=(\\dfrac{1}{2})X_{t-1}+e_{t}\\), with independent mean-zero innovations of variance 4. Parameters are known and the full history through t is observed. Let \\(E_{h}=X_{t+h}-E(X_{t+h}\\mid\\mathcal{F}_{t})\\). What is \\(\\operatorname{Cov}(E_{2},E_{3})\\)?",
+      "options": [
+        "0",
+        "1",
+        "\\(\\dfrac{5}{2}\\)",
+        "5"
+      ]
+    },
+    {
+      "text": "Let \\[\\displaystyle X_{t}=\\sum_{j=0}^{\\infty}2^{-j}e_{t-2j}\\], \\(t\\in\\mathbb{Z}\\), with iid mean-zero innovations of variance \\(\\sigma^{2}>0\\). The coefficients are absolutely summable. Which is its autocorrelation function for nonnegative integer lag h?",
+      "options": [
+        "\\(\\rho(h)=2^{-h}\\) for every h.",
+        "\\(\\rho(0)=1,\\rho(2)=\\dfrac{1}{2}\\), and every other positive-lag correlation is zero.",
+        "\\(\\rho(h)=0\\) for every positive h.",
+        "\\(\\rho(h)=0\\) for odd h, and \\(\\rho(h)=2^{-\\frac{h}{2}}\\) for even h."
+      ]
+    },
+    {
+      "text": "A series is \\(X_{t}=\\mu+e_{t}\\), with iid mean-zero errors of variance 3 and a constant mean. An analyst differences it to \\(Y_{t}=X_{t}-X_{t-1}\\). Under the convention \\(Y_{t}=\\theta(B)e_{t}\\), which pair describes the lag-one correlation and the MA-root consequence of this unnecessary differencing?",
+      "options": [
+        "\\(\\rho_{Y}(1)=-\\dfrac{1}{2}\\); \\(\\theta(z)=1-z\\) has a unit-circle root, so this MA representation is not invertible.",
+        "\\(\\rho_{Y}(1)=\\dfrac{1}{2}\\); the MA root is -1.",
+        "\\(\\rho_{Y}(1)=-\\dfrac{1}{2}\\); the MA root is 2, so the representation is invertible.",
+        "\\(\\rho_{Y}(1)=-\\dfrac{1}{3}\\); the MA root is 1."
+      ]
+    },
+    {
+      "text": "For the four observations \\((x_{0},x_{1},x_{2},x_{3})=(1,0,-1,0)\\), define \\[\\displaystyle I_{4}(\\omega)=(2\\pi\\cdot4)^{-1}|\\sum_{t=0}^{3}x_{t}e^{-it\\omega}|^{2}\\], without further centering or tapering. What is \\(I_{4}(\\dfrac{\\pi}{2})\\)?",
+      "options": [
+        "\\(\\dfrac{1}{\\pi}\\)",
+        "\\(\\dfrac{1}{(8\\pi)}\\)",
+        "\\(\\dfrac{1}{(2\\pi)}\\)",
+        "\\(\\dfrac{2}{\\pi}\\)"
+      ]
+    },
+    {
+      "text": "A zero-mean stationary Gaussian process satisfies \\[\\displaystyle \\sum_{h\\in\\mathbb{Z}}(1+|h|)|\\gamma(h)|\\lt \\infty\\]. Use \\[\\displaystyle \\gamma(h)=\\int_{-\\pi}^{\\pi}e^{ih\\omega}f(\\omega)\\,d\\omega\\] and the Bartlett lag-window estimator with weights \\((1-\\dfrac{|h|}{m_{n}})_{+}\\) on sample autocovariances computed with denominator n. Consistency requires \\(m_{n}\\to\\infty\\) and \\(\\dfrac{m_{n}}{n}\\to0\\). For this question, choose the bandwidth by minimizing the supplied leading-MSE proxy \\(\\dfrac{4}{m_{n}^{2}}+\\dfrac{m_{n}}{n}\\). Ignoring integer rounding, which schedule \\(m_{n}=c n^{a}\\) has the optimal exponent and constant for this proxy while satisfying both consistency conditions?",
+      "options": [
+        "\\(a=\\dfrac{1}{2},\\ c=2\\).",
+        "\\(a=\\dfrac{1}{3},\\ c=2\\).",
+        "\\(a=\\dfrac{1}{3},\\ c=1\\).",
+        "\\(a=\\dfrac{2}{3},\\ c=2\\)."
+      ]
+    },
+    {
+      "text": "Let B be the backshift. For a parameter \\(0\\lt |a|\\lt 1\\), consider the unique causal stationary Gaussian solution of \\[(1-aB)(1+\\dfrac{B}{4})X_{t}=(1-aB)(1+\\dfrac{3B}{4})e_{t},\\] where the innovations are iid \\(N(0,1)\\). Both displayed lag polynomials have roots outside the unit circle. What is the identification status of a from the full probability law of X?",
+      "options": [
+        "It is not identifiable: every allowed a gives the same reduced causal invertible ARMA(1,1) law.",
+        "It is identifiable from the variance of X, because that variance changes strictly with a.",
+        "It becomes identifiable specifically because the innovations are Gaussian.",
+        "Two distinct values of a give the same law only when they have opposite signs."
+      ]
+    },
+    {
+      "text": "Define \\(W_{3}(7,\\Sigma)\\) as the law of \\[\\displaystyle W=\\sum_{j=1}^{7}Z_{j}Z_{j}^{\\mathsf{T}}\\], with independent \\(Z_{j}\\sim N_{3}(0,\\Sigma)\\). Let \\(\\Sigma=\\begin{pmatrix}2&1&0\\\\1&3&0\\\\0&0&4\\end{pmatrix}\\) and \\(L=\\begin{pmatrix}1&0&1\\\\0&1&0\\end{pmatrix}\\). What is the law of \\(LWL^{\\mathsf{T}}\\) under the same Wishart convention?",
+      "options": [
+        "\\(W_{2}\\left(7,\\begin{pmatrix}6&1\\\\1&3\\end{pmatrix}\\right)\\)",
+        "\\(W_{2}\\left(6,\\begin{pmatrix}6&1\\\\1&3\\end{pmatrix}\\right)\\)",
+        "\\(W_{2}\\left(7,7\\begin{pmatrix}6&1\\\\1&3\\end{pmatrix}\\right)\\)",
+        "\\(W_{2}\\left(7,\\begin{pmatrix}2&1\\\\1&3\\end{pmatrix}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Three iid observations come from \\(N_{3}(\\mu,\\Sigma)\\), with unrestricted mean and covariance restricted to the positive-definite matrices. The centred scatter has rank 2, as happens almost surely in this model. Which statement about joint likelihood maximization is correct?",
+      "options": [
+        "A positive-definite covariance MLE exists almost surely because sample size equals dimension.",
+        "The rank-2 centred scatter divided by 3 is a valid maximizer within the specified positive-definite parameter space.",
+        "The likelihood tends to zero along every sequence of covariance matrices approaching singularity.",
+        "There is no positive-definite covariance maximizer; at the sample mean the likelihood is unbounded as variance in the scatter's null direction tends to zero."
+      ]
+    },
+    {
+      "text": "Let \\[\\displaystyle W=\\sum_{j=1}^{4}Z_{j}Z_{j}^{\\mathsf{T}}\\], with independent \\(Z_{j}\\sim N_{2}(0,\\Sigma)\\) and \\(\\Sigma=\\begin{pmatrix}2&1\\\\1&3\\end{pmatrix}\\). Thus \\(W\\sim W_{2}(4,\\Sigma)\\) under the outer-product definition. What is \\(E(W_{11}W_{22})\\)?",
+      "options": [
+        "96",
+        "8",
+        "104",
+        "60"
+      ]
+    },
+    {
+      "text": "Nineteen independent observations from a nonsingular bivariate normal population give sample correlation \\(r=\\dfrac{3}{5}\\). Use Fisher's approximate 90% interval, formed as \\(\\operatorname{atanh}(r)\\pm\\dfrac{1.645}{\\sqrt{n-3}}\\) and then back-transformed. Supplied constants are \\(\\operatorname{atanh}(\\dfrac{3}{5})=0.6931\\), \\(\\operatorname{atanh}(\\dfrac{1}{5})=0.2027\\), and \\(\\operatorname{atanh}(\\dfrac{2}{5})=0.4236\\). Which candidate population correlations are contained in this interval?",
+      "options": [
+        "\\(\\dfrac{1}{5}\\) only.",
+        "\\(\\dfrac{2}{5}\\) only.",
+        "Both \\(\\dfrac{1}{5}\\) and \\(\\dfrac{2}{5}\\).",
+        "Neither \\(\\dfrac{1}{5}\\) nor \\(\\dfrac{2}{5}\\)."
+      ]
+    },
+    {
+      "text": "Fifteen iid trivariate normal observations with nonsingular covariance give the sample correlation matrix \\(R=\\begin{pmatrix}1&\\dfrac{1}{2}&\\dfrac{3}{5}\\\\[0.4em]\\dfrac{1}{2}&1&0\\\\[0.4em]\\dfrac{3}{5}&0&1\\end{pmatrix}\\). To test zero population partial correlation between variables 1 and 2 controlling for variable 3, which observed t-statistic and exact null law are correct?",
+      "options": [
+        "\\(\\dfrac{5}{8}\\), with law \\(t_{12}\\).",
+        "\\(\\dfrac{10}{\\sqrt{13}}\\), with law \\(t_{12}\\).",
+        "2, with law \\(t_{12}\\).",
+        "\\(\\dfrac{10}{\\sqrt{13}}\\), with law \\(t_{13}\\)."
+      ]
+    },
+    {
+      "text": "A centred four-dimensional vector has covariance \\(\\operatorname{diag}(6,3,3,1)\\). Population PCA seeks an orthogonal rank-2 projection minimizing expected squared Euclidean reconstruction error. Which statement correctly addresses the optimum and the claim that the optimal two-dimensional loading subspace must be unique?",
+      "options": [
+        "The minimum error is 4, and infinitely many optimal two-dimensional subspaces exist.",
+        "The minimum error is 4, and the optimal subspace is unique.",
+        "The minimum error is 7, and infinitely many optimal subspaces exist.",
+        "The minimum error is 3, and the optimal subspace is unique."
+      ]
+    },
+    {
+      "text": "Centred two-dimensional blocks X and Y have covariance blocks \\(\\Sigma_{XX}=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\), \\(\\Sigma_{YY}=I_{2}\\), and \\(\\Sigma_{XY}=\\begin{pmatrix}\\dfrac{1}{2}&\\dfrac{1}{2}\\\\[0.4em]0&0\\end{pmatrix}\\); the full covariance is positive definite. Which pair of unit-variance canonical variates attains the largest positive correlation?",
+      "options": [
+        "\\(\\dfrac{X_{1}}{\\sqrt{2}}\\) and \\(\\dfrac{(Y_{1}+Y_{2})}{\\sqrt{2}}\\), with correlation \\(\\dfrac{1}{\\sqrt{3}}\\).",
+        "\\(\\dfrac{(2X_{1}+X_{2})}{\\sqrt{14}}\\) and \\(\\dfrac{(Y_{1}+Y_{2})}{\\sqrt{2}}\\), with correlation \\(\\dfrac{1}{\\sqrt{3}}\\).",
+        "\\(\\dfrac{(2X_{1}-X_{2})}{\\sqrt{6}}\\) and \\(\\dfrac{(Y_{1}-Y_{2})}{\\sqrt{2}}\\), with correlation \\(\\dfrac{1}{\\sqrt{3}}\\).",
+        "\\(\\dfrac{(2X_{1}-X_{2})}{\\sqrt{6}}\\) and \\(\\dfrac{(Y_{1}+Y_{2})}{\\sqrt{2}}\\), with correlation \\(\\dfrac{1}{\\sqrt{3}}\\)."
+      ]
+    },
+    {
+      "text": "At a particular observation, posterior class probabilities are \\(P(C_{1}\\mid x)=\\dfrac{4}{7}\\) and \\(P(C_{2}\\mid x)=\\dfrac{3}{7}\\), already incorporating the priors. Correct classifications cost zero. Assigning class 1 when the truth is class 2 costs 3; assigning class 2 when the truth is class 1 costs 2. Which minimum-posterior-risk decision and posterior-odds threshold are correct?",
+      "options": [
+        "Choose class 1; the threshold on \\(\\dfrac{P(C_{1}\\mid x)}{P(C_{2}\\mid x)}\\) is 1.",
+        "Choose class 2; choose class 1 only when those posterior odds exceed \\(\\dfrac{3}{2}\\).",
+        "Choose class 1; choose class 1 when those posterior odds exceed \\(\\dfrac{2}{3}\\).",
+        "Choose class 2; choose class 1 only when those posterior odds exceed \\(\\dfrac{2}{3}\\)."
+      ]
+    },
+    {
+      "text": "Four iid three-dimensional observations have finite covariance \\(\\Sigma=\\begin{pmatrix}2&-1&-1\\\\-1&2&-1\\\\-1&-1&2\\end{pmatrix}\\) and satisfy \\(X_{i1}+X_{i2}+X_{i3}=5\\) almost surely. Which pair gives the covariance of their sample mean and its affine support constraint? No joint normality is assumed.",
+      "options": [
+        "Covariance \\(\\dfrac{\\Sigma}{4}\\), which has rank 3; no affine support constraint.",
+        "Covariance \\(\\dfrac{\\Sigma}{4}\\); the mean coordinates sum to \\(\\dfrac{5}{4}\\) almost surely.",
+        "Covariance \\(\\Sigma\\); the mean coordinates sum to 5 almost surely.",
+        "Covariance \\(\\dfrac{\\Sigma}{4}\\), of rank 2; the mean coordinates sum to 5 almost surely."
+      ]
+    },
+    {
+      "text": "Ten iid observations from a nonsingular trivariate normal population give sample covariance, using denominator 9 and variable order \\((Y,X_{1},X_{2})\\), \\(S=\\begin{pmatrix}5&1&2\\\\1&2&0\\\\2&0&2\\end{pmatrix}\\). Test zero population multiple correlation of Y with the two predictors, with an intercept included. Which observed overall F-statistic and exact null law follow from this covariance matrix?",
+      "options": [
+        "\\(\\dfrac{7}{2}\\), with law \\(F_{2,8}\\).",
+        "5, with law \\(F_{2,7}\\).",
+        "\\(\\dfrac{7}{2}\\), with law \\(F_{2,7}\\).",
+        "7, with law \\(F_{2,7}\\)."
+      ]
+    },
+    {
+      "text": "A complete path of a time-homogeneous Markov chain is observed, with its initial state treated as fixed. Counts of transitions out of state a to states \\((a,b,c)\\) are \\((2,5,3)\\). No restrictions link this transition row to other rows. What is its conditional-path-likelihood MLE?",
+      "options": [
+        "\\((\\dfrac{1}{3},\\dfrac{1}{3},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{3}{13},\\dfrac{6}{13},\\dfrac{4}{13})\\)",
+        "\\((\\dfrac{2}{8},\\dfrac{5}{8},\\dfrac{1}{8})\\)",
+        "\\((\\dfrac{1}{5},\\dfrac{1}{2},\\dfrac{3}{10})\\)"
+      ]
+    },
+    {
+      "text": "A Markov chain moves deterministically \\(0\\to1\\to2\\to0\\), with initial state uniform on the three states. Define \\(Y_{t}=0\\) for \\(X_{t}\\in\\{0,1\\}\\) and \\(Y_{t}=1\\) for \\(X_{t}=2\\). Which pair gives \\(P(Y_{2}=1\\mid Y_{1}=0)\\), \\(P(Y_{2}=1\\mid Y_{1}=0,Y_{0}=1)\\), and the resulting Markov-property conclusion for Y?",
+      "options": [
+        "\\((\\dfrac{1}{2},\\dfrac{1}{2})\\); Y is Markov.",
+        "\\((\\dfrac{1}{2},0)\\); Y is not Markov.",
+        "\\((1,0)\\); Y is not Markov.",
+        "\\((\\dfrac{1}{2},1)\\); Y is not Markov."
+      ]
+    },
+    {
+      "text": "An absorbing chain has transient states a and b with submatrix \\(Q=\\begin{pmatrix}\\dfrac{1}{4}&\\dfrac{1}{4}\\\\[0.4em]\\dfrac{1}{2}&0\\end{pmatrix}\\); all remaining probability goes to a single absorbing state. Starting from a, let T be the number of transitions until absorption, so \\(T\\ge1\\). For integer \\(n\\ge0\\), which pair gives \\(P(T>n)\\) and \\(E(T)\\)?",
+      "options": [
+        "\\((4^{-n},\\dfrac{4}{3})\\)",
+        "\\(((\\dfrac{3}{4})^{n},4)\\)",
+        "\\((2^{-n},2)\\)",
+        "\\((2^{-n},1)\\)"
+      ]
+    },
+    {
+      "text": "A Markov chain on states 0 and 1 has row transition matrix \\(P=\\begin{pmatrix}\\dfrac{1}{3}&\\dfrac{2}{3}\\\\[0.4em]\\dfrac{1}{2}&\\dfrac{1}{2}\\end{pmatrix}\\). Starting at 0, define the first return time \\(\\displaystyle T_{0}=\\inf\\{n\\ge1:X_{n}=0\\}\\). Which is its distribution?",
+      "options": [
+        "\\(P(T_{0}=1)=\\dfrac{1}{3}\\), and \\(P(T_{0}=k)=(\\dfrac{1}{3})2^{-(k-2)}\\) for \\(k\\ge2\\).",
+        "\\(P(T_{0}=k)=(\\dfrac{1}{3})(\\dfrac{2}{3})^{k-1}\\) for every \\(k\\ge1\\).",
+        "\\(P(T_{0}=1)=\\dfrac{2}{3}\\), and \\(P(T_{0}=k)=(\\dfrac{1}{6})2^{-(k-2)}\\) for \\(k\\ge2\\).",
+        "\\(P(T_{0}=1)=\\dfrac{1}{3}\\), \\(P(T_{0}=2)=\\dfrac{2}{3}\\), and zero probability for larger k."
+      ]
+    },
+    {
+      "text": "A homogeneous Poisson process has rate 2 per hour and \\(N(0)=0\\). What is \\(P(N(1)=1,N(3)=4)\\), with times measured in hours?",
+      "options": [
+        "\\(108e^{-8}\\)",
+        "\\((\\dfrac{64}{3})e^{-4}\\)",
+        "\\((\\dfrac{16}{3})e^{-6}\\)",
+        "\\((\\dfrac{64}{3})e^{-6}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(T_{j}\\) be the jth arrival time of a homogeneous Poisson process of positive rate. Under the regular conditional distribution given \\(T_{4}=t\\), for a fixed \\(t>0\\), what is \\(P(\\dfrac{T_{1}}{T_{2}}\\le\\dfrac{1}{3}\\mid T_{4}=t)\\)?",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{7}{27}\\)",
+        "\\(\\dfrac{1}{9}\\)",
+        "\\(\\dfrac{1}{27}\\)"
+      ]
+    },
+    {
+      "text": "A nonexplosive immigration-death process on \\(0,1,2,\\ldots\\) has constant birth rates \\(\\lambda_{n}=6\\) and death rates \\(\\mu_{n}=2n\\), with \\(\\mu_{0}=0\\), in common time units. Which is its stationary probability mass function?",
+      "options": [
+        "\\(\\pi_{n}=(\\dfrac{1}{4})(\\dfrac{3}{4})^{n}\\)",
+        "\\(\\pi_{n}=\\dfrac{e^{-3}3^{n}}{n!}\\)",
+        "\\(\\pi_{n}=\\dfrac{e^{-\\frac{1}{3}}(\\dfrac{1}{3})^{n}}{n!}\\)",
+        "\\(\\pi_{n}=(\\dfrac{1}{3})(\\dfrac{2}{3})^{n}\\)"
+      ]
+    },
+    {
+      "text": "A minimal pure-birth process starts in state 1, visits \\(1,2,3,\\ldots\\) in order, and has independent holding times \\(H_{n}\\sim\\operatorname{Exp}(\\text{rate }n^{2})\\). It is sent to a cemetery state at \\(\\displaystyle \\zeta=\\sum_{n=1}^{\\infty}H_{n}\\), if that sum is finite. Given \\[\\displaystyle \\sum_{n\\ge1}n^{-2}=\\dfrac{\\pi^{2}}{6}\\], which statement is correct?",
+      "options": [
+        "It is nonexplosive because every individual state has a finite exit rate.",
+        "Explosion occurs almost surely, but \\(E(\\zeta)=\\infty\\).",
+        "Explosion has probability strictly between zero and one, while \\(E(\\zeta)=\\dfrac{\\pi^{2}}{6}\\).",
+        "Explosion occurs almost surely and \\(E(\\zeta)=\\dfrac{\\pi^{2}}{6}\\)."
+      ]
+    },
+    {
+      "text": "An FCFS M/M/1 queue has independent Poisson arrivals at rate 2 and exponential service at rate 3 per minute. At time zero it contains two customers, one in service. Compare the time to the next queue-state event (an arrival or a service completion) with the time until the currently running service completes. Future arrivals do not interrupt that service. What are the two expected times, in minutes?",
+      "options": [
+        "\\((\\dfrac{1}{5},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{1}{3},\\dfrac{1}{5})\\)",
+        "\\((\\dfrac{1}{5},\\dfrac{1}{5})\\)",
+        "\\((\\dfrac{1}{3},\\dfrac{1}{3})\\)"
+      ]
+    },
+    {
+      "text": "A stable FCFS M/M/1 queue has arrival rate 1 and service rate 2 per minute. Condition on a tagged arrival finding exactly two customers already in the system, including the one in service. Let W be the tagged customer's waiting time before its own service starts, excluding its own service. Arrivals join behind it. For \\(s\\ge0\\), which pair gives \\(E(e^{-sW}\\mid N_{\\rm seen}=2)\\) and \\(P(W>1\\text{ minute}\\mid N_{\\rm seen}=2)\\)?",
+      "options": [
+        "\\(\\dfrac{2}{(2+s)}\\); \\(e^{-2}\\).",
+        "\\((\\dfrac{2}{(2+s)})^{3}\\); \\(5e^{-2}\\).",
+        "\\((\\dfrac{2}{(2+s)})^{2}\\); \\(3e^{-2}\\).",
+        "\\((\\dfrac{1}{(1+s)})^{2}\\); \\(2e^{-1}\\)."
+      ]
+    },
+    {
+      "text": "An Indian statistical exercise selects households by a probability design and interviews them specifically to measure expenditure. A second data set consists of municipal payment records originally created to administer a property tax. Which characterization is correct?",
+      "options": [
+        "Both are complete population censuses merely because public agencies produce them.",
+        "The first is administrative data and the second is a primary-data sample survey.",
+        "The first is a primary-data sample survey and the second uses administrative records; their coverage and concepts need not coincide.",
+        "The first is a sample survey, but administrative payment records automatically cover every household without coverage error."
+      ]
+    },
+    {
+      "text": "An inter-agency group adopts NSO statistical concepts as common standards for comparable tabulations. Which inference about direct execution of India's Population Census, as distinct from the Economic Census, is justified?",
+      "options": [
+        "Standard coordination does not transfer census execution: the Population Census is conducted through the Office of the Registrar General and Census Commissioner under the Ministry of Home Affairs.",
+        "Adopting NSO standards makes NSO the direct executor of the Population Census.",
+        "The National Statistical Commission must itself enumerate the population whenever common standards are adopted.",
+        "The Reserve Bank of India acquires Population Census execution responsibility when it uses those standards."
+      ]
+    },
+    {
+      "text": "R C Bose's contributions include combinatorial and finite-geometric experimental designs; this is an application of that design family, not a claim of sole authorship of the arrangement. For seven treatments, six blocks of size three are \\(\\{1,2,3\\},\\{1,4,5\\},\\{1,6,7\\},\\{2,4,6\\},\\{2,5,7\\},\\{3,4,7\\}\\). Which seventh block makes every unordered treatment pair occur exactly once?",
+      "options": [
+        "\\(\\{3,4,5\\}\\)",
+        "\\(\\{3,5,6\\}\\)",
+        "\\(\\{3,5,7\\}\\)",
+        "\\(\\{4,5,6\\}\\)"
+      ]
+    },
+    {
+      "text": "The work of C R Rao and Sujit Kumar Mitra on generalized inverses supplies tools for singular normal equations. Consider least squares with \\(X=\\begin{pmatrix}1&1\\\\2&2\\\\1&1\\end{pmatrix}\\) and \\(y=(1,2,4)^{\\mathsf{T}}\\). Two analysts report coefficients \\((\\dfrac{1}{2},1)^{\\mathsf{T}}\\) and \\((\\dfrac{3}{2},0)^{\\mathsf{T}}\\). Which conclusion is correct?",
+      "options": [
+        "Only the first is a least-squares solution, because generalized inversion makes the coefficient vector unique.",
+        "Both are least-squares solutions, but their minimized residual sums of squares differ.",
+        "Neither can be a least-squares solution because the design is rank deficient.",
+        "Both are least-squares solutions, with identical fitted values and residual sum of squares \\(\\dfrac{15}{2}\\), although their coefficient vectors differ."
+      ]
+    },
+    {
+      "text": "What value is returned by the final expression of this complete base-R program? Options are R-evaluable values, not console-layout descriptions.<br><pre><code>x &lt;- c(8, 3, 5, 6, 4)\ng &lt;- factor(c('b', 'a', 'b', 'a', 'b'), levels = c('c', 'b', 'a'))\nans &lt;- tapply(x, g, function(z) sum(z) - length(z))\nas.vector(ans)</code></pre>",
+      "options": [
+        "<code>c(NA_real_, 14, 7)</code>",
+        "<code>c(7, 14, NA_real_)</code>",
+        "<code>c(0, 14, 7)</code>",
+        "<code>c(NA_real_, 17, 9)</code>"
+      ]
+    },
+    {
+      "text": "What vector is returned by this complete base-R program?<br><pre><code>tab &lt;- c('pear', 'plum', 'pear', 'kiwi')\nqry &lt;- c('kiwi', 'pear', 'fig', 'plum', 'pear')\nmatch(qry, tab, nomatch = 0L)</code></pre>",
+      "options": [
+        "<code>c(4L, 3L, 0L, 2L, 3L)</code>",
+        "<code>c(4L, 1L, 0L, 2L, 1L)</code>",
+        "<code>c(1L, 2L, 0L, 3L, 2L)</code>",
+        "<code>c(4L, 1L, NA_integer_, 2L, 1L)</code>"
+      ]
+    },
+    {
+      "text": "What vector is returned by the final expression of this complete base-R program?<br><pre><code>m &lt;- matrix(1:6, nrow = 2)\ns &lt;- sweep(m, 2, c(1, 2, 3), FUN = '*')\ndrop(s %*% c(1, -1, 1))</code></pre>",
+      "options": [
+        "<code>c(3, 4)</code>",
+        "<code>c(7/6, 2)</code>",
+        "<code>c(10, 12)</code>",
+        "<code>c(22, 28)</code>"
+      ]
+    },
+    {
+      "text": "What single character string is returned by this complete base-R program?<br><pre><code>z &lt;- c('oak:red:2', 'pine:blue:5')\nparts &lt;- strsplit(z, ':', fixed = TRUE)\ntags &lt;- vapply(parts, function(w) paste(w[c(3, 1)], collapse = '-'), character(1))\npaste(tags, collapse = '/')</code></pre>",
+      "options": [
+        "<code>'oak-2/pine-5'</code>",
+        "<code>'2-oak-5-pine'</code>",
+        "<code>'2-oak/5-pine'</code>",
+        "<code>'2-pine/5-oak'</code>"
+      ]
+    },
+    {
+      "text": "Under ordinary R lazy argument evaluation, what vector is returned by this complete base-R program? All environments needed for the calculation are created here.<br><pre><code>out &lt;- local({\n  shift &lt;- 10\n  f &lt;- function(x, scale = 2, offset = shift) {\n    shift &lt;- 100\n    c(x * scale + offset, offset)\n  }\n  c(f(scale = 3, x = 2), f(offset = shift, x = 1))\n})\nunname(out)</code></pre>",
+      "options": [
+        "<code>c(16, 10, 12, 10)</code>",
+        "<code>c(106, 100, 102, 100)</code>",
+        "<code>c(16, 10, 102, 100)</code>",
+        "<code>c(106, 100, 12, 10)</code>"
+      ]
+    },
+    {
+      "text": "In the standard LaTeX article class, ordinary numbered sections 1 and 2 have already been typeset. Subsequent ordinary <code>\\section{...}</code> commands should be numbered A, B, and so on, without changing earlier sections or manually resetting counters. Which single command should be inserted immediately before the first appendix section?",
+      "options": [
+        "<code>\\section*{Appendix}</code>",
+        "<code>\\appendix</code>",
+        "<code>\\newpage</code>",
+        "<code>\\end{document}</code>"
+      ]
+    }
+  ],
+  "answers": [
+    "A",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "B",
+    "D",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "B",
+    "B",
+    "A",
+    "C",
+    "D",
+    "D",
+    "D",
+    "B",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "B",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "D",
+    "A",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "A",
+    "C",
+    "C",
+    "A",
+    "B",
+    "D",
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "B"
+  ]
+}

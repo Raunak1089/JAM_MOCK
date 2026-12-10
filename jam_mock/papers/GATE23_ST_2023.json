@@ -1,0 +1,614 @@
+{
+  "questions": [
+    {
+      "text": "“I have not yet decided what I will do this evening; I ______ visit a friend.”",
+      "options": [
+        "mite",
+        "would",
+        "might",
+        "didn’t"
+      ]
+    },
+    {
+      "text": "Eject : Insert : : Advance : _______<br><br>(By word meaning)",
+      "options": [
+        "Advent",
+        "Progress",
+        "Retreat",
+        "Loan"
+      ]
+    },
+    {
+      "text": "In the given figure, PQRSTV is a regular hexagon with each side of length 5 cm. A circle is drawn with its centre at V such that it passes through P. What is the area (in \\(\\mathrm{cm}^{2}\\)) of the shaded region? (The diagram is representative)<br><br>Figure schematic:<br>\\[\\begin{array}{ccccc}&P&\\rule{2em}{0.4pt}&V&\\\\\\diagup&&\\text{hatched}&&\\diagdown\\\\Q&&\\widehat{PT}&&T\\\\\\diagdown&&&&\\diagup\\\\&R&\\rule{2em}{0.4pt}&S&\\end{array}\\qquad\\begin{array}{c}\\bigcirc\\\\\\text{centre }V\\\\\\text{through }P\\text{ and }T\\end{array}\\]<br>The hexagon has horizontal top side PV and horizontal bottom side RS; Q is the leftmost vertex and T the rightmost vertex. In cyclic order the boundary is P–Q–R–S–T–V–P. The circle is superimposed with its centre at the upper-right vertex V and passes through P and T; most of the circle lies above and to the right of the hexagon. The region inside the circle bounded by the straight sides VP and VT and the minor circular arc from P to T, lying inside the hexagon below PV and to the left of VT, is shaded with diagonal hatching. The rest is unshaded.",
+      "options": [
+        "\\(\\frac{25\\pi}{3}\\)",
+        "\\(\\frac{20\\pi}{3}\\)",
+        "\\(6\\pi\\)",
+        "\\(7\\pi\\)"
+      ]
+    },
+    {
+      "text": "A duck named Donald Duck says “All ducks always lie.”<br><br>Based only on the information above, which one of the following statements can be logically inferred with certainty?",
+      "options": [
+        "Donald Duck always lies.",
+        "Donald Duck always tells the truth.",
+        "Donald Duck’s statement is true.",
+        "Donald Duck’s statement is false."
+      ]
+    },
+    {
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way such that each part is a mirror image of the other part about that line.<br><br>The figure below consists of 20 unit squares arranged as shown. In addition to the given black squares, upto 5 more may be coloured black. Which one among the following options depicts the minimum number of boxes that must be coloured black to achieve two lines of symmetry? (The figure is representative)<br><br>The grid has five rows and four columns. Each \\(\\blacksquare\\) represents an entirely black unit square; each letter is in a white unit square. Rows are shown from top to bottom and columns from left to right:<br>\\[\\begin{array}{|c|c|c|c|}\\hline a&\\blacksquare&\\blacksquare&b\\\\\\hline\\blacksquare&c&d&\\blacksquare\\\\\\hline e&f&g&h\\\\\\hline\\blacksquare&i&\\blacksquare&\\blacksquare\\\\\\hline j&\\blacksquare&\\blacksquare&k\\\\\\hline\\end{array}\\]",
+      "options": [
+        "d",
+        "c, d, i",
+        "c, i",
+        "c, d, i, f, g"
+      ]
+    },
+    {
+      "text": "Based only on the truth of the statement ‘Some humans are intelligent’, which one of the following options can be logically inferred with certainty?",
+      "options": [
+        "No human is intelligent.",
+        "All humans are intelligent.",
+        "Some non-humans are intelligent.",
+        "Some intelligent beings are humans."
+      ]
+    },
+    {
+      "text": "Which one of the options can be inferred about the mean, median, and mode for the given probability distribution (i.e. probability mass function), \\(P(x)\\), of a variable \\(x\\)?<br><br>Figure schematic (equal-width bars; the displayed heights reproduce the relative bar profile, not numerical probability values):<br>\\[\\begin{array}{c|cccccccccccccccccccc}P(x)&\\rule{0.6em}{0.25em}&\\rule{0.6em}{0.5em}&\\rule{0.6em}{1.25em}&\\rule{0.6em}{2em}&\\rule{0.6em}{1.5em}&\\rule{0.6em}{1em}&\\rule{0.6em}{0.5em}&\\rule{0.6em}{0.75em}&\\rule{0.6em}{1em}&\\rule{0.6em}{1.25em}&\\rule{0.6em}{1.25em}&\\rule{0.6em}{1em}&\\rule{0.6em}{0.75em}&\\rule{0.6em}{0.5em}&\\rule{0.6em}{1em}&\\rule{0.6em}{1.5em}&\\rule{0.6em}{2em}&\\rule{0.6em}{1.25em}&\\rule{0.6em}{0.5em}&\\rule{0.6em}{0.25em}\\\\\\hline x&-19&-17&-15&-13&-11&-9&-7&-5&-3&-1&1&3&5&7&9&11&13&15&17&19\\end{array}\\]<br>The original plot has blue bars with black outlines above a horizontal x-axis, at equally spaced odd x positions from −19 to 19. The printed horizontal-axis labels are −17, −13, −9, −5, −1, 1, 5, 9, 13, and 17; the intervening positions have unlabelled ticks. The vertical axis labelled P(x) passes between the bars at −1 and 1 and has equally spaced but unnumbered ticks. The two tallest bars are at −13 and 13; the central bars at −1 and 1 are equal and lower. The complete left-to-right relative heights are represented in the schematic; no numerical probability scale is supplied in the source.",
+      "options": [
+        "\\(\\text{mean}=\\text{median}\\ne\\text{mode}\\)",
+        "\\(\\text{mean}=\\text{median}=\\text{mode}\\)",
+        "\\(\\text{mean}\\ne\\text{median}=\\text{mode}\\)",
+        "\\(\\text{mean}\\ne\\text{mode}=\\text{median}\\)"
+      ]
+    },
+    {
+      "text": "The James Webb telescope, recently launched in space, is giving humankind unprecedented access to the depths of time by imaging very old stars formed almost 13 billion years ago. Astrophysicists and cosmologists believe that this odyssey in space may even shed light on the existence of dark matter. Dark matter is supposed to interact only via the gravitational interaction and not through the electromagnetic-, the weak- or the strong-interaction. This may justify the epithet “dark” in dark matter.<br><br>Based on the above paragraph, which one of the following statements is FALSE?",
+      "options": [
+        "No other telescope has captured images of stars older than those captured by the James Webb telescope.",
+        "People other than astrophysicists and cosmologists may also believe in the existence of dark matter.",
+        "The James Webb telescope could be of use in the research on dark matter.",
+        "If dark matter was known to interact via the strong-interaction, then the epithet “dark” would be justified."
+      ]
+    },
+    {
+      "text": "Let \\(a=30!\\), \\(b=50!\\), and \\(c=100!\\). Consider the following numbers:<br>\\[\\log_a c,\\quad\\log_c a,\\quad\\log_b a,\\quad\\log_a b.\\]<br>Which one of the following inequalities is CORRECT?",
+      "options": [
+        "\\(\\log_c a\\lt \\log_b a\\lt \\log_a b\\lt \\log_a c\\)",
+        "\\(\\log_c a\\lt \\log_a b\\lt \\log_b a\\lt \\log_b c\\)",
+        "\\(\\log_c a\\lt \\log_b a\\lt \\log_a c\\lt \\log_a b\\)",
+        "\\(\\log_b a\\lt \\log_c a\\lt \\log_a b\\lt \\log_a c\\)"
+      ]
+    },
+    {
+      "text": "A square of side length 4 cm is given. The boundary of the shaded region is defined by one semi-circle on the top and two circular arcs at the bottom, each of radius 2 cm, as shown.<br><br>The area of the shaded region is _______ \\(\\mathrm{cm}^{2}\\).<br><br>Figure schematic (L, R, T and M are auxiliary labels used here to describe the positions):<br>\\[\\begin{array}{|ccccc|}\\hline\\blacksquare&&T&&\\blacksquare\\\\&&\\overset{\\frown}{L\\qquad R}&&\\\\L&&\\text{unshaded}&&R\\\\&\\blacksquare&\\widehat{LM}\\quad\\widehat{MR}&\\blacksquare&\\\\\\text{bottom-left}&&M&&\\text{bottom-right}\\\\\\hline\\end{array}\\qquad\\begin{array}{c}\\text{top edge: }\\overset{4\\,\\mathrm{cm}}{\\longleftrightarrow}\\\\\\text{bottom-left}\\xrightarrow{2\\,\\mathrm{cm}}M\\end{array}\\]<br>The square is upright. L and R are the midpoints of its left and right sides, T is the midpoint of the top side, and M is the midpoint of the bottom side. The upper semicircular arc runs from L through T to R, with diameter LR. The lower-left circular arc runs from L to M and is a quarter-circle centred at the bottom-left corner. The lower-right circular arc runs from M to R and is a quarter-circle centred at the bottom-right corner. All three radii are 2 cm. The two upper corner regions outside the semicircle and the two lower quarter-disc regions are filled black (shaded); the central region between the upper semicircle and the two lower arcs is white (unshaded). The top-edge dimension is marked 4 cm, and the bottom-left-corner-to-M dimension is marked 2 cm.",
+      "options": [
+        "8",
+        "4",
+        "12",
+        "10"
+      ]
+    },
+    {
+      "text": "The area of the region bounded by the parabola \\(x=-y^2\\) and the line \\(y=x+2\\) equals",
+      "options": [
+        "\\(\\frac{3}{2}\\)",
+        "\\(\\frac{7}{2}\\)",
+        "\\(\\frac{9}{2}\\)",
+        "\\(9\\)"
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a \\(3\\times3\\) real matrix having eigenvalues \\(1\\), \\(0\\), and \\(-1\\). If \\(B=A^2+2A+I_3\\), where \\(I_3\\) is the \\(3\\times3\\) identity matrix, then which one of the following statements is true?",
+      "options": [
+        "\\(B^3-5B^2+4B=0\\)",
+        "\\(B^3-5B^2-4B=0\\)",
+        "\\(B^3+5B^2-4B=0\\)",
+        "\\(B^3+5B^2+4B=0\\)"
+      ]
+    },
+    {
+      "text": "Consider the following statements.<br><br>(I) Let \\(A\\) and \\(B\\) be two \\(n\\times n\\) real matrices. If \\(B\\) is invertible, then \\(\\operatorname{rank}(BA)=\\operatorname{rank}(A)\\).<br>(II) Let \\(A\\) be an \\(n\\times n\\) real matrix. If \\(A^2\\mathbf{x}=\\mathbf{b}\\) has a solution for every \\(\\mathbf{b}\\in\\mathbb{R}^n\\), then \\(A\\mathbf{x}=\\mathbf{b}\\) also has a solution for every \\(\\mathbf{b}\\in\\mathbb{R}^n\\).<br><br>Which of the above statements is/are true?",
+      "options": [
+        "Only (I)",
+        "Only (II)",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Consider the probability space \\((\\Omega,\\mathcal{G},P)\\), where \\(\\Omega=[0,2]\\) and \\(\\mathcal{G}=\\{\\phi,\\Omega,[0,1],(1,2]\\}\\). Let \\(X\\) and \\(Y\\) be two functions on \\(\\Omega\\) defined as<br>\\[X(\\omega)=\\begin{cases}1&\\text{if }\\omega\\in[0,1]\\\\2&\\text{if }\\omega\\in(1,2]\\end{cases}\\]<br>and<br>\\[Y(\\omega)=\\begin{cases}2&\\text{if }\\omega\\in[0,1.5]\\\\3&\\text{if }\\omega\\in(1.5,2].\\end{cases}\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "\\(X\\) is a random variable with respect to \\(\\mathcal{G}\\), but \\(Y\\) is not a random variable with respect to \\(\\mathcal{G}\\)",
+        "\\(Y\\) is a random variable with respect to \\(\\mathcal{G}\\), but \\(X\\) is not a random variable with respect to \\(\\mathcal{G}\\)",
+        "Neither \\(X\\) nor \\(Y\\) is a random variable with respect to \\(\\mathcal{G}\\)",
+        "Both \\(X\\) and \\(Y\\) are random variables with respect to \\(\\mathcal{G}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\Phi(\\cdot)\\) denote the cumulative distribution function of a standard normal random variable. If the random variable \\(X\\) has the cumulative distribution function<br>\\[F(x)=\\begin{cases}\\Phi(x)&\\text{if }x\\lt -1\\\\\\Phi(x+1)&\\text{if }x\\ge-1,\\end{cases}\\]<br>then which one of the following statements is true?",
+      "options": [
+        "\\(P(X\\le-1)=\\frac{1}{2}\\)",
+        "\\(P(X=-1)=\\frac{1}{2}\\)",
+        "\\(P(X\\lt -1)=\\frac{1}{2}\\)",
+        "\\(P(X\\le0)=\\frac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with probability density function<br>\\[f(x)=\\begin{cases}\\alpha\\lambda x^{\\alpha-1}e^{-\\lambda x^{\\alpha}}&\\text{if }x>0\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\alpha>0\\) and \\(\\lambda>0\\). If the median of \\(X\\) is \\(1\\) and the third quantile is \\(2\\), then \\((\\alpha,\\lambda)\\) equals",
+      "options": [
+        "\\((1,\\log_e2)\\)",
+        "\\((1,1)\\)",
+        "\\((2,\\log_e2)\\)",
+        "\\((1,\\log_e3)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having Poisson distribution with mean \\(\\lambda>0\\). Then \\(E\\left(\\frac{1}{X+1}\\mid X>0\\right)\\) equals",
+      "options": [
+        "\\(\\frac{1-e^{-\\lambda}-\\lambda e^{-\\lambda}}{\\lambda(1-e^{-\\lambda})}\\)",
+        "\\(\\frac{1-e^{-\\lambda}}{\\lambda}\\)",
+        "\\(\\frac{1-e^{-\\lambda}-\\lambda e^{-\\lambda}}{\\lambda}\\)",
+        "\\(\\frac{1-e^{-\\lambda}}{\\lambda+1}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X\\) has the probability density function<br>\\[f(x)=\\begin{cases}\\frac{\\lambda^{\\alpha}}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\lambda x}&\\text{if }x>0\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\alpha>0\\) and \\(\\lambda>0\\). Which one of the following statements is NOT true?",
+      "options": [
+        "\\(E(X)\\) exists for all \\(\\alpha>0\\) and \\(\\lambda>0\\)",
+        "Variance of \\(X\\) exists for all \\(\\alpha>0\\) and \\(\\lambda>0\\)",
+        "\\(E\\left(\\frac{1}{X}\\right)\\) exists for all \\(\\alpha>0\\) and \\(\\lambda>0\\)",
+        "\\(E(\\log_e(1+X))\\) exists for all \\(\\alpha>0\\) and \\(\\lambda>0\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) have joint probability density function<br>\\[f(x,y)=\\begin{cases}8xy&\\text{if }0\\lt x\\lt y\\lt 1\\\\0&\\text{otherwise}.\\end{cases}\\]<br>If \\(E(X\\mid Y=y_0)=\\frac{1}{2}\\), then \\(y_0\\) equals",
+      "options": [
+        "\\(\\frac{3}{4}\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{1}{3}\\)",
+        "\\(\\frac{2}{3}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that there are 5 boxes, each containing 3 blue pens, 1 red pen and 2 black pens. One pen is drawn at random from each of these 5 boxes. If the random variable \\(X_1\\) denotes the total number of blue pens drawn and the random variable \\(X_2\\) denotes the total number of red pens drawn, then \\(P(X_1=2,X_2=1)\\) equals",
+      "options": [
+        "\\(\\frac{5}{36}\\)",
+        "\\(\\frac{5}{18}\\)",
+        "\\(\\frac{5}{12}\\)",
+        "\\(\\frac{5}{9}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) and \\(\\{Y_n\\}_{n\\ge1}\\) be two sequences of random variables and \\(X\\) and \\(Y\\) be two random variables, all of them defined on the same probability space. Which one of the following statements is true?",
+      "options": [
+        "If \\(\\{X_n\\}_{n\\ge1}\\) converges in distribution to a real constant \\(c\\), then \\(\\{X_n\\}_{n\\ge1}\\) converges in probability to \\(c\\)",
+        "If \\(\\{X_n\\}_{n\\ge1}\\) converges in probability to \\(X\\), then \\(\\{X_n\\}_{n\\ge1}\\) converges in 3rd mean to \\(X\\)",
+        "If \\(\\{X_n\\}_{n\\ge1}\\) converges in distribution to \\(X\\) and \\(\\{Y_n\\}_{n\\ge1}\\) converges in distribution to \\(Y\\), then \\(\\{X_n+Y_n\\}_{n\\ge1}\\) converges in distribution to \\(X+Y\\)",
+        "If \\(\\{E(X_n)\\}_{n\\ge1}\\) converges to \\(E(X)\\), then \\(\\{X_n\\}_{n\\ge1}\\) converges in 1st mean to \\(X\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with probability density function<br>\\[f(x;\\lambda)=\\begin{cases}\\frac{1}{\\lambda}e^{-\\frac{x}{\\lambda}}&\\text{if }x>0\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\lambda>0\\) is an unknown parameter. Let \\(Y_1,Y_2,\\ldots,Y_n\\) be a random sample of size \\(n\\) from a population having the same distribution as \\(X^2\\). If \\(\\overline{Y}=\\frac{1}{n}\\sum_{i=1}^{n}Y_i\\), then which one of the following statements is true?",
+      "options": [
+        "\\(\\sqrt{\\frac{\\overline{Y}}{2}}\\) is a method of moments estimator of \\(\\lambda\\)",
+        "\\(\\sqrt{\\overline{Y}}\\) is a method of moments estimator of \\(\\lambda\\)",
+        "\\(\\frac{1}{2}\\sqrt{\\overline{Y}}\\) is a method of moments estimator of \\(\\lambda\\)",
+        "\\(2\\sqrt{\\overline{Y}}\\) is a method of moments estimator of \\(\\lambda\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\;(\\ge2)\\) from a population having probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\frac{2}{\\theta x}(-\\log_e x)e^{-\\frac{(\\log_e x)^2}{\\theta}}&\\text{if }0\\lt x\\lt 1\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\theta>0\\) is an unknown parameter. Then which one of the following statements is true?",
+      "options": [
+        "\\(\\frac{1}{n}\\sum_{i=1}^{n}(\\log_e X_i)^2\\) is the maximum likelihood estimator of \\(\\theta\\)",
+        "\\(\\frac{1}{n-1}\\sum_{i=1}^{n}(\\log_e X_i)^2\\) is the maximum likelihood estimator of \\(\\theta\\)",
+        "\\(\\frac{1}{n}\\sum_{i=1}^{n}\\log_e X_i\\) is the maximum likelihood estimator of \\(\\theta\\)",
+        "\\(\\frac{1}{n-1}\\sum_{i=1}^{n}\\log_e X_i\\) is the maximum likelihood estimator of \\(\\theta\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\) from a population having uniform distribution over the interval \\(\\left(\\frac{1}{3},\\theta\\right)\\), where \\(\\theta>\\frac{1}{3}\\) is an unknown parameter. If \\(Y=\\max\\{X_1,X_2,\\ldots,X_n\\}\\), then which one of the following statements is true?",
+      "options": [
+        "\\(\\left(\\frac{n+1}{n}\\right)\\left(Y-\\frac{1}{3}\\right)+\\frac{1}{3}\\) is an unbiased estimator of \\(\\theta\\)",
+        "\\(\\left(\\frac{n}{n+1}\\right)\\left(Y-\\frac{1}{3}\\right)+\\frac{1}{3}\\) is an unbiased estimator of \\(\\theta\\)",
+        "\\(\\left(\\frac{n+1}{n}\\right)\\left(Y+\\frac{1}{3}\\right)-\\frac{1}{3}\\) is an unbiased estimator of \\(\\theta\\)",
+        "\\(Y\\) is an unbiased estimator of \\(\\theta\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(\\mathbf{X}_1,\\mathbf{X}_2,\\ldots,\\mathbf{X}_n,\\mathbf{Y}_1,\\mathbf{Y}_2,\\ldots,\\mathbf{Y}_n\\) are independent and identically distributed random vectors each having \\(N_p(\\boldsymbol{\\mu},\\Sigma)\\) distribution, where \\(\\Sigma\\) is non-singular, \\(p>1\\) and \\(n>1\\). If \\(\\overline{\\mathbf{X}}=\\frac{1}{n}\\sum_{i=1}^{n}\\mathbf{X}_i\\) and \\(\\overline{\\mathbf{Y}}=\\frac{1}{n}\\sum_{i=1}^{n}\\mathbf{Y}_i\\), then which one of the following statements is true?",
+      "options": [
+        "There exists \\(c>0\\) such that \\(c(\\overline{\\mathbf{X}}-\\boldsymbol{\\mu})^T\\Sigma^{-1}(\\overline{\\mathbf{X}}-\\boldsymbol{\\mu})\\) has \\(\\chi^2\\)-distribution with \\(p\\) degrees of freedom",
+        "There exists \\(c>0\\) such that \\(c(\\overline{\\mathbf{X}}-\\overline{\\mathbf{Y}})^T\\Sigma^{-1}(\\overline{\\mathbf{X}}-\\overline{\\mathbf{Y}})\\) has \\(\\chi^2\\)-distribution with \\((p-1)\\) degrees of freedom",
+        "There exists \\(c>0\\) such that \\(c\\sum_{i=1}^{n}(\\mathbf{X}_i-\\overline{\\mathbf{X}})^T\\Sigma^{-1}(\\mathbf{X}_i-\\overline{\\mathbf{X}})\\) has \\(\\chi^2\\)-distribution with \\(p\\) degrees of freedom",
+        "There exists \\(c>0\\) such that \\(c\\sum_{i=1}^{n}(\\mathbf{X}_i-\\mathbf{Y}_i-\\overline{\\mathbf{X}}+\\overline{\\mathbf{Y}})^T\\Sigma^{-1}(\\mathbf{X}_i-\\mathbf{Y}_i-\\overline{\\mathbf{X}}+\\overline{\\mathbf{Y}})\\) has \\(\\chi^2\\)-distribution with \\(p\\) degrees of freedom"
+      ]
+    },
+    {
+      "text": "Consider the following regression model<br>\\[y_k=\\alpha_0+\\alpha_1\\log_e k+\\epsilon_k,\\qquad k=1,2,\\ldots,n,\\]<br>where \\(\\epsilon_k\\)’s are independent and identically distributed random variables each having probability density function \\(f(x)=\\frac{1}{2}e^{-|x|},\\;x\\in\\mathbb{R}\\). Then which one of the following statements is true?",
+      "options": [
+        "The maximum likelihood estimator of \\(\\alpha_0\\) does not exist",
+        "The maximum likelihood estimator of \\(\\alpha_1\\) does not exist",
+        "The least squares estimator of \\(\\alpha_0\\) exists and is unique",
+        "The least squares estimator of \\(\\alpha_1\\) exists, but it is not unique"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X_1,X_2,\\ldots,X_n\\) are independent and identically distributed random variables each having probability density function \\(f(\\cdot)\\) and median \\(\\theta\\). We want to test<br>\\[H_0:\\theta=\\theta_0\\qquad\\text{against}\\qquad H_1:\\theta>\\theta_0.\\]<br>Consider a test that rejects \\(H_0\\) if \\(S>c\\) for some \\(c\\) depending on the size of the test, where \\(S\\) is the cardinality of the set \\(\\{i:X_i>\\theta_0,1\\le i\\le n\\}\\). Then which one of the following statements is true?",
+      "options": [
+        "Under \\(H_0\\), the distribution of \\(S\\) depends on \\(f(\\cdot)\\)",
+        "Under \\(H_1\\), the distribution of \\(S\\) does not depend on \\(f(\\cdot)\\)",
+        "The power function depends on \\(\\theta\\)",
+        "The power function does not depend on \\(\\theta\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(x\\) is an observed sample of size 1 from a population with probability density function \\(f(\\cdot)\\). Based on \\(x\\), consider testing<br>\\[H_0:f(y)=\\frac{1}{\\sqrt{2\\pi}}e^{-\\frac{y^2}{2}};\\;y\\in\\mathbb{R}\\qquad\\text{against}\\qquad H_1:f(y)=\\frac{1}{2}e^{-|y|};\\;y\\in\\mathbb{R}.\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "The most powerful test rejects \\(H_0\\) if \\(|x|>c\\) for some \\(c>0\\)",
+        "The most powerful test rejects \\(H_0\\) if \\(|x|\\lt c\\) for some \\(c>0\\)",
+        "The most powerful test rejects \\(H_0\\) if \\(\\left\\lvert |x|-1\\right\\rvert>c\\) for some \\(c>0\\)",
+        "The most powerful test rejects \\(H_0\\) if \\(\\left\\lvert |x|-1\\right\\rvert\\lt c\\) for some \\(c>0\\)"
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) be defined by \\(f(x,y)=xy\\). Then the maximum value (rounded off to two decimal places) of \\(f\\) on the ellipse \\(x^2+2y^2=1\\) equals _______________"
+    },
+    {
+      "text": "Let \\(A\\) be a \\(2\\times2\\) real matrix such that \\(AB=BA\\) for all \\(2\\times2\\) real matrices \\(B\\). If trace of \\(A\\) equals \\(5\\), then determinant of \\(A\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Two defective bulbs are present in a set of five bulbs. To remove the two defective bulbs, the bulbs are chosen randomly one by one and tested. If \\(X\\) denotes the minimum number of bulbs that must be tested to find out the two defective bulbs, then \\(P(X=3)\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables each having mean \\(4\\) and variance \\(9\\). If \\(Y_n=\\frac{1}{n}\\sum_{i=1}^{n}X_i\\) for \\(n\\ge1\\), then \\(\\lim_{n\\to\\infty}E\\left[\\left(\\frac{Y_n-4}{\\sqrt{n}}\\right)^2\\right]\\) (in integer) equals _______________"
+    },
+    {
+      "text": "Let \\(\\{W_t\\}_{t\\ge0}\\) be a standard Brownian motion. Then \\(E(W_4^2\\mid W_2=2)\\) (in integer) equals _______________"
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a Markov chain with state space \\(\\{1,2,3\\}\\) and transition probability matrix<br>\\[\\begin{pmatrix}\\frac{1}{2}&\\frac{1}{4}&\\frac{1}{4}\\\\\\frac{1}{3}&\\frac{1}{3}&\\frac{1}{3}\\\\0&\\frac{1}{2}&\\frac{1}{2}\\end{pmatrix}.\\]<br>Then \\(P(X_2=1\\mid X_1=1,X_3=2)\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Suppose that \\((X_1,X_2,X_3)\\) has \\(N_3(\\boldsymbol{\\mu},\\Sigma)\\) distribution with<br>\\[\\boldsymbol{\\mu}=\\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix}\\quad\\text{and}\\quad\\Sigma=\\begin{pmatrix}2&2&1\\\\2&5&1\\\\1&1&1\\end{pmatrix}.\\]<br>Given that \\(\\Phi(-0.5)=0.3085\\), where \\(\\Phi(\\cdot)\\) denotes the cumulative distribution function of a standard normal random variable, \\(P\\left((X_1-2X_2+2X_3)^2\\lt \\frac{7}{2}\\right)\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(A\\) be an \\(n\\times n\\) real matrix. Consider the following statements.<br><br>(I) If \\(A\\) is symmetric, then there exists \\(c\\ge0\\) such that \\(A+cI_n\\) is symmetric and positive definite, where \\(I_n\\) is the \\(n\\times n\\) identity matrix.<br>(II) If \\(A\\) is symmetric and positive definite, then there exists a symmetric and positive definite matrix \\(B\\) such that \\(A=B^2\\).<br><br>Which of the above statements is/are true?",
+      "options": [
+        "Only (I)",
+        "Only (II)",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with probability density function<br>\\[f(x)=\\begin{cases}\\frac{1}{x^2}&\\text{if }x\\ge1\\\\0&\\text{otherwise}.\\end{cases}\\]<br>If \\(Y=\\log_e X\\), then \\(P(Y\\lt 1\\mid Y\\lt 2)\\) equals",
+      "options": [
+        "\\(\\frac{e}{1+e}\\)",
+        "\\(\\frac{e-1}{e+1}\\)",
+        "\\(\\frac{1}{1+e}\\)",
+        "\\(\\frac{1}{e-1}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{N(t)\\}_{t\\ge0}\\) be a Poisson process with rate \\(1\\). Consider the following statements.<br><br>(I) \\(P(N(3)=3\\mid N(5)=5)=\\binom{5}{3}\\left(\\frac{3}{5}\\right)^3\\left(\\frac{2}{5}\\right)^2\\).<br>(II) If \\(S_5\\) denotes the time of occurrence of the 5th event for the above Poisson process, then \\(E(S_5\\mid N(5)=3)=7\\).<br><br>Which of the above statements is/are true?",
+      "options": [
+        "Only (I)",
+        "Only (II)",
+        "Both (I) and (II)",
+        "Neither (I) nor (II)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\) from a population having probability density function<br>\\[f(x;\\mu)=\\begin{cases}e^{-(x-\\mu)}&\\text{if }\\mu\\le x\\lt \\infty\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\mu\\in\\mathbb{R}\\) is an unknown parameter. If \\(\\widehat{M}\\) is the maximum likelihood estimator of the median of \\(X_1\\), then which one of the following statements is true?",
+      "options": [
+        "\\(P(\\widehat{M}\\le2)=1-e^{-n(1-\\log_e2)}\\) if \\(\\mu=1\\)",
+        "\\(P(\\widehat{M}\\le1)=1-e^{-n\\log_e2}\\) if \\(\\mu=1\\)",
+        "\\(P(\\widehat{M}\\le3)=1-e^{-n(1-\\log_e2)}\\) if \\(\\mu=1\\)",
+        "\\(P(\\widehat{M}\\le4)=1-e^{-n(2\\log_e2-1)}\\) if \\(\\mu=1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{10}\\) be a random sample of size \\(10\\) from a population having \\(N(0,\\theta^2)\\) distribution, where \\(\\theta>0\\) is an unknown parameter. Let \\(T=\\frac{1}{10}\\sum_{i=1}^{10}X_i^2\\). If the mean square error of \\(cT\\;(c>0)\\), as an estimator of \\(\\theta^2\\), is minimized at \\(c=c_0\\), then the value of \\(c_0\\) equals",
+      "options": [
+        "\\(\\frac{5}{6}\\)",
+        "\\(\\frac{2}{3}\\)",
+        "\\(\\frac{3}{5}\\)",
+        "\\(\\frac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(\\mathbf{X}_1,\\mathbf{X}_2,\\ldots,\\mathbf{X}_{10}\\) are independent and identically distributed random vectors each having \\(N_2(\\boldsymbol{\\mu},\\Sigma)\\) distribution, where \\(\\Sigma\\) is non-singular. If<br>\\[U=\\frac{1}{1+(\\overline{\\mathbf{X}}-\\boldsymbol{\\mu})^T\\Sigma^{-1}(\\overline{\\mathbf{X}}-\\boldsymbol{\\mu})},\\]<br>where \\(\\overline{\\mathbf{X}}=\\frac{1}{10}\\sum_{i=1}^{10}\\mathbf{X}_i\\), then the value of \\(\\log_e P\\left(U\\le\\frac{1}{2}\\right)\\) equals",
+      "options": [
+        "\\(-5\\)",
+        "\\(-10\\)",
+        "\\(-2\\)",
+        "\\(-1\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\((X,Y)\\) has joint probability mass function<br>\\[\\begin{aligned}P(X=0,Y=0)&=P(X=1,Y=1)=\\theta,\\\\P(X=1,Y=0)&=P(X=0,Y=1)=\\frac{1}{2}-\\theta,\\end{aligned}\\]<br>where \\(0\\le\\theta\\le\\frac{1}{2}\\) is an unknown parameter. Consider testing \\(H_0:\\theta=\\frac{1}{4}\\) against \\(H_1:\\theta=\\frac{1}{3}\\), based on a random sample \\(\\{(X_1,Y_1),(X_2,Y_2),\\ldots,(X_n,Y_n)\\}\\) from the above probability mass function. Let \\(M\\) be the cardinality of the set \\(\\{i:X_i=Y_i,1\\le i\\le n\\}\\). If \\(m\\) is the observed value of \\(M\\), then which one of the following statements is true?",
+      "options": [
+        "The likelihood ratio test rejects \\(H_0\\) if \\(m>c\\) for some \\(c\\)",
+        "The likelihood ratio test rejects \\(H_0\\) if \\(m\\lt c\\) for some \\(c\\)",
+        "The likelihood ratio test rejects \\(H_0\\) if \\(c_1\\lt m\\lt c_2\\) for some \\(c_1\\) and \\(c_2\\)",
+        "The likelihood ratio test rejects \\(H_0\\) if \\(m\\lt c_1\\) or \\(m>c_2\\) for some \\(c_1\\) and \\(c_2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(g(x)=f(x)+f(2-x)\\) for all \\(x\\in[0,2]\\), where \\(f:[0,2]\\to\\mathbb{R}\\) is continuous on \\([0,2]\\) and twice differentiable on \\((0,2)\\). If \\(g'\\) denotes the derivative of \\(g\\) and \\(f''\\) denotes the second derivative of \\(f\\), then which one of the following statements is NOT true?",
+      "options": [
+        "There exists \\(c\\in(0,2)\\) such that \\(g'(c)=0\\)",
+        "If \\(f''>0\\) on \\((0,2)\\), then \\(g\\) is strictly decreasing on \\((0,1)\\)",
+        "If \\(f''\\lt 0\\) on \\((0,2)\\), then \\(g\\) is strictly increasing on \\((1,2)\\)",
+        "If \\(f''=0\\) on \\((0,2)\\), then \\(g\\) is a constant function"
+      ]
+    },
+    {
+      "text": "For any subset \\(\\mathcal{U}\\) of \\(\\mathbb{R}^n\\), let \\(L(\\mathcal{U})\\) denote the span of \\(\\mathcal{U}\\). For any two subsets \\(\\mathcal{T}\\) and \\(\\mathcal{S}\\) of \\(\\mathbb{R}^n\\), which one of the following statements is NOT true?",
+      "options": [
+        "If \\(\\mathcal{T}\\) is a proper subset of \\(\\mathcal{S}\\), then \\(L(\\mathcal{T})\\) is a proper subset of \\(L(\\mathcal{S})\\)",
+        "\\(L(L(\\mathcal{S}))=L(\\mathcal{S})\\)",
+        "\\(L(\\mathcal{T}\\cup\\mathcal{S})=\\{u+v:u\\in L(\\mathcal{T}),v\\in L(\\mathcal{S})\\}\\)",
+        "If \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\) are three vectors in \\(\\mathbb{R}^n\\) such that \\(\\alpha+2\\beta+3\\gamma=0\\), then \\(L(\\{\\alpha,\\beta\\})=L(\\{\\beta,\\gamma\\})\\)"
+      ]
+    },
+    {
+      "text": "Let \\(f\\) be a continuous function from \\([0,1]\\) to the set of all real numbers. Then which one of the following statements is NOT true?",
+      "options": [
+        "For any sequence \\(\\{x_n\\}_{n\\ge1}\\) in \\([0,1]\\), \\(\\sum_{n=1}^{\\infty}\\frac{f(x_n)}{n^2}\\) is absolutely convergent",
+        "If \\(|f(x)|=1\\) for all \\(x\\in[0,1]\\), then \\(\\left|\\int_0^1 f(x)\\,dx\\right|=1\\)",
+        "If \\(\\{x_n\\}_{n\\ge1}\\) is a sequence in \\([0,1]\\) such that \\(\\{f(x_n)\\}_{n\\ge1}\\) is convergent, then \\(\\{x_n\\}_{n\\ge1}\\) is convergent",
+        "If \\(f\\) is also monotonically increasing, then the image of \\(f\\) is given by \\([f(0),f(1)]\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with cumulative distribution function<br>\\[F(x)=\\begin{cases}0&\\text{if }x\\lt -1\\\\\\frac{1}{4}(x+1)&\\text{if }-1\\le x\\lt 0\\\\\\frac{1}{4}(x+3)&\\text{if }0\\le x\\lt 1\\\\1&\\text{if }x\\ge1.\\end{cases}\\]<br>Which one of the following statements is true?",
+      "options": [
+        "\\(\\lim_{n\\to\\infty}P\\left(-\\frac{1}{2}+\\frac{1}{n}\\lt X\\lt -\\frac{1}{n}\\right)=\\frac{5}{8}\\)",
+        "\\(\\lim_{n\\to\\infty}P\\left(-\\frac{1}{2}-\\frac{1}{n}\\lt X\\lt \\frac{1}{n}\\right)=\\frac{5}{8}\\)",
+        "\\(\\lim_{n\\to\\infty}P\\left(X=\\frac{1}{n}\\right)=\\frac{1}{2}\\)",
+        "\\(P(X=0)=\\frac{1}{3}\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) have joint probability mass function<br>\\[p(x,y)=\\begin{cases}\\frac{c}{2^{x+y+2}}&\\text{if }x=0,1,2,\\ldots;\\;y=0,1,2,\\ldots;\\;x\\ne y\\\\0&\\text{otherwise}.\\end{cases}\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "\\(c=\\frac{1}{2}\\)",
+        "\\(c=\\frac{1}{4}\\)",
+        "\\(c>1\\)",
+        "\\(X\\) and \\(Y\\) are independent"
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbf{X}_1,\\mathbf{X}_2,\\ldots,\\mathbf{X}_{10}\\) be a random sample of size \\(10\\) from a \\(N_3(\\boldsymbol{\\mu},\\Sigma)\\) distribution, where \\(\\boldsymbol{\\mu}\\) and non-singular \\(\\Sigma\\) are unknown parameters. If<br>\\[\\begin{aligned}\\overline{\\mathbf{X}}_1&=\\frac{1}{5}\\sum_{i=1}^{5}\\mathbf{X}_i,\\qquad\\overline{\\mathbf{X}}_2=\\frac{1}{5}\\sum_{i=6}^{10}\\mathbf{X}_i,\\\\S_1&=\\frac{1}{4}\\sum_{i=1}^{5}(\\mathbf{X}_i-\\overline{\\mathbf{X}}_1)(\\mathbf{X}_i-\\overline{\\mathbf{X}}_1)^T,\\\\S_2&=\\frac{1}{4}\\sum_{i=6}^{10}(\\mathbf{X}_i-\\overline{\\mathbf{X}}_2)(\\mathbf{X}_i-\\overline{\\mathbf{X}}_2)^T,\\end{aligned}\\]<br>then which one of the following statements is NOT true?",
+      "options": [
+        "\\(\\frac{5}{6}(\\overline{\\mathbf{X}}_1-\\boldsymbol{\\mu})^TS_1^{-1}(\\overline{\\mathbf{X}}_1-\\boldsymbol{\\mu})\\) follows a \\(F\\)-distribution with \\(3\\) and \\(2\\) degrees of freedom",
+        "\\(\\frac{6}{5(\\overline{\\mathbf{X}}_1-\\boldsymbol{\\mu})^TS_1^{-1}(\\overline{\\mathbf{X}}_1-\\boldsymbol{\\mu})}\\) follows a \\(F\\)-distribution with \\(2\\) and \\(3\\) degrees of freedom",
+        "\\(4(S_1+S_2)\\) follows a Wishart distribution of order \\(3\\) with \\(8\\) degrees of freedom",
+        "\\(5(S_1+S_2)\\) follows a Wishart distribution of order \\(3\\) with \\(10\\) degrees of freedom"
+      ]
+    },
+    {
+      "text": "Which of the following sets is/are countable?",
+      "options": [
+        "The set of all functions from \\(\\{1,2,3,\\ldots,10\\}\\) to the set of all rational numbers",
+        "The set of all functions from the set of all natural numbers to \\(\\{0,1\\}\\)",
+        "The set of all integer valued sequences with only finitely many non-zero terms",
+        "The set of all integer valued sequences converging to \\(1\\)"
+      ]
+    },
+    {
+      "text": "For a given real number \\(a\\), let \\(a^+=\\max\\{a,0\\}\\) and \\(a^-=\\max\\{-a,0\\}\\). If \\(\\{x_n\\}_{n\\ge1}\\) is a sequence of real numbers, then which of the following statements is/are true?",
+      "options": [
+        "If \\(\\{x_n\\}_{n\\ge1}\\) converges, then both \\(\\{x_n^+\\}_{n\\ge1}\\) and \\(\\{x_n^-\\}_{n\\ge1}\\) converge",
+        "If \\(\\{x_n\\}_{n\\ge1}\\) converges to \\(0\\), then both \\(\\{x_n^+\\}_{n\\ge1}\\) and \\(\\{x_n^-\\}_{n\\ge1}\\) converge to \\(0\\)",
+        "If both \\(\\{x_n^+\\}_{n\\ge1}\\) and \\(\\{x_n^-\\}_{n\\ge1}\\) converge, then \\(\\{x_n\\}_{n\\ge1}\\) converges",
+        "If \\(\\{x_n^2\\}_{n\\ge1}\\) converges, then both \\(\\{x_n^+\\}_{n\\ge1}\\) and \\(\\{x_n^-\\}_{n\\ge1}\\) converge"
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a \\(3\\times3\\) real matrix such that<br>\\[A\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}=\\begin{pmatrix}4\\\\0\\\\0\\end{pmatrix},\\qquad A\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}0\\\\4\\\\0\\end{pmatrix}\\quad\\text{and}\\quad A\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\\\4\\end{pmatrix}.\\]<br>Then which of the following statements is/are true?",
+      "options": [
+        "\\(A\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}=\\begin{pmatrix}2\\\\2\\\\-2\\end{pmatrix}\\)",
+        "\\(A\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}=\\begin{pmatrix}2\\\\-2\\\\2\\end{pmatrix}\\)",
+        "\\(A\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}=\\begin{pmatrix}2\\\\0\\\\2\\end{pmatrix}\\)",
+        "\\(A\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}=\\begin{pmatrix}8\\\\4\\\\0\\end{pmatrix}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a positive valued continuous random variable with finite mean. If \\(Y=[X]\\), the largest integer less than or equal to \\(X\\), then which of the following statements is/are true?",
+      "options": [
+        "\\(P(Y\\le u)\\le P(X\\le u)\\) for all \\(u\\ge0\\)",
+        "\\(P(Y\\ge u)\\le P(X\\ge u)\\) for all \\(u\\ge0\\)",
+        "\\(E(X)\\lt E(Y)\\)",
+        "\\(E(X)>E(Y)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with probability density function<br>\\[f(x)=\\begin{cases}e^{-x}&\\text{if }x\\ge0\\\\0&\\text{otherwise}.\\end{cases}\\]<br>For \\(a\\lt b\\), if \\(U(a,b)\\) denotes the uniform distribution over the interval \\((a,b)\\), then which of the following statements is/are true?",
+      "options": [
+        "\\(e^{-X}\\) follows \\(U(-1,0)\\) distribution",
+        "\\(1-e^{-X}\\) follows \\(U(0,2)\\) distribution",
+        "\\(2e^{-X}-1\\) follows \\(U(-1,1)\\) distribution",
+        "The probability mass function of \\(Y=[X]\\) is<br>\\[P(Y=k)=(1-e^{-1})e^{-k}\\quad\\text{for }k=0,1,2,\\ldots,\\]<br>where \\([x]\\) denotes the largest integer not exceeding \\(x\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(X\\) is a discrete random variable with the following probability mass function<br>\\[\\begin{aligned}P(X=0)&=\\frac{1}{2}(1+e^{-1})\\\\P(X=k)&=\\frac{e^{-1}}{2k!}\\quad\\text{for }k=1,2,3,\\ldots.\\end{aligned}\\]<br>Which of the following statements is/are true?",
+      "options": [
+        "\\(E(X)=1\\)",
+        "\\(E(X)\\lt 1\\)",
+        "\\(E(X\\mid X>0)\\lt \\frac{1}{2}\\)",
+        "\\(E(X\\mid X>0)>\\frac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(U\\) and \\(V\\) are two independent and identically distributed random variables each having probability density function<br>\\[f(x)=\\begin{cases}\\lambda^2x e^{-\\lambda x}&\\text{if }x>0\\\\0&\\text{otherwise},\\end{cases}\\]<br>where \\(\\lambda>0\\). Which of the following statements is/are true?",
+      "options": [
+        "The distribution of \\(U-V\\) is symmetric about \\(0\\)",
+        "The distribution of \\(UV\\) does not depend on \\(\\lambda\\)",
+        "The distribution of \\(\\frac{U}{V}\\) does not depend on \\(\\lambda\\)",
+        "The distribution of \\(\\frac{U}{V}\\) is symmetric about \\(1\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) have joint probability mass function<br>\\[p(x,y)=\\begin{cases}\\frac{e^{-2}}{x!(y-x)!}&\\text{if }x=0,1,2,\\ldots,y;\\;y=0,1,2,\\ldots\\\\0&\\text{otherwise}.\\end{cases}\\]<br>Then which of the following statements is/are true?",
+      "options": [
+        "\\(E(X\\mid Y=4)=2\\)",
+        "The moment generating function of \\(Y\\) is \\(e^{2(e^v-1)}\\) for all \\(v\\in\\mathbb{R}\\)",
+        "\\(E(X)=2\\)",
+        "The joint moment generating function of \\((X,Y)\\) is \\(e^{-2+(1+e^u)e^v}\\) for all \\((u,v)\\in\\mathbb{R}^2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables with mean \\(0\\) and variance \\(1\\), all of them defined on the same probability space. For \\(n=1,2,3,\\ldots\\), let<br>\\[Y_n=\\frac{1}{n}(X_1X_2+X_3X_4+\\cdots+X_{2n-1}X_{2n}).\\]<br>Then which of the following statements is/are true?",
+      "options": [
+        "\\(\\{\\sqrt{n}Y_n\\}_{n\\ge1}\\) converges in distribution to a standard normal random variable",
+        "\\(\\{Y_n\\}_{n\\ge1}\\) converges in 2nd mean to \\(0\\)",
+        "\\(\\left\\{Y_n+\\frac{1}{n}\\right\\}_{n\\ge1}\\) converges in probability to \\(0\\)",
+        "\\(\\{X_n\\}_{n\\ge1}\\) converges almost surely to \\(0\\)"
+      ]
+    },
+    {
+      "text": "Consider the following regression model<br>\\[y_t=\\alpha_0+\\alpha_1t+\\alpha_2t^2+\\epsilon_t,\\qquad t=1,2,\\ldots,100,\\]<br>where \\(\\alpha_0\\), \\(\\alpha_1\\) and \\(\\alpha_2\\) are unknown parameters and \\(\\epsilon_t\\)’s are independent and identically distributed random variables each having \\(N(\\mu,1)\\) distribution with \\(\\mu\\in\\mathbb{R}\\) unknown. Then which of the following statements is/are true?",
+      "options": [
+        "There exists an unbiased estimator of \\(\\alpha_1\\)",
+        "There exists an unbiased estimator of \\(\\alpha_2\\)",
+        "There exists an unbiased estimator of \\(\\alpha_0\\)",
+        "There exists an unbiased estimator of \\(\\mu\\)"
+      ]
+    },
+    {
+      "text": "Consider the orthonormal set<br>\\[\\left\\{v_1=\\begin{pmatrix}\\frac{1}{\\sqrt{3}}\\\\-\\frac{1}{\\sqrt{3}}\\\\\\frac{1}{\\sqrt{3}}\\end{pmatrix},\\quad v_2=\\begin{pmatrix}\\frac{1}{\\sqrt{6}}\\\\\\frac{2}{\\sqrt{6}}\\\\\\frac{1}{\\sqrt{6}}\\end{pmatrix},\\quad v_3=\\begin{pmatrix}\\frac{1}{\\sqrt{2}}\\\\0\\\\-\\frac{1}{\\sqrt{2}}\\end{pmatrix}\\right\\}\\]<br>with respect to the standard inner product on \\(\\mathbb{R}^3\\). If \\(u=\\begin{pmatrix}a\\\\b\\\\c\\end{pmatrix}\\) is the vector such that inner products of \\(u\\) with \\(v_1\\), \\(v_2\\) and \\(v_3\\) are \\(1\\), \\(2\\) and \\(3\\), respectively, then \\(a^2+b^2+c^2\\) (in integer) equals _______________"
+    },
+    {
+      "text": "Consider the probability space \\((\\Omega,\\mathcal{G},P)\\), where \\(\\Omega=\\{1,2,3,4\\}\\), \\(\\mathcal{G}=\\{\\phi,\\Omega,\\{1\\},\\{4\\},\\{2,3\\},\\{1,4\\},\\{1,2,3\\},\\{2,3,4\\}\\}\\), and \\(P(\\{1\\})=\\frac{1}{4}\\). Let \\(X\\) be the random variable defined on the above probability space as \\(X(1)=1\\), \\(X(2)=X(3)=2\\) and \\(X(4)=3\\). If \\(P(X\\le2)=\\frac{3}{4}\\), then \\(P(\\{1,4\\})\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables each having probability density function<br>\\[f(x)=\\begin{cases}e^{-x}&\\text{if }x>0\\\\0&\\text{otherwise}.\\end{cases}\\]<br>For \\(n\\ge1\\), let \\(Y_n=|X_{2n}-X_{2n-1}|\\). If \\(\\overline{Y}_n=\\frac{1}{n}\\sum_{i=1}^{n}Y_i\\) for \\(n\\ge1\\) and \\(\\left\\{\\sqrt{n}\\left(e^{-\\overline{Y}_n}-e^{-1}\\right)\\right\\}_{n\\ge1}\\) converges in distribution to a normal random variable with mean \\(0\\) and variance \\(\\sigma^2\\), then \\(\\sigma^2\\) (rounded off to two decimal places) equals _________________"
+    },
+    {
+      "text": "Consider a birth-death process on the state space \\(\\{0,1,2,3\\}\\). The birth rates are given by \\(\\lambda_0=1\\), \\(\\lambda_1=1\\), \\(\\lambda_2=2\\) and \\(\\lambda_3=0\\). The death rates are given by \\(\\mu_0=0\\), \\(\\mu_1=1\\), \\(\\mu_2=1\\) and \\(\\mu_3=1\\). If \\([\\pi_0,\\pi_1,\\pi_2,\\pi_3]\\) is the unique stationary distribution, then \\(\\pi_0+2\\pi_1+3\\pi_2+4\\pi_3\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(\\left\\{-1,-\\frac{1}{2},1,\\frac{5}{2},3\\right\\}\\) be a realization of a random sample of size \\(5\\) from a population having \\(N\\left(\\frac{1}{2},\\sigma^2\\right)\\) distribution, where \\(\\sigma>0\\) is an unknown parameter. Let \\(T\\) be an unbiased estimator of \\(\\sigma^2\\) whose variance attains the Cramer-Rao lower bound. Then based on the above data, the realized value of \\(T\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(X\\) be a random sample of size \\(1\\) from a population with cumulative distribution function<br>\\[F(x)=\\begin{cases}0&\\text{if }x\\lt 0\\\\1-(1-x)^{\\theta}&\\text{if }0\\le x\\lt 1\\\\1&\\text{if }x\\ge1,\\end{cases}\\]<br>where \\(\\theta>0\\) is an unknown parameter. To test \\(H_0:\\theta=1\\) against \\(H_1:\\theta=2\\), consider using the critical region \\(\\{x\\in\\mathbb{R}:x\\lt 0.5\\}\\). If \\(\\alpha\\) and \\(\\beta\\) denote the level and power of the test, respectively, then \\(\\alpha+\\beta\\) (rounded off to two decimal places) equals _______________"
+    },
+    {
+      "text": "Let \\(\\{0.13,0.12,0.78,0.51\\}\\) be a realization of a random sample of size \\(4\\) from a population with cumulative distribution function \\(F(\\cdot)\\). Consider testing<br>\\[H_0:F=F_0\\qquad\\text{against}\\qquad H_1:F\\ne F_0,\\]<br>where<br>\\[F_0(x)=\\begin{cases}0&\\text{if }x\\lt 0\\\\x&\\text{if }0\\le x\\lt 1\\\\1&\\text{if }x\\ge1.\\end{cases}\\]<br>Let \\(D\\) denote the Kolmogorov-Smirnov test statistic. If \\(P(D>0.669)=0.01\\) under \\(H_0\\) and<br>\\[\\psi=\\begin{cases}1&\\text{if }H_0\\text{ is accepted at level }0.01\\\\0&\\text{otherwise},\\end{cases}\\]<br>then based on the given data, the observed value of \\(D+\\psi\\) (rounded off to two decimal places) equals _______________"
+    }
+  ],
+  "answers": [
+    "C",
+    "C",
+    "A",
+    "D",
+    "B",
+    "D",
+    "A",
+    "D",
+    "A",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "C",
+    "C",
+    [
+      0.32,
+      0.38
+    ],
+    [
+      6.1,
+      6.4
+    ],
+    [
+      0.28,
+      0.32
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      0.36,
+      0.39
+    ],
+    [
+      0.35,
+      0.4
+    ],
+    "C",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "D",
+    "A,C,D",
+    "A,B,C",
+    "B,D",
+    "B,D",
+    "C,D",
+    "B,D",
+    "A,C",
+    "A,B,D",
+    "A,B,C",
+    "A,B",
+    [
+      14,
+      14
+    ],
+    [
+      0.49,
+      0.51
+    ],
+    [
+      0.12,
+      0.16
+    ],
+    [
+      2.7,
+      2.9
+    ],
+    [
+      2.6,
+      2.9
+    ],
+    [
+      1.2,
+      1.3
+    ],
+    [
+      1.35,
+      1.4
+    ]
+  ]
+}

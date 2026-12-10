@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "text": "The following table shows the details about money invested (principal) in a bank at a certain rate of interest for a given period of time by six different male persons A-F, alongwith with the amount received (in ₹). Some values are missing in the table (indicated as '_') that you are expected to calculate if required. Based on the data in the table, answer the questions that follow.<br><br>Person-wise Details of Money Invested<br>\\[\\begin{array}{|c|c|c|r|r|}\\hline \\text{Person} & \\text{Rate of Interest} & \\text{Time} & \\text{Principal} & \\text{Amount Received} \\\\ & (\\%) & \\text{(in years)} & \\text{(in ₹)} & \\text{(in ₹)} \\\\ \\hline A & 6\\% & \\text{-} & 18000 & \\text{-} \\\\ \\hline B & 6\\% & \\text{-} & 30000 & \\text{-} \\\\ \\hline C & \\text{-} & 5 & \\text{-} & 29000 \\\\ \\hline D & \\text{-} & 3 & 45000 & \\text{-} \\\\ \\hline E & 8\\% & \\text{-} & 20000 & \\text{-} \\\\ \\hline F & \\text{-} & 2 & 60000 & \\text{-} \\\\ \\hline\\end{array}\\]<br>Note: Calculate simple Interest unless specified.<br><br>If the rate of interest received by A and C is in the ratio of 2:3, then the money invested by C will get doubled in ____________ years.",
+      "options": [
+        "\\(12\\dfrac{1}{7}\\)",
+        "\\(15\\dfrac{1}{2}\\)",
+        "\\(13\\dfrac{1}{3}\\)",
+        "\\(11\\dfrac{1}{9}\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the details about money invested (principal) in a bank at a certain rate of interest for a given period of time by six different male persons A-F, alongwith with the amount received (in ₹). Some values are missing in the table (indicated as '_') that you are expected to calculate if required. Based on the data in the table, answer the questions that follow.<br><br>Person-wise Details of Money Invested<br>\\[\\begin{array}{|c|c|c|r|r|}\\hline \\text{Person} & \\text{Rate of Interest} & \\text{Time} & \\text{Principal} & \\text{Amount Received} \\\\ & (\\%) & \\text{(in years)} & \\text{(in ₹)} & \\text{(in ₹)} \\\\ \\hline A & 6\\% & \\text{-} & 18000 & \\text{-} \\\\ \\hline B & 6\\% & \\text{-} & 30000 & \\text{-} \\\\ \\hline C & \\text{-} & 5 & \\text{-} & 29000 \\\\ \\hline D & \\text{-} & 3 & 45000 & \\text{-} \\\\ \\hline E & 8\\% & \\text{-} & 20000 & \\text{-} \\\\ \\hline F & \\text{-} & 2 & 60000 & \\text{-} \\\\ \\hline\\end{array}\\]<br>Note: Calculate simple Interest unless specified.<br><br>If the difference between the interest received by E and B is ₹ 4200 and E invested his money for double the time period for which B invested his money, then the amount received by E is",
+      "options": [
+        "₹ 30,000",
+        "₹ 28,600",
+        "₹ 29,600",
+        "₹ 35,400"
+      ]
+    },
+    {
+      "text": "The following table shows the details about money invested (principal) in a bank at a certain rate of interest for a given period of time by six different male persons A-F, alongwith with the amount received (in ₹). Some values are missing in the table (indicated as '_') that you are expected to calculate if required. Based on the data in the table, answer the questions that follow.<br><br>Person-wise Details of Money Invested<br>\\[\\begin{array}{|c|c|c|r|r|}\\hline \\text{Person} & \\text{Rate of Interest} & \\text{Time} & \\text{Principal} & \\text{Amount Received} \\\\ & (\\%) & \\text{(in years)} & \\text{(in ₹)} & \\text{(in ₹)} \\\\ \\hline A & 6\\% & \\text{-} & 18000 & \\text{-} \\\\ \\hline B & 6\\% & \\text{-} & 30000 & \\text{-} \\\\ \\hline C & \\text{-} & 5 & \\text{-} & 29000 \\\\ \\hline D & \\text{-} & 3 & 45000 & \\text{-} \\\\ \\hline E & 8\\% & \\text{-} & 20000 & \\text{-} \\\\ \\hline F & \\text{-} & 2 & 60000 & \\text{-} \\\\ \\hline\\end{array}\\]<br>Note: Calculate simple Interest unless specified.<br><br>If the amount received by C is twice the money invested by him, then the amount he will receive after 2 years if he invests the same sum of money in compound interest for 2 years compounded half yearly, is",
+      "options": [
+        "₹ 21,229.45",
+        "₹ 21,929.45",
+        "₹ 21,292.45",
+        "₹ 21,992.45"
+      ]
+    },
+    {
+      "text": "The following table shows the details about money invested (principal) in a bank at a certain rate of interest for a given period of time by six different male persons A-F, alongwith with the amount received (in ₹). Some values are missing in the table (indicated as '_') that you are expected to calculate if required. Based on the data in the table, answer the questions that follow.<br><br>Person-wise Details of Money Invested<br>\\[\\begin{array}{|c|c|c|r|r|}\\hline \\text{Person} & \\text{Rate of Interest} & \\text{Time} & \\text{Principal} & \\text{Amount Received} \\\\ & (\\%) & \\text{(in years)} & \\text{(in ₹)} & \\text{(in ₹)} \\\\ \\hline A & 6\\% & \\text{-} & 18000 & \\text{-} \\\\ \\hline B & 6\\% & \\text{-} & 30000 & \\text{-} \\\\ \\hline C & \\text{-} & 5 & \\text{-} & 29000 \\\\ \\hline D & \\text{-} & 3 & 45000 & \\text{-} \\\\ \\hline E & 8\\% & \\text{-} & 20000 & \\text{-} \\\\ \\hline F & \\text{-} & 2 & 60000 & \\text{-} \\\\ \\hline\\end{array}\\]<br>Note: Calculate simple Interest unless specified.<br><br>If the interest received by F is 20% of the sum invested by him then how much more money as interest he would have earned if he had invested the money in compound interest?",
+      "options": [
+        "₹ 700",
+        "₹ 600",
+        "₹ 300",
+        "₹ 400"
+      ]
+    },
+    {
+      "text": "The following table shows the details about money invested (principal) in a bank at a certain rate of interest for a given period of time by six different male persons A-F, alongwith with the amount received (in ₹). Some values are missing in the table (indicated as '_') that you are expected to calculate if required. Based on the data in the table, answer the questions that follow.<br><br>Person-wise Details of Money Invested<br>\\[\\begin{array}{|c|c|c|r|r|}\\hline \\text{Person} & \\text{Rate of Interest} & \\text{Time} & \\text{Principal} & \\text{Amount Received} \\\\ & (\\%) & \\text{(in years)} & \\text{(in ₹)} & \\text{(in ₹)} \\\\ \\hline A & 6\\% & \\text{-} & 18000 & \\text{-} \\\\ \\hline B & 6\\% & \\text{-} & 30000 & \\text{-} \\\\ \\hline C & \\text{-} & 5 & \\text{-} & 29000 \\\\ \\hline D & \\text{-} & 3 & 45000 & \\text{-} \\\\ \\hline E & 8\\% & \\text{-} & 20000 & \\text{-} \\\\ \\hline F & \\text{-} & 2 & 60000 & \\text{-} \\\\ \\hline\\end{array}\\]<br>Note: Calculate simple Interest unless specified.<br><br>If the interest received by F is ₹ 7,575 more than the interest received by D and the rate of interest received by F is 2% more than the rate of interest recieved by A, then the interest rate received by D is",
+      "options": [
+        "8%",
+        "1.3%",
+        "1.4%",
+        "1.5%"
+      ]
+    },
+    {
+      "text": "Which element of cooperative learning talks about 'sink and swim' together?",
+      "options": [
+        "Individual accountability",
+        "Promotive Interaction",
+        "Positive interdependence",
+        "Group processing"
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): Canva is an online tool used to prepare creative content in the form of poster, infographics, presentations etc.<br><br>Statement (II): Edpuzzle is an online tool used for creating interactive videos.<br><br>In light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are correct.",
+        "Both Statement (I) and Statement (II) are incorrect.",
+        "Statement (I) is correct but Statement (II) is incorrect.",
+        "Statement (I) is incorrect but Statement (II) is correct."
+      ]
+    },
+    {
+      "text": "Which of the following are the charactertistics of mental development of Adolescents?<br><br>(A). Increased ability to generalise the facts<br>(B). Development of memory and imagination<br>(C). Decreased ability to deal with abstraction<br>(D). Decreased ability to understand<br>(E). Increased ability to solve problems<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(C), (D) and (E) only.",
+        "(A), (B) and (E) only.",
+        "(A), (C) and (D).",
+        "(C) and (D) only."
+      ]
+    },
+    {
+      "text": "In which approach the teacher presents a puzzling situation and students solve the problem by gathering data and testing their conclusions?",
+      "options": [
+        "Discovery learning",
+        "Latent learning",
+        "Situated learning",
+        "Inquiry learning"
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): The long-term memory for information tied to a particular time and place, especially memory of the events in a person's life is called as Implicit Memory.<br><br>Statement (II): The knowledge that we are not concious of recalling but that influences our behaviour or thought without our awareness is called as Episodic Memory.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): In Cross- Sectional research, a researcher studies the same population over time.<br><br>Statement (II): In retrospective study, a researcher relies on people's memories and recollections of the past.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "In naturalistic observation, the practice of dichotomous recording whether a behaviour occurs or not, constitutes",
+      "options": [
+        "Cluster sampling",
+        "Time-interval sampling",
+        "One/zero sampling",
+        "Continuous real-time sampling"
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): According to UGC Regulations 2018 on plagiarism, the authorities of a higher education institute cannot take suo moto notice of an act of plagiarism.<br><br>Statement (II): Plagiarism means the practice of taking someone else's work or idea and passing them as one's own.<br><br>In light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are correct.",
+        "Both Statement (I) and Statement (II) are incorrect.",
+        "Statement (I) is correct but Statement (II) is incorrect.",
+        "Statement (I) is incorrect but Statement (II) is correct."
+      ]
+    },
+    {
+      "text": "For a perfect normal distribution, the median would be equal to which of the following measures?<br><br>(A). Second quartile<br>(B). Mean<br>(C). \\(50^{\\text{th}}\\) percentile<br>(D). Mode<br>(E). \\(5^{\\text{th}}\\) decile<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(A), (B) and (D) only.",
+        "(A), (B), (C) and (D).",
+        "(A), (B), (C) (D) and (E)."
+      ]
+    },
+    {
+      "text": "For which of the following p-value of a test statistic, a null hypothesis is likely to be rejected?<br><br>(A). 0.38 of 2%<br>(B). 38%<br>(C). 2%<br>(D). 0.46<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A) and (B) only.",
+        "(A) and (C) only.",
+        "(B) and (C) only.",
+        "(B) and (D) only."
+      ]
+    },
+    {
+      "text": "From the communication viewpoint, the Indian rhetoric, in its Hindu and Buddhist forms, has a/an",
+      "options": [
+        "Materialist basis",
+        "Ethical basis",
+        "Euro-centric basis",
+        "Non-religious basis"
+      ]
+    },
+    {
+      "text": "The paradoxical relationship between body and mind in a communication environment results in",
+      "options": [
+        "Mindfulness",
+        "Self-importance",
+        "Obedience",
+        "Humour"
+      ]
+    },
+    {
+      "text": "Which of the following are essential components of dialogic communication, according to Richard Johannesen?<br><br>(A). A facade of pleasant greeting<br>(B). possessive warmth for others<br>(C). Empathic understading<br>(D). Spirit of mutual equality<br>(E). Positive regard for others<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B) (C) and (D) only.",
+        "(C) (D) and (E).",
+        "(A), (D) and (E) only."
+      ]
+    },
+    {
+      "text": "The non-verbal communication is studied across which of the follwing disciplines?<br><br>(A). Physics<br>(B). Chemistry<br>(C). Linguistics<br>(D). Social psychology<br>(E). Anthropology<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B) (C) and (D) only.",
+        "(C), (D), and (E).",
+        "(A), (B) and (E) only."
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): Every communication contains elements of both content and relationships.<br><br>Statement (II): Eye behaviour provides metacommunicative cues.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Find the correct sequence of five (5) missing letters which will complete the following letter series:<br><br>daa_bc_cda_a_c_c",
+      "options": [
+        "a, b, a, c, b",
+        "a, c, b, a, c",
+        "a, c, a, b, c",
+        "a, c, a, c, b"
+      ]
+    },
+    {
+      "text": "If in a scheme, the word 'FATHER' is coded as '104', how the word 'MOTHER' will be coded in the same scheme?",
+      "options": [
+        "104",
+        "83",
+        "87",
+        "102"
+      ]
+    },
+    {
+      "text": "A circle has the diameter same as the length of the side of an equilatral triangle. What is the ratio of their respective areas?",
+      "options": [
+        "\\(11:7\\sqrt{3}\\)",
+        "\\(22:7\\sqrt{3}\\)",
+        "\\(11:\\dfrac{14}{\\sqrt{3}}\\)",
+        "\\(11:\\dfrac{7}{\\sqrt{3}}\\)"
+      ]
+    },
+    {
+      "text": "An article is sold at a gain of 10%. Had it been sold for Rs. 26 more, the profit would have been 15%. The cost price of the article is",
+      "options": [
+        "Rs.480/-",
+        "Rs.500/-",
+        "Rs.510/-",
+        "Rs.520/-"
+      ]
+    },
+    {
+      "text": "The difference between the compound interest and simple interest on ₹10,000/- for 3 years at 10% per annum is",
+      "options": [
+        "310",
+        "300",
+        "200",
+        "430"
+      ]
+    },
+    {
+      "text": "Arrange the following group of terms in order of increasing extension.<br><br>(A). Mammal<br>(B). Wildcat<br>(C). Feline<br>(D). Animal<br>(E). Vertebrate<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(B), (C), (A), (E), (D).",
+        "(D), (E), (A), (C), (B).",
+        "(D), (A), (E), (B), (C).",
+        "(C), (B), (E), (A), (D)."
+      ]
+    },
+    {
+      "text": "\"If you like ketchup and you also like icecream, then you would sure like ketchup icecream.\" Which fallacy is committed in this argument?",
+      "options": [
+        "Ad Hominem",
+        "Hasty Generalisation",
+        "Slippery Slope",
+        "Fallacy of composition"
+      ]
+    },
+    {
+      "text": "Which formal fallacy is committed in the following argument: \"No politicians are idiots. Some voters are not idiots. Therefore, some voters are not politicians.\"?",
+      "options": [
+        "Exclusive Premises",
+        "Existential fallacy",
+        "Affirming the consequent",
+        "Denying the antecedent"
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): Inductive arguments can only be stronger or weaker<br><br>Statement (II): Deductive arguments are either invalid or valid.<br><br>In light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are correct.",
+        "Both Statement (I) and Statement (II) are incorrect.",
+        "Statement (I) is correct but Statement (II) is incorrect.",
+        "Statement (I) is incorrect but Statement (II) is correct."
+      ]
+    },
+    {
+      "text": "In which of the following arguments the reason is counterbalanced by another reason as per classical Indian school of logic (Nyāy)?<br><br>(A). All things are non-eternal, because they are knowable.<br>(B). Fire is cold because it is a substance.<br>(C). Sound is eternal because it is produced.<br>(D). Sound is a quality, because it is visible.<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(B) and (C) only.",
+        "(A) and (D) only.",
+        "(C) and (D).",
+        "(B) and (D) only."
+      ]
+    },
+    {
+      "text": "Given below are two statements.<br><br>Statement (I): MyGov. is a platform through which Government of India aims to encourage citizen participation towards good governance by seeking their ideas and suggestions.<br><br>Statement (II): MyGov platform is developed by three of the former Flipkart executives to provide a cashless and seamless payment experience.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): Dropbox is an example of e-mail service on the Internet.<br><br>Statement (II): Google Docs is an online word processor.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Given below are two statements.<br><br>Statement (I): Dynamic RAM (DRAM) is the most common type of RAM used in computers, but where absolute speed is essential, Static RAM (SRAM) is the preferred technology.<br><br>Statement (II): The Processor's Memory Cache is the high speed portion of the memory and SRAM is the effective technology for the same.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Which of the following statements A-D about Internet Cookies is/are true?<br><br>(A). They are form of spyware.<br>(B). They are used only in advertising.<br>(C). They are used to track browser use.<br>(D). They act in the same way as a virus.<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A) only.",
+        "(A) and (B) only.",
+        "(C) only.",
+        "(C) and (D) only."
+      ]
+    },
+    {
+      "text": "Which of the following statements are correct with reference to Organic Light-Emitting Diodes (OLEDs)?<br><br>(A). Because of plastic organic layers, OLEDs are much thicker and heavier than conventional LCD/LED formats.<br>(B). OLEDs give a brighter light than LEDs leading to more vivid colours.<br>(C). OLEDs produce a much larger field of view than LCD/LED formats.<br>(D). OLEDs require some form of back-lighting so that the screen can be lit up.<br>(E). OLEDs consume more power than LCD/LED formats and thus produce more heat.<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B), (C) and (E) only.",
+        "(C), (D) and (E) only.",
+        "(B) and (C) only."
+      ]
+    },
+    {
+      "text": "Concept of salt gradient is utilized to store the heat energy in which of the following solar energy collecting systems?",
+      "options": [
+        "Solar thermal collectors",
+        "Solar cells",
+        "Solar ponds",
+        "Solar kilns"
+      ]
+    },
+    {
+      "text": "Full form of PAN, a type of air pollutant, is",
+      "options": [
+        "Polycyclic Aromatic Nitrate",
+        "Polycyclic Acetyl Nitrate",
+        "Peroxy Aromatic Nitrate",
+        "Peroxy Acetyl Nitrate"
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): Two categories of Ozone Depleting Substances (ODS) were class I and class II<br><br>Statement (II): Production of class II ODS ceased in 2000.<br><br>In light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are correct.",
+        "Both Statement (I) and Statement (II) are incorrect.",
+        "Statement (I) is correct but Statement (II) is incorrect.",
+        "Statement (I) is incorrect but Statement (II) is correct."
+      ]
+    },
+    {
+      "text": "Given below are two statements, one is labelled as Assertion (A) and other one labelled as Reason (R).<br><br>Assertion (A) : Formaldehyde, widely used in plastics, wood products, insulating materials, glue and fabrics, is a serious allergen.<br><br>Reason (R): Allergens are substances that activate the immune system.<br><br>In light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).",
+        "(A) is correct but (R) is not correct.",
+        "(A) is not correct but (R) is correct."
+      ]
+    },
+    {
+      "text": "During which one of the following the Convention on Biodiversity was opened for signature?",
+      "options": [
+        "Rio Summit",
+        "Stockholm conference",
+        "Ramsar convention",
+        "Montreal Protocol"
+      ]
+    },
+    {
+      "text": "The Hindu college of Calcutta was later renamed as",
+      "options": [
+        "Surendranath college",
+        "Ram Mohan Roy college",
+        "University/College",
+        "Presidency college"
+      ]
+    },
+    {
+      "text": "Dr. B. R. Ambedkar was associated with<br><br>(A). Elphinstone college, Mumbai<br>(B). Khalsa college, Mumbai<br>(C). Milind college, Aurangabad<br>(D). Siddharth college, Mumbai<br>(E). Fergusson college, Pune<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B), (C) and (D) only.",
+        "(C) (D) and (E) only.",
+        "(A), (D) and (E) only."
+      ]
+    },
+    {
+      "text": "Given below are two statements:<br><br>Statement (I): The National Policy on Education (1986) intended to encourage inter-disciplinary research in social science.<br><br>Statement (II): According to the National Policy on Education (1986) the idea of rural universities was untenable.<br><br>In light of the above statements,choose the most appropriate answer from the options given below.",
+      "options": [
+        "Both Statement (I) and Statement (II) are true.",
+        "Both Statement (I) and Statement (II) are false.",
+        "Statement (I) is true but Statement (II) is false.",
+        "Statement (I) is false but Statement (II) is true."
+      ]
+    },
+    {
+      "text": "Which of the following fundamental principles of education are highlighted under New National Education Policy (2020)?<br><br>(A). Higher education as a fundamental right.<br>(B). Multi-disciplinarity and holistic education.<br>(C). Outstanding research as part of higher education.<br>(D). Promotion of multilingualism in teaching and learning.<br>(E). Setting up of another knowledge commission.<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B), (C) and (D) only.",
+        "(C), (D) and (E) only.",
+        "(A), (D) and (E) only."
+      ]
+    },
+    {
+      "text": "Environmental education is needed for:<br><br>(A). Conservation of natual resources.<br>(B). Knowledge of causes of pollution.<br>(C). Knowledge of measures to prevent pollution.<br>(D). Extensive extraction of natural resources.<br>(E). Economising on scientific invention.<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (C) only.",
+        "(B), (C) and (D) only.",
+        "(C), (D) and (E).",
+        "(A), (D) and (E) only."
+      ]
+    },
+    {
+      "text": "Read the following passage carefully and answer the questions given below:<br><br>Saving energy means saving money. Homeowners and renters know this basic fact, but they often don't know what kinds of adjustments they can make in their homes and apartments that will result in savings.<br><br>For those willing to spend some time and money to reap long-term energy savings, an energy audit is the way to go. An energy auditor will come into your home and assess its energy efficiency. The auditor will pinpoint areas of your home that use the most energy and offer solutions to lower your energy use and costs. Trained energy auditors know what to look for and can locate a variety of flaws that may be resulting in energy inefficiency, including inadequate insulation, construction flaws, and uneven heat distribution.<br><br>There are quicker and less costly measures that can be taken as well. One way to save money is to replace incandescent lights with fluorescents. This can result in a savings of more than 50% on your monthly lighting costs. When it's time to replace old appliances, it's wise to spend a bit more for an energy-efficient model, and be sure that you are taking advantage of energy-saving settings already on your current refrigerator, dishwasher, washing machine, or dryer.<br><br>Windows provide another opportunity to cut your energy costs. Caulk old windows that might be leaky to prevent drafts, and choose double-paned windows if you're building an addition or replacing old windows.<br><br>Most areas of your home or apartment offer opportunities to save energy and money. The results are significant and are well worth the effort.<br><br>The passage indicates that old appliances",
+      "options": [
+        "Consume more energy.",
+        "Consume less energy.",
+        "Work well.",
+        "Have long life."
+      ]
+    },
+    {
+      "text": "Read the following passage carefully and answer the questions given below:<br><br>Saving energy means saving money. Homeowners and renters know this basic fact, but they often don't know what kinds of adjustments they can make in their homes and apartments that will result in savings.<br><br>For those willing to spend some time and money to reap long-term energy savings, an energy audit is the way to go. An energy auditor will come into your home and assess its energy efficiency. The auditor will pinpoint areas of your home that use the most energy and offer solutions to lower your energy use and costs. Trained energy auditors know what to look for and can locate a variety of flaws that may be resulting in energy inefficiency, including inadequate insulation, construction flaws, and uneven heat distribution.<br><br>There are quicker and less costly measures that can be taken as well. One way to save money is to replace incandescent lights with fluorescents. This can result in a savings of more than 50% on your monthly lighting costs. When it's time to replace old appliances, it's wise to spend a bit more for an energy-efficient model, and be sure that you are taking advantage of energy-saving settings already on your current refrigerator, dishwasher, washing machine, or dryer.<br><br>Windows provide another opportunity to cut your energy costs. Caulk old windows that might be leaky to prevent drafts, and choose double-paned windows if you're building an addition or replacing old windows.<br><br>Most areas of your home or apartment offer opportunities to save energy and money. The results are significant and are well worth the effort.<br><br>With reference to the fourth paragraph of the passage, the meaning of the word 'Caulk' is",
+      "options": [
+        "to shut",
+        "to make more attractive",
+        "to fill the holes",
+        "to find the cause of a problem"
+      ]
+    },
+    {
+      "text": "Read the following passage carefully and answer the questions given below:<br><br>Saving energy means saving money. Homeowners and renters know this basic fact, but they often don't know what kinds of adjustments they can make in their homes and apartments that will result in savings.<br><br>For those willing to spend some time and money to reap long-term energy savings, an energy audit is the way to go. An energy auditor will come into your home and assess its energy efficiency. The auditor will pinpoint areas of your home that use the most energy and offer solutions to lower your energy use and costs. Trained energy auditors know what to look for and can locate a variety of flaws that may be resulting in energy inefficiency, including inadequate insulation, construction flaws, and uneven heat distribution.<br><br>There are quicker and less costly measures that can be taken as well. One way to save money is to replace incandescent lights with fluorescents. This can result in a savings of more than 50% on your monthly lighting costs. When it's time to replace old appliances, it's wise to spend a bit more for an energy-efficient model, and be sure that you are taking advantage of energy-saving settings already on your current refrigerator, dishwasher, washing machine, or dryer.<br><br>Windows provide another opportunity to cut your energy costs. Caulk old windows that might be leaky to prevent drafts, and choose double-paned windows if you're building an addition or replacing old windows.<br><br>Most areas of your home or apartment offer opportunities to save energy and money. The results are significant and are well worth the effort.<br><br>According to the passage, double-paned windows",
+      "options": [
+        "should never be used as replacement windows or in new additions to homes.",
+        "can't be repaired",
+        "will lower your heating costs by 50%",
+        "are energy efficient"
+      ]
+    },
+    {
+      "text": "Read the following passage carefully and answer the questions given below:<br><br>Saving energy means saving money. Homeowners and renters know this basic fact, but they often don't know what kinds of adjustments they can make in their homes and apartments that will result in savings.<br><br>For those willing to spend some time and money to reap long-term energy savings, an energy audit is the way to go. An energy auditor will come into your home and assess its energy efficiency. The auditor will pinpoint areas of your home that use the most energy and offer solutions to lower your energy use and costs. Trained energy auditors know what to look for and can locate a variety of flaws that may be resulting in energy inefficiency, including inadequate insulation, construction flaws, and uneven heat distribution.<br><br>There are quicker and less costly measures that can be taken as well. One way to save money is to replace incandescent lights with fluorescents. This can result in a savings of more than 50% on your monthly lighting costs. When it's time to replace old appliances, it's wise to spend a bit more for an energy-efficient model, and be sure that you are taking advantage of energy-saving settings already on your current refrigerator, dishwasher, washing machine, or dryer.<br><br>Windows provide another opportunity to cut your energy costs. Caulk old windows that might be leaky to prevent drafts, and choose double-paned windows if you're building an addition or replacing old windows.<br><br>Most areas of your home or apartment offer opportunities to save energy and money. The results are significant and are well worth the effort.<br><br>According to the passage, which of the following would an energy auditor do?<br><br>(A). Locate a variety of flaws that may result in energy inefficiency and fix them.<br>(B). Check for construction flaws<br>(C). Look for problems with heat distribution<br>(D). Offer solutions to lower your energy costs<br><br>Choose the correct answer from the options given below:",
+      "options": [
+        "A only.",
+        "B and C only.",
+        "C and D only.",
+        "B, C and D only."
+      ]
+    },
+    {
+      "text": "Read the following passage carefully and answer the questions given below:<br><br>Saving energy means saving money. Homeowners and renters know this basic fact, but they often don't know what kinds of adjustments they can make in their homes and apartments that will result in savings.<br><br>For those willing to spend some time and money to reap long-term energy savings, an energy audit is the way to go. An energy auditor will come into your home and assess its energy efficiency. The auditor will pinpoint areas of your home that use the most energy and offer solutions to lower your energy use and costs. Trained energy auditors know what to look for and can locate a variety of flaws that may be resulting in energy inefficiency, including inadequate insulation, construction flaws, and uneven heat distribution.<br><br>There are quicker and less costly measures that can be taken as well. One way to save money is to replace incandescent lights with fluorescents. This can result in a savings of more than 50% on your monthly lighting costs. When it's time to replace old appliances, it's wise to spend a bit more for an energy-efficient model, and be sure that you are taking advantage of energy-saving settings already on your current refrigerator, dishwasher, washing machine, or dryer.<br><br>Windows provide another opportunity to cut your energy costs. Caulk old windows that might be leaky to prevent drafts, and choose double-paned windows if you're building an addition or replacing old windows.<br><br>Most areas of your home or apartment offer opportunities to save energy and money. The results are significant and are well worth the effort.<br><br>Which of the following ideas is not included in the passage?",
+      "options": [
+        "You can reduce your monthly lighting costs by more than 50% by using fluorescent bulbs instead of incandescent.",
+        "Double-paned windows can cut energy costs.",
+        "Energy audit for every home and apartment should be mandatory in India.",
+        "Some appliances have energy-saving settings."
+      ]
+    },
+    {
+      "text": "A population contains 20% target records. A classifier returns a positive label with probability \\(\\dfrac{3}{4}\\) for a target record and \\(\\dfrac{1}{8}\\) for a non-target record. Independently of the record and classifier outcome, a recording device reverses the label with probability \\(\\dfrac{1}{10}\\). Given that the recorded label is positive, what is the probability that the record is a target record?",
+      "options": [
+        "\\(\\dfrac{3}{5}\\)",
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{7}{15}\\)",
+        "\\(\\dfrac{7}{10}\\)"
+      ]
+    },
+    {
+      "text": "One binary record is selected uniformly from \\(\\{(0,0,0),(0,1,1),(1,0,1),(1,1,0)\\}\\). Let \\(A,B,C\\) be the events that the first, second and third coordinates, respectively, equal 1. Which description is correct?",
+      "options": [
+        "Every pair among A, B and C is independent, but the three events are not mutually independent.",
+        "A, B and C are mutually independent.",
+        "Exactly one of the three pairs of events is independent.",
+        "No pair of these events is independent."
+      ]
+    },
+    {
+      "text": "Let \\(X\\sim\\operatorname{Poisson}(2)\\) and let \\(Y\\) be independent of \\(X\\), with gamma density \\(\\dfrac{4^{3}y^{2}e^{-4y}}{\\Gamma(3)}\\) for \\(y>0\\). Which expression is the moment generating function of \\(X+Y\\) in a neighbourhood of zero?",
+      "options": [
+        "\\(\\exp\\{2(e^{t}-1)\\}(1-4t)^{-3}\\)",
+        "\\(e^{2t}\\left(\\dfrac{4}{4-t}\\right)^{3}\\)",
+        "\\(\\exp\\{2(e^{t}-1)\\}\\dfrac{4}{4-t}\\)",
+        "\\(\\exp\\{2(e^{t}-1)\\}\\left(\\dfrac{4}{4-t}\\right)^{3}\\)"
+      ]
+    },
+    {
+      "text": "The joint density of \\((X,Y)\\) is \\(f(x,y)=6x\\) on \\(0\\lt x\\lt y\\lt 1\\), and zero elsewhere. What is \\(\\operatorname{Var}(X\\mid Y=\\dfrac{3}{4})\\)?",
+      "options": [
+        "\\(\\dfrac{1}{24}\\)",
+        "\\(\\dfrac{1}{16}\\)",
+        "\\(\\dfrac{3}{64}\\)",
+        "\\(\\dfrac{1}{32}\\)"
+      ]
+    },
+    {
+      "text": "Two independent waiting times \\(T_{A}\\) and \\(T_{B}\\) are exponential with rates 2 and 3 per hour, respectively. What is \\(P(T_{A}\\lt T_{B},\\ \\min(T_{A},T_{B})>\\dfrac{1}{5})\\), with times measured in hours?",
+      "options": [
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(e^{-1}\\)",
+        "\\((\\dfrac{3}{5})e^{-1}\\)",
+        "\\((\\dfrac{2}{5})e^{-1}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent with densities \\(xe^{-x}\\), \\(x>0\\), and \\(e^{-y}\\), \\(y>0\\), respectively. Define \\(R=\\dfrac{X}{Y}\\) and \\(S=X+Y\\). For \\(r,s>0\\), which ordered pair gives \\(\\left|\\dfrac{\\partial(x,y)}{\\partial(r,s)}\\right|\\) and the joint density \\(f_{R,S}(r,s)\\)? Each candidate density is taken as zero outside this support.",
+      "options": [
+        "\\(\\left(\\dfrac{s}{(1+r)^{2}},\\dfrac{rs^{2}e^{-s}}{(1+r)^{3}}\\right)\\)",
+        "\\(\\left(\\dfrac{s}{1+r},\\dfrac{rs^{2}e^{-s}}{(1+r)^{2}}\\right)\\)",
+        "\\(\\left(\\dfrac{1}{(1+r)^{2}},\\dfrac{rse^{-s}}{(1+r)^{3}}\\right)\\)",
+        "\\(\\left(\\dfrac{s}{(1+r)^{2}},\\dfrac{rs^{2}e^{-s}}{(1+r)^{4}}\\right)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{12}\\) be independent \\(N(\\mu,\\sigma^{2})\\) observations, where the normal parameters denote mean and variance and \\(\\sigma^{2}>0\\). Set \\[\\displaystyle S^{2}=\\sum_{i=1}^{12}\\dfrac{(X_{i}-\\bar{X})^{2}}{11}\\]. What is the exact distribution of \\(\\dfrac{11S^{2}}{\\sigma^{2}}\\)?",
+      "options": [
+        "\\(\\chi^{2}_{11}\\)",
+        "\\(\\chi^{2}_{12}\\)",
+        "\\(t_{11}\\)",
+        "\\(F_{11,12}\\)"
+      ]
+    },
+    {
+      "text": "A real random variable has characteristic function \\(\\varphi(t)=\\dfrac{1}{4}e^{2it}+\\dfrac{3}{4}e^{-\\frac{t^{2}}{2}}\\), \\(t\\in\\mathbb{R}\\). Which distribution has this characteristic function? In the options, normal parameters denote mean and variance.",
+      "options": [
+        "A normal distribution with mean \\(\\dfrac{1}{2}\\) and variance \\(\\dfrac{3}{2}\\).",
+        "The distribution of 2B + Z, where B is Bernoulli(\\(\\dfrac{1}{4}\\)), Z is N(0,1), and B and Z are independent.",
+        "A two-point distribution putting probabilities \\(\\dfrac{3}{4}\\) and \\(\\dfrac{1}{4}\\) at 0 and 2, respectively.",
+        "A mixture that selects the point mass at 2 with probability \\(\\dfrac{1}{4}\\) and the N(0,1) distribution with probability \\(\\dfrac{3}{4}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},\\ldots\\) be iid Bernoulli\\((\\dfrac{1}{3})\\), and let \\(Z\\), independent of this sequence, take values \\(-1\\) and 1 with equal probabilities. On this same probability space define \\(\\displaystyle M_{n}=n^{-1}\\sum_{i=1}^{n}X_{i}\\) and \\(Y_{n}=(-1)^{n}Z\\). Which statement is correct?",
+      "options": [
+        "M_n converges to \\(\\dfrac{1}{3}\\) in probability but not almost surely; Y_n converges in distribution to Z but not in probability to Z.",
+        "M_n converges to \\(\\dfrac{1}{3}\\) almost surely; Y_n converges in distribution to Z but not in probability to Z.",
+        "M_n converges to \\(\\dfrac{1}{3}\\) almost surely, and Y_n converges in probability to Z.",
+        "M_n converges to \\(\\dfrac{1}{3}\\) almost surely, but Y_n does not converge in distribution to Z."
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{400}\\) be iid exponential variables with rate 2, so each has mean \\(\\dfrac{1}{2}\\) and variance \\(\\dfrac{1}{4}\\). Using the central limit theorem and the supplied standard-normal quantile \\(z_{0.95}=1.645\\), approximate the 95th percentile of \\(\\bar{X}\\).",
+      "options": [
+        "0.502056",
+        "0.582250",
+        "0.541125",
+        "0.458875"
+      ]
+    },
+    {
+      "text": "Classify the real series \\[\\displaystyle \\sum_{n=2}^{\\infty}\\dfrac{(-1)^{n}}{\\sqrt{n}\\log n}\\], where \\(\\log\\) is the natural logarithm.",
+      "options": [
+        "It converges conditionally.",
+        "It converges absolutely.",
+        "Its partial sums tend to positive infinity.",
+        "Its partial sums oscillate without a limit."
+      ]
+    },
+    {
+      "text": "What is the radius of convergence, in the variable \\(x\\) about the centre \\(x=\\dfrac{1}{2}\\), of \\[\\displaystyle \\sum_{n=1}^{\\infty}\\dfrac{(2x-1)^{n}}{n3^{n}}\\]?",
+      "options": [
+        "\\(\\dfrac{3}{2}\\)",
+        "3",
+        "\\(\\dfrac{1}{2}\\)",
+        "2"
+      ]
+    },
+    {
+      "text": "Consider \\(f(x)=\\sqrt{x}\\) on \\([0,1]\\) and \\(g(x)=\\dfrac{1}{x}\\) on \\((0,1]\\). Which statement about uniform continuity on the indicated domains is correct?",
+      "options": [
+        "Both f and g are uniformly continuous.",
+        "Only g is uniformly continuous.",
+        "Neither f nor g is uniformly continuous.",
+        "Only f is uniformly continuous."
+      ]
+    },
+    {
+      "text": "Evaluate \\[\\displaystyle\\lim_{x\\to0}\\dfrac{e^{2x}-1-2x-2x^{2}}{x^{3}}\\].",
+      "options": [
+        "\\(\\dfrac{4}{3}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "text": "What is the minimum of \\(x^{2}+2y^{2}\\) over real \\(x,y\\) satisfying \\(x+y=3\\)?",
+      "options": [
+        "\\(\\dfrac{9}{2}\\)",
+        "6",
+        "9",
+        "12"
+      ]
+    },
+    {
+      "text": "The augmented matrix of a real linear system in \\(x_{1},x_{2},x_{3}\\) is already in reduced row echelon form: \\[\\left(\\begin{array}{ccc|c}1&0&2&3\\\\0&1&-1&4\\\\0&0&0&0\\end{array}\\right).\\] Which description gives its complete solution set?",
+      "options": [
+        "The unique solution is \\((3,4,0)\\).",
+        "\\(\\{(3+2t,4-t,t):t\\in\\mathbb{R}\\}\\)",
+        "\\(\\{(3-2t,4-t,t):t\\in\\mathbb{R}\\}\\)",
+        "\\(\\{(3-2t,4+t,t):t\\in\\mathbb{R}\\}\\)"
+      ]
+    },
+    {
+      "text": "In \\(\\mathbb{R}^{3}\\) with its usual inner product, let \\(u=(1,1,0)\\) and \\(v=(1,0,1)\\). In a Gram-Schmidt step, set \\(w=v-\\dfrac{v\\cdot u}{u\\cdot u}u\\) and \\(e=\\dfrac{w}{\\|w\\|}\\), without any additional sign change. What is e?",
+      "options": [
+        "\\(\\dfrac{(1,0,1)}{\\sqrt{2}}\\)",
+        "\\(\\dfrac{(1,-1,1)}{\\sqrt{3}}\\)",
+        "\\(\\dfrac{(-1,1,-2)}{\\sqrt{6}}\\)",
+        "\\(\\dfrac{(1,-1,2)}{\\sqrt{6}}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(A=\\begin{pmatrix}3&1\\\\2&2\\end{pmatrix}\\), and let I be the identity matrix of order 2. Which expression equals \\(A^{-1}\\)?",
+      "options": [
+        "\\(\\dfrac{(A-5I)}{4}\\)",
+        "\\(\\dfrac{(5I+A)}{4}\\)",
+        "\\(\\dfrac{(5I-A)}{4}\\)",
+        "\\(\\dfrac{(5A-I)}{4}\\)"
+      ]
+    },
+    {
+      "text": "For which exact set of real values of t is \\(A(t)=\\begin{pmatrix}1&t&0\\\\t&2&t\\\\0&t&1\\end{pmatrix}\\) positive semidefinite?",
+      "options": [
+        "\\([-\\sqrt{2},\\sqrt{2}]\\)",
+        "\\([-1,1]\\)",
+        "\\((-1,1)\\)",
+        "\\([0,1]\\)"
+      ]
+    },
+    {
+      "text": "The real quadratic form is \\(q(x,y,z)=x^{2}+4xy+3y^{2}+2xz+4yz+z^{2}\\). What is its inertia \\((n_{+},n_{-},n_{0})\\), where these numbers count positive, negative and zero eigenvalues of its symmetric matrix?",
+      "options": [
+        "\\((1,1,1)\\)",
+        "\\((2,0,1)\\)",
+        "\\((2,1,0)\\)",
+        "\\((1,2,0)\\)"
+      ]
+    },
+    {
+      "text": "A simple random sample without replacement of size 16 is drawn from 80 fixed population values. Define \\[\\displaystyle S_{y}^{2}=\\sum_{i=1}^{80}\\dfrac{(y_{i}-\\bar{Y})^{2}}{79}=25\\]. What is the design variance of the total estimator \\(\\widehat{Y}=80\\bar{y}\\)?",
+      "options": [
+        "10000",
+        "1600",
+        "400",
+        "8000"
+      ]
+    },
+    {
+      "text": "Two strata have sizes \\((N_{1},N_{2})=(1200,800)\\), finite-population standard deviations \\((S_{1},S_{2})=(4,9)\\), and per-unit costs \\((c_{1},c_{2})=(1,4)\\). Independent SRSWOR is used within strata. There is no overhead cost, and the full sampling budget is 320. Ignoring rounding, which allocation minimizes the variance of the usual stratified mean?",
+      "options": [
+        "\\((n_{1},n_{2})=(160,40)\\)",
+        "\\((n_{1},n_{2})=(64,64)\\)",
+        "\\((n_{1},n_{2})=(120,50)\\)",
+        "\\((n_{1},n_{2})=(80,60)\\)"
+      ]
+    },
+    {
+      "text": "The ordered population is \\((1,1,7,1,1,7,1,1,7,1,1,7)\\). A systematic sample of size 4 uses interval 3 and a start chosen uniformly from positions 1, 2 and 3. Compare its sample-mean variance with that under SRSWOR of size 4 from this same population. What is \\(\\dfrac{\\operatorname{Var}(\\bar{y}_{sys})}{\\operatorname{Var}(\\bar{y}_{SRS})}\\)?",
+      "options": [
+        "1",
+        "\\(\\dfrac{3}{2}\\)",
+        "\\(\\dfrac{11}{3}\\)",
+        "\\(\\dfrac{11}{2}\\)"
+      ]
+    },
+    {
+      "text": "A population of three units has values \\((y_{1},y_{2},y_{3})=(6,9,5)\\) and PPS with-replacement draw probabilities \\((p_{1},p_{2},p_{3})=(\\dfrac{1}{2},\\dfrac{1}{3},\\dfrac{1}{6})\\). Three independent draws select units 2, 1 and 2 in that order. What are the Hansen-Hurwitz estimate of the total and its usual unbiased estimated variance, retaining the repeated draw?",
+      "options": [
+        "\\((22,25)\\)",
+        "\\((19.5,56.25)\\)",
+        "\\((66,225)\\)",
+        "\\((22,75)\\)"
+      ]
+    },
+    {
+      "text": "Consider a fixed-size sampling design with positive first-order inclusion probabilities \\(\\pi_{i}\\) and positive pair inclusion probabilities \\(\\pi_{ij}\\). In the Sen-Yates-Grundy variance estimator for a Horvitz-Thompson total, every squared-difference coefficient is nonnegative exactly when which inequality holds for all distinct pairs?",
+      "options": [
+        "\\(\\pi_{ij}\\le\\min(\\pi_{i},\\pi_{j})\\)",
+        "\\(\\pi_{i}+\\pi_{j}\\le1\\)",
+        "\\(\\pi_{ij}\\ge\\pi_{i}\\pi_{j}\\)",
+        "\\(\\pi_{ij}\\le\\pi_{i}\\pi_{j}\\)"
+      ]
+    },
+    {
+      "text": "A completely randomized experiment has four treatments with five independent observations per treatment and normal errors of common variance. The treatment sum of squares is 90 and the residual sum of squares is 80. What is the observed ANOVA F-statistic for equality of treatment means?",
+      "options": [
+        "6",
+        "\\(\\dfrac{9}{8}\\)",
+        "18",
+        "\\(\\dfrac{3}{2}\\)"
+      ]
+    },
+    {
+      "text": "An additive randomized block design has three treatments A, B, C and four complete blocks, with one response missing for A in block 1. Excluding that response, the A total is 18, the block-1 total is 12 and the grand total is 90. Let c be the design column taking treatment values \\((1,-1,0)\\) in every block, and let d take block values \\((1,-1,0,0)\\) for every treatment. What is the triple consisting of the least-squares missing-value estimate, the Euclidean inner product of c and d on the full planned grid, and their inner product on the observed cells only?",
+      "options": [
+        "\\((2,0,0)\\)",
+        "\\((3,0,-1)\\)",
+        "\\((2,0,-1)\\)",
+        "\\((2,-1,0)\\)"
+      ]
+    },
+    {
+      "text": "In a balanced replicated \\(2^{3}\\) factorial experiment, the treatment-combination means in the order \\((1),a,b,ab,c,ac,bc,abc\\) are \\(8,15,10,13,12,21,18,27\\). A letter indicates that the corresponding factor is at its high level. What is the estimated main effect of A, defined as the average response at high A minus that at low A?",
+      "options": [
+        "14",
+        "28",
+        "7",
+        "\\(\\dfrac{7}{2}\\)"
+      ]
+    },
+    {
+      "text": "A binary balanced incomplete block design has \\(v=9\\) treatments, block size \\(k=3\\), and pair concurrence \\(\\lambda=1\\). What must its replication number r and number of blocks b be, in that order?",
+      "options": [
+        "\\((4,12)\\)",
+        "\\((3,9)\\)",
+        "\\((4,9)\\)",
+        "\\((6,18)\\)"
+      ]
+    },
+    {
+      "text": "A fixed-effects two-way ANOVA has 4 levels of factor A, 3 levels of factor B, and 2 independent observations in every cell. The full model includes interaction and has independent normal errors of common variance. What are the interaction and residual degrees of freedom, respectively?",
+      "options": [
+        "\\((12,6)\\)",
+        "\\((6,24)\\)",
+        "\\((6,12)\\)",
+        "\\((7,12)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},X_{3}\\) be iid \\(\\operatorname{Poisson}(\\lambda)\\), with \\(\\lambda>0\\), and write \\(T=X_{1}+X_{2}+X_{3}\\). Which is the uniformly minimum variance unbiased estimator of \\(e^{-2\\lambda}\\)?",
+      "options": [
+        "\\(e^{-\\frac{2T}{3}}\\)",
+        "\\((\\dfrac{1}{3})^{T}\\)",
+        "\\((\\dfrac{2}{3})^{T}\\)",
+        "\\(\\mathbf{1}\\{T=0\\}\\)"
+      ]
+    },
+    {
+      "text": "Five independent observations have density \\(f(x;\\theta)=\\theta x^{\\theta-1}\\) on \\(0\\lt x\\lt1\\), where \\(\\theta>0\\). The observed product of the five values is \\(e^{-2}\\). What is the maximum likelihood estimate of \\(\\theta\\)?",
+      "options": [
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{5}{2}\\)",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{n}\\), \\(n\\ge2\\), be iid uniform on \\([\\theta,3\\theta]\\), with \\(\\theta>0\\). Which statistic is minimal sufficient for \\(\\theta\\)? Here \\(X_{(1)}\\) and \\(X_{(n)}\\) denote the sample minimum and maximum.",
+      "options": [
+        "\\(X_{(n)}\\) alone",
+        "\\(X_{(1)}\\) alone",
+        "\\(\\displaystyle \\sum_{i} X_{i}\\) alone",
+        "\\((X_{(1)},X_{(n)})\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{8}\\) be iid Bernoulli\\((p)\\), \\(0\\lt p\\lt1\\), and let \\(\\displaystyle T=\\sum_{i}X_{i}\\). Rao-Blackwellize the unbiased estimator \\(X_{1}X_{2}\\) of \\(p^{2}\\) by conditioning on T. What is the resulting estimator?",
+      "options": [
+        "\\((\\dfrac{T}{8})^{2}\\)",
+        "\\(\\dfrac{T(T-1)}{64}\\)",
+        "\\(\\dfrac{T}{8}\\)",
+        "\\(\\dfrac{T(T-1)}{56}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{16}\\) be iid normal with unknown mean \\(\\mu\\) and known variance 4. Define the unbiased estimator \\(U=\\bar{X}^{2}-\\dfrac{1}{4}\\) of \\(g(\\mu)=\\mu^{2}\\). At \\(\\mu=1\\), what are the Cramer-Rao lower bound for unbiased estimation of \\(g(\\mu)\\) and the actual variance of U, respectively?",
+      "options": [
+        "\\((\\dfrac{1}{4},\\dfrac{9}{8})\\)",
+        "\\((1,1)\\)",
+        "\\((\\dfrac{1}{8},1)\\)",
+        "\\((1,\\dfrac{9}{8})\\)"
+      ]
+    },
+    {
+      "text": "For an iid normal sample of size \\(n\\ge2\\), the variance \\(\\sigma_{0}^{2}>0\\) is known and the mean \\(\\mu\\in\\mathbb{R}\\) is unknown. Let \\[\\displaystyle S^{2}=\\sum_{i}\\dfrac{(X_{i}-\\bar{X})^{2}}{(n-1)}\\]. Which argument correctly invokes Basu's theorem to establish independence of \\(\\bar{X}\\) and \\(S^{2}\\)?",
+      "options": [
+        "S squared is complete sufficient for the mean, while the sample mean is ancillary for the mean.",
+        "Zero covariance implies independence for sample means and variances from every population.",
+        "The sample mean is complete sufficient for the mean, while S squared is ancillary for the mean.",
+        "Both statistics are ancillary for the mean, which by itself implies their independence."
+      ]
+    },
+    {
+      "text": "Ten independent observations come from a normal population with unknown mean and variance \\(\\sigma^{2}\\). Their sample variance, computed with denominator 9, is 4. The lower-tail chi-square quantiles are \\(q_{9,0.025}=2.700\\) and \\(q_{9,0.975}=19.023\\). Which is the equal-tailed 95% confidence interval for \\(\\sigma^{2}\\)?",
+      "options": [
+        "\\((\\dfrac{40}{19.023},\\dfrac{\\ 40}{2.700})\\)",
+        "\\((\\dfrac{36}{19.023},\\dfrac{\\ 36}{2.700})\\)",
+        "\\((\\dfrac{9}{19.023},\\dfrac{\\ 9}{2.700})\\)",
+        "\\((\\dfrac{4}{19.023},\\dfrac{\\ 4}{2.700})\\)"
+      ]
+    },
+    {
+      "text": "Two independent normal samples have sizes 6 and 8, means 12 and 9, and sample variances 4 and 9, each variance using its own \\(n_{i}-1\\) denominator. The populations have a common unknown variance. Given \\(t_{12,0.975}=2.179\\) and \\(z_{0.975}=1.960\\), which expression gives the exact pooled 95% confidence interval for \\(\\mu_{1}-\\mu_{2}\\)? The notation \\(c\\pm h\\) denotes the interval with endpoints \\(c-h,c+h\\).",
+      "options": [
+        "\\(3\\pm2.179\\sqrt{\\dfrac{581}{288}}\\)",
+        "\\(3\\pm1.960\\sqrt{\\dfrac{581}{288}}\\)",
+        "\\(3\\pm2.179\\sqrt{\\dfrac{43}{24}}\\)",
+        "\\(3\\pm2.179\\sqrt{\\dfrac{83}{12}}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(F_{100}\\) be the empirical CDF of 100 iid observations with CDF F. At fixed points \\(s\\lt t\\), suppose \\(F(s)=0.3\\) and \\(F(t)=0.8\\). What is \\(\\operatorname{Cov}(F_{100}(s),F_{100}(t))\\)?",
+      "options": [
+        "\\(\\dfrac{3}{5000}\\)",
+        "\\(\\dfrac{3}{1250}\\)",
+        "\\(\\dfrac{3}{500}\\)",
+        "0"
+      ]
+    },
+    {
+      "text": "Five paired observations have ranks \\((1,2),(2,1),(3,3),(4,5),(5,4)\\), with no ties in either coordinate. What is Spearman's rank correlation coefficient?",
+      "options": [
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{3}{5}\\)",
+        "\\(\\dfrac{9}{10}\\)",
+        "\\(\\dfrac{4}{5}\\)"
+      ]
+    },
+    {
+      "text": "A single observation \\(X\\sim\\operatorname{Binomial}(8,p)\\) is used to test \\(H_{0}:p=0.6\\) against \\(H_{1}:p=0.3\\). Which ordering of the listed outcomes places them from strongest to weakest evidence for \\(H_{1}\\) according to the Neyman-Pearson likelihood ratio \\(\\dfrac{f_{1}}{f_{0}}\\)?",
+      "options": [
+        "8, 6, 4, 2",
+        "2, 4, 6, 8",
+        "4, 2, 6, 8",
+        "6, 8, 2, 4"
+      ]
+    },
+    {
+      "text": "Thirty-six iid observations are normal with unknown mean \\(\\mu\\) and known variance 9. Consider the size-0.05 UMP test of \\(H_{0}:\\mu\\le10\\) against \\(H_{1}:\\mu>10\\). Given \\(z_{0.95}=1.645\\) and \\(\\Phi(0.355)=0.6387\\), which pair gives its rejection rule and its power at \\(\\mu=11\\)?",
+      "options": [
+        "Reject when the sample mean exceeds 10.8225; power 0.3613.",
+        "Reject when the sample mean exceeds 10.8225; power 0.6387.",
+        "Reject when the sample mean exceeds 10.1371; power 0.6387.",
+        "Reject when the sample mean exceeds 9.1775; power 0.6387."
+      ]
+    },
+    {
+      "text": "Six iid observations are \\(N(\\mu,\\sigma^{2})\\), with both parameters unknown and \\(\\sigma^{2}>0\\). For testing \\(H_{0}:\\mu=0\\) against \\(H_{1}:\\mu\\ne0\\), define \\[\\displaystyle \\Lambda=\\dfrac{\\displaystyle \\sup_{H_{0}}L}{\\displaystyle \\sup_{\\mu,\\sigma^{2}}L}\\]. The data give \\(\\bar{X}=1\\) and \\(S^{2}=2\\), where S squared uses denominator 5. Which pair gives the observed likelihood ratio and the rejection direction in terms of \\(t^{2}=\\dfrac{6\\bar{X}^{2}}{S^{2}}\\)?",
+      "options": [
+        "\\(\\Lambda=\\dfrac{125}{512}\\); reject for small t squared.",
+        "\\(\\Lambda=\\dfrac{27}{512}\\); reject for large t squared.",
+        "\\(\\Lambda=\\dfrac{25}{64}\\); reject for large t squared.",
+        "\\(\\Lambda=\\dfrac{125}{512}\\); reject for large t squared."
+      ]
+    },
+    {
+      "text": "A chi-square goodness-of-fit test uses six fixed categories with positive probabilities and sufficiently large expected counts. Under the null, one identifiable interior parameter is estimated by maximum likelihood from these grouped counts, and the usual regularity conditions hold. What is the asymptotic null degrees of freedom?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ]
+    },
+    {
+      "text": "For nine iid continuous paired differences, test median zero against a positive median using the sign statistic T, the number of positive differences. Reject when \\(T\\ge8\\). The observed differences contain eight positives and one negative, with no zeros. What are the exact null size of this rule and the one-sided p-value, respectively?",
+      "options": [
+        "\\((\\dfrac{1}{512},\\dfrac{5}{256})\\)",
+        "\\((\\dfrac{5}{256},\\dfrac{5}{256})\\)",
+        "\\((\\dfrac{5}{256},\\dfrac{5}{128})\\)",
+        "\\((\\dfrac{5}{128},\\dfrac{5}{128})\\)"
+      ]
+    },
+    {
+      "text": "Five independent paired differences are \\(2,-5,1,-4,7\\). For the Wilcoxon signed-rank procedure, rank their absolute values from smallest to largest and sum the ranks attached to positive differences. What is \\(W^{+}\\)? The usual null calibration assumes a continuous difference distribution symmetric about zero; there are no zero differences or tied absolute values here.",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "3"
+      ]
+    },
+    {
+      "text": "Two independent continuous samples give \\(X=(1,6,8)\\) and \\(Y=(2,3,5,7)\\), with no pooled ties. Define the Mann-Whitney statistic \\[\\displaystyle U_{X}=\\sum_{i=1}^{3}\\sum_{j=1}^{4}\\mathbf{1}\\{X_{i}>Y_{j}\\}\\]. What is its observed value?",
+      "options": [
+        "5",
+        "7",
+        "13",
+        "6"
+      ]
+    },
+    {
+      "text": "An SPRT uses \\(\\Lambda_{n}=\\dfrac{L_{1}}{L_{0}}\\), with nominal type-I error \\(\\alpha=0.05\\) and type-II error \\(\\beta=0.10\\). Using Wald's approximate boundaries and ignoring overshoot, what are the lower acceptance boundary for \\(H_{0}\\) and the upper rejection boundary, in that order?",
+      "options": [
+        "\\((\\dfrac{1}{18},\\dfrac{19}{2})\\)",
+        "\\((\\dfrac{2}{19},18)\\)",
+        "\\((\\dfrac{1}{10},20)\\)",
+        "\\((\\dfrac{1}{19},9)\\)"
+      ]
+    },
+    {
+      "text": "For iid Bernoulli observations, an SPRT tests \\(H_{0}:p=\\dfrac{1}{3}\\) against \\(H_{1}:p=\\dfrac{2}{3}\\), using \\(\\Lambda_{n}=\\dfrac{L_{1}}{L_{0}}\\), lower boundary \\(a=\\dfrac{1}{3}\\) and upper boundary \\(b=3\\). Let \\(L(p)\\) denote the probability of accepting \\(H_{0}\\). Use Wald's boundary approximation: replace the terminal likelihood ratio by a or b, explicitly ignoring overshoot. At the true value \\(p=\\dfrac{1}{5}\\), what is the approximate \\(L(p)\\)?",
+      "options": [
+        "\\(\\dfrac{1}{10}\\)",
+        "\\(\\dfrac{3}{4}\\)",
+        "\\(\\dfrac{16}{17}\\)",
+        "\\(\\dfrac{9}{10}\\)"
+      ]
+    },
+    {
+      "text": "Three independent continuous samples, each of size 2, have pooled ranks \\(\\{1,2\\}\\), \\(\\{3,5\\}\\) and \\(\\{4,6\\}\\), respectively. There are no ties. What is the uncorrected Kruskal-Wallis statistic H?",
+      "options": [
+        "\\(\\dfrac{26}{7}\\)",
+        "\\(\\dfrac{13}{7}\\)",
+        "\\(\\dfrac{33}{7}\\)",
+        "5"
+      ]
+    },
+    {
+      "text": "In the fixed-design model \\(Y_{i}=\\beta_{0}+\\beta_{1}x_{i}+u_{i}\\), \\(i=1,\\ldots,10\\), the errors have mean zero, variance 9 and zero pairwise covariances. Suppose \\(\\bar{x}=2\\) and \\[\\displaystyle S_{xx}=\\sum_{i}(x_{i}-\\bar{x})^{2}=20\\]. If \\(b_{0},b_{1}\\) are the OLS coefficients, what is \\(\\operatorname{Var}(b_{0}+5b_{1})\\)?",
+      "options": [
+        "\\(\\dfrac{99}{20}\\)",
+        "\\(\\dfrac{9}{10}\\)",
+        "\\(\\dfrac{279}{20}\\)",
+        "\\(\\dfrac{225}{20}\\)"
+      ]
+    },
+    {
+      "text": "A full-rank regression with an intercept and three slopes is fitted to 24 observations with independent normal errors of common variance. The regression and residual sums of squares are 90 and 60, respectively. What is the overall F-statistic for testing that all three slopes are zero?",
+      "options": [
+        "\\(\\dfrac{3}{2}\\)",
+        "30",
+        "20",
+        "10"
+      ]
+    },
+    {
+      "text": "Two nested full-rank regressions use the same 30 responses and both contain an intercept. The smaller model has 3 parameters including its intercept and residual sum of squares 54. The larger adds one parameter. Write \\(\\Delta=54-SSE_{large}\\). What is the exact threshold \\(\\delta\\) such that adjusted R squared strictly improves if and only if \\(\\Delta>\\delta\\)?",
+      "options": [
+        "0",
+        "2",
+        "\\(\\dfrac{27}{13}\\)",
+        "\\(\\dfrac{54}{29}\\)"
+      ]
+    },
+    {
+      "text": "In the intercept-only model \\(Y_{i}=\\beta+u_{i}\\), three errors are independent with mean zero and known variances \\((1,4,4)\\). Observations are \\((2,8,6)\\). What are the GLS estimate of \\(\\beta\\) and its variance, in that order?",
+      "options": [
+        "\\((\\dfrac{16}{3},1)\\)",
+        "\\((\\dfrac{58}{9},\\dfrac{2}{3})\\)",
+        "\\((\\dfrac{11}{3},\\dfrac{2}{3})\\)",
+        "\\((\\dfrac{11}{3},\\dfrac{3}{2})\\)"
+      ]
+    },
+    {
+      "text": "A full-column-rank homoscedastic regression has unrestricted OLS coefficient \\(b=(2,-1)'\\) and \\(C=(X'X)^{-1}=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}\\). Impose the exact restriction \\(\\beta_{1}+\\beta_{2}=4\\). What is the restricted least-squares coefficient vector?",
+      "options": [
+        "\\((\\dfrac{19}{5},\\dfrac{1}{5})'\\)",
+        "\\((\\dfrac{7}{2},\\dfrac{1}{2})'\\)",
+        "\\((\\dfrac{1}{5},\\dfrac{19}{5})'\\)",
+        "\\((5,-1)'\\)"
+      ]
+    },
+    {
+      "text": "Across iid observations, the structural model is \\(Y=\\alpha+4X+u\\), but only \\(W=X+v\\) is observed. Assume X, u and v are mutually independent with finite variances, \\(E(u)=E(v)=0\\), \\(\\operatorname{Var}(X)=9\\), and \\(\\operatorname{Var}(v)=3\\). What is the probability limit of the OLS slope from regressing Y on W with an intercept?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "\\(\\dfrac{16}{3}\\)"
+      ]
+    },
+    {
+      "text": "In the population equation \\(Y=\\alpha+\\beta X+u\\), all relevant second moments exist. An excluded valid instrument Z satisfies \\(\\operatorname{Cov}(Z,u)=0\\), \\(\\operatorname{Cov}(Z,X)=3\\) and \\(\\operatorname{Cov}(Z,Y)=-6\\). What is the just-identified population IV slope?",
+      "options": [
+        "2",
+        "\\(-2\\)",
+        "\\(-\\dfrac{1}{2}\\)",
+        "\\(-18\\)"
+      ]
+    },
+    {
+      "text": "Consider the centred simultaneous system \\(Y_{1}=aY_{2}+bX_{1}+u_{1}\\), \\(Y_{2}=cY_{1}+dX_{2}+u_{2}\\), with \\(1-ac\\ne0\\). The exogenous vector \\((X_{1},X_{2})'\\) has a positive-definite covariance matrix and is uncorrelated with both disturbances. No additional disturbance-covariance restrictions are imposed. Under the exclusion-based order and rank criteria, what is the identification status of the first equation?",
+      "options": [
+        "It is exactly identified for every d because one excluded exogenous variable satisfies the order condition.",
+        "It is exactly identified when d is nonzero and underidentified when d is zero.",
+        "It is overidentified when d is nonzero and exactly identified when d is zero.",
+        "It is underidentified for every d because Y2 is endogenous."
+      ]
+    },
+    {
+      "text": "A logistic regression specifies \\(\\log\\{\\dfrac{p}{(1-p)}\\}=-1+(\\log3)x+0.4z\\). Holding z fixed, increasing x by 2 multiplies the odds of the event by what factor?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "\\(e^{2}\\)"
+      ]
+    },
+    {
+      "text": "A regression has fixed exogenous regressors including an intercept, no lagged dependent variable, and causal stationary AR(1) errors with independent finite-variance innovations. For a long residual series with negligible endpoint contributions, its Durbin-Watson statistic is 1.2. Using the usual approximation \\(DW\\approx2(1-r_{1})\\), what is the implied residual lag-one correlation estimate?",
+      "options": [
+        "\\(-0.4\\)",
+        "0.6",
+        "0.4",
+        "1.6"
+      ]
+    },
+    {
+      "text": "Let \\(X_{t}=e_{t}-\\dfrac{1}{2}e_{t-1}\\), where the innovations are iid with mean zero and variance 4. What is the lag-one autocovariance \\(\\gamma(1)=\\operatorname{Cov}(X_{t},X_{t-1})\\)?",
+      "options": [
+        "2",
+        "\\(-2\\)",
+        "5",
+        "\\(-\\dfrac{2}{5}\\)"
+      ]
+    },
+    {
+      "text": "Seek a causal covariance-stationary solution to \\(X_{t}=\\dfrac{1}{2}X_{t-1}-\\dfrac{1}{2}X_{t-2}+e_{t}\\), \\(t\\in\\mathbb{Z}\\), based only on present and past iid \\(N(0,1)\\) innovations. For the lag polynomial \\(\\phi(z)=1-\\dfrac{z}{2}+\\dfrac{z^{2}}{2}\\), which root calculation and conclusion are correct?",
+      "options": [
+        "The roots are \\(\\dfrac{(1\\pm i\\sqrt{7})}{4}\\), and a causal covariance-stationary solution exists.",
+        "The roots are \\(\\dfrac{(1\\pm i\\sqrt{7})}{2}\\), and no causal covariance-stationary solution exists.",
+        "The roots are \\(\\dfrac{(1\\pm i\\sqrt{7})}{2}\\), and a causal covariance-stationary solution exists.",
+        "The roots are \\(\\dfrac{(1\\pm i\\sqrt{7})}{4}\\), and no causal covariance-stationary solution exists."
+      ]
+    },
+    {
+      "text": "The causal stationary process satisfies \\(X_{t}=\\dfrac{1}{2}X_{t-1}+e_{t}\\), with iid mean-zero innovations of variance 3. Parameters are known and the process is observed through time t. What is the variance of the error in the minimum-mean-square three-step forecast of \\(X_{t+3}\\)?",
+      "options": [
+        "\\(\\dfrac{63}{16}\\)",
+        "4",
+        "3",
+        "\\(\\dfrac{9}{16}\\)"
+      ]
+    },
+    {
+      "text": "A causal stationary ARMA(1,1) satisfies \\(X_{t}-\\dfrac{1}{3}X_{t-1}=e_{t}+\\dfrac{1}{2}e_{t-1}\\), with iid mean-zero innovations of variance 1. Its lag-one autocovariance is \\(\\gamma(1)=\\dfrac{35}{32}\\). What is \\(\\gamma(3)\\)?",
+      "options": [
+        "\\(\\dfrac{35}{96}\\)",
+        "\\(\\dfrac{35}{864}\\)",
+        "\\(\\dfrac{35}{128}\\)",
+        "\\(\\dfrac{35}{288}\\)"
+      ]
+    },
+    {
+      "text": "A random walk with drift obeys \\(X_{t}=X_{t-1}+2+e_{t}\\), \\(X_{0}=0\\), where the \\(e_{t}\\) are iid with mean zero and variance \\(\\sigma^{2}>0\\). For \\(Y_{t}=X_{t}-X_{t-1}\\), what are \\(E(Y_{t})\\) and \\(\\operatorname{Var}(Y_{t})\\), respectively?",
+      "options": [
+        "\\((0,\\sigma^{2})\\)",
+        "\\((2,t\\sigma^{2})\\)",
+        "\\((2,\\sigma^{2})\\)",
+        "\\((2,2\\sigma^{2})\\)"
+      ]
+    },
+    {
+      "text": "Use the spectral convention \\[\\displaystyle \\gamma(h)=\\int_{-\\pi}^{\\pi}e^{ih\\omega}f(\\omega)\\,d\\omega\\]. A stationary process has density \\(f(\\omega)=\\dfrac{(3+2\\cos\\omega)}{(2\\pi)}\\) for \\(-\\pi\\le\\omega\\le\\pi\\). What is its variance?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "\\(\\dfrac{3}{(2\\pi)}\\)"
+      ]
+    },
+    {
+      "text": "For a general zero-mean finite-variance weakly stationary process, the Wold decomposition may include a component orthogonal to the innovation-driven moving-average component. Which statement about this additional component is correct?",
+      "options": [
+        "It is necessarily a nonrandom function of time and so vanishes whenever the process mean is zero.",
+        "Weak stationarity alone forces this component to vanish.",
+        "It may be random but is perfectly linearly predictable from the remote past; it vanishes under pure nondeterminism.",
+        "It is an extra independent white-noise sequence that cannot be predicted from the past."
+      ]
+    },
+    {
+      "text": "A zero-mean causal stationary AR(2) process has \\(\\gamma(0)=1\\), \\(\\rho(1)=\\dfrac{1}{2}\\) and \\(\\rho(2)=\\dfrac{1}{10}\\), and representation \\(X_{t}=\\phi_{1}X_{t-1}+\\phi_{2}X_{t-2}+e_{t}\\), where the innovation is uncorrelated with the past. What is \\((\\phi_{1},\\phi_{2},\\operatorname{Var}(e_{t}))\\)?",
+      "options": [
+        "\\((\\dfrac{1}{2},\\dfrac{1}{10},\\dfrac{37}{50})\\)",
+        "\\((\\dfrac{2}{5},\\dfrac{1}{5},\\dfrac{39}{50})\\)",
+        "\\((\\dfrac{3}{5},-\\dfrac{1}{5},\\dfrac{18}{25})\\)",
+        "\\((\\dfrac{3}{5},-\\dfrac{1}{5},\\dfrac{17}{25})\\)"
+      ]
+    },
+    {
+      "text": "Two models are fitted by maximum likelihood to the same 100 observations. Model M1 has maximized log likelihood \\(-40\\) and 2 free parameters; M2 has \\(-37\\) and 4 free parameters. These counts include every fitted parameter. Use \\(AIC=-2\\ell+2k\\), \\(BIC=-2\\ell+k\\log n\\), and \\(\\log100=4.6052\\). Which choices result when smaller values are preferred?",
+      "options": [
+        "AIC chooses M2, while BIC chooses M1.",
+        "Both AIC and BIC choose M2.",
+        "Both AIC and BIC choose M1.",
+        "AIC chooses M1, while BIC chooses M2."
+      ]
+    },
+    {
+      "text": "The random variables \\(X_{t}\\), \\(t\\in\\mathbb{Z}\\), are mutually independent. For even t, \\(X_{t}\\sim N(0,1)\\), with parameters mean and variance. For odd t, \\(X_{t}\\) is equally likely to be \\(-1\\) or 1. Which description of the entire process is correct?",
+      "options": [
+        "It is weakly stationary but not strictly stationary.",
+        "It is strictly stationary but not weakly stationary.",
+        "It is both weakly and strictly stationary.",
+        "It is neither weakly nor strictly stationary."
+      ]
+    },
+    {
+      "text": "A bivariate normal vector \\((X,Y)'\\) has means \\((1,2)'\\), variances \\(\\operatorname{Var}(X)=4\\), \\(\\operatorname{Var}(Y)=9\\), and covariance 3. What are the conditional mean and variance of X given \\(Y=5\\), in that order?",
+      "options": [
+        "\\((2,4)\\)",
+        "\\((2,3)\\)",
+        "\\((3,3)\\)",
+        "\\((2,1)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\displaystyle W=\\sum_{j=1}^{7} Z_{j}Z_{j}'\\), where the \\(Z_{j}\\) are independent \\(N_{3}(0,\\Sigma)\\) vectors and \\(\\Sigma=\\begin{pmatrix}2&1&0\\\\1&3&0\\\\0&0&4\\end{pmatrix}\\). Thus W has the Wishart convention \\(W_{3}(7,\\Sigma)\\). What is \\(E[\\operatorname{tr}(W)]\\)?",
+      "options": [
+        "9",
+        "49",
+        "63",
+        "7"
+      ]
+    },
+    {
+      "text": "Twelve iid \\(N_{3}(\\mu,\\Sigma)\\) observations have positive-definite unknown \\(\\Sigma\\), and S is the sample covariance using denominator 11. For testing \\(H_{0}:\\mu=\\mu_{0}\\), define \\(T^{2}=12(\\bar{X}-\\mu_{0})'S^{-1}(\\bar{X}-\\mu_{0})\\). If the observed \\(T^{2}\\) is 11, what is the equivalent F-statistic value and its exact null reference distribution?",
+      "options": [
+        "Value \\(\\dfrac{11}{3}\\), with distribution \\(F_{3,11}\\).",
+        "Value 3, with distribution \\(F_{3,9}\\).",
+        "Value 3, with distribution \\(F_{9,3}\\).",
+        "Value 9, with distribution \\(F_{3,9}\\)."
+      ]
+    },
+    {
+      "text": "Three variables with nonsingular correlation matrix have \\(r_{12}=\\dfrac{3}{5}\\), \\(r_{13}=\\dfrac{1}{2}\\) and \\(r_{23}=\\dfrac{1}{2}\\). What is the partial correlation \\(r_{12\\cdot3}\\), defined as the correlation of the linear residuals after removing variable 3?",
+      "options": [
+        "\\(\\dfrac{3}{5}\\)",
+        "\\(\\dfrac{7}{20}\\)",
+        "\\(\\dfrac{7}{15}\\)",
+        "\\(\\dfrac{1}{3}\\)"
+      ]
+    },
+    {
+      "text": "Covariance-based PCA is applied to a centred two-dimensional vector with covariance matrix \\(\\Sigma=\\begin{pmatrix}5&2\\\\2&2\\end{pmatrix}\\). Which pair gives a valid unit loading vector for the first principal component and its proportion of total variance?",
+      "options": [
+        "\\(\\dfrac{(1,2)'}{\\sqrt{5}}\\), with proportion \\(\\dfrac{6}{7}\\).",
+        "\\(\\dfrac{(2,1)'}{\\sqrt{5}}\\), with proportion \\(\\dfrac{5}{7}\\).",
+        "\\(\\dfrac{(2,1)'}{\\sqrt{5}}\\), with proportion \\(\\dfrac{6}{7}\\).",
+        "\\(\\dfrac{(1,-2)'}{\\sqrt{5}}\\), with proportion \\(\\dfrac{6}{7}\\)."
+      ]
+    },
+    {
+      "text": "A jointly normal vector \\((X',Y')'\\), with X and Y each two-dimensional, has covariance blocks \\(\\Sigma_{XX}=\\operatorname{diag}(4,1)\\), \\(\\Sigma_{YY}=\\operatorname{diag}(9,1)\\) and \\(\\Sigma_{XY}=\\begin{pmatrix}0&1\\\\2&0\\end{pmatrix}\\). What is the largest canonical correlation between X and Y?",
+      "options": [
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{4}{9}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "2"
+      ]
+    },
+    {
+      "text": "Nine iid normal vectors in two dimensions have mean \\((1,2)'\\) and covariance \\(\\Sigma=\\begin{pmatrix}9&3\\\\3&4\\end{pmatrix}\\). Let \\(\\bar{X}_{1},\\bar{X}_{2}\\) be the coordinates of their sample mean. What is the exact distribution of \\(2\\bar{X}_{1}-\\bar{X}_{2}\\)? Normal parameters in the options denote mean and variance.",
+      "options": [
+        "\\(N(0,\\dfrac{28}{9})\\)",
+        "\\(N(0,28)\\)",
+        "\\(N(0,\\dfrac{40}{9})\\)",
+        "\\(N(2,\\dfrac{28}{9})\\)"
+      ]
+    },
+    {
+      "text": "A three-dimensional vector has covariance \\(\\Sigma=\\begin{pmatrix}2&1&0\\\\1&2&0\\\\0&0&3\\end{pmatrix}\\). What is its generalized variance, defined as \\(\\det(\\Sigma)\\)?",
+      "options": [
+        "7",
+        "9",
+        "12",
+        "3"
+      ]
+    },
+    {
+      "text": "Two normal classes have means \\(\\mu_{1}=(0,0)'\\) and \\(\\mu_{2}=(2,1)'\\), common covariance \\(\\Sigma=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\), equal prior probabilities and equal misclassification costs. Away from the decision boundary, which rule assigns an observation \\(x=(x_{1},x_{2})'\\) to class 2 under the Bayes linear discriminant rule?",
+      "options": [
+        "\\(x_{1}>1\\)",
+        "\\(2x_{1}+x_{2}>\\dfrac{5}{2}\\)",
+        "\\(x_{1}+x_{2}>\\dfrac{3}{2}\\)",
+        "\\(x_{1}>2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be uniform on \\((-1,1)\\) and set \\(Y=X^{2}\\). Which pair correctly gives \\(\\operatorname{Cov}(X,Y)\\) and the dependence status of X and Y?",
+      "options": [
+        "Covariance \\(\\dfrac{1}{3}\\); dependent.",
+        "Covariance 0; dependent.",
+        "Covariance 0; independent.",
+        "Covariance \\(\\dfrac{1}{5}\\); dependent."
+      ]
+    },
+    {
+      "text": "A time-homogeneous Markov chain on states 1 and 2 has transition matrix \\(P=\\begin{pmatrix}0.8&0.2\\\\0.3&0.7\\end{pmatrix}\\), with rows indicating the current state. What is its stationary distribution \\((\\pi_{1},\\pi_{2})\\)?",
+      "options": [
+        "\\((0.4,0.6)\\)",
+        "\\((\\dfrac{2}{3},\\dfrac{1}{3})\\)",
+        "\\((0.6,0.4)\\)",
+        "\\((0.5,0.5)\\)"
+      ]
+    },
+    {
+      "text": "A Markov chain on \\(\\{0,1,2\\}\\) moves deterministically \\(0\\to1\\to2\\to0\\), and starts at state 0. Which statement correctly describes its stationary distribution and the ordinary limit of \\(P(X_{n}=0\\mid X_{0}=0)\\)?",
+      "options": [
+        "The unique stationary distribution is uniform, and the displayed probability tends to \\(\\dfrac{1}{3}\\).",
+        "The unique stationary distribution is uniform, but the displayed probability has no ordinary limit.",
+        "There is no stationary distribution, and the displayed probability has no ordinary limit.",
+        "The stationary distribution is concentrated at 0, and the displayed probability tends to 1."
+      ]
+    },
+    {
+      "text": "A time-homogeneous Markov chain on states 1, 2, 3 has row transition matrix \\[P=\\begin{pmatrix}\\dfrac{1}{2}&\\dfrac{1}{4}&\\dfrac{1}{4}\\\\[0.4em]\\dfrac{1}{3}&\\dfrac{2}{3}&0\\\\[0.4em]0&\\dfrac{1}{2}&\\dfrac{1}{2}\\end{pmatrix}\\]. What is the two-step probability \\(P(X_{n+2}=3\\mid X_{n}=1)\\)?",
+      "options": [
+        "\\(\\dfrac{1}{8}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{3}{8}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(N(t)\\) be a homogeneous Poisson process of rate 2 per hour, starting with \\(N(0)=0\\). Given \\(N(3)=6\\), what is \\(P(N(1)=2\\mid N(3)=6)\\)? Time is measured in hours.",
+      "options": [
+        "\\(\\dfrac{80}{243}\\)",
+        "\\(\\dfrac{16}{81}\\)",
+        "\\(\\dfrac{80}{729}\\)",
+        "\\(2e^{-2}\\)"
+      ]
+    },
+    {
+      "text": "Arrivals form a homogeneous Poisson process of rate 10 per hour. Independently for each arrival, it is labelled A with probability 0.3 and B otherwise, and the labels are independent of the arrival process. Which statement about the two resulting counting processes is correct without conditioning on a total count?",
+      "options": [
+        "They are dependent Poisson processes with rates 3 and 7 per hour.",
+        "They are independent Poisson processes with rates 0.3 and 0.7 per hour.",
+        "They are independent Poisson processes with rates 3 and 7 per hour.",
+        "They are independent Poisson processes with rates 7 and 3 per hour, respectively."
+      ]
+    },
+    {
+      "text": "In a homogeneous Poisson process with rate 2 per unit time, let \\(T_{3}\\) be the waiting time from time zero to the third arrival. What is \\(P(T_{3}>1)\\)?",
+      "options": [
+        "\\(1-5e^{-2}\\)",
+        "\\(2e^{-2}\\)",
+        "\\(3e^{-2}\\)",
+        "\\(5e^{-2}\\)"
+      ]
+    },
+    {
+      "text": "A fair nearest-neighbour random walk starts at 3 and is absorbed at 0 or 10; each step is independently +1 or -1 with probability \\(\\dfrac{1}{2}\\). Let \\(\\tau_{j}\\) denote the first hitting time of j. What is \\(P(\\tau_{10}\\lt\\tau_{0}\\mid\\tau_{6}\\lt\\tau_{0})\\)? State 6 is not absorbing.",
+      "options": [
+        "\\(\\dfrac{3}{10}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{3}{5}\\)"
+      ]
+    },
+    {
+      "text": "A continuous-time birth-death process on \\(\\{0,1,2,\\ldots\\}\\) has birth rate \\(\\lambda_{0}=2\\), \\(\\lambda_{n}=1\\) for \\(n\\ge1\\), and death rate \\(\\mu_{n}=3\\) for \\(n\\ge1\\), with \\(\\mu_{0}=0\\). All rates use the same time unit. What are the stationary probability of state 0 and the stationary probability of a state at least 2, respectively?",
+      "options": [
+        "\\((\\dfrac{2}{3},\\dfrac{1}{9})\\)",
+        "\\((\\dfrac{1}{3},\\dfrac{4}{9})\\)",
+        "\\((\\dfrac{1}{2},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{1}{2},\\dfrac{1}{6})\\)"
+      ]
+    },
+    {
+      "text": "A stable FCFS M/M/1 queue has Poisson arrival rate 4 per hour, independent exponential service times of rate 6 per hour, one server and unlimited waiting space. What is the steady-state mean number waiting in the queue, excluding any customer in service?",
+      "options": [
+        "2",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{4}{3}\\)",
+        "\\(\\dfrac{1}{3}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(S_{n}\\) be the simple symmetric random walk on all integers, starting at 0, with independent steps +1 and -1 of equal probability. Put \\(\\displaystyle \\tau_{0}^{+}=\\inf\\{n\\ge1:S_{n}=0\\}\\). Which ordered pair correctly gives \\(P_{0}(\\tau_{0}^{+}\\lt\\infty)\\) and \\(E_{0}(\\tau_{0}^{+})\\)?",
+      "options": [
+        "\\((1,2)\\)",
+        "\\((1,4)\\)",
+        "\\((\\dfrac{1}{2},\\infty)\\)",
+        "\\((1,\\infty)\\)"
+      ]
+    },
+    {
+      "text": "Which pair names the two broad wings of India's Ministry of Statistics and Programme Implementation (MoSPI)?",
+      "options": [
+        "Population census and central banking.",
+        "Statistics and programme implementation.",
+        "Taxation and public accounts.",
+        "Monetary policy and insurance regulation."
+      ]
+    },
+    {
+      "text": "Which pairing correctly assigns the national-accounts compilation function and the population-census function within India's statistical system? Here NSO means National Statistical Office and the Registrar General's Office means the Office of the Registrar General and Census Commissioner, India.",
+      "options": [
+        "National accounts: Reserve Bank of India; population census: Registrar General's Office.",
+        "National accounts: NSO; population census: Registrar General's Office.",
+        "National accounts: NSO; population census: Reserve Bank of India.",
+        "National accounts: Registrar General's Office; population census: NSO."
+      ]
+    },
+    {
+      "text": "The classical covariance-adjusted multivariate distance \\(d^{2}=(x-\\mu)'\\Sigma^{-1}(x-\\mu)\\), for positive-definite \\(\\Sigma\\), is named after which Indian statistician?",
+      "options": [
+        "P. V. Sukhatme",
+        "R. C. Bose",
+        "S. N. Roy",
+        "P. C. Mahalanobis"
+      ]
+    },
+    {
+      "text": "Which pairing correctly associates P. V. Sukhatme with a major recognized area of his statistical work, rather than assigning him another statistician's characteristic contribution?",
+      "options": [
+        "Sample-survey methodology and agricultural sampling.",
+        "The largest-root criterion in multivariate testing.",
+        "Finite-geometric constructions of combinatorial experimental designs.",
+        "The covariance-adjusted multivariate distance bearing Mahalanobis's name."
+      ]
+    },
+    {
+      "text": "In base R, what value does the following code return?<br><code>M &lt;- matrix(1:6, nrow = 2, byrow = FALSE)<br>M[2, 3] - M[1, 2]</code>",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "text": "In base R, what vector is returned?<br><code>x &lt;- c(2, NA_real_, 6, 10)<br>c(mean(x), mean(x, na.rm = TRUE))</code>",
+      "options": [
+        "<code>c(0, 6)</code>",
+        "<code>c(6, 6)</code>",
+        "<code>c(NA, 4.5)</code>",
+        "<code>c(NA, 6)</code>"
+      ]
+    },
+    {
+      "text": "Run this base-R code in a clean environment. What is returned?<br><code>x &lt;- c(FALSE, TRUE)<br>y &lt;- c(TRUE, TRUE)<br>list(x &amp; y, x[1] &amp;&amp; stop(\"evaluated\"))</code>",
+      "options": [
+        "An error from <code>stop(\"evaluated\")</code>.",
+        "<code>list(FALSE, FALSE)</code>",
+        "<code>list(c(FALSE, TRUE), FALSE)</code>",
+        "<code>list(c(FALSE, TRUE), TRUE)</code>"
+      ]
+    },
+    {
+      "text": "What numeric vector does this base-R code return?<br><code>f &lt;- factor(c(\"20\", \"5\", \"20\", \"10\"), levels = c(\"5\", \"10\", \"20\"))<br>c(sum(as.integer(f)), sum(as.numeric(as.character(f))))</code>",
+      "options": [
+        "<code>c(9, 55)</code>",
+        "<code>c(55, 55)</code>",
+        "<code>c(9, 9)</code>",
+        "<code>c(55, 9)</code>"
+      ]
+    },
+    {
+      "text": "What vector does this base-R code return? In the call to <code>order</code>, both keys use decreasing order.<br><code>x &lt;- c(4, 1, 4, 2)<br>i &lt;- order(x, seq_along(x), decreasing = TRUE)<br>c(i[2], sort(x)[3], x[i][3])</code>",
+      "options": [
+        "<code>c(1, 4, 2)</code>",
+        "<code>c(3, 4, 2)</code>",
+        "<code>c(1, 4, 4)</code>",
+        "<code>c(4, 2, 1)</code>"
+      ]
+    },
+    {
+      "text": "In ordinary LaTeX without custom command definitions, which fragment establishes a numbered equation label and later makes a cross-reference that tracks the equation number, rather than a bibliography citation or page number? Assume sufficient compilation passes have resolved references.",
+      "options": [
+        "<code>\\begin{equation}a+b=c\\label{eq:sum}\\end{equation}</code>, then <code>Equation~\\cite{eq:sum}</code>.",
+        "<code>\\begin{equation}a+b=c\\end{equation}</code>, then <code>Equation~\\ref{eq:sum}</code>.",
+        "<code>\\begin{equation}a+b=c\\label{eq:sum}\\end{equation}</code>, then <code>Equation~\\ref{eq:sum}</code>.",
+        "<code>\\begin{equation}a+b=c\\label{eq:sum}\\end{equation}</code>, then <code>Equation~\\pageref{eq:sum}</code>."
+      ]
+    }
+  ],
+  "answers": [
+    "D",
+    "C",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A",
+    "B",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "B",
+    "D",
+    "A",
+    "A",
+    "D",
+    "A",
+    "A",
+    "X",
+    "C",
+    "D",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "D",
+    "X",
+    "C",
+    "B",
+    "A",
+    "A",
+    "C",
+    "D",
+    "D",
+    "C",
+    "C",
+    "A",
+    "D",
+    "D",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "D",
+    "C",
+    "B",
+    "A",
+    "D",
+    "D",
+    "D",
+    "A",
+    "D",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "B",
+    "D",
+    "D",
+    "D",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "D",
+    "D",
+    "D",
+    "C",
+    "D",
+    "B",
+    "B",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "C"
+  ]
+}

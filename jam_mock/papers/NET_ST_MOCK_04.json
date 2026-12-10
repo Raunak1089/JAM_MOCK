@@ -1,0 +1,1506 @@
+{
+  "questions": [
+    {
+      "text": "The following table shows the number of boys and girls who have taken admission in five different colleges A-E during the years from 2018 to 2023. Based on the data is the table, answer the questions that follow.<br>Year - wise Number of Boys and Girls in Colleges<br>College<br>\\[\\begin{array}{c|rr|rr|rr|rr|rr}\\text{Year}&\\text{A}&&\\text{B}&&\\text{C}&&\\text{D}&&\\text{E}&\\\\ &\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}\\\\\\hline 2018&660&720&1040&620&1100&900&480&280&1300&1320\\\\ 2019&1320&840&980&440&1380&660&880&460&1100&720\\\\ 2020&1860&1380&940&840&1160&980&1280&660&540&480\\\\ 2021&1080&1920&1260&1080&1320&1040&1060&1080&1080&1140\\\\ 2022&1680&2580&1500&1180&1740&1320&2420&1040&1360&1300\\\\ 2023&2460&2880&1960&880&2340&840&2440&1880&2160&2540\\end{array}\\]<br>What is the approximate percentage decrease in the number of boys in College D in the year 2021 as compared to that in the previous year?",
+      "options": [
+        "\\(17\\%\\)",
+        "\\(12\\%\\)",
+        "\\(9\\%\\)",
+        "\\(23\\%\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of boys and girls who have taken admission in five different colleges A-E during the years from 2018 to 2023. Based on the data is the table, answer the questions that follow.<br>Year - wise Number of Boys and Girls in Colleges<br>College<br>\\[\\begin{array}{c|rr|rr|rr|rr|rr}\\text{Year}&\\text{A}&&\\text{B}&&\\text{C}&&\\text{D}&&\\text{E}&\\\\ &\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}\\\\\\hline 2018&660&720&1040&620&1100&900&480&280&1300&1320\\\\ 2019&1320&840&980&440&1380&660&880&460&1100&720\\\\ 2020&1860&1380&940&840&1160&980&1280&660&540&480\\\\ 2021&1080&1920&1260&1080&1320&1040&1060&1080&1080&1140\\\\ 2022&1680&2580&1500&1180&1740&1320&2420&1040&1360&1300\\\\ 2023&2460&2880&1960&880&2340&840&2440&1880&2160&2540\\end{array}\\]<br>The number of students in College E in the year 2019 is approximately ________% more than the number of girls in college B in the year 2022.",
+      "options": [
+        "\\(46\\)",
+        "\\(58\\)",
+        "\\(52\\)",
+        "\\(54\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of boys and girls who have taken admission in five different colleges A-E during the years from 2018 to 2023. Based on the data is the table, answer the questions that follow.<br>Year - wise Number of Boys and Girls in Colleges<br>College<br>\\[\\begin{array}{c|rr|rr|rr|rr|rr}\\text{Year}&\\text{A}&&\\text{B}&&\\text{C}&&\\text{D}&&\\text{E}&\\\\ &\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}\\\\\\hline 2018&660&720&1040&620&1100&900&480&280&1300&1320\\\\ 2019&1320&840&980&440&1380&660&880&460&1100&720\\\\ 2020&1860&1380&940&840&1160&980&1280&660&540&480\\\\ 2021&1080&1920&1260&1080&1320&1040&1060&1080&1080&1140\\\\ 2022&1680&2580&1500&1180&1740&1320&2420&1040&1360&1300\\\\ 2023&2460&2880&1960&880&2340&840&2440&1880&2160&2540\\end{array}\\]<br>What is the average number of girls in College A in all the six years taken together?",
+      "options": [
+        "\\(1520\\)",
+        "\\(1600\\)",
+        "\\(1720\\)",
+        "\\(1200\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of boys and girls who have taken admission in five different colleges A-E during the years from 2018 to 2023. Based on the data is the table, answer the questions that follow.<br>Year - wise Number of Boys and Girls in Colleges<br>College<br>\\[\\begin{array}{c|rr|rr|rr|rr|rr}\\text{Year}&\\text{A}&&\\text{B}&&\\text{C}&&\\text{D}&&\\text{E}&\\\\ &\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}\\\\\\hline 2018&660&720&1040&620&1100&900&480&280&1300&1320\\\\ 2019&1320&840&980&440&1380&660&880&460&1100&720\\\\ 2020&1860&1380&940&840&1160&980&1280&660&540&480\\\\ 2021&1080&1920&1260&1080&1320&1040&1060&1080&1080&1140\\\\ 2022&1680&2580&1500&1180&1740&1320&2420&1040&1360&1300\\\\ 2023&2460&2880&1960&880&2340&840&2440&1880&2160&2540\\end{array}\\]<br>What is the average number of boys in the year 2023 in all the five college taken together?",
+      "options": [
+        "\\(2270\\)",
+        "\\(2272\\)",
+        "\\(1854\\)",
+        "\\(2060\\)"
+      ]
+    },
+    {
+      "text": "The following table shows the number of boys and girls who have taken admission in five different colleges A-E during the years from 2018 to 2023. Based on the data is the table, answer the questions that follow.<br>Year - wise Number of Boys and Girls in Colleges<br>College<br>\\[\\begin{array}{c|rr|rr|rr|rr|rr}\\text{Year}&\\text{A}&&\\text{B}&&\\text{C}&&\\text{D}&&\\text{E}&\\\\ &\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}&\\text{Boys}&\\text{Girls}\\\\\\hline 2018&660&720&1040&620&1100&900&480&280&1300&1320\\\\ 2019&1320&840&980&440&1380&660&880&460&1100&720\\\\ 2020&1860&1380&940&840&1160&980&1280&660&540&480\\\\ 2021&1080&1920&1260&1080&1320&1040&1060&1080&1080&1140\\\\ 2022&1680&2580&1500&1180&1740&1320&2420&1040&1360&1300\\\\ 2023&2460&2880&1960&880&2340&840&2440&1880&2160&2540\\end{array}\\]<br>Total number of students in College E is more than 2600 for exactly ___ years.",
+      "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ]
+    },
+    {
+      "text": "One must become teacher with intrinsic motivation. What is not the intrinsic motivation to become a teacher?",
+      "options": [
+        "It gives satisfaction",
+        "Doing it for its sake",
+        "Handsome Salary",
+        "Growth of one's self"
+      ]
+    },
+    {
+      "text": "An inclusive classroom follows the UDL. The full form of UDL is",
+      "options": [
+        "Uniform Development of Lessons",
+        "Universal Design of Learning",
+        "Unique Development of Lectures",
+        "Universal Departure of Learning"
+      ]
+    },
+    {
+      "text": "Arrange the following in Learning Progression :<br>A. Use information in new situation<br>B. Explain ideas or Concepts<br>C. Draw connections<br>D. Recall of facts and information<br>E. Produce new work<br>Choose the correct answer from the options given below:",
+      "options": [
+        "D - B- A- C-E",
+        "C - A- B- D-E",
+        "E - C- D- B-A",
+        "D - A- C- B-E"
+      ]
+    },
+    {
+      "text": "Which of the following statements are CORRECT pertaining to Teaching?<br>A. Teaching and learning are integrally related.<br>B. There is no difference between teaching and training<br>C. All good teaching is formal in nature.<br>D. Teacher is a senior person.<br>E. Teaching is a social act whereas learning is an individual act.<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B, C and D only",
+        "B, C, D and E only",
+        "B, C and D only",
+        "A and E only"
+      ]
+    },
+    {
+      "text": "Match the LIST-I with LIST-II<br>\\[\\begin{array}{|l|l|}\\hline\\text{LIST-I}&\\text{LIST-II}\\\\\\hline\\begin{array}{l}\\text{A. Children tend to be}\\\\\\text{similar to their parents}\\end{array}&\\begin{array}{l}\\text{I. Galton's Biometry}\\\\\\text{method}\\end{array}\\\\\\hline\\begin{array}{l}\\text{B. Children tend to differ}\\\\\\text{from their parents}\\end{array}&\\text{II. Law of Regression}\\\\\\hline\\begin{array}{l}\\text{C. Children tend to move}\\\\\\text{towards average rather}\\\\\\text{than farther}\\end{array}&\\text{III. Law of variation}\\\\\\hline\\begin{array}{l}\\text{D. Children get heredity}\\\\\\text{fund in diminishing}\\\\\\text{heirarchical order}\\end{array}&\\text{IV. Law of similarity}\\\\\\hline\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-II, C-IV, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-IV, B-II, C-I, D-III",
+        "A-I, B-III, C-IV, D-II"
+      ]
+    },
+    {
+      "text": "“Grounded -Theory” is a research strategy that does not<br>A. generate theory from data<br>B. adopt inductive approach<br>C. lead to the findings on the basis of statistical procedures<br>D. use non-statistical sampling<br>E. consider context insignificant<br>Choose the correct answer from the options given below:",
+      "options": [
+        "B and C only",
+        "A and D only",
+        "D and E only",
+        "C and E only"
+      ]
+    },
+    {
+      "text": "Which of the following is incorrect-under the Post - modernism Paradigm?",
+      "options": [
+        "It focuses on seeking subject understanding through textual reconstruction",
+        "It accepts all the grand narratives as the foundation for research.",
+        "Resistance towards certainty and resolution",
+        "Rejection of fixed notions of reality."
+      ]
+    },
+    {
+      "text": "Which among the following is not a characteristic of a sound theory?",
+      "options": [
+        "A theory must be stated in simple and precise terms",
+        "A theory must not conform with the previously established body of knowledge or validated theories",
+        "It must provide means for its own interpretation and verification",
+        "It must guide new discoveries and identify areas which are in need of investigation"
+      ]
+    },
+    {
+      "text": "In the light of method of scientific inquiry, pick the correct order:<br>A. Formulation of Hypothesis<br>B. Interpretation of results<br>C. Identification of the problem<br>D. Collection, organization and analysis of data<br>E. Verification, rejection, modification of the hypothesis<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-C-B-E-D",
+        "B-C-A-D-E",
+        "D-A-C-E-B",
+        "C-A-D-B-E"
+      ]
+    },
+    {
+      "text": "In the light of Format for Action Research, pick the correct order.<br>A. Interpretation<br>B. Results<br>C. Introduction, Objectives, Methodology<br>D. Suggestions<br>E. Intervention and Impact of Interventions<br>Choose the correct answer from the options given below:",
+      "options": [
+        "C-D-A-E-B",
+        "C-E-D-B-A",
+        "C-B-E-A-D",
+        "C-A-B-E-D"
+      ]
+    },
+    {
+      "text": "The 'MacBride Report' was published under the title",
+      "options": [
+        "Suppressed voices, Dominant world.",
+        "United voices, Third world.",
+        "Many voices, One world",
+        "Other voices, Developing world"
+      ]
+    },
+    {
+      "text": "_____ theory is a result of research conducted for the AT&amp;T telecommunications company, aimed to account for how a unit of information which is produced by a sender at one end of a communication channel is able to be faithfully reproduced at the other end by a receiver.",
+      "options": [
+        "Critical theory",
+        "Shannon and Weaver Theory",
+        "Gerbner Cultivation Theory",
+        "Walter Lippman Theory"
+      ]
+    },
+    {
+      "text": "Arrange the elements of Westley and Maclean's Model in proper sequence.<br>A. Feedback<br>B. Communicator<br>C. Source of Information<br>D. Audience<br>E. Mass communication organization (gatekeeper)<br>Choose the correct answer from the options given below:",
+      "options": [
+        "D,B,C,A,E",
+        "C,D,B,E,A",
+        "C,B,E,D,A",
+        "B,A,C,E,D"
+      ]
+    },
+    {
+      "text": "Which are the main components of a language?<br>A. Phonetics<br>B. Syntactic<br>C. Discourse<br>D. Semantics<br>E. Pragmatics<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A,B,C,D only",
+        "B,C,D,E only",
+        "A,B,D,E only",
+        "C,E only"
+      ]
+    },
+    {
+      "text": "Match the LIST-I with LIST-II<br>\\[\\begin{array}{|l|l|}\\hline\\begin{array}{l}\\text{LIST-I}\\\\\\text{(Media Communication Authors)}\\end{array}&\\begin{array}{l}\\text{LIST-II}\\\\\\text{(Books)}\\end{array}\\\\\\hline\\text{A. Stuart Hall}&\\text{I. Future Shock}\\\\\\hline\\text{B. Niel Postman}&\\begin{array}{l}\\text{II. Cultural Studies: Two}\\\\\\text{Paradigms, in Media}\\\\\\text{culture }\\&\\text{ society}\\end{array}\\\\\\hline\\text{C. Alvin Toffler}&\\text{III. The pleasure of the Text}\\\\\\hline\\text{D. Roland Barthes}&\\begin{array}{l}\\text{IV. Technopoly: The}\\\\\\text{surrender of culture to}\\\\\\text{technology}\\end{array}\\\\\\hline\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-II, C-III, D-IV"
+      ]
+    },
+    {
+      "text": "Two trains A and B moving with speeds of 45 km/hour and 36 km/hour, respectively cross a 1.2 km long bridge in 2 minutes and 3 minutes, respectively. What is the ratio of the lengths of train A and train B?",
+      "options": [
+        "\\(1 : 3\\)",
+        "\\(2 : 3\\)",
+        "\\(1 : 2\\)",
+        "\\(2 : 1\\)"
+      ]
+    },
+    {
+      "text": "In a certain code, following sentences have been coded as mentioned below:<br>‘Arjun is walking to school’ is coded as<br>‘NA’, ‘SI’, ‘AG’, ‘DR’, ‘VI’<br>‘Krishna is speaking to Arjun’ is coded as<br>‘KA’, ‘TK’, ‘DR’, ‘SI’, ‘NA’,<br>‘School is within walking distance of Krishna’ is coded as<br>‘VI’, ‘SI’, ‘NIH’, ‘AG’, ‘LE’, ‘KA’, ‘OP’.<br>What is the code for ‘walking’?",
+      "options": [
+        "TK",
+        "VI",
+        "AG",
+        "SI"
+      ]
+    },
+    {
+      "text": "Find the next term in the following letter series:<br>ALY, CJW, EHU, ______",
+      "options": [
+        "GFS",
+        "GES",
+        "FDT",
+        "GJS"
+      ]
+    },
+    {
+      "text": "A man and a boy completed a piece of work in 10 days and were a paid Rs. 10,000. The man was 50% more efficient than the boy. What is the difference in the daily wages of the man and the boy?",
+      "options": [
+        "Rs. \\(100\\)",
+        "Rs. \\(500\\)",
+        "Rs. \\(400\\)",
+        "Rs. \\(200\\)"
+      ]
+    },
+    {
+      "text": "A sum of Rs. 1.0 Lakh is invested for 1 year at an interest rate of 10% per annum compounded half-yearly. The compound interest is",
+      "options": [
+        "Rs. \\(6150\\)",
+        "Rs. \\(10250\\)",
+        "Rs. \\(10500\\)",
+        "Rs. \\(11000\\)"
+      ]
+    },
+    {
+      "text": "Which among the following definition is devised to eliminate ambiguity or vagueness by delineating a conceopt more sharply?",
+      "options": [
+        "Stipulative",
+        "Precising",
+        "Theoretical",
+        "Persuasive"
+      ]
+    },
+    {
+      "text": "According to Advaitins, “This is not that” represents",
+      "options": [
+        "Prāgabhāva",
+        "Atyantābhāva",
+        "Anyonyābhāva",
+        "Pradhvaṁsābhāva"
+      ]
+    },
+    {
+      "text": "According to Naiyāyikas, ‘Upanaya in the Parārthanumāna’ refers to",
+      "options": [
+        "Statement of the presence of the ‘mark’ in the case in question",
+        "Statement of the universal proposition along with an instance",
+        "Statement of the proposition to be proved",
+        "Statement of the reason."
+      ]
+    },
+    {
+      "text": "Find out the correct claims:<br>A. An inference is said to be immediate when more than one premise is relied upon for the conclusion<br>B. Two propositions are contradictories, if one is the denial of the other<br>C. Sub-contraries, if they cannot be both true though they may both be false<br>D. Negative propositions distribute their predicate terms<br>E. Quality of any categorical proposition determines whether its subject term is distributed<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A and C only",
+        "B and E only",
+        "B and D only",
+        "A, C and D Only"
+      ]
+    },
+    {
+      "text": "What can be correctly claimed in the light of AEE in 1st figure?<br>A. The middle term is distributed in the major premise<br>B. It commits the fallacy of illicit-Minor<br>C. It commits the fallacy of illicit-Major<br>D. The middle term is distributed in the minor premise<br>E. The conclusion does not distribute either of the terms<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "C and E only",
+        "A and D only",
+        "B, C, D and E only"
+      ]
+    },
+    {
+      "text": "POST is performed by",
+      "options": [
+        "Operating system",
+        "Assembler",
+        "BIOS",
+        "Linker"
+      ]
+    },
+    {
+      "text": "What is the full form of the acronym ‘VoIP’.",
+      "options": [
+        "Voice over Internet Protocol",
+        "Voice over Intranet Protocol",
+        "Vaccum over Internet Protocol",
+        "Vaccum over Intranet Protocol"
+      ]
+    },
+    {
+      "text": "Arrange the evolution of Operating System in chronological order:<br>A. Real -time<br>B. Multi Processing<br>C. Batch processing<br>D. Single User Single Tasking<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B, D, C",
+        "C, D, B, A",
+        "C, D, A, B",
+        "A, B, C, D"
+      ]
+    },
+    {
+      "text": "Which of the following statements are correct in the context of programming languages?<br>A. Algorithm solves a problem in a finite number of steps<br>B. Assembly language is a low level programming language<br>C. A code written in machine language is highly portable<br>D. Algorithms are implemented using programming languages<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A, B &amp; C only",
+        "A, B &amp; D only",
+        "B, C &amp; D only",
+        "A, C &amp; D only"
+      ]
+    },
+    {
+      "text": "Match the LIST-I with LIST-II<br>\\[\\begin{array}{|l|l|}\\hline\\begin{array}{l}\\text{LIST-I}\\\\\\text{(Computer Type)}\\end{array}&\\begin{array}{l}\\text{LIST-II}\\\\\\text{(Exapmle)}\\end{array}\\\\\\hline\\text{A. Super Computer}&\\text{I. IBM S/390}\\\\\\hline\\text{B. Mainframe Computer}&\\text{II. IBM PC}\\\\\\hline\\text{C. Minicomputer}&\\text{III. PDP-II}\\\\\\hline\\text{D. Microcomputer}&\\text{IV. CRAY-1}\\\\\\hline\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-I, C-III, D-II",
+        "A-I, B-IV, C-III, D-II",
+        "A-III, B-II, C-IV, D-I",
+        "A-II, B-III, C-IV, D-I"
+      ]
+    },
+    {
+      "text": "Which country is the largest emitter of Green House Gases (GHGs) at present?",
+      "options": [
+        "India",
+        "China",
+        "Russia",
+        "USA"
+      ]
+    },
+    {
+      "text": "Under Paris Agreement, countries by the end of this century will strive to limit the global temperature rise above pre - industrial level to",
+      "options": [
+        "\\(1.5^{\\circ}\\)",
+        "\\(2.5^{\\circ}\\)",
+        "\\(3^{\\circ}\\)",
+        "\\(4^{\\circ}\\)"
+      ]
+    },
+    {
+      "text": "Arrange the following countries in increasing order based on the land area used for growing Genetically Modified (GM) crops.<br>A. South Africa<br>B. Argentina<br>C. China<br>D. Brazil<br>E. Canada<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A,B,C,D,E",
+        "C,D,E,B,A",
+        "A,C,E,D,B",
+        "C,A,B,E,D"
+      ]
+    },
+    {
+      "text": "Tertiary sewage treatment is used to remove mostly following compounds from the waste water<br>A. Nitrogenous Compounds<br>B. Phosphorus Compounds<br>C. Humic Materials<br>D. Organic Waste<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A and D only",
+        "B and C only",
+        "C and D only",
+        "A and B only"
+      ]
+    },
+    {
+      "text": "Match the LIST-I with LIST-II<br>\\[\\begin{array}{|l|l|}\\hline\\begin{array}{l}\\text{LIST-I}\\\\\\text{(COP)}\\end{array}&\\begin{array}{l}\\text{LIST-II}\\\\\\text{(Locations)}\\end{array}\\\\\\hline\\text{A. COP-11}&\\text{I. Copenhagen}\\\\\\hline\\text{B. COP-13}&\\text{II. Warsaw}\\\\\\hline\\text{C. COP-15}&\\text{III. Montreal}\\\\\\hline\\text{D. COP-19}&\\text{IV. Bali}\\\\\\hline\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-I, C-III, D-II",
+        "A-III, B-IV, C-I, D-II",
+        "A-II, B-III, C-IV, D-I",
+        "A-I, B-II, C-III, D-IV"
+      ]
+    },
+    {
+      "text": "Higher Education is also known as",
+      "options": [
+        "Professional Education",
+        "Senior Secondary Education",
+        "Tertiary Education",
+        "Technical Education"
+      ]
+    },
+    {
+      "text": "This institution that regulates all the technical education institutions in India is:",
+      "options": [
+        "NPTEL",
+        "NCERT",
+        "NCTE",
+        "AICTE"
+      ]
+    },
+    {
+      "text": "Arrange the following components of Lesson plan chronologically:<br>A. Select the Content<br>B. Design Evaluation<br>C. Design Learning Outcomes<br>D. Design diagnostic methods<br>E. Select the pedagogy<br>Choose the correct answer from the options given below:",
+      "options": [
+        "C-A-E-B-D",
+        "C-A-E-D-B",
+        "B-E-A-C-D",
+        "A-B-E-C-D"
+      ]
+    },
+    {
+      "text": "Choose the correct statements:<br>A. Education is on the concurrent list<br>B. The Governor of the State is the Chancellor of all Central or State Universities in the state<br>C. The President is the Chancellor of every University in India<br>D. All educational institutions get financial allocation from the central Government<br>E. Collected Education Cess goes to the central government.<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A and E only",
+        "B and C only",
+        "C and D only",
+        "B, C, A and E only"
+      ]
+    },
+    {
+      "text": "Match the LIST-I with LIST-II<br>\\[\\begin{array}{|l|l|}\\hline\\begin{array}{l}\\text{LIST-I}\\\\\\text{(Institutions)}\\end{array}&\\begin{array}{l}\\text{LIST-II}\\\\\\text{(Association)}\\end{array}\\\\\\hline\\text{A. Takshashila}&\\text{I. Tantric Buddhism}\\\\\\hline\\text{B. Nalanda}&\\begin{array}{l}\\text{II. Brahminical centre of}\\\\\\text{learning}\\end{array}\\\\\\hline\\text{C. Vikramsila}&\\begin{array}{l}\\text{III. Principal seats of}\\\\\\text{Sanskrit learning}\\end{array}\\\\\\hline\\text{D. Benares and Navadwip}&\\begin{array}{l}\\text{IV. Buddhist centre of}\\\\\\text{learning}\\end{array}\\\\\\hline\\end{array}\\]<br>Choose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-II, B-IV, C-I, D-III"
+      ]
+    },
+    {
+      "text": "Read the passage given below and answer the questions that follow:<br><br>Helena Blumen, a cognitive scientist at Albert Einstein College of Medicine in New York City, says the intricate mental multitasking that dance requires engages various parts of the brain at the same time, which can lead to the strengthening of neural connections across different regions. Basically dancing requires more brain power than simpler repetitive exercises.<br><br>Anyone who’s ever felt the irresistible urge to sway to a favourite song knows that combining music and movement can lift your mood and melt away stress. But there’s lot more happening in your brain when you’re trying to follow even the easiest choreography.<br><br>In dance, we have to learn patterns, we have to think symmetrically and asymmetrically, we have to remember sequences. The effect extends beyond dance class to the real world. Tasks like navigating the kitchen or walking to the bus stop can become more attainable if they are regarded as choreography.<br><br>Who is cognitive scientist mentioned in the paragraph?",
+      "options": [
+        "David Leventhal",
+        "Robichand",
+        "Otto Von Guericke",
+        "Helena Blumen"
+      ]
+    },
+    {
+      "text": "Read the passage given below and answer the questions that follow:<br><br>Helena Blumen, a cognitive scientist at Albert Einstein College of Medicine in New York City, says the intricate mental multitasking that dance requires engages various parts of the brain at the same time, which can lead to the strengthening of neural connections across different regions. Basically dancing requires more brain power than simpler repetitive exercises.<br><br>Anyone who’s ever felt the irresistible urge to sway to a favourite song knows that combining music and movement can lift your mood and melt away stress. But there’s lot more happening in your brain when you’re trying to follow even the easiest choreography.<br><br>In dance, we have to learn patterns, we have to think symmetrically and asymmetrically, we have to remember sequences. The effect extends beyond dance class to the real world. Tasks like navigating the kitchen or walking to the bus stop can become more attainable if they are regarded as choreography.<br><br>According to the paragraph, what makes dance cognitively demanding?",
+      "options": [
+        "It involves learning patterns and sequences",
+        "It does not require strength and endurance",
+        "It is more repetitive than other exercises",
+        "It is less physically demanding than other activities."
+      ]
+    },
+    {
+      "text": "Read the passage given below and answer the questions that follow:<br><br>Helena Blumen, a cognitive scientist at Albert Einstein College of Medicine in New York City, says the intricate mental multitasking that dance requires engages various parts of the brain at the same time, which can lead to the strengthening of neural connections across different regions. Basically dancing requires more brain power than simpler repetitive exercises.<br><br>Anyone who’s ever felt the irresistible urge to sway to a favourite song knows that combining music and movement can lift your mood and melt away stress. But there’s lot more happening in your brain when you’re trying to follow even the easiest choreography.<br><br>In dance, we have to learn patterns, we have to think symmetrically and asymmetrically, we have to remember sequences. The effect extends beyond dance class to the real world. Tasks like navigating the kitchen or walking to the bus stop can become more attainable if they are regarded as choreography.<br><br>According to the passage, how does dance help a person?",
+      "options": [
+        "By increasing stress levels",
+        "By lowering Physical fitness",
+        "By lifting mood and reducing stress levels",
+        "By improving Mathematical ability"
+      ]
+    },
+    {
+      "text": "Read the passage given below and answer the questions that follow:<br><br>Helena Blumen, a cognitive scientist at Albert Einstein College of Medicine in New York City, says the intricate mental multitasking that dance requires engages various parts of the brain at the same time, which can lead to the strengthening of neural connections across different regions. Basically dancing requires more brain power than simpler repetitive exercises.<br><br>Anyone who’s ever felt the irresistible urge to sway to a favourite song knows that combining music and movement can lift your mood and melt away stress. But there’s lot more happening in your brain when you’re trying to follow even the easiest choreography.<br><br>In dance, we have to learn patterns, we have to think symmetrically and asymmetrically, we have to remember sequences. The effect extends beyond dance class to the real world. Tasks like navigating the kitchen or walking to the bus stop can become more attainable if they are regarded as choreography.<br><br>According to the passage, what real - world tasks can benefit from skills developed in dance?",
+      "options": [
+        "Playing a musical instrument",
+        "Navigating the kitchen or walking to the bus stop",
+        "Solving Puzzles",
+        "Driving a car"
+      ]
+    },
+    {
+      "text": "Read the passage given below and answer the questions that follow:<br><br>Helena Blumen, a cognitive scientist at Albert Einstein College of Medicine in New York City, says the intricate mental multitasking that dance requires engages various parts of the brain at the same time, which can lead to the strengthening of neural connections across different regions. Basically dancing requires more brain power than simpler repetitive exercises.<br><br>Anyone who’s ever felt the irresistible urge to sway to a favourite song knows that combining music and movement can lift your mood and melt away stress. But there’s lot more happening in your brain when you’re trying to follow even the easiest choreography.<br><br>In dance, we have to learn patterns, we have to think symmetrically and asymmetrically, we have to remember sequences. The effect extends beyond dance class to the real world. Tasks like navigating the kitchen or walking to the bus stop can become more attainable if they are regarded as choreography.<br><br>Which of the following is not mentioned as a demand of dance in the paragraph?",
+      "options": [
+        "Religious Knowledge",
+        "Cognitive Skills",
+        "Memory",
+        "Intricate mental multi - tasking"
+      ]
+    },
+    {
+      "text": "A condition has prevalence \\(P(D)=\\dfrac{1}{5}\\). Two binary diagnostic signals \\(A\\) and \\(B\\) are independent conditional on \\(D\\), and also independent conditional on \\(D^{c}\\). Their positive-signal probabilities are \\(P(A^{+}\\mid D)=\\dfrac{4}{5}\\), \\(P(B^{+}\\mid D)=\\dfrac{3}{4}\\), \\(P(A^{+}\\mid D^{c})=\\dfrac{1}{10}\\), and \\(P(B^{+}\\mid D^{c})=\\dfrac{1}{4}\\). What is \\(P(D\\mid A^{+},B^{+})\\)?",
+      "options": [
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{6}{7}\\)",
+        "\\(\\dfrac{3}{7}\\)",
+        "\\(\\dfrac{3}{4}\\)"
+      ]
+    },
+    {
+      "text": "Independent trials succeed with probability \\(\\dfrac{1}{4}\\). Let \\(N\\) be the trial number of the first success, so \\(P(N=k)=\\dfrac{(\\dfrac{3}{4})^{k-1}}{4}\\) for \\(k=1,2,\\ldots\\). What is \\(P(N>9\\mid N>6)\\)?",
+      "options": [
+        "\\(\\dfrac{27}{64}\\)",
+        "\\(\\dfrac{81}{256}\\)",
+        "\\(\\dfrac{9}{16}\\)",
+        "\\(\\dfrac{1}{64}\\)"
+      ]
+    },
+    {
+      "text": "A population of 30 objects contains 12 labelled objects. A simple random sample of five objects is selected without replacement, and \\(H\\) counts the labelled objects selected. What is \\(\\operatorname{Var}(H)\\)?",
+      "options": [
+        "\\(\\dfrac{6}{5}\\)",
+        "\\(\\dfrac{24}{29}\\)",
+        "\\(\\dfrac{25}{29}\\)",
+        "\\(\\dfrac{30}{29}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2},X_{3}\\) be independent \\(N(\\mu,4)\\) variables, where the second parameter is the variance and \\(\\mu\\) is any real number. What is the distribution of \\[Q=\\dfrac{(X_{1}-X_{2})^{2}}{8}+\\dfrac{(X_{1}+X_{2}-2X_{3})^{2}}{24}?\\]",
+      "options": [
+        "\\(\\chi^{2}_{1}\\)",
+        "\\(\\chi^{2}_{3}\\)",
+        "\\(\\chi^{2}_{2}\\)",
+        "A noncentral \\(\\chi^{2}_{2}\\) distribution with noncentrality \\(\\dfrac{3\\mu^{2}}{4}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent uniform variables on \\((0,1)\\), and define \\(U=X+Y\\), \\(V=X-Y\\). Which is their joint density? Each displayed density is zero outside its specified region.",
+      "options": [
+        "\\(f_{U,V}(u,v)=\\dfrac{1}{4}\\) on \\(0\\lt u\\lt2,\\ -1\\lt v\\lt1\\)",
+        "\\(f_{U,V}(u,v)=1\\) on \\(0\\lt u\\lt1,\\ |v|\\lt u\\)",
+        "\\(f_{U,V}(u,v)=\\dfrac{1}{2}\\) on \\(0\\lt u\\lt2,\\ 0\\lt v\\lt1\\)",
+        "\\(f_{U,V}(u,v)=\\dfrac{1}{2}\\) on \\(0\\lt u\\lt2,\\ |v|\\lt\\min\\{u,2-u\\}\\)"
+      ]
+    },
+    {
+      "text": "A random variable has characteristic function \\(\\phi_{X}(t)=\\exp(2it-3|t|)\\) for real \\(t\\). Which assertion is correct?",
+      "options": [
+        "Its mean is 2 and its variance is 9.",
+        "Its characteristic function is differentiable at zero with derivative \\(2i\\).",
+        "Its characteristic function exists for every real argument although its mean does not exist as a finite expectation.",
+        "It has a finite mean but no finite second moment."
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{400}\\) be independent Bernoulli variables with success probability \\(0.36\\), and put \\(\\displaystyle \\widehat{p}=400^{-1}\\sum_{i}X_{i}\\). Using the central limit theorem without continuity correction, approximate \\(P(|\\widehat{p}-0.36|\\le0.048)\\). Use \\(\\Phi(2)=0.97725\\) and \\(\\Phi(-2)=0.02275\\).",
+      "options": [
+        "\\(0.6827\\)",
+        "\\(0.9000\\)",
+        "\\(0.9545\\)",
+        "\\(0.97725\\)"
+      ]
+    },
+    {
+      "text": "On one probability space, events \\(A_{n}\\), \\(n\\ge2\\), are mutually independent with \\(P(A_{n})=\\dfrac{1}{n}\\). Set \\(X_{n}=\\mathbf{1}_{A_{n}}\\). Which statement is correct?",
+      "options": [
+        "\\(X_{n}\\) converges to zero in probability, but almost surely the sequence has no limit.",
+        "\\(X_{n}\\) converges to zero almost surely.",
+        "\\(X_{n}\\) converges in distribution to a Bernoulli variable with success probability \\(\\dfrac{1}{2}\\).",
+        "\\(X_{n}\\) has no limit in probability."
+      ]
+    },
+    {
+      "text": "Among distributions with mean zero and variance one, Chebyshev's inequality gives \\(P(|X|\\ge2)\\le\\dfrac{1}{4}\\). Which distribution attains this bound? Probabilities not explicitly listed are zero.",
+      "options": [
+        "\\(P(X=-2)=P(X=2)=\\dfrac{1}{8}\\), \\(P(X=0)=\\dfrac{3}{4}\\)",
+        "\\(P(X=-1)=P(X=1)=\\dfrac{1}{2}\\)",
+        "\\(P(X=-\\sqrt{2})=P(X=\\sqrt{2})=\\dfrac{1}{4}\\), \\(P(X=0)=\\dfrac{1}{2}\\)",
+        "\\(P(X=-3)=P(X=3)=\\dfrac{1}{18}\\), \\(P(X=0)=\\dfrac{8}{9}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(Y_{i}=\\mu+B+\\varepsilon_{i}\\), where \\(\\mu\\) is fixed, \\(E(B)=0\\), \\(\\operatorname{Var}(B)=9\\), and the \\(\\varepsilon_{i}\\) are iid with mean zero and variance 16, independent of \\(B\\). For \\[\\displaystyle \\overline{Y}_{n}=n^{-1}\\sum_{i=1}^{n}Y_{i}\\], which pair gives \\[\\displaystyle (\\operatorname{Var}(\\overline{Y}_{4}),\\ \\lim_{n\\to\\infty}\\overline{Y}_{n}\\text{ almost surely})\\]?",
+      "options": [
+        "\\((13,\\ \\mu+B)\\)",
+        "\\((4,\\ \\mu)\\)",
+        "\\((13,\\ \\mu)\\)",
+        "\\((25,\\ \\mu+B)\\)"
+      ]
+    },
+    {
+      "text": "Which of the following sets is uncountable?",
+      "options": [
+        "The set of all infinite sequences \\((a_{n})_{n\\ge1}\\) with every \\(a_{n}\\in\\{0,1\\}\\).",
+        "The set of all finite binary strings of positive integer length.",
+        "The set \\(\\mathbb{Z}\\times\\mathbb{Q}\\).",
+        "The set of all finite subsets of \\(\\mathbb{Q}\\)."
+      ]
+    },
+    {
+      "text": "A real sequence satisfies \\(|a_{m}-a_{n}|\\le\\dfrac{1}{m}+\\dfrac{1}{n}\\) for every pair of positive integers \\(m,n\\). Which conclusion must hold?",
+      "options": [
+        "It converges to zero and satisfies \\(|a_{n}|\\le\\dfrac{1}{n}\\).",
+        "It can remain bounded and nevertheless fail to converge.",
+        "It converges to some finite \\(L\\), with \\(|a_{n}-L|\\le\\dfrac{1}{n}\\) for every \\(n\\).",
+        "It is eventually constant."
+      ]
+    },
+    {
+      "text": "A bounded real function on \\([0,1]\\) is continuous at every irrational point and discontinuous at every rational point of that interval. Which assertion follows?",
+      "options": [
+        "It is not Riemann integrable because the discontinuities are dense.",
+        "It is not Riemann integrable because there are infinitely many discontinuities.",
+        "Riemann integrability would require the set of discontinuities to be finite.",
+        "It is Riemann integrable because its discontinuity set has measure zero."
+      ]
+    },
+    {
+      "text": "Consider the improper integrals \\[\\displaystyle I=\\int_{1}^{\\infty}\\dfrac{\\sin(x^{2})}{\\sqrt{x}}\\,dx,\\qquad J=\\int_{1}^{\\infty}\\dfrac{\\sin(x^{2})}{x^{\\frac{3}{2}}}\\,dx.\\] Which classification is correct?",
+      "options": [
+        "Both converge absolutely.",
+        "\\(I\\) diverges and \\(J\\) converges absolutely.",
+        "\\(I\\) converges conditionally and \\(J\\) converges absolutely.",
+        "Both converge conditionally."
+      ]
+    },
+    {
+      "text": "For nonnegative real \\(x,y,z\\) satisfying \\(x+y+z=8\\), what is the largest possible value of \\(xy^{2}z\\)?",
+      "options": [
+        "\\(48\\)",
+        "\\(64\\)",
+        "\\(96\\)",
+        "\\(128\\)"
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a real symmetric \\(4\\times4\\) matrix satisfying \\(A^{2}=A\\) and \\(\\operatorname{rank}(A)=2\\). The \\(8\\times8\\) block matrix \\(M_{t}\\) has first block row \\((A,tI_{4})\\) and second block row \\((tI_{4},A)\\). What is \\((\\operatorname{rank}(M_{0}),\\operatorname{rank}(M_{1}))\\)?",
+      "options": [
+        "\\((2,4)\\)",
+        "\\((4,6)\\)",
+        "\\((4,8)\\)",
+        "\\((8,6)\\)"
+      ]
+    },
+    {
+      "text": "A real \\(7\\times7\\) matrix \\(P\\), not assumed symmetric, satisfies \\(P^{2}=P\\) and \\(\\operatorname{tr}(P)=3\\). What is its rank?",
+      "options": [
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(7\\)"
+      ]
+    },
+    {
+      "text": "A real \\(2\\times2\\) matrix \\(A\\) has trace 1 and determinant \\(-1\\). Which expression equals \\(A^{5}\\)?",
+      "options": [
+        "\\(5A+3I_{2}\\)",
+        "\\(3A+5I_{2}\\)",
+        "\\(5A-3I_{2}\\)",
+        "\\(8A+5I_{2}\\)"
+      ]
+    },
+    {
+      "text": "The symmetric matrix \\(A(t)\\) has rows \\((2,1,0)\\), \\((1,t,1)\\), and \\((0,1,2)\\), where \\(t\\) is real. Which of the following is exactly the set of \\(t\\) values making \\(A(t)\\) positive definite?",
+      "options": [
+        "\\(t>1\\)",
+        "\\(\\dfrac{1}{2}\\lt t\\le1\\)",
+        "\\(0\\lt t\\le\\dfrac{1}{2}\\)",
+        "\\(t\\le0\\)"
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be any real \\(5\\times5\\) skew-symmetric matrix. Which assertion must hold?",
+      "options": [
+        "\\(\\det A\\ne0\\) and \\(\\det(I_{5}+A)>0\\)",
+        "\\(\\det A=0\\) and \\(\\det(I_{5}+A)\\lt0\\)",
+        "\\(\\det A=0\\) and \\(\\det(I_{5}+A)>0\\)",
+        "\\(\\det A=0\\) and \\(\\det(I_{5}+A)=0\\)"
+      ]
+    },
+    {
+      "text": "An ordered population of size 12 has values \\((1,4,2,5,3,6,4,7,5,8,6,9)\\). A systematic sample uses a start \\(R\\), uniform on \\(\\{1,2,3,4\\}\\), and selects positions \\(R,R+4,R+8\\). What is the design variance of the resulting sample mean?",
+      "options": [
+        "\\(\\dfrac{5}{2}\\)",
+        "\\(\\dfrac{10}{3}\\)",
+        "\\(\\dfrac{5}{6}\\)",
+        "\\(10\\)"
+      ]
+    },
+    {
+      "text": "Under SRSWOR, the population auxiliary mean \\(\\overline{X}=10\\) is known. A fixed coefficient \\(b=\\dfrac{3}{2}\\), chosen independently of sample selection, is used in \\(\\widehat{\\overline{Y}}=\\overline{y}+b(\\overline{X}-\\overline{x})\\). A selected sample has \\(\\overline{y}=12\\), \\(\\overline{x}=8\\). Which statement is correct?",
+      "options": [
+        "The estimate is 9, and the estimator is design-unbiased.",
+        "The estimate is 15, but fixing \\(b\\) generally makes the estimator design-biased.",
+        "The estimate is 9, and the estimator is generally design-biased.",
+        "The estimate is 15, and the estimator is design-unbiased."
+      ]
+    },
+    {
+      "text": "Two strata each contain 1000 units. Their finite-population standard deviations, defined using denominator \\(N_{h}-1\\), are \\(S_{1}=6\\) and \\(S_{2}=12\\). Independent SRSWOR samples have per-unit costs \\(c_{1}=1\\), \\(c_{2}=4\\), no fixed cost, and budget \\(n_{1}+4n_{2}=600\\). Which allocation minimizes the variance of the stratified population-mean estimator?",
+      "options": [
+        "\\((n_{1},n_{2})=(200,100)\\)",
+        "\\((n_{1},n_{2})=(60,135)\\)",
+        "\\((n_{1},n_{2})=(120,120)\\)",
+        "\\((n_{1},n_{2})=(300,75)\\)"
+      ]
+    },
+    {
+      "text": "A finite population has \\(N=500\\), positive auxiliary values, \\(R=\\dfrac{\\overline{Y}}{\\overline{X}}=2\\), \\(S_{y}^{2}=100\\), \\(S_{x}^{2}=25\\), and \\(S_{xy}=40\\), all finite-population moments using denominator \\(N-1\\). A first-phase SRSWOR of size \\(n_{1}=100\\) measures \\(x\\); a nested SRSWOR subsample of size \\(n_{2}=25\\) measures both variables. What is the first-order MSE of \\(\\dfrac{\\overline{y}_{2}\\overline{x}_{1}}{\\overline{x}_{2}}\\)?",
+      "options": [
+        "\\(2.0\\)",
+        "\\(2.2\\)",
+        "\\(3.8\\)",
+        "\\(1.2\\)"
+      ]
+    },
+    {
+      "text": "A population has positive study values \\((y_{1},y_{2},y_{3})=(2,3,5)\\). For independent with-replacement draws, the Hansen–Hurwitz total estimator is \\[\\displaystyle \\widehat{Y}=m^{-1}\\sum_{r=1}^{m}\\dfrac{y_{I_{r}}}{p_{I_{r}}}\\], where \\(P(I_{r}=i)=p_{i}>0\\). Which draw-probability vector gives exactly zero design variance for every positive sample size \\(m\\)?",
+      "options": [
+        "\\((\\dfrac{1}{3},\\dfrac{1}{3},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{2}{5},\\dfrac{3}{10},\\dfrac{3}{10})\\)",
+        "\\((\\dfrac{1}{5},\\dfrac{3}{10},\\dfrac{1}{2})\\)",
+        "\\((\\dfrac{4}{38},\\dfrac{9}{38},\\dfrac{25}{38})\\)"
+      ]
+    },
+    {
+      "text": "In a balanced fixed-effects one-way model \\(Y_{ij}=\\mu+\\tau_{i}+\\varepsilon_{ij}\\), there are four treatments and five independent observations per treatment. Assume \\(\\displaystyle \\sum_{i}\\tau_{i}=0\\), \\(\\displaystyle \\sum_{i}\\tau_{i}^{2}=6\\), and independent errors of mean zero and variance 2. What is \\((E(MS_{\\rm treatment}),E(MS_{E}))\\)?",
+      "options": [
+        "\\((8,2)\\)",
+        "\\((10,2)\\)",
+        "\\((12,2)\\)",
+        "\\((12,12)\\)"
+      ]
+    },
+    {
+      "text": "An additive randomized block design has four treatments and three blocks, with one response missing and every other cell observed. Excluding the missing response, its treatment total is 18, its block total is 25, and the grand total is 93. What are the least-squares missing-value estimate and the residual degrees of freedom of the observed-data additive fit?",
+      "options": [
+        "\\((9,5)\\)",
+        "\\((9,6)\\)",
+        "\\((8,5)\\)",
+        "\\((8,6)\\)"
+      ]
+    },
+    {
+      "text": "Encode factors \\(A,B,C\\) by \\(\\pm1\\) in one complete \\(2^{3}\\) factorial replicate. Put a run in block 1 when \\(A=C\\), and in block 2 otherwise. Let \\(z\\) be the eight-entry block-contrast column, equal to \\(+1\\) in block 1 and \\(-1\\) in block 2; let \\(w\\) be the \\(AC\\) interaction column and \\(b\\) the main-effect column for \\(B\\). What is \\((z'w,z'b)\\)?",
+      "options": [
+        "\\((0,8)\\)",
+        "\\((0,0)\\)",
+        "\\((4,4)\\)",
+        "\\((8,0)\\)"
+      ]
+    },
+    {
+      "text": "For a nontrivial binary BIBD, use the parameter order \\((v,b,r,k,\\lambda)\\): treatments, blocks, replication, block size, and pair concurrence. Which tuple can actually be realized by such a design?",
+      "options": [
+        "\\((16,8,3,6,1)\\)",
+        "\\((6,10,5,3,1)\\)",
+        "\\((5,8,4,2,1)\\)",
+        "\\((4,6,3,2,1)\\)"
+      ]
+    },
+    {
+      "text": "Under a stated random-block model for a connected BIBD, intra-block and inter-block analyses provide two uncorrelated unbiased estimators \\(T_{I}\\) and \\(T_{B}\\) of the same treatment contrast. Their variances are \\(4\\sigma^{2}\\) and \\(12\\sigma^{2}\\), respectively, with \\(\\sigma^{2}>0\\). Among all linear unbiased combinations \\(aT_{I}+(1-a)T_{B}\\), which pair gives the minimum-variance combination and its variance?",
+      "options": [
+        "\\(\\dfrac{(T_{I}+T_{B})}{2}\\), with variance \\(4\\sigma^{2}\\).",
+        "\\(\\dfrac{(3T_{I}+T_{B})}{4}\\), with variance \\(4\\sigma^{2}\\).",
+        "\\(\\dfrac{(T_{I}+3T_{B})}{4}\\), with variance \\(7\\sigma^{2}\\).",
+        "\\(\\dfrac{(3T_{I}+T_{B})}{4}\\), with variance \\(3\\sigma^{2}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{n}\\), \\(n\\ge2\\), be iid with density \\(f_{\\theta}(x)=(2\\theta)^{-1}\\mathbf{1}_{[-\\theta,\\theta]}(x)\\), \\(\\theta>0\\). This closed-support density version is to be used in maximizing likelihood. Put \\(M=\\max_{i}|X_{i}|\\), and suppose its observed value is positive. Which pair gives the MLE \\(\\widehat{\\theta}\\) and the probability \\(P_{\\theta}(M\\le\\dfrac{\\theta}{2})\\)?",
+      "options": [
+        "\\((\\dfrac{M}{2},2^{-n})\\)",
+        "\\((M,1-2^{-n})\\)",
+        "\\((2M,2^{-n})\\)",
+        "\\((M,2^{-n})\\)"
+      ]
+    },
+    {
+      "text": "Four iid observations have exponential density \\(f_{\\lambda}(x)=\\lambda e^{-\\lambda x}\\), \\(x>0\\), with unknown rate \\(\\lambda>0\\). Let \\(\\displaystyle S=\\sum_{i=1}^{4}X_{i}\\). Which statistic is the UMVU estimator of the survival probability \\(P_{\\lambda}(X_{1}>2)=e^{-2\\lambda}\\)?",
+      "options": [
+        "\\(\\mathbf{1}_{\\{S>2\\}}(1-\\dfrac{2}{S})^{3}\\)",
+        "\\(e^{-\\frac{8}{S}}\\)",
+        "\\(\\mathbf{1}_{\\{S>2\\}}(1-\\dfrac{2}{S})^{4}\\)",
+        "\\(\\mathbf{1}_{\\{S>2\\}}(1-\\dfrac{2}{S})^{2}\\)"
+      ]
+    },
+    {
+      "text": "For \\(n\\) iid observations with exponential density \\(f_{\\lambda}(x)=\\lambda e^{-\\lambda x}\\), \\(x>0\\), \\(\\lambda>0\\), reparameterize by \\(\\eta=\\lambda^{2}\\). What is the expected Fisher information for \\(\\eta\\) in the entire sample?",
+      "options": [
+        "\\(\\dfrac{n}{\\eta^{2}}\\)",
+        "\\(\\dfrac{n}{(4\\eta)}\\)",
+        "\\(\\dfrac{n}{(4\\eta^{2})}\\)",
+        "\\(\\dfrac{4n}{\\eta^{2}}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},\\ldots,X_{n}\\), \\(n\\ge2\\), be iid \\(N(\\mu,9)\\), with variance 9 known and \\(\\mu\\in\\mathbb{R}\\) unknown. Which statistic is sufficient for \\(\\mu\\)?",
+      "options": [
+        "\\(\\overline{X}\\)",
+        "\\(\\displaystyle \\sum_{i}(X_{i}-\\overline{X})^{2}\\)",
+        "\\(|\\overline{X}|\\)",
+        "\\(X_{(n)}-X_{(1)}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{1},X_{2}\\) be independent Bernoulli variables with common parameter restricted to \\(p\\in\\{\\dfrac{1}{4},\\dfrac{3}{4}\\}\\). The statistic \\(T=X_{1}+X_{2}\\) is sufficient. Which function \\(g(T)\\) has expectation zero at both allowed parameter values but is not almost surely zero, thereby proving that \\(T\\) is not complete?",
+      "options": [
+        "\\(T-1\\)",
+        "\\(\\mathbf{1}_{\\{T=1\\}}-\\dfrac{1}{2}\\)",
+        "\\((T-1)^{2}-\\dfrac{1}{2}\\)",
+        "\\(8\\mathbf{1}_{\\{T=1\\}}-3\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{i}\\) be iid with finite mean \\(\\mu\\ne0\\) and finite positive variance. Define \\[\\displaystyle T_{n}=(n+1)^{-1}\\sum_{i=1}^{n}X_{i}\\]. What are its bias for estimating \\(\\mu\\) and its probability limit?",
+      "options": [
+        "Bias zero; probability limit \\(\\mu\\).",
+        "Bias \\(-\\dfrac{\\mu}{(n+1)}\\); probability limit \\(\\mu\\).",
+        "Bias \\(-\\dfrac{\\mu}{(n+1)}\\); probability limit zero.",
+        "Bias \\(\\dfrac{\\mu}{(n+1)}\\); probability limit \\(\\mu\\)."
+      ]
+    },
+    {
+      "text": "Eight iid observations follow \\(N(\\mu,4)\\), with unknown mean and known variance 4. Let \\(\\bar{X}_{A}\\) and \\(\\bar{X}_{B}\\) be the means of the first four and last four observations, and set \\(T=(\\dfrac{3}{4})\\bar{X}_{A}+(\\dfrac{1}{4})\\bar{X}_{B}\\). Define the efficiency of this unbiased estimator as the Cramer-Rao lower bound based on all eight observations divided by \\(\\operatorname{Var}(T)\\). What is its efficiency?",
+      "options": [
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{4}{5}\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{5}{4}\\)"
+      ]
+    },
+    {
+      "text": "For iid observations with CDF \\(F\\), let \\[\\displaystyle F_{n}(x)=n^{-1}\\sum_{i=1}^{n}\\mathbf{1}_{\\{X_{i}\\le x\\}}\\]. Fix a point \\(x\\) with \\(F(x)=0.3\\); continuity at \\(x\\) is not assumed. Which statement gives the variance and consistency of \\(F_{n}(x)\\)?",
+      "options": [
+        "\\(\\operatorname{Var}(F_{n}(x))=\\dfrac{0.21}{n}\\) and \\(F_{n}(x)\\to0.3\\) almost surely.",
+        "\\(\\operatorname{Var}(F_{n}(x))=\\dfrac{0.3}{n}\\) and \\(F_{n}(x)\\to0.3\\) almost surely.",
+        "\\(\\operatorname{Var}(F_{n}(x))=\\dfrac{0.21}{n^{2}}\\) and \\(F_{n}(x)\\to0.3\\) almost surely.",
+        "\\(\\operatorname{Var}(F_{n}(x))=\\dfrac{0.21}{n}\\) and \\(F_{n}(x)\\to0\\) almost surely."
+      ]
+    },
+    {
+      "text": "Let \\(U_{(1)}\\lt U_{(2)}\\lt U_{(3)}\\lt U_{(4)}\\) be the order statistics of four iid uniform observations on \\((0,1)\\). What is \\(P(U_{(3)}-U_{(2)}>\\dfrac{1}{4})\\)?",
+      "options": [
+        "\\(\\dfrac{27}{64}\\)",
+        "\\(\\dfrac{175}{256}\\)",
+        "\\(\\dfrac{81}{256}\\)",
+        "\\(\\dfrac{1}{4}\\)"
+      ]
+    },
+    {
+      "text": "A sample of paired observations has no ties, all first coordinates are positive, and Kendall's rank correlation is \\(0.4\\). Replace each pair \\((x_{i},y_{i})\\) by \\((\\log x_{i},e^{-y_{i}})\\). What is the new Kendall correlation?",
+      "options": [
+        "\\(0.4\\)",
+        "\\(0.6\\)",
+        "\\(-0.4\\)",
+        "\\(-0.6\\)"
+      ]
+    },
+    {
+      "text": "Independent observations are \\(N(\\mu,16)\\), where 16 is the known variance. A level-0.05 upper-tailed test of \\(H_{0}:\\mu=0\\) against \\(H_{1}:\\mu>0\\) rejects when \\(\\dfrac{\\sqrt{n}\\,\\overline{X}}{4}>1.645\\). What is the smallest integer \\(n\\) giving power at least 0.90 at \\(\\mu=2\\)? Use standard-normal quantiles \\(z_{0.95}=1.645\\), \\(z_{0.90}=1.282\\).",
+      "options": [
+        "\\(11\\)",
+        "\\(27\\)",
+        "\\(35\\)",
+        "\\(36\\)"
+      ]
+    },
+    {
+      "text": "In the iid normal model \\(N(\\mu,\\sigma^{2})\\) with known positive variance, consider \\(H_{0}:\\mu=0\\) versus the unrestricted two-sided alternative \\(\\mu\\ne0\\), at level \\(0\\lt\\alpha\\lt1\\). Why is there no uniformly most powerful test over the class of all level-\\(\\alpha\\) tests?",
+      "options": [
+        "The usual symmetric two-sided z-test is most powerful against every positive and negative alternative.",
+        "No test can have size \\(\\alpha\\) when the alternative contains two directions.",
+        "The unique most powerful tests for fixed positive and fixed negative means require opposing one-sided rejection regions.",
+        "Randomizing at the null mean makes every level-\\(\\alpha\\) test uniformly most powerful."
+      ]
+    },
+    {
+      "text": "Independent counts satisfy \\(X\\sim\\operatorname{Poisson}(2\\lambda_{1})\\) and \\(Y\\sim\\operatorname{Poisson}(3\\lambda_{2})\\), where the positive rates are per unit exposure. Observed counts are \\(X=4\\), \\(Y=12\\). For \\(H_{0}:\\lambda_{1}=\\lambda_{2}\\) versus unequal rates, what is the likelihood-ratio statistic \\(-2\\log\\Lambda\\), approximately? Use \\(\\log(\\dfrac{5}{8})=-0.470004\\) and \\(\\log(\\dfrac{5}{4})=0.223144\\).",
+      "options": [
+        "\\(0.798\\)",
+        "\\(4.186\\)",
+        "\\(3.200\\)",
+        "\\(1.595\\)"
+      ]
+    },
+    {
+      "text": "A six-category goodness-of-fit problem has a pre-specified merger of two sparse cells, leaving five categories with adequately large fitted expected counts. A single identifiable parameter is estimated by regular multinomial maximum likelihood using these merged counts. There are no additional fitted parameters or constraints beyond the specified one-parameter null model and the fixed total. What is the asymptotic chi-square degrees of freedom of the Pearson statistic?",
+      "options": [
+        "\\(4\\)",
+        "\\(2\\)",
+        "\\(3\\)",
+        "\\(5\\)"
+      ]
+    },
+    {
+      "text": "The paired differences are \\((0,-2,5,0,-1,3)\\). Use the Wilcoxon convention that discards zero differences before ranking the remaining absolute differences. There are no ties among the nonzero absolute differences. What are the effective sample size and the positive signed-rank sum \\(T^{+}\\)?",
+      "options": [
+        "\\((4,7)\\)",
+        "\\((6,7)\\)",
+        "\\((4,8)\\)",
+        "\\((6,11)\\)"
+      ]
+    },
+    {
+      "text": "Under the null hypothesis, two independent samples of sizes two and three come from the same continuous distribution, so all pooled observations are distinct almost surely. Define \\[\\displaystyle U=\\sum_{i=1}^{2}\\sum_{j=1}^{3}\\mathbf{1}_{\\{X_{i}>Y_{j}\\}}\\]. What is the exact permutation probability \\(P_{0}(U\\le1)\\)?",
+      "options": [
+        "\\(\\dfrac{1}{5}\\)",
+        "\\(\\dfrac{1}{10}\\)",
+        "\\(\\dfrac{2}{5}\\)",
+        "\\(\\dfrac{3}{10}\\)"
+      ]
+    },
+    {
+      "text": "For iid Bernoulli observations, an SPRT compares \\(H_{0}:p=\\dfrac{1}{4}\\) with \\(H_{1}:p=\\dfrac{1}{2}\\), using likelihood ratio \\(\\dfrac{f_{1}}{f_{0}}\\). What is the expected one-observation log-likelihood-ratio increment under \\(H_{0}\\), approximately? Use \\(\\log2=0.693147\\) and \\(\\log(\\dfrac{2}{3})=-0.405465\\).",
+      "options": [
+        "\\(0.1308\\)",
+        "\\(-0.1438\\)",
+        "\\(-0.1308\\)",
+        "\\(0\\)"
+      ]
+    },
+    {
+      "text": "An SPRT terminates almost surely under both simple hypotheses. Its actual error probabilities, not boundary approximations, are \\(\\alpha_{*}=P_{0}(\\text{reject }H_{0})=0.04\\) and \\(\\beta_{*}=P_{1}(\\text{accept }H_{0})=0.08\\). If \\(L(\\theta)=P_{\\theta}(\\text{accept }H_{0})\\), what is \\((L(\\theta_{0}),L(\\theta_{1}))\\)?",
+      "options": [
+        "\\((0.04,0.92)\\)",
+        "\\((0.96,0.08)\\)",
+        "\\((0.96,0.92)\\)",
+        "\\((0.04,0.08)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\sim N(\\mu,1)\\), with the variance known. For \\(0\\lt\\alpha\\lt\\dfrac{1}{2}\\), let \\(z_{q}\\) be the lower-tail q quantile of the standard normal distribution. Which rejection region gives a size-alpha uniformly most powerful unbiased test of \\(H_{0}:\\mu=0\\) against \\(H_{1}:\\mu\\ne0\\)?",
+      "options": [
+        "\\(X>z_{1-\\alpha}\\)",
+        "\\(|X|>z_{1-\\frac{\\alpha}{2}}\\)",
+        "\\(X\\lt z_{\\alpha}\\)",
+        "\\(|X|\\lt z_{\\frac{(1+\\alpha)}{2}}\\)"
+      ]
+    },
+    {
+      "text": "For two samples from continuous symmetric distributions with a common center, consider the pooled scale-rank scores \\(a(r)=\\min\\{r,8-r\\}\\), \\(r=1,\\ldots,7\\). There are no pooled ties. If the first sample occupies ranks 1, 3 and 6, what is its sum of these symmetric scores?",
+      "options": [
+        "\\(6\\)",
+        "\\(10\\)",
+        "\\(4\\)",
+        "\\(8\\)"
+      ]
+    },
+    {
+      "text": "Fit \\(Y_{i}=\\beta_{0}+\\beta_{1}x_{i}+u_{i}\\) by OLS at fixed design points \\((-2,-1,0,1,2)\\), with \\(E(u)=0\\) and \\(\\operatorname{Cov}(u)=4I_{5}\\). What is the variance of the fitted mean response \\(\\widehat{m}(3)=\\widehat{\\beta}_{0}+3\\widehat{\\beta}_{1}\\)? The target is a mean response, not a future individual outcome.",
+      "options": [
+        "\\(\\dfrac{4}{5}\\)",
+        "\\(\\dfrac{22}{5}\\)",
+        "\\(\\dfrac{42}{5}\\)",
+        "\\(\\dfrac{18}{5}\\)"
+      ]
+    },
+    {
+      "text": "An OLS regression with an intercept and three slopes uses ten observations and a full-rank design. Its ordinary \\(R^{2}\\) is \\(0.20\\). What is its adjusted \\(R^{2}\\), using residual degrees of freedom \\(n-4\\)?",
+      "options": [
+        "\\(0.20\\)",
+        "\\(0\\)",
+        "\\(-0.10\\)",
+        "\\(-0.20\\)"
+      ]
+    },
+    {
+      "text": "In the normal linear model \\(y=X\\beta+u\\), let \\(u\\sim N_{20}(0,\\sigma^{2}I_{20})\\), with fixed full-column-rank \\(X\\) having four columns. Two linearly independent restrictions are tested. The unrestricted and restricted residual sums of squares are 32 and 48. Which pair gives the F-statistic and its null degrees of freedom?",
+      "options": [
+        "\\(8\\), with degrees of freedom \\((2,16)\\)",
+        "\\(4\\), with degrees of freedom \\((2,16)\\)",
+        "\\(4\\), with degrees of freedom \\((2,18)\\)",
+        "\\(\\dfrac{1}{4}\\), with degrees of freedom \\((16,2)\\)"
+      ]
+    },
+    {
+      "text": "A scalar sample estimate \\(B\\sim N(\\theta,4)\\) is independent of a stochastic restriction \\(R=2\\theta+V\\), where \\(V\\sim N(0,1)\\); the second normal parameters 4 and 1 are variances. The observed values are \\(b=3\\) and \\(r=4\\). What is the mixed GLS estimate of \\(\\theta\\) obtained by combining both information sources?",
+      "options": [
+        "\\(\\dfrac{5}{2}\\)",
+        "\\(\\dfrac{35}{17}\\)",
+        "\\(\\dfrac{7}{3}\\)",
+        "\\(2\\)"
+      ]
+    },
+    {
+      "text": "In a full-rank multiple regression with an intercept, regressing a particular predictor on the remaining predictors gives auxiliary \\(R_{j}^{2}=0.84\\). What is that predictor's variance-inflation factor?",
+      "options": [
+        "\\(0.84\\)",
+        "\\(6.25\\)",
+        "\\(1.190476\\)",
+        "\\(5.25\\)"
+      ]
+    },
+    {
+      "text": "In a fixed-design regression with three observations, the error covariance is \\(\\sigma^{2}\\operatorname{diag}(1,4,9)\\). To implement WLS as OLS on \\(Wy\\) and \\(WX\\), which diagonal \\(W\\) makes the transformed error covariance \\(\\sigma^{2}I_{3}\\)?",
+      "options": [
+        "\\(\\operatorname{diag}(1,\\dfrac{1}{4},\\dfrac{1}{9})\\)",
+        "\\(\\operatorname{diag}(1,\\dfrac{1}{2},\\dfrac{1}{3})\\)",
+        "\\(\\operatorname{diag}(1,2,3)\\)",
+        "\\(\\operatorname{diag}(1,4,9)\\)"
+      ]
+    },
+    {
+      "text": "For \\(y_{i}=\\alpha+\\beta x_{i}+u_{i}\\), use valid instruments 1 and \\(z_{i}\\) and solve the sample equations \\(\\displaystyle \\sum_{i} u_{i}=0\\), \\(\\displaystyle \\sum_{i} z_{i} u_{i}=0\\). Ten observations give \\(\\displaystyle \\sum z_{i}=20\\), \\(\\displaystyle \\sum x_{i}=30\\), \\(\\displaystyle \\sum y_{i}=50\\), \\(\\displaystyle \\sum z_{i}x_{i}=70\\), and \\(\\displaystyle \\sum z_{i}y_{i}=130\\). What is \\((\\widehat{\\alpha},\\widehat{\\beta})\\)?",
+      "options": [
+        "\\((-4,\\dfrac{1}{3})\\)",
+        "\\((2,1)\\)",
+        "\\((-4,3)\\)",
+        "\\((4,3)\\)"
+      ]
+    },
+    {
+      "text": "Consider the centered simultaneous system \\(Y_{1}=\\beta Y_{2}+\\gamma X_{1}+u_{1}\\), \\(Y_{2}=\\delta Y_{1}+\\pi X_{2}+u_{2}\\). The exogenous vector \\((X_{1},X_{2})\\) has positive-definite covariance and is orthogonal to both disturbances. Assume \\(\\pi\\ne0\\) and \\(1-\\beta\\delta\\ne0\\). Which classification and reason are correct for the first structural equation?",
+      "options": [
+        "Exactly identified: there is one excluded exogenous variable, and its reduced-form effect on the included endogenous regressor is nonzero.",
+        "Overidentified: both exogenous variables are excluded from the first equation.",
+        "Underidentified: the necessary order condition fails.",
+        "Underidentified: the order condition holds but the relevance rank is zero."
+      ]
+    },
+    {
+      "text": "Use the k-class convention \\(b(k)=[x'(I-kM_{z})x]^{-1}x'(I-kM_{z})y\\), where \\(P_{z}=z(z'z)^{-1}z'\\) and \\(M_{z}=I-P_{z}\\). For a single coefficient without an intercept, take \\(x=(1,1,0)'\\), \\(z=(1,0,1)'\\), and \\(y=(0,2,2)'\\). Which value–method pair describes \\(b(1)\\)?",
+      "options": [
+        "1; ordinary least squares",
+        "\\(\\dfrac{2}{3}\\); ridge regression with unit penalty",
+        "\\(\\dfrac{1}{2}\\); projecting only the response before ordinary least squares",
+        "2; two-stage least squares"
+      ]
+    },
+    {
+      "text": "A logistic regression satisfies \\(\\log[\\dfrac{p(x)}{(1-p(x))}]=\\alpha+(\\log3)x\\). At one covariate value the probability is \\(\\dfrac{1}{4}\\). After increasing \\(x\\) by one unit, which statement is correct?",
+      "options": [
+        "The odds are tripled and the new probability is \\(\\dfrac{1}{2}\\).",
+        "The odds are tripled and the new probability is \\(\\dfrac{3}{4}\\).",
+        "The odds are doubled and the new probability is \\(\\dfrac{2}{5}\\).",
+        "The odds are unchanged and the new probability is \\(\\dfrac{1}{4}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_{t}=-0.6X_{t-1}+\\varepsilon_{t}\\) be its causal stationary AR(1) solution, where the innovations are iid with mean zero and variance one. What is \\((\\rho(1),\\rho(2))\\)?",
+      "options": [
+        "\\((0.6,0.36)\\)",
+        "\\((-0.6,0.36)\\)",
+        "\\((-0.6,-0.36)\\)",
+        "\\((0.6,-0.36)\\)"
+      ]
+    },
+    {
+      "text": "Consider \\(X_{t}=\\varepsilon_{t}-0.1\\varepsilon_{t-1}-0.2\\varepsilon_{t-2}\\), with iid mean-zero innovations of positive finite variance. Invertibility is defined by roots of \\(\\theta(z)=1-0.1z-0.2z^{2}\\) lying outside the unit circle. Which statement is correct?",
+      "options": [
+        "The roots are \\(\\dfrac{1}{2},-\\dfrac{2}{5}\\), and the model is invertible.",
+        "The roots are \\(2,-\\dfrac{5}{2}\\), and the model is invertible.",
+        "The roots are \\(2,-\\dfrac{5}{2}\\), and the model is not invertible.",
+        "The roots are \\(\\dfrac{1}{2},-\\dfrac{2}{5}\\), and the model is not invertible."
+      ]
+    },
+    {
+      "text": "The process \\(X_{t}=0.5X_{t-1}-0.2X_{t-2}+\\varepsilon_{t}\\) is taken in its causal stationary solution, with iid mean-zero innovations of positive finite variance. Let \\(\\alpha_{h}\\) denote its population partial autocorrelation at lag \\(h\\). Which assertion is correct?",
+      "options": [
+        "\\(\\alpha_{2}=0.5\\), and \\(\\alpha_{h}=0\\) for every \\(h>2\\).",
+        "\\(\\alpha_{2}=-0.2\\), and \\(\\alpha_{3}=0.1\\).",
+        "\\(\\alpha_{2}=0.2\\), and \\(\\alpha_{h}=0\\) for every \\(h>2\\).",
+        "\\(\\alpha_{2}=-0.2\\), and \\(\\alpha_{h}=0\\) for every \\(h>2\\)."
+      ]
+    },
+    {
+      "text": "For a centered series, estimated autocovariances computed using a common normalization are \\(\\widehat{\\gamma}(0)=10\\) and \\(\\widehat{\\gamma}(1)=-4\\). Fit an AR(1) by Yule–Walker and estimate its innovation variance by the corresponding Yule–Walker variance identity. What is \\((\\widehat{\\phi},\\widehat{\\sigma}_{\\varepsilon}^{2})\\)?",
+      "options": [
+        "\\((-0.4,10)\\)",
+        "\\((0.4,8.4)\\)",
+        "\\((-0.4,8.4)\\)",
+        "\\((-0.4,11.6)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{t}=5+\\varepsilon_{t}+0.6\\varepsilon_{t-1}\\), where the innovations are iid with mean zero and variance 4. Forecast using \\(\\mathcal{F}_{T}=\\sigma(\\varepsilon_{s}:s\\le T)\\), so all past innovations are known. What are the conditional-mean forecast of \\(X_{T+2}\\) and its mean squared forecast error?",
+      "options": [
+        "\\((5,5.44)\\)",
+        "\\((5+0.6\\varepsilon_{T},5.44)\\)",
+        "\\((5,4)\\)",
+        "\\((5,1.44)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(Y_{0}=0\\) and \\(Y_{t}=Y_{t-1}+0.3+\\varepsilon_{t}\\) for \\(t\\ge1\\), where \\(\\varepsilon_{t}\\) are iid with mean zero and variance 2. What are the mean and variance of the first-differenced series \\(\\Delta Y_{t}\\)?",
+      "options": [
+        "\\((0,2)\\)",
+        "\\((0.3,2)\\)",
+        "\\((0.3,2t)\\)",
+        "\\((0.3,4)\\)"
+      ]
+    },
+    {
+      "text": "For the causal stationary process \\(X_{t}=0.5X_{t-1}+\\varepsilon_{t}+0.25\\varepsilon_{t-1}\\), the innovations are iid with mean zero and variance 2. Use \\[\\displaystyle \\gamma(h)=\\int_{-\\pi}^{\\pi}e^{ih\\omega}f(\\omega)\\,d\\omega\\]. Which spectral density has the correct normalization and signs?",
+      "options": [
+        "\\(f(\\omega)=\\dfrac{1}{\\pi}\\dfrac{\\dfrac{17}{16}-(\\dfrac{1}{2})\\cos\\omega}{\\dfrac{5}{4}-\\cos\\omega}\\)",
+        "\\(f(\\omega)=\\dfrac{1}{\\pi}\\dfrac{\\dfrac{17}{16}+(\\dfrac{1}{2})\\cos\\omega}{\\dfrac{5}{4}-\\cos\\omega}\\)",
+        "\\(f(\\omega)=\\dfrac{1}{2\\pi}\\dfrac{\\dfrac{17}{16}+(\\dfrac{1}{2})\\cos\\omega}{\\dfrac{5}{4}-\\cos\\omega}\\)",
+        "\\(f(\\omega)=\\dfrac{1}{\\pi}\\dfrac{\\dfrac{17}{16}+(\\dfrac{1}{2})\\cos\\omega}{\\dfrac{5}{4}+\\cos\\omega}\\)"
+      ]
+    },
+    {
+      "text": "A short-memory stationary Gaussian series has a twice-differentiable spectral density near a fixed interior frequency. A normalized local smoother averages \\(m_{n}\\) neighboring periodogram ordinates. Assume its leading variance is \\(\\dfrac{C_{1}}{m_{n}}\\) and leading bias is \\(C_{2}(\\dfrac{m_{n}}{n})^{2}\\), with fixed positive constants. Which order of \\(m_{n}\\) balances the leading mean squared error while satisfying a growing number of ordinates and a shrinking frequency window?",
+      "options": [
+        "\\(m_{n}\\asymp1\\)",
+        "\\(m_{n}\\asymp n^{\\frac{4}{5}}\\)",
+        "\\(m_{n}\\asymp n^{\\frac{1}{5}}\\)",
+        "\\(m_{n}\\asymp n\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\varepsilon_{t}\\), \\(t\\in\\mathbb{Z}\\), be iid with mean zero and variance one, and define the causal stationary solution \\[\\displaystyle X_{t}=\\sum_{j=0}^{\\infty}2^{-j}\\varepsilon_{t-j}\\]. What is the almost sure limit of \\(\\displaystyle n^{-1}\\sum_{t=1}^{n}X_{t}^{2}\\)?",
+      "options": [
+        "\\(\\dfrac{4}{3}\\)",
+        "\\(1\\)",
+        "\\(0\\)",
+        "It cannot have a constant almost sure limit because successive observations are correlated."
+      ]
+    },
+    {
+      "text": "Two models are fitted by comparable maximum likelihood to the same time-series observations. Model 1 has maximized log likelihood \\(-80\\) and \\(K_{1}=2\\) fitted parameters; model 2 has log likelihood \\(-77.5\\) and \\(K_{2}=4\\). The counts already include all fitted mean and innovation-variance parameters. What is \\((\\operatorname{AIC}_{1},\\operatorname{AIC}_{2})\\), using \\(\\operatorname{AIC}=-2\\ell+2K\\)?",
+      "options": [
+        "\\((164,165)\\)",
+        "\\((164,163)\\)",
+        "\\((162,159)\\)",
+        "\\((160,155)\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\sim N_{2}(0,I_{2})\\) and define \\(Z=(X_{1}+X_{2},\\ 2X_{1}+2X_{2})'\\). Which assertion is correct?",
+      "options": [
+        "\\(Z\\) has a nonsingular bivariate normal distribution.",
+        "\\(Z\\) is not jointly normal because its covariance is singular.",
+        "\\(Z\\) is a degenerate bivariate normal vector supported on a line and has no two-dimensional Lebesgue density.",
+        "The two coordinates of \\(Z\\) are independent nondegenerate normal variables."
+      ]
+    },
+    {
+      "text": "Let \\(\\displaystyle W=\\sum_{r=1}^{6}Z_{r}Z_{r}'\\), with independent \\(Z_{r}\\sim N_{2}(0,\\Sigma)\\), where \\(\\Sigma_{11}=2\\), \\(\\Sigma_{22}=3\\), and \\(\\Sigma_{12}=\\Sigma_{21}=1\\). Under this Wishart convention, what is \\(\\operatorname{Cov}(W_{11},W_{22})\\)?",
+      "options": [
+        "\\(12\\)",
+        "\\(36\\)",
+        "\\(6\\)",
+        "\\(72\\)"
+      ]
+    },
+    {
+      "text": "For positive-definite \\(3\\times3\\) \\(\\Sigma\\), define \\[\\displaystyle W_{\\nu}=\\sum_{r=1}^{\\nu}Z_{r}Z_{r}'\\] from iid \\(N_{3}(0,\\Sigma)\\) vectors. Both \\(W_{4}\\) and \\(W_{5}\\) are invertible almost surely. Which statement about their inverse moments is correct?",
+      "options": [
+        "\\(E(W_{5}^{-1})=\\dfrac{\\Sigma^{-1}}{5}\\), and \\(W_{4}^{-1}\\) has a finite first matrix moment.",
+        "\\(E(W_{5}^{-1})=\\dfrac{\\Sigma^{-1}}{2}\\), and \\(W_{4}^{-1}\\) does not have a finite first matrix moment.",
+        "\\(E(W_{5}^{-1})=\\Sigma^{-1}\\), and \\(W_{4}^{-1}\\) has a finite first matrix moment.",
+        "\\(E(W_{5}^{-1})=\\Sigma^{-1}\\), and \\(W_{4}^{-1}\\) does not have a finite first matrix moment."
+      ]
+    },
+    {
+      "text": "A multiple regression of a response on three predictors and an intercept uses \\(n=20\\) observations and gives \\(R^{2}=0.60\\). Assume fixed full-rank design and independent \\(N(0,\\sigma^{2})\\) errors. For testing all three slopes equal to zero, which pair gives the statistic and its null F degrees of freedom?",
+      "options": [
+        "\\(4\\), with degrees of freedom \\((3,16)\\)",
+        "\\(8\\), with degrees of freedom \\((3,16)\\)",
+        "\\(8\\), with degrees of freedom \\((4,15)\\)",
+        "\\(12\\), with degrees of freedom \\((3,17)\\)"
+      ]
+    },
+    {
+      "text": "A centered trivariate normal vector has unit marginal variances and correlations \\(r_{12}=0.6\\), \\(r_{13}=0.5\\), \\(r_{23}=0.2\\); its correlation matrix is positive definite. What is the correlation between \\(X_{1}\\) and \\(X_{2}\\) in their conditional normal distribution given \\(X_{3}=0\\)?",
+      "options": [
+        "\\(\\dfrac{3}{5}\\)",
+        "\\(\\dfrac{5}{(6\\sqrt{2})}\\)",
+        "\\(\\dfrac{1}{2}\\)",
+        "\\(\\dfrac{1}{(2\\sqrt{2})}\\)"
+      ]
+    },
+    {
+      "text": "Population principal-component scores are formed using an orthonormal eigenbasis of the covariance matrix of a centered random vector with finite second moments. No normal distribution is assumed. Which assertion is correct?",
+      "options": [
+        "Distinct principal-component scores are always independent.",
+        "They are uncorrelated only when the original vector is normal.",
+        "They are independent if and only if all covariance eigenvalues are equal.",
+        "They are uncorrelated; joint normality would make them independent, but independence is not guaranteed in general."
+      ]
+    },
+    {
+      "text": "A jointly distributed vector \\((X',Y')'\\), with \\(X\\in\\mathbb{R}^{3}\\) and \\(Y\\in\\mathbb{R}^{4}\\), has positive-definite joint covariance. Its cross-covariance block \\(\\Sigma_{XY}\\) has rank two. How many population canonical correlations are nonzero?",
+      "options": [
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)"
+      ]
+    },
+    {
+      "text": "Two classes have distributions \\(N_{2}((0,0)',I_{2})\\) and \\(N_{2}((2,0)',I_{2})\\), with prior probabilities \\(\\dfrac{3}{4}\\) and \\(\\dfrac{1}{4}\\), respectively. Misclassification costs are equal. For \\(x=(x_{1},x_{2})'\\), the posterior probability of class 2 exceeds that of class 1 exactly when \\(x_{1}>c\\). What is \\(c\\)?",
+      "options": [
+        "\\(1\\)",
+        "\\(1-\\dfrac{(\\log3)}{2}\\)",
+        "\\(2+\\log3\\)",
+        "\\(1+\\dfrac{(\\log3)}{2}\\)"
+      ]
+    },
+    {
+      "text": "Independent bivariate normal samples of sizes five and seven have a common unknown positive-definite covariance. Their observed mean difference is \\(d=(2,1)'\\), and their pooled unbiased covariance is \\(S_{p}=\\operatorname{diag}(4,1)\\), formed using denominator \\(5+7-2=10\\). What is the two-sample Hotelling statistic \\(T^{2}\\), before any conversion to an F-statistic?",
+      "options": [
+        "\\(2\\)",
+        "\\(\\dfrac{35}{12}\\)",
+        "\\(\\dfrac{12}{35}\\)",
+        "\\(\\dfrac{35}{6}\\)"
+      ]
+    },
+    {
+      "text": "For iid \\(N_{p}(\\mu,\\Sigma)\\) observations with \\(n>p\\) and positive-definite \\(\\Sigma\\), use \\(T_{X}^{2}=n(\\overline{X}-\\mu_{0})'S_{X}^{-1}(\\overline{X}-\\mu_{0})\\) to test \\(\\mu=\\mu_{0}\\), with unbiased covariance \\(S_{X}\\). Transform every observation to \\(Z_{i}=AX_{i}+b\\), where \\(A\\) is fixed and nonsingular, and transform the null to \\(A\\mu_{0}+b\\). Which conclusion is correct?",
+      "options": [
+        "The transformed statistic equals \\(T_{X}^{2}\\), and its usual F-calibrated p-value is unchanged.",
+        "The transformed statistic equals \\((\\det A)^{2}T_{X}^{2}\\).",
+        "The statistic is preserved only when \\(A\\) is orthogonal.",
+        "Any nonzero translation \\(b\\) changes the statistic even when the null is transformed."
+      ]
+    },
+    {
+      "text": "A Markov chain has states \\(0,1,2\\), with 0 and 2 absorbing. From state 1 it moves to 0, 1 or 2 with probabilities \\(\\dfrac{1}{4},\\dfrac{1}{2},\\dfrac{1}{4}\\). Starting at 1, count visits to state 1 including time zero. Which pair gives the expected total visits and the classification of state 1?",
+      "options": [
+        "Infinitely many in expectation; recurrent.",
+        "2; transient.",
+        "4; transient.",
+        "2; positive recurrent."
+      ]
+    },
+    {
+      "text": "On states \\(0,1,2\\), a finite Markov chain has transition rows \\((\\dfrac{1}{2},\\dfrac{1}{2},0)\\), \\((\\dfrac{1}{4},\\dfrac{1}{4},\\dfrac{1}{2})\\), and \\((0,\\dfrac{1}{4},\\dfrac{3}{4})\\), in that order. What is its stationary distribution?",
+      "options": [
+        "\\((\\dfrac{1}{3},\\dfrac{1}{3},\\dfrac{1}{3})\\)",
+        "\\((\\dfrac{1}{7},\\dfrac{2}{7},\\dfrac{4}{7})\\)",
+        "\\((\\dfrac{4}{7},\\dfrac{2}{7},\\dfrac{1}{7})\\)",
+        "\\((\\dfrac{1}{4},\\dfrac{1}{4},\\dfrac{1}{2})\\)"
+      ]
+    },
+    {
+      "text": "A chain moves deterministically around \\(0\\to1\\to2\\to0\\). For \\(a_{n}=P(X_{n}=0\\mid X_{0}=0)\\), what are the ordinary limit of \\(a_{n}\\) and the Cesaro limit \\[\\displaystyle \\lim_{N\\to\\infty}N^{-1}\\sum_{n=0}^{N-1}a_{n}\\]?",
+      "options": [
+        "Ordinary limit \\(\\dfrac{1}{3}\\); Cesaro limit \\(\\dfrac{1}{3}\\).",
+        "Ordinary limit 0; Cesaro limit \\(\\dfrac{1}{3}\\).",
+        "Ordinary limit 1; Cesaro limit 1.",
+        "Ordinary limit does not exist; Cesaro limit \\(\\dfrac{1}{3}\\)."
+      ]
+    },
+    {
+      "text": "A homogeneous Poisson process has rate two per hour. Let \\(A\\) count arrivals in \\((0,3]\\) hours and \\(B\\) count arrivals in \\((2,5]\\) hours. What is \\((\\operatorname{Cov}(A,B),P(A=0,B=0))\\)?",
+      "options": [
+        "\\((0,e^{-12})\\)",
+        "\\((2,e^{-12})\\)",
+        "\\((2,e^{-10})\\)",
+        "\\((6,e^{-10})\\)"
+      ]
+    },
+    {
+      "text": "Each arrival of a homogeneous Poisson process is independently labelled A with probability \\(\\dfrac{1}{4}\\), independently of the process and of every other label. Given eight arrivals in a fixed positive-length interval, what is the conditional probability of exactly two A-labelled arrivals?",
+      "options": [
+        "\\(\\dfrac{e^{-2}2^{2}}{2!}\\)",
+        "\\(\\binom{8}{2}(\\dfrac{1}{4})^{6}(\\dfrac{3}{4})^{2}\\)",
+        "\\((\\dfrac{1}{4})^{2}(\\dfrac{3}{4})^{6}\\)",
+        "\\(\\binom{8}{2}(\\dfrac{1}{4})^{2}(\\dfrac{3}{4})^{6}\\)"
+      ]
+    },
+    {
+      "text": "A linear pure-death process starts with five individuals. Each living individual has an independent exponential lifetime with rate \\(0.4\\) per hour. After the process enters state 3, what are the exponential rate and mean of its holding time there?",
+      "options": [
+        "Rate \\(\\dfrac{6}{5}\\) per hour; mean \\(\\dfrac{5}{6}\\) hour.",
+        "Rate \\(\\dfrac{2}{5}\\) per hour; mean \\(\\dfrac{5}{2}\\) hours.",
+        "Rate \\(\\dfrac{6}{5}\\) per hour; mean \\(\\dfrac{6}{5}\\) hours.",
+        "Rate \\(\\dfrac{5}{6}\\) per hour; mean \\(\\dfrac{6}{5}\\) hours."
+      ]
+    },
+    {
+      "text": "An unlimited-capacity M/M/1 queue is stationary, with Poisson arrival rate \\(\\lambda=3\\) and independent exponential service rate \\(\\mu=5\\), in common time units. Let \\(N\\) be the number in the system, including any customer in service. What is \\(P(N\\ge4)\\)?",
+      "options": [
+        "\\(\\dfrac{81}{625}\\)",
+        "\\(\\dfrac{27}{125}\\)",
+        "\\(\\dfrac{162}{3125}\\)",
+        "\\(\\dfrac{544}{625}\\)"
+      ]
+    },
+    {
+      "text": "A stationary unlimited-capacity FCFS M/M/1 queue has Poisson arrival rate two per hour and independent exponential service rate five per hour. A typical arrival's total system time \\(T\\) runs from arrival to departure, including both queue waiting and its own service. What is \\(P(T>\\dfrac{1}{2}\\text{ hour})\\)?",
+      "options": [
+        "\\((\\dfrac{2}{5})e^{-\\frac{3}{2}}\\)",
+        "\\(e^{-\\frac{5}{2}}\\)",
+        "\\(e^{-\\frac{3}{2}}\\)",
+        "\\((\\dfrac{3}{5})e^{-\\frac{3}{2}}\\)"
+      ]
+    },
+    {
+      "text": "A random walk starts at 1 and, independently at each step, moves right with probability \\(\\dfrac{2}{3}\\) and left with probability \\(\\dfrac{1}{3}\\). It is stopped on reaching either 0 or 4. What is the probability of reaching 4 before 0?",
+      "options": [
+        "\\(\\dfrac{1}{4}\\)",
+        "\\(\\dfrac{7}{15}\\)",
+        "\\(\\dfrac{2}{3}\\)",
+        "\\(\\dfrac{8}{15}\\)"
+      ]
+    },
+    {
+      "text": "On the entire integer line, a random walk starts at zero and has iid increments equal to \\(+1\\) with probability \\(\\dfrac{3}{4}\\) and \\(-1\\) with probability \\(\\dfrac{1}{4}\\). What is the probability that it ever returns to zero at a strictly positive integer time?",
+      "options": [
+        "\\(\\dfrac{1}{3}\\)",
+        "\\(\\dfrac{3}{4}\\)",
+        "\\(1\\)",
+        "\\(\\dfrac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "According to MoSPI's institutional account, what is the effective constitution date of India's National Statistical Commission?",
+      "options": [
+        "12 July 2005",
+        "1 July 2006",
+        "12 July 2006",
+        "12 June 2006"
+      ]
+    },
+    {
+      "text": "An illustrative PLFS labour-status table for 1000 persons aged 15 or more classifies 600 as employed, 40 as unemployed, and 360 as outside the labour force. What is the unemployment rate, expressed as a percentage of the labour force?",
+      "options": [
+        "\\(4\\%\\)",
+        "\\(60\\%\\)",
+        "\\(64\\%\\)",
+        "\\(6.25\\%\\)"
+      ]
+    },
+    {
+      "text": "An unbiased estimator \\(T\\) with finite second moment is replaced by \\(E(T\\mid S)\\), where \\(S\\) is sufficient. Which variance statement and historical association are correct?",
+      "options": [
+        "Variance must increase; this is the largest-root contribution of S. N. Roy.",
+        "Variance is always exactly unchanged; this is Mahalanobis's distance construction.",
+        "Unbiasedness is lost; this is the combinatorial-design contribution of R. C. Bose.",
+        "Variance cannot increase while unbiasedness is preserved; this is the Rao–Blackwell improvement associated with C. R. Rao and David Blackwell."
+      ]
+    },
+    {
+      "text": "An agricultural agency selects probability samples of villages and fields to estimate crop production; it does not allocate experimental treatments to plots. Which task–statistician pairing is most directly relevant to this estimation problem?",
+      "options": [
+        "Combinatorial treatment designs — R. C. Bose",
+        "Largest-root multivariate testing — S. N. Roy",
+        "Information inequalities — C. R. Rao",
+        "Agricultural sample surveys — P. V. Sukhatme"
+      ]
+    },
+    {
+      "text": "In base R, what vector is returned by the following code?<br><code>x &lt;- c(-2, 0, 3, NA)</code><br><code>ifelse(x &gt; 0, x^2, 0)</code>",
+      "options": [
+        "<code>c(4, 0, 9, NA)</code>",
+        "<code>c(0, 0, 9, 0)</code>",
+        "<code>c(0, NA, 9, NA)</code>",
+        "<code>c(0, 0, 9, NA)</code>"
+      ]
+    },
+    {
+      "text": "What is the final value of <code>s</code> in base R?<br><code>s &lt;- 1</code><br><code>for (i in 1:4) {</code><br><code>  if (i %% 2 == 0) s &lt;- s + i else s &lt;- 2 * s</code><br><code>}</code><br><code>s</code>",
+      "options": [
+        "\\(10\\)",
+        "\\(12\\)",
+        "\\(16\\)",
+        "\\(20\\)"
+      ]
+    },
+    {
+      "text": "In base R, the code formats a score column before capturing comma-separated table output. What string is returned by its final expression?<br><code>d &lt;- data.frame(id = c(2, 1), score = formatC(c(3.5, 4), format = 'f', digits = 1))<br>out &lt;- capture.output(write.table(d, file = '', sep = ',', row.names = FALSE, quote = FALSE))<br>out[3]</code>",
+      "options": [
+        "<code>1,4</code>",
+        "<code>2,3.5</code>",
+        "<code>1,4.0</code>",
+        "<code>2,1,4.0</code>"
+      ]
+    },
+    {
+      "text": "What single string is returned by this base-R code?<br><code>w &lt;- c('alpha', 'beta', 'gamma')</code><br><code>tag &lt;- paste(substr(w, 2, 3), c('X', 'Y'), sep = '-')</code><br><code>paste(tag[c(3, 1)], collapse = '|')</code>",
+      "options": [
+        "<code>am-Y|lp-X</code>",
+        "<code>am-X|lp-X</code>",
+        "<code>amm-X|lph-X</code>",
+        "<code>am-X lp-X</code>"
+      ]
+    },
+    {
+      "text": "What vector is returned by this base-R code, which uses ordinary local assignment rather than superassignment?<br><code>x &lt;- 10</code><br><code>f &lt;- function(x) {</code><br><code>  y &lt;- x + 1</code><br><code>  g &lt;- function(z) { x &lt;- z; x + y }</code><br><code>  c(g(2), x)</code><br><code>}</code><br><code>c(f(4), x)</code>",
+      "options": [
+        "<code>c(7, 4, 10)</code>",
+        "<code>c(7, 2, 10)</code>",
+        "<code>c(9, 4, 10)</code>",
+        "<code>c(7, 2, 2)</code>"
+      ]
+    },
+    {
+      "text": "In standard LaTeX without a bibliography-management package, an entry is defined with <code>\\bibitem{survey}</code> inside a <code>thebibliography</code> environment. Which command cites that entry in the running text?",
+      "options": [
+        "<code>\\ref{survey}</code>",
+        "<code>\\cite{survey}</code>",
+        "<code>\\label{survey}</code>",
+        "<code>\\bibitem{survey}</code>"
+      ]
+    }
+  ],
+  "answers": [
+    "A",
+    "D",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "X",
+    "D",
+    "B",
+    "C",
+    "D",
+    "A",
+    "A",
+    "D",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "B",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "A",
+    "C",
+    "A",
+    "D",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "D",
+    "D",
+    "D",
+    "D",
+    "A",
+    "C",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "A",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "C",
+    "A",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "D",
+    "A",
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "A",
+    "C",
+    "D",
+    "D",
+    "C",
+    "D",
+    "D",
+    "D",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B"
+  ]
+}

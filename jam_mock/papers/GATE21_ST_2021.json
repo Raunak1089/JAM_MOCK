@@ -1,0 +1,572 @@
+{
+  "questions": [
+    {
+      "text": "The current population of a city is 11,02,500. If it has been increasing at the rate of 5% per annum, what was its population 2 years ago?",
+      "options": [
+        "9,92,500",
+        "9,95,006",
+        "10,00,000",
+        "12,51,506"
+      ]
+    },
+    {
+      "text": "\\(p\\) and \\(q\\) are positive integers and \\(\\frac{p}{q}+\\frac{q}{p}=3\\), then, \\(\\frac{p^2}{q^2}+\\frac{q^2}{p^2}=\\)",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "11"
+      ]
+    },
+    {
+      "text": "The least number of squares that must be added so that the line P–Q becomes the line of symmetry is ________.<br><br>Schematic of the given arrangement, with each \\(\\blacksquare\\) representing one grey-shaded square of the same size:<br>\\[\\begin{array}{c}P\\\\ \\begin{array}{cc|cc}\\phantom{\\blacksquare}&\\phantom{\\blacksquare}&\\blacksquare&\\phantom{\\blacksquare}\\\\ \\phantom{\\blacksquare}&\\phantom{\\blacksquare}&\\phantom{\\blacksquare}&\\blacksquare\\\\ \\phantom{\\blacksquare}&\\blacksquare&\\phantom{\\blacksquare}&\\phantom{\\blacksquare}\\\\ \\blacksquare&\\phantom{\\blacksquare}&\\blacksquare&\\phantom{\\blacksquare}\\\\ \\phantom{\\blacksquare}&\\blacksquare&\\phantom{\\blacksquare}&\\phantom{\\blacksquare}\\end{array}\\\\ Q\\end{array}\\]<br>The vertical rule represents the dashed vertical line P–Q in the original diagram. There are four aligned unit-width columns and five unit-height rows, numbered left to right and top to bottom; P–Q is the boundary between columns 2 and 3. The shaded cells are (row, column) \\((1,3),(2,4),(3,2),(4,1),(4,3),(5,2)\\). All other positions are blank, with no square drawn there.",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "text": "Nostalgia is to anticipation as ________ is to ________.<br>Which one of the following options maintains a similar logical relation in the above sentence?",
+      "options": [
+        "Present, past",
+        "Future, past",
+        "Past, future",
+        "Future, present"
+      ]
+    },
+    {
+      "text": "Consider the following sentences:<br>(i) I woke up from sleep.<br>(ii) I woked up from sleep.<br>(iii) I was woken up from sleep.<br>(iv) I was wokened up from sleep.<br>Which of the above sentences are grammatically CORRECT?",
+      "options": [
+        "(i) and (ii)",
+        "(i) and (iii)",
+        "(ii) and (iii)",
+        "(i) and (iv)"
+      ]
+    },
+    {
+      "text": "Given below are two statements and two conclusions.<br>Statement 1: All purple are green.<br>Statement 2: All black are green.<br>Conclusion I: Some black are purple.<br>Conclusion II: No black is purple.<br>Based on the above statements and conclusions, which one of the following options is logically CORRECT?",
+      "options": [
+        "Only conclusion I is correct.",
+        "Only conclusion II is correct.",
+        "Either conclusion I or II is correct.",
+        "Both conclusion I and II are correct."
+      ]
+    },
+    {
+      "text": "Computers are ubiquitous. They are used to improve efficiency in almost all fields from agriculture to space exploration. Artificial intelligence (AI) is currently a hot topic. AI enables computers to learn, given enough training data. For humans, sitting in front of a computer for long hours can lead to health issues.<br>Which of the following can be deduced from the above passage?<br>(i) Nowadays, computers are present in almost all places.<br>(ii) Computers cannot be used for solving problems in engineering.<br>(iii) For humans, there are both positive and negative effects of using computers.<br>(iv) Artificial intelligence can be done without data.",
+      "options": [
+        "(ii) and (iii)",
+        "(ii) and (iv)",
+        "(i), (iii) and (iv)",
+        "(i) and (iii)"
+      ]
+    },
+    {
+      "text": "Consider a square sheet of side 1 unit. In the first step, it is cut along the main diagonal to get two triangles. In the next step, one of the cut triangles is revolved about its short edge to form a solid cone. The volume of the resulting cone, in cubic units, is ________.",
+      "options": [
+        "\\(\\frac{\\pi}{3}\\)",
+        "\\(\\frac{2\\pi}{3}\\)",
+        "\\(\\frac{3\\pi}{2}\\)",
+        "\\(3\\pi\\)"
+      ]
+    },
+    {
+      "text": "The number of minutes spent by two students, X and Y, exercising every day in a given week are shown in the bar chart below.<br><br>MathJax tabulation of the horizontal paired-bar chart, preserving its top-to-bottom day order and all bar-end labels:<br>\\[\\begin{array}{c|r|r}\\text{Day}&Y\\ (\\text{solid black})&X\\ (\\text{diagonally hatched})\\\\ \\hline \\text{Sunday}&65&55\\\\ \\text{Saturday}&50&60\\\\ \\text{Friday}&35&20\\\\ \\text{Thursday}&55&60\\\\ \\text{Wednesday}&50&60\\\\ \\text{Tuesday}&65&55\\\\ \\text{Monday}&70&45\\end{array}\\]<br>The chart's horizontal axis is minutes, marked \\(0,10,20,30,40,50,60,70,80\\). Each day has a solid black Y bar above a diagonally hatched X bar, both starting at zero; their lengths are the corresponding tabulated values.<br><br>The number of days in the given week in which one of the students spent a minimum of 10% more than the other student, on a given day, is",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "text": "Corners are cut from an equilateral triangle to produce a regular convex hexagon as shown in the schematic below.<br>The ratio of the area of the regular convex hexagon to the area of the original equilateral triangle is<br><br>\\[\\begin{array}{ccccccc}&&&A&&&\\\\ &&\\diagup&&\\diagdown&&\\\\ &&H_1&\\text{---}&H_2&&\\\\ &\\diagup&&\\text{grey}&&\\diagdown&\\\\ &H_6&&\\text{hexagon}&&H_3&\\\\ \\diagup&\\diagdown&&&&\\diagup&\\diagdown\\\\ B&\\text{---}&H_5&\\text{---}&H_4&\\text{---}&C\\end{array}\\]<br>The letters are auxiliary labels for this schematic. The original equilateral triangle has its apex A above a horizontal base BC. Along its left side the order is \\(A,H_1,H_6,B\\); along its right side the order is \\(A,H_2,H_3,C\\); along its base the order is \\(B,H_5,H_4,C\\). The central regular hexagon \\(H_1H_2H_3H_4H_5H_6\\) is shaded grey. Its top edge \\(H_1H_2\\) is horizontal and its bottom edge \\(H_5H_4\\) lies on BC. The three cuts are \\(H_1H_2\\), \\(H_6H_5\\), and \\(H_3H_4\\), shown with dashed extensions beyond the triangle in the original. The three removed corner triangles at A, B, and C are unshaded. No lengths are marked.",
+      "options": [
+        "2 : 3",
+        "3 : 4",
+        "4 : 5",
+        "5 : 6"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a non-constant positive random variable such that \\(E(X)=9\\). Then which one of the following statements is true?",
+      "options": [
+        "\\(E\\left(\\frac{1}{X+1}\\right)>0.1\\) and \\(P(X\\ge10)\\le0.9\\)",
+        "\\(E\\left(\\frac{1}{X+1}\\right)\\lt 0.1\\) and \\(P(X\\ge10)\\le0.9\\)",
+        "\\(E\\left(\\frac{1}{X+1}\\right)>0.1\\) and \\(P(X\\ge10)>0.9\\)",
+        "\\(E\\left(\\frac{1}{X+1}\\right)\\lt 0.1\\) and \\(P(X\\ge10)>0.9\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{W(t)\\}_{t\\ge0}\\) be a standard Brownian motion. Then the variance of \\(W(1)W(2)\\) equals",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\ (\\ge2)\\) from a distribution having the probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{1}{\\theta}e^{-\\frac{x-\\theta}{\\theta}},&x>\\theta,\\\\ 0,&\\text{otherwise},\\end{cases}\\]<br>where \\(\\theta\\in(0,\\infty)\\). Then the method of moments estimator of \\(\\theta\\) equals",
+      "options": [
+        "\\(\\frac{1}{2n}\\sum_{i=1}^{n}X_i\\)",
+        "\\(\\frac{2}{n}\\sum_{i=1}^{n}X_i\\)",
+        "\\(\\frac{1}{n}\\sum_{i=1}^{n}X_i\\)",
+        "\\(\\frac{n}{\\sum_{i=1}^{n}X_i}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\{x_1,x_2,\\ldots,x_n\\}\\) be a realization of a random sample of size \\(n\\ (\\ge2)\\) from a \\(N(\\mu,\\sigma^2)\\) distribution, where \\(-\\infty\\lt \\mu\\lt \\infty\\) and \\(\\sigma>0\\). Which of the following statements is/are true?<br>P: 95% confidence interval of \\(\\mu\\) based on \\(\\{x_1,x_2,\\ldots,x_n\\}\\) is unique when \\(\\sigma\\) is known.<br>Q: 95% confidence interval of \\(\\mu\\) based on \\(\\{x_1,x_2,\\ldots,x_n\\}\\) is NOT unique when \\(\\sigma\\) is unknown.",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\ (\\ge2)\\) from a \\(N(0,\\sigma^2)\\) distribution. For a given \\(\\sigma>0\\), let \\(f_\\sigma\\) denote the joint probability density function of \\((X_1,X_2,\\ldots,X_n)\\) and \\(S=\\{f_\\sigma:\\sigma>0\\}\\). Let \\(T_1=\\sum_{i=1}^{n}X_i^2\\) and \\(T_2=\\left(\\frac{1}{n}\\sum_{i=1}^{n}X_i\\right)^2\\). For any positive integer \\(\\nu\\) and any \\(\\alpha\\in(0,1)\\), let \\(\\chi^2_{\\nu,\\alpha}\\) denote the \\((1-\\alpha)\\)-th quantile of the central chi-square distribution with \\(\\nu\\) degrees of freedom. Consider testing \\(H_0:\\sigma=1\\) against \\(H_1:\\sigma>1\\) at level \\(\\alpha\\). Then which one of the following statements is true?",
+      "options": [
+        "\\(S\\) has a monotone likelihood ratio in \\(T_1\\) and \\(H_0\\) is rejected if \\(T_1>\\chi^2_{n,\\alpha}\\)",
+        "\\(S\\) has a monotone likelihood ratio in \\(T_1\\) and \\(H_0\\) is rejected if \\(T_1>\\chi^2_{n,1-\\alpha}\\)",
+        "\\(S\\) has a monotone likelihood ratio in \\(T_2\\) and \\(H_0\\) is rejected if \\(T_2>\\chi^2_{n,\\alpha}\\)",
+        "\\(S\\) has a monotone likelihood ratio in \\(T_2\\) and \\(H_0\\) is rejected if \\(T_2>\\chi^2_{n,1-\\alpha}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be two random variables such that \\(p_{11}+p_{10}+p_{01}+p_{00}=1\\), where \\(p_{ij}=P(X=i,Y=j),\\ i,j=0,1\\). Suppose that a realization of a random sample of size 60 from the joint distribution of \\((X,Y)\\) gives<br>\\[n_{11}=10,\\quad n_{10}=20,\\quad n_{01}=20\\quad\\text{and}\\quad n_{00}=10,\\]<br>where \\(n_{ij}\\) denotes the frequency of \\((i,j)\\) for \\(i,j=0,1\\). If the chi-square test of independence is used to test<br>\\[H_0:p_{ij}=p_{i\\cdot}p_{\\cdot j}\\ \\text{for }i,j=0,1\\quad\\text{against}\\quad H_1:p_{ij}\\ne p_{i\\cdot}p_{\\cdot j}\\ \\text{for at least one pair }(i,j),\\]<br>where \\(p_{i\\cdot}=p_{i0}+p_{i1}\\) and \\(p_{\\cdot j}=p_{0j}+p_{1j}\\), then which one of the following statements is true?",
+      "options": [
+        "Under \\(H_0\\), the test statistic follows central chi-square distribution with one degree of freedom and the observed value of the test statistic is \\(\\frac{20}{3}\\)",
+        "Under \\(H_0\\), the test statistic follows central chi-square distribution with three degrees of freedom and the observed value of the test statistic is \\(\\frac{20}{3}\\)",
+        "Under \\(H_0\\), the test statistic follows central chi-square distribution with one degree of freedom and the observed value of the test statistic is \\(\\frac{16}{3}\\)",
+        "Under \\(H_0\\), the test statistic follows central chi-square distribution with three degrees of freedom and the observed value of the test statistic is \\(\\frac{16}{3}\\)"
+      ]
+    },
+    {
+      "text": "Let the joint distribution of \\((X,Y)\\) be bivariate normal with mean vector \\(\\begin{pmatrix}0\\\\ 0\\end{pmatrix}\\) and variance-covariance matrix \\(\\begin{pmatrix}1&\\rho\\\\ \\rho&1\\end{pmatrix}\\), where \\(-1\\lt \\rho\\lt 1\\). Let \\(\\Phi_\\rho(0,0)=P(X\\le0,Y\\le0)\\). Then the Kendall's \\(\\tau\\) coefficient between \\(X\\) and \\(Y\\) equals",
+      "options": [
+        "\\(4\\Phi_\\rho(0,0)-1\\)",
+        "\\(4\\Phi_\\rho(0,0)\\)",
+        "\\(4\\Phi_\\rho(0,0)+1\\)",
+        "\\(\\Phi_\\rho(0,0)\\)"
+      ]
+    },
+    {
+      "text": "Consider the simple linear regression model<br>\\[Y_i=\\beta_0+\\beta_1x_i+\\epsilon_i,\\quad i=1,2,\\ldots,n\\quad(n\\ge3),\\]<br>where \\(\\beta_0\\) and \\(\\beta_1\\) are unknown parameters and \\(\\epsilon_i\\)'s are independent and identically distributed random variables with mean zero and finite variance \\(\\sigma^2>0\\). Suppose that \\(\\widehat{\\beta}_0\\) and \\(\\widehat{\\beta}_1\\) are the ordinary least squares estimators of \\(\\beta_0\\) and \\(\\beta_1\\), respectively. Define \\(\\bar{x}=\\frac{1}{n}\\sum_{i=1}^{n}x_i\\), \\(S_1=\\sum_{i=1}^{n}(x_i-\\bar{x})^2\\) and \\(S_2=\\sum_{i=1}^{n}y_i(x_i-\\bar{x})\\), where \\(y_i\\) is the observed value of \\(Y_i,\\ i=1,2,\\ldots,n\\). Then for a real constant \\(c\\), the variance of \\(\\widehat{\\beta}_0+c\\) is",
+      "options": [
+        "\\(\\sigma^2\\left(\\frac{1}{n}+\\frac{\\bar{x}^2}{S_2}\\right)\\)",
+        "\\(\\sigma^2\\left(\\frac{1}{n}+\\frac{\\bar{x}^2}{S_1}\\right)\\)",
+        "\\(\\frac{\\sigma^2}{n}\\)",
+        "\\(\\sigma^2\\left(\\frac{1}{n}+\\frac{\\bar{x}^2}{S_2}\\right)+c^2\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\underline{X}_1,\\underline{X}_2,\\underline{X}_3,\\underline{Y}_1,\\underline{Y}_2,\\underline{Y}_3\\) and \\(\\underline{Y}_4\\) be independent random vectors such that \\(\\underline{X}_i\\) follows \\(N_4(\\underline{0},\\Sigma_1)\\) distribution for \\(i=1,2,3\\), and \\(\\underline{Y}_j\\) follows \\(N_4(\\underline{0},\\Sigma_2)\\) distribution for \\(j=1,2,3,4\\), where \\(\\Sigma_1\\) and \\(\\Sigma_2\\) are positive definite matrices. Further, let<br>\\[Z=\\Sigma_1^{-1/2}XX^T\\Sigma_1^{-1/2}+\\Sigma_2^{-1/2}YY^T\\Sigma_2^{-1/2},\\]<br>where \\(X=[\\underline{X}_1\\ \\underline{X}_2\\ \\underline{X}_3]\\) is a \\(4\\times3\\) matrix, \\(Y=[\\underline{Y}_1\\ \\underline{Y}_2\\ \\underline{Y}_3\\ \\underline{Y}_4]\\) is a \\(4\\times4\\) matrix and \\(X^T\\) and \\(Y^T\\) denote transposes of \\(X\\) and \\(Y\\), respectively. If \\(W_m(n,\\Sigma)\\) denotes a Wishart distribution of order \\(m\\) with \\(n\\) degrees of freedom and variance-covariance matrix \\(\\Sigma\\) and \\(I_n\\) denotes the \\(n\\times n\\) identity matrix, then which one of the following statements is true?",
+      "options": [
+        "\\(Z\\) follows \\(W_4(7,I_4)\\) distribution",
+        "\\(Z\\) follows \\(W_4(4,I_4)\\) distribution",
+        "\\(Z\\) follows \\(W_7(4,I_7)\\) distribution",
+        "\\(Z\\) follows \\(W_7(7,I_7)\\) distribution"
+      ]
+    },
+    {
+      "text": "\\[\\lim_{n\\to\\infty}\\left(2^n+n2^n\\sin^2\\frac{n}{2}\\right)^{\\frac{1}{2n-n\\cos\\frac{1}{n}}}\\]<br>equals ________."
+    },
+    {
+      "text": "Let<br>\\[I=4\\int_{1/\\sqrt{2}}^{1}\\int_{\\sqrt{1-x^2}}^{x}\\frac{1}{\\sqrt{x^2+y^2}}\\,dy\\,dx.\\]<br>Then the value of \\(e^{I+\\pi}\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(A=\\begin{bmatrix}0&0&1\\\\ 1&0&0\\\\ 0&1&0\\end{bmatrix}\\) and \\(I_3\\) be the \\(3\\times3\\) identity matrix. Then the nullity of \\(5A(I_3+A+A^2)\\) equals ________."
+    },
+    {
+      "text": "Let \\(A\\) be the \\(2\\times2\\) real matrix having eigenvalues 1 and \\(-1\\), with corresponding eigenvectors \\(\\begin{bmatrix}\\frac{\\sqrt{3}}{2}\\\\ \\frac{1}{2}\\end{bmatrix}\\) and \\(\\begin{bmatrix}-\\frac{1}{2}\\\\ \\frac{\\sqrt{3}}{2}\\end{bmatrix}\\), respectively. If \\(A^{2021}=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}\\), then \\(a+b+c+d\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(A\\) and \\(B\\) be two events such that \\(P(B)=\\frac{3}{4}\\) and \\(P(A\\cup B^c)=\\frac{1}{2}\\). If \\(A\\) and \\(B\\) are independent, then \\(P(A)\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "A fair die is rolled twice independently. Let \\(X\\) and \\(Y\\) denote the outcomes of the first and second roll, respectively. Then \\(E(X+Y\\mid(X-Y)^2=1)\\) equals ________."
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having distribution function<br>\\[F(x)=\\begin{cases}0,&x\\lt 1,\\\\ \\dfrac{a}{2},&1\\le x\\lt 2,\\\\ \\dfrac{c}{6},&2\\le x\\lt 3,\\\\ 1,&x\\ge3,\\end{cases}\\]<br>where \\(a\\) and \\(c\\) are appropriate constants. Let \\(A_n=\\left[1+\\frac{1}{n},\\ 3-\\frac{1}{n}\\right],\\ n\\ge1\\), and \\(A=\\bigcup_{i=1}^{\\infty}A_i\\). If \\(P(X\\le1)=\\frac{1}{2}\\) and \\(E(X)=\\frac{5}{3}\\), then \\(P(X\\in A)\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "If the marginal probability density function of the \\(k\\)-th order statistic of a random sample of size 8 from a uniform distribution on \\([0,2]\\) is<br>\\[f(x)=\\begin{cases}\\dfrac{7}{32}x^6(2-x),&0\\lt x\\lt 2,\\\\ 0,&\\text{otherwise},\\end{cases}\\]<br>then \\(k\\) equals ________."
+    },
+    {
+      "text": "For \\(\\alpha>0\\), let \\(\\left\\{X_n^{(\\alpha)}\\right\\}_{n\\ge1}\\) be a sequence of independent random variables such that<br>\\[P\\left(X_n^{(\\alpha)}=1\\right)=\\frac{1}{n^{2\\alpha}}=1-P\\left(X_n^{(\\alpha)}=0\\right).\\]<br>Let \\(S=\\left\\{\\alpha>0:X_n^{(\\alpha)}\\text{ converges to }0\\text{ almost surely as }n\\to\\infty\\right\\}\\). Then the infimum of \\(S\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables each having uniform distribution on \\([0,2]\\). For \\(n\\ge1\\), let<br>\\[Z_n=-\\log_e\\left(\\prod_{i=1}^{n}(2-X_i)\\right)^{1/n}.\\]<br>Then, as \\(n\\to\\infty\\), the sequence \\(\\{Z_n\\}_{n\\ge1}\\) converges almost surely to ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge0}\\) be a time-homogeneous discrete time Markov chain with state space \\(\\{0,1\\}\\) and transition probability matrix<br>\\[\\begin{bmatrix}0.25&0.75\\\\ 0.75&0.25\\end{bmatrix}.\\]<br>If \\(P(X_0=0)=P(X_0=1)=0.5\\), then<br>\\[\\sum_{k=1}^{100}E\\left[(X_{2k})^{2k}\\right]\\]<br>equals ________."
+    },
+    {
+      "text": "Let \\(\\{0,2\\}\\) be a realization of a random sample of size 2 from a binomial distribution with parameters 2 and \\(p\\), where \\(p\\in(0,1)\\). To test \\(H_0:p=\\frac{1}{2}\\) against \\(H_1:p\\ne\\frac{1}{2}\\), the observed value of the likelihood ratio test statistic equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having the probability density function<br>\\[f(x)=\\begin{cases}\\dfrac{3}{13}(1-x)(9-x),&0\\lt x\\lt 1,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]<br>Then \\(\\frac{4}{3}E\\left[X(X^2-15X+27)\\right]\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\((Y,X_1,X_2)\\) be a random vector with mean vector \\(\\begin{pmatrix}5\\\\ 2\\\\ 0\\end{pmatrix}\\) and variance-covariance matrix \\(\\begin{bmatrix}10&0.5&-0.5\\\\ 0.5&7&1.5\\\\ -0.5&1.5&2\\end{bmatrix}\\). Then the value of the multiple correlation coefficient between \\(Y\\) and its best linear predictor on \\(X_1\\) and \\(X_2\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(\\underline{X}_1,\\underline{X}_2\\) and \\(\\underline{X}_3\\) be a random sample from a bivariate normal distribution with unknown mean vector \\(\\underline{\\mu}\\) and unknown variance-covariance matrix \\(\\Sigma\\), which is a positive definite matrix. The \\(p\\)-value corresponding to the likelihood ratio test for testing \\(H_0:\\underline{\\mu}=\\underline{0}\\) against \\(H_1:\\underline{\\mu}\\ne\\underline{0}\\) based on the realization \\(\\left\\{\\begin{pmatrix}1\\\\ 2\\end{pmatrix},\\begin{pmatrix}4\\\\ -2\\end{pmatrix},\\begin{pmatrix}-5\\\\ 0\\end{pmatrix}\\right\\}\\) of the random sample equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(Y_i=\\alpha+\\beta x_i+\\epsilon_i,\\ i=1,2,3\\), where \\(x_i\\)'s are fixed covariates, \\(\\alpha\\) and \\(\\beta\\) are unknown parameters and \\(\\epsilon_i\\)'s are independent and identically distributed random variables with mean zero and finite variance. Let \\(\\widehat{\\alpha}\\) and \\(\\widehat{\\beta}\\) be the ordinary least squares estimators of \\(\\alpha\\) and \\(\\beta\\), respectively. Given the following observations<br>\\[\\begin{array}{c|ccc}y_i&8.62&26.86&54.02\\\\ \\hline x_i&3.29&21.53&48.69\\end{array}\\]<br>the value of \\(\\widehat{\\alpha}+\\widehat{\\beta}\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be defined by<br>\\[f(x)=\\begin{cases}x^3\\sin x,&x=0\\text{ or }x\\text{ is irrational},\\\\ \\dfrac{1}{q^3},&x=\\dfrac{p}{q},\\ p\\in\\mathbb{Z}\\setminus\\{0\\},\\ q\\in\\mathbb{N}\\text{ and }\\gcd(p,q)=1,\\end{cases}\\]<br>where \\(\\mathbb{R}\\) denotes the set of all real numbers, \\(\\mathbb{Z}\\) denotes the set of all integers, \\(\\mathbb{N}\\) denotes the set of all positive integers and \\(\\gcd(p,q)\\) denotes the greatest common divisor of \\(p\\) and \\(q\\). Then which one of the following statements is true?",
+      "options": [
+        "\\(f\\) is not continuous at 0",
+        "\\(f\\) is not differentiable at 0",
+        "\\(f\\) is differentiable at 0 and the derivative of \\(f\\) at 0 equals 0",
+        "\\(f\\) is differentiable at 0 and the derivative of \\(f\\) at 0 equals 1"
+      ]
+    },
+    {
+      "text": "Let \\(f:[0,\\infty)\\to\\mathbb{R}\\) be a function, where \\(\\mathbb{R}\\) denotes the set of all real numbers. Then which one of the following statements is true?",
+      "options": [
+        "If \\(f\\) is bounded and continuous, then \\(f\\) is uniformly continuous",
+        "If \\(f\\) is uniformly continuous, then \\(\\lim_{x\\to\\infty}f(x)\\) exists",
+        "If \\(f\\) is uniformly continuous, then the function \\(g(x)=f(x)\\sin x\\) is also uniformly continuous",
+        "If \\(f\\) is continuous and \\(\\lim_{x\\to\\infty}f(x)\\) is finite, then \\(f\\) is uniformly continuous"
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be a differentiable function such that \\(f(0)=0\\) and \\(f'(x)+2f(x)>0\\) for all \\(x\\in\\mathbb{R}\\), where \\(f'\\) denotes the derivative of \\(f\\) and \\(\\mathbb{R}\\) denotes the set of all real numbers. Then which one of the following statements is true?",
+      "options": [
+        "\\(f(x)>0\\), for all \\(x>0\\) and \\(f(x)\\lt 0\\), for all \\(x\\lt 0\\)",
+        "\\(f(x)\\lt 0\\), for all \\(x\\ne0\\)",
+        "\\(f(x)>0\\), for all \\(x\\ne0\\)",
+        "\\(f(x)\\lt 0\\), for all \\(x>0\\) and \\(f(x)>0\\), for all \\(x\\lt 0\\)"
+      ]
+    },
+    {
+      "text": "Let \\(M\\) be the collection of all \\(3\\times3\\) real symmetric positive definite matrices. Consider the set<br>\\[S=\\left\\{A\\in M:A^{50}-\\frac{1}{4}A^{48}=0\\right\\},\\]<br>where 0 denotes the \\(3\\times3\\) zero matrix. Then the number of elements in \\(S\\) equals",
+      "options": [
+        "0",
+        "1",
+        "8",
+        "\\(\\infty\\)"
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a \\(3\\times3\\) real matrix such that \\(I_3+A\\) is invertible and let \\(B=(I_3+A)^{-1}(I_3-A)\\), where \\(I_3\\) denotes the \\(3\\times3\\) identity matrix. Then which one of the following statements is true?",
+      "options": [
+        "If \\(B\\) is orthogonal, then \\(A\\) is invertible",
+        "If \\(B\\) is orthogonal, then all the eigenvalues of \\(A\\) are real",
+        "If \\(B\\) is skew-symmetric, then \\(A\\) is orthogonal",
+        "If \\(B\\) is skew-symmetric, then the determinant of \\(A\\) equals \\(-1\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having Poisson distribution such that \\(E(X^2)=110\\). Then which one of the following statements is NOT true?",
+      "options": [
+        "\\(E(X^n)=10E\\left[(X+1)^{n-1}\\right]\\), for all \\(n=1,2,3,\\ldots\\)",
+        "\\(P(X\\text{ is even})=\\frac{1}{4}(1+e^{-20})\\)",
+        "\\(P(X=k)\\lt P(X=k+1)\\), for \\(k=0,1,\\ldots,8\\)",
+        "\\(P(X=k)>P(X=k+1)\\), for \\(k=10,11,\\ldots\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having uniform distribution on \\(\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]\\). Then which one of the following statements is NOT true?",
+      "options": [
+        "\\(Y=\\cot X\\) follows standard Cauchy distribution",
+        "\\(Y=\\tan X\\) follows standard Cauchy distribution",
+        "\\(Y=-\\log_e\\left(\\frac{1}{2}+\\frac{X}{\\pi}\\right)\\) has moment generating function \\(M(t)=\\frac{1}{1-t},\\ t\\lt 1\\)",
+        "\\(Y=-2\\log_e\\left(\\frac{1}{2}+\\frac{X}{\\pi}\\right)\\) follows central chi-square distribution with one degree of freedom"
+      ]
+    },
+    {
+      "text": "Let \\(\\Omega=\\{1,2,3,\\ldots\\}\\) represent the collection of all possible outcomes of a random experiment with probabilities \\(P(\\{n\\})=\\alpha_n\\) for \\(n\\in\\Omega\\). Then which one of the following statements is NOT true?",
+      "options": [
+        "\\(\\lim_{n\\to\\infty}\\alpha_n=0\\)",
+        "\\(\\sum_{n=1}^{\\infty}\\sqrt{\\alpha_n}\\) converges",
+        "For any positive integer \\(k\\), there exist \\(k\\) disjoint events \\(A_1,A_2,\\ldots,A_k\\) such that \\(P\\left(\\bigcup_{i=1}^{k}A_i\\right)\\lt 0.001\\)",
+        "There exists a sequence \\(\\{A_i\\}_{i\\ge1}\\) of strictly increasing events such that \\(P\\left(\\bigcup_{i=1}^{\\infty}A_i\\right)\\lt 0.001\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) have the joint probability density function<br>\\[f_{X,Y}(x,y)=\\begin{cases}\\dfrac{4}{(x+y)^3},&x>1,y>1,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]<br>Then which one of the following statements is NOT true?",
+      "options": [
+        "The probability density function of \\(X+Y\\) is \\[f_{X+Y}(z)=\\begin{cases}\\dfrac{4}{z^3}(z-2),&z>2,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]",
+        "\\(P(X+Y>4)=\\frac{3}{4}\\)",
+        "\\(E(X+Y)=4\\log_e2\\)",
+        "\\(E(Y\\mid X=2)=4\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2\\) and \\(X_3\\) be three uncorrelated random variables with common variance \\(\\sigma^2\\lt \\infty\\). Let \\(Y_1=2X_1+X_2+X_3\\), \\(Y_2=X_1+2X_2+X_3\\) and \\(Y_3=X_1+X_2+2X_3\\). Then which of the following statements is/are true?<br>P: The sum of eigenvalues of the variance covariance matrix of \\((Y_1,Y_2,Y_3)\\) is \\(18\\sigma^2\\).<br>Q: The correlation coefficient between \\(Y_1\\) and \\(Y_2\\) equals that between \\(Y_2\\) and \\(Y_3\\).",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge0}\\) be a time-homogeneous discrete time Markov chain with either finite or countable state space \\(S\\). Then which one of the following statements is true?",
+      "options": [
+        "There is at least one recurrent state",
+        "If there is an absorbing state, then there exists at least one stationary distribution",
+        "If all the states are positive recurrent, then there exists a unique stationary distribution",
+        "If \\(\\{X_n\\}_{n\\ge0}\\) is irreducible, \\(S=\\{1,2\\}\\) and \\([\\pi_1\\ \\pi_2]\\) is a stationary distribution, then \\(\\lim_{n\\to\\infty}P(X_n=i\\mid X_0=i)=\\pi_i\\) for \\(i=1,2\\)"
+      ]
+    },
+    {
+      "text": "Let customers arrive at a departmental store according to a Poisson process with rate 10. Further, suppose that each arriving customer is either a male or a female with probability \\(\\frac{1}{2}\\) each, independent of all other arrivals. Let \\(N(t)\\) denote the total number of customers who have arrived by time \\(t\\). Then which one of the following statements is NOT true?",
+      "options": [
+        "If \\(S_2\\) denotes the time of arrival of the second female customer, then \\(P(S_2\\le1)=25\\int_0^1se^{-5s}\\,ds\\)",
+        "If \\(M(t)\\) denotes the number of male customers who have arrived by time \\(t\\), then \\(P\\left(M\\left(\\frac{1}{3}\\right)=0\\mathrel{\\big|}M(1)=1\\right)=\\frac{1}{3}\\)",
+        "\\(E\\left[(N(t))^2\\right]=100t^2+10t\\)",
+        "\\(E[N(t)N(2t)]=200t^2+10t\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_{(1)}\\lt X_{(2)}\\lt X_{(3)}\\lt X_{(4)}\\lt X_{(5)}\\) be the order statistics corresponding to a random sample of size 5 from a uniform distribution on \\([0,\\theta]\\), where \\(\\theta\\in(0,\\infty)\\). Then which of the following statements is/are true?<br>P: \\(3X_{(2)}\\) is an unbiased estimator of \\(\\theta\\).<br>Q: The variance of \\(E[2X_{(3)}\\mid X_{(5)}]\\) is less than or equal to the variance of \\(2X_{(3)}\\).",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\ (\\ge2)\\) from a distribution having the probability density function<br>\\[f(x;\\theta)=\\begin{cases}\\dfrac{1}{\\theta}e^{-x/\\theta},&x>0,\\\\ 0,&\\text{otherwise},\\end{cases}\\]<br>where \\(\\theta\\in(0,\\infty)\\). Let \\(X_{(1)}=\\min\\{X_1,X_2,\\ldots,X_n\\}\\) and \\(T=\\sum_{i=1}^{n}X_i\\). Then \\(E(X_{(1)}\\mid T)\\) equals",
+      "options": [
+        "\\(\\frac{T}{n^2}\\)",
+        "\\(\\frac{T}{n}\\)",
+        "\\(\\frac{(n+1)T}{2n}\\)",
+        "\\(\\frac{(n+1)^2T}{4n^2}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\ (\\ge2)\\) from a uniform distribution on \\([-\\theta,\\theta]\\), where \\(\\theta\\in(0,\\infty)\\). Let \\(X_{(1)}=\\min\\{X_1,X_2,\\ldots,X_n\\}\\) and \\(X_{(n)}=\\max\\{X_1,X_2,\\ldots,X_n\\}\\). Then which of the following statements is/are true?<br>P: \\((X_{(1)},X_{(n)})\\) is a complete statistic.<br>Q: \\(X_{(n)}-X_{(1)}\\) is an ancillary statistic.",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ]
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables having common distribution function \\(F(\\cdot)\\). Let \\(a\\lt b\\) be two real numbers such that \\(F(x)=0\\) for all \\(x\\le a\\), \\(0\\lt F(x)\\lt 1\\) for all \\(a\\lt x\\lt b\\) and \\(F(x)=1\\) for all \\(x\\ge b\\). Let \\(S_n(x)\\) be the empirical distribution function at \\(x\\) based on \\(X_1,X_2,\\ldots,X_n,\\ n\\ge1\\). Then which one of the following statements is NOT true?",
+      "options": [
+        "\\(P\\left[\\lim_{n\\to\\infty}\\sup_{-\\infty\\lt x\\lt \\infty}|S_n(x)-F(x)|=0\\right]=1\\)",
+        "For fixed \\(x\\in(a,b)\\) and \\(t\\in(-\\infty,\\infty)\\), \\[\\lim_{n\\to\\infty}P\\left[\\frac{\\sqrt{n}\\,|S_n(x)-F(x)|}{\\sqrt{S_n(x)(1-S_n(x))}}\\le t\\right]=P(Z\\le t),\\] where \\(Z\\) is the standard normal random variable",
+        "The covariance between \\(S_n(x)\\) and \\(S_n(y)\\) equals \\(\\frac{1}{n}F(x)(1-F(y))\\) for all \\(n\\ge2\\) and for fixed \\(-\\infty\\lt x,y\\lt \\infty\\)",
+        "If \\(Y_n=\\sup_{-\\infty\\lt x\\lt \\infty}(S_n(x)-F(x))^2\\), then \\(\\{4nY_n\\}_{n\\ge1}\\) converges in distribution to a central chi-square random variable with 2 degrees of freedom"
+      ]
+    },
+    {
+      "text": "Let the joint distribution of random variables \\(X_1,X_2,X_3\\) and \\(X_4\\) be \\(N_4(\\underline{\\mu},\\Sigma)\\), where<br>\\[\\underline{\\mu}=\\begin{pmatrix}1\\\\ 0\\\\ 0\\\\ 1\\end{pmatrix}\\quad\\text{and}\\quad\\Sigma=\\begin{bmatrix}1&0.2&0&0\\\\ 0.2&2&0&0\\\\ 0&0&2&0.2\\\\ 0&0&0.2&1\\end{bmatrix}.\\]<br>Then which one of the following statements is true?",
+      "options": [
+        "\\(\\frac{5}{17}\\left[(X_1+X_2)^2+(X_3+X_4-1)^2\\right]\\) follows a central chi-square distribution with 2 degrees of freedom",
+        "\\(\\frac{1}{3}\\left[(X_1+X_3-1)^2+(X_2+X_4-1)^2\\right]\\) follows a central chi-square distribution with 2 degrees of freedom",
+        "\\(E\\left[\\sqrt{\\left|\\frac{X_1+X_2-1}{X_3+X_4-1}\\right|}\\right]\\) is NOT finite",
+        "\\(E\\left[\\left|\\frac{X_1+X_2+X_3+X_4-2}{X_1+X_2-X_3-X_4}\\right|\\right]\\) is NOT finite"
+      ]
+    },
+    {
+      "text": "Let \\(\\underline{Y}\\) follow \\(N_8(\\underline{0},I_8)\\) distribution, where \\(I_8\\) is the \\(8\\times8\\) identity matrix. Let \\(\\underline{Y}^T\\Sigma_1\\underline{Y}\\) and \\(\\underline{Y}^T\\Sigma_2\\underline{Y}\\) be independent and follow central chi-square distributions with 3 and 4 degrees of freedom, respectively, where \\(\\Sigma_1\\) and \\(\\Sigma_2\\) are \\(8\\times8\\) matrices and \\(\\underline{Y}^T\\) denotes transpose of \\(\\underline{Y}\\). Then which of the following statements is/are true?<br>P: \\(\\Sigma_1\\) and \\(\\Sigma_2\\) are idempotent.<br>Q: \\(\\Sigma_1\\Sigma_2=0\\), where 0 is the \\(8\\times8\\) zero matrix.",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ]
+    },
+    {
+      "text": "Let \\((X,Y)\\) have a bivariate normal distribution with the joint probability density function<br>\\[f_{X,Y}(x,y)=\\frac{1}{\\pi}e^{\\left(\\frac{3}{2}xy-\\frac{25}{32}x^2-2y^2\\right)},\\quad-\\infty\\lt x,y\\lt \\infty.\\]<br>Then \\(8E(XY)\\) equals ________."
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\times\\mathbb{R}\\to\\mathbb{R}\\) be defined by \\(f(x,y)=8x^2-2y\\), where \\(\\mathbb{R}\\) denotes the set of all real numbers. If \\(M\\) and \\(m\\) denote the maximum and minimum values of \\(f\\), respectively, on the set \\(\\{(x,y)\\in\\mathbb{R}\\times\\mathbb{R}:x^2+y^2=1\\}\\), then \\(M-m\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(A=[a\\ u_1\\ u_2\\ u_3]\\), \\(B=[b\\ u_1\\ u_2\\ u_3]\\) and \\(C=[u_2\\ u_3\\ u_1\\ a+b]\\) be three \\(4\\times4\\) real matrices, where \\(a,b,u_1,u_2\\) and \\(u_3\\) are \\(4\\times1\\) real column vectors. Let \\(\\det(A),\\det(B)\\) and \\(\\det(C)\\) denote the determinants of the matrices \\(A,B\\) and \\(C\\), respectively. If \\(\\det(A)=6\\) and \\(\\det(B)=2\\), then \\(\\det(A+B)-\\det(C)\\) equals ________."
+    },
+    {
+      "text": "Let \\(X\\) be a random variable having the moment generating function<br>\\[M(t)=\\frac{e^t-1}{t(1-t)},\\quad t\\lt 1.\\]<br>Then \\(P(X>1)\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables each having uniform distribution on \\([0,3]\\). Let \\(Y\\) be a random variable, independent of \\(\\{X_n\\}_{n>1}\\), having probability mass function<br>\\[P(Y=k)=\\begin{cases}\\dfrac{1}{(e-1)k!},&k=1,2,\\ldots,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]<br>Then \\(P(\\max\\{X_1,X_2,\\ldots,X_Y\\}\\le1)\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(\\{X_n\\}_{n\\ge1}\\) be a sequence of independent and identically distributed random variables each having probability density function<br>\\[f(x)=\\begin{cases}e^{-x},&x>0,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]<br>Let \\(X_{(n)}=\\max\\{X_1,X_2,\\ldots,X_n\\}\\) for \\(n\\ge1\\). If \\(Z\\) is the random variable to which \\(\\{X_{(n)}-\\log_e n\\}_{n>1}\\) converges in distribution, as \\(n\\to\\infty\\), then the median of \\(Z\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Consider an amusement park where visitors are arriving according to a Poisson process with rate 1. Upon arrival, a visitor spends a random amount of time in the park and then departs. The time spent by the visitors are independent of one another, as well as of the arrival process, and have common probability density function<br>\\[f(x)=\\begin{cases}e^{-x},&x>0,\\\\ 0,&\\text{otherwise}.\\end{cases}\\]<br>If at a given time point, there are 10 visitors in the park and \\(p\\) is the probability that there will be exactly two more arrivals before the next departure, then \\(\\frac{1}{p}\\) equals ________."
+    },
+    {
+      "text": "Let \\(\\{0.90,0.50,0.01,0.95\\}\\) be a realization of a random sample of size 4 from the probability density function<br>\\[f(x)=\\begin{cases}\\dfrac{\\theta}{1-\\theta}x^{(2\\theta-1)/(1-\\theta)},&0\\lt x\\lt 1,\\\\ 0,&\\text{otherwise},\\end{cases}\\]<br>where \\(0.5\\le\\theta\\lt 1\\). Then the maximum likelihood estimate of \\(\\theta\\) based on the observed sample equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let a random sample of size 100 from a normal population with unknown mean \\(\\mu\\) and variance 9 give the sample mean 5.608. Let \\(\\Phi(\\cdot)\\) denote the distribution function of the standard normal random variable. If \\(\\Phi(1.96)=0.975\\), \\(\\Phi(1.64)=0.95\\) and the uniformly most powerful unbiased test based on sample mean is used to test \\(H_0:\\mu=5.02\\) against \\(H_1:\\mu\\ne5.02\\), then the \\(p\\)-value equals ________ (round off to 3 decimal places)."
+    },
+    {
+      "text": "Let \\(X\\) be a discrete random variable with probability mass function \\(p\\in\\{p_0,p_1\\}\\), where<br>\\[\\begin{array}{c|cccc}x&7&8&9&10\\\\ \\hline p_1(x)&0.69&0.10&0.16&0.05\\\\ p_0(x)&0.90&0.05&0.04&0.01\\end{array}\\]<br>To test \\(H_0:p=p_0\\) against \\(H_1:p=p_1\\), the power of the most powerful test of size 0.05, based on \\(X\\), equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{10}\\) be a random sample from a probability density function<br>\\[f_\\theta(x)=f(x-\\theta),\\quad-\\infty\\lt x\\lt \\infty,\\]<br>where \\(-\\infty\\lt \\theta\\lt \\infty\\) and \\(f(-x)=f(x)\\) for \\(-\\infty\\lt x\\lt \\infty\\). For testing \\(H_0:\\theta=1.2\\) against \\(H_1:\\theta\\ne1.2\\), let \\(T^+\\) denote the Wilcoxon Signed-rank test statistic. If \\(\\eta\\) denotes the probability of the event \\(\\{T^+\\lt 50\\}\\) under \\(H_0\\), then \\(32\\eta\\) equals ________ (round off to 2 decimal places)."
+    },
+    {
+      "text": "Consider the multiple linear regression model<br>\\[Y_i=\\beta_0+\\beta_1x_{1,i}+\\beta_2x_{2,i}+\\cdots+\\beta_{22}x_{22,i}+\\epsilon_i,\\quad i=1,2,\\ldots,123,\\]<br>where, for \\(j=0,1,2,\\ldots,22\\), \\(\\beta_j\\)'s are unknown parameters and \\(\\epsilon_i\\)'s are independent and identically distributed \\(N(0,\\sigma^2),\\ \\sigma>0\\), random variables.<br>If the sum of squares due to regression is 338.92, the total sum of squares is 522.30 and \\(R^2_{adj}\\) denotes the value of adjusted \\(R^2\\), then \\(100R^2_{adj}\\) equals ________ (round off to 2 decimal places)."
+    }
+  ],
+  "answers": [
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "D",
+    "A",
+    "C",
+    "A",
+    "A",
+    "C",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    [
+      2,
+      2
+    ],
+    [
+      33.5,
+      34.5
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1.7,
+      1.75
+    ],
+    [
+      0.32,
+      0.35
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      0.32,
+      0.35
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.27,
+      0.35
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      0.98,
+      1.0
+    ],
+    [
+      8.6,
+      8.75
+    ],
+    [
+      0.14,
+      0.18
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      6.31,
+      6.35
+    ],
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "B",
+    "D",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    [
+      3,
+      3
+    ],
+    [
+      10.1,
+      10.15
+    ],
+    [
+      72,
+      72
+    ],
+    [
+      0.6,
+      0.66
+    ],
+    [
+      0.2,
+      0.26
+    ],
+    [
+      0.32,
+      0.42
+    ],
+    [
+      143,
+      143
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.045,
+      0.055
+    ],
+    [
+      0.2,
+      0.22
+    ],
+    [
+      31.6,
+      31.8
+    ],
+    [
+      57.0,
+      57.4
+    ]
+  ]
+}

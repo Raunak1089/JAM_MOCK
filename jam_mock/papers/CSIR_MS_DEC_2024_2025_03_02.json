@@ -1,0 +1,1206 @@
+{
+  "questions": [
+    {
+      "text": "A monkey covers exactly 10 m on ground in each jump. What is the least number of jumps required to reach a distance 1 m away from where the monkey jumps first?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ]
+    },
+    {
+      "text": "Cube root of \\(0.0125\\%\\) is closest to",
+      "options": [
+        "\\(0.005\\%\\)",
+        "\\(0.05\\%\\)",
+        "\\(0.5\\%\\)",
+        "\\(5\\%\\)"
+      ]
+    },
+    {
+      "text": "How many 5-digit numbers, using 0 to 9, can be generated such that ‘123’ appears as a string and no digit appears more than once?",
+      "options": [
+        "228",
+        "108",
+        "156",
+        "114"
+      ]
+    },
+    {
+      "text": "<p>The diagrams show two orientations of a die having numbers 1 to 6 written on different faces. The number on the face opposite the face showing 3</p>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355 135\" width=\"355\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Two orientations of a numbered die\">\n  <g stroke=\"#202020\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M12 43 L44 11 L114 11 L82 43 Z\" fill=\"#c7c7c7\"/>\n    <path d=\"M82 43 L114 11 L114 91 L82 123 Z\" fill=\"#929292\"/>\n    <path d=\"M12 43 H82 V123 H12 Z\" fill=\"#bdbdbd\"/>\n    <path d=\"M237 43 L269 11 L339 11 L307 43 Z\" fill=\"#c7c7c7\"/>\n    <path d=\"M307 43 L339 11 L339 91 L307 123 Z\" fill=\"#929292\"/>\n    <path d=\"M237 43 H307 V123 H237 Z\" fill=\"#bdbdbd\"/>\n  </g>\n  <g fill=\"#d12b37\" font-family=\"Arial, sans-serif\" font-size=\"28\" text-anchor=\"middle\">\n    <text x=\"63\" y=\"37\">3</text>\n    <text x=\"47\" y=\"94\">4</text>\n    <text x=\"98\" y=\"79\">5</text>\n    <text x=\"279\" y=\"37\">4</text>\n    <text x=\"272\" y=\"94\">2</text>\n    <text x=\"323\" y=\"79\">5</text>\n  </g>\n</svg>",
+      "options": [
+        "is 2",
+        "is 1",
+        "is 6",
+        "cannot be determined from the given data"
+      ]
+    },
+    {
+      "text": "There are four containers of equal height, whose bases are a circle, a square, a rectangle and an equilateral triangle having the same area. Which one of the following statements about these containers is true?",
+      "options": [
+        "Their volumes are equal.",
+        "Volume of the rectangular container is larger than that of the square container.",
+        "Volume of the triangular container is smaller than that of the square container.",
+        "Volume of the square container is larger than that of the circular container."
+      ]
+    },
+    {
+      "text": "<p>The diagrams show the rates of diamond and emerald in a range of sizes. A person wants to buy a diamond and an emerald of identical size for a total of Rs.6,75,000/-. What is that size?</p>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 840 300\" width=\"840\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Price versus weight graphs for diamond and emerald\">\n  <g fill=\"none\" stroke=\"#111111\" stroke-width=\"1.7\">\n    <path d=\"M100 30 V205 H390 M93 205 H107 M93 170 H107 M93 135 H107 M93 100 H107 M93 65 H107 M93 30 H107 M100 198 V212 M158 198 V212 M216 198 V212 M274 198 V212 M332 198 V212 M390 198 V212\"/>\n    <path d=\"M520 30 V205 H810 M513 205 H527 M513 170 H527 M513 135 H527 M513 100 H527 M513 65 H527 M513 30 H527 M520 198 V212 M578 198 V212 M636 198 V212 M694 198 V212 M752 198 V212 M810 198 V212\"/>\n  </g>\n  <g fill=\"none\" stroke=\"#ad1015\" stroke-width=\"2.7\">\n    <path d=\"M100 205 L390 30\"/>\n    <path d=\"M520 205 L810 30\"/>\n  </g>\n  <g fill=\"#444444\" font-family=\"Arial, sans-serif\" font-size=\"19\">\n    <g text-anchor=\"end\">\n      <text x=\"80\" y=\"211\">0</text>\n      <text x=\"80\" y=\"176\">1</text>\n      <text x=\"80\" y=\"141\">2</text>\n      <text x=\"80\" y=\"106\">3</text>\n      <text x=\"80\" y=\"71\">4</text>\n      <text x=\"80\" y=\"36\">5</text>\n      <text x=\"500\" y=\"211\">0</text>\n      <text x=\"500\" y=\"176\">0.5</text>\n      <text x=\"500\" y=\"141\">1</text>\n      <text x=\"500\" y=\"106\">1.5</text>\n      <text x=\"500\" y=\"71\">2</text>\n      <text x=\"500\" y=\"36\">2.5</text>\n    </g>\n    <g text-anchor=\"middle\">\n      <text x=\"100\" y=\"241\">0</text>\n      <text x=\"158\" y=\"241\">0.5</text>\n      <text x=\"216\" y=\"241\">1</text>\n      <text x=\"274\" y=\"241\">1.5</text>\n      <text x=\"332\" y=\"241\">2</text>\n      <text x=\"390\" y=\"241\">2.5</text>\n      <text x=\"520\" y=\"241\">0</text>\n      <text x=\"578\" y=\"241\">0.5</text>\n      <text x=\"636\" y=\"241\">1</text>\n      <text x=\"694\" y=\"241\">1.5</text>\n      <text x=\"752\" y=\"241\">2</text>\n      <text x=\"810\" y=\"241\">2.5</text>\n      <text x=\"245\" y=\"286\">Weight of diamond (carat)</text>\n      <text x=\"665\" y=\"286\">Weight of emerald (carat)</text>\n      <text transform=\"translate(32 118) rotate(-90)\">Price (Lakh Rs/carat)</text>\n      <text transform=\"translate(452 118) rotate(-90)\">Price (Lakh Rs/carat)</text>\n    </g>\n  </g>\n</svg>",
+      "options": [
+        "1 carat",
+        "1.5 carat",
+        "2 carat",
+        "2.5 carat"
+      ]
+    },
+    {
+      "text": "If A is B’s daughter, B is C’s brother and D is C’s father, then what is A to D?",
+      "options": [
+        "Grandfather",
+        "Grandmother",
+        "Grandson",
+        "Granddaughter"
+      ]
+    },
+    {
+      "text": "A block of marble \\(4\\ \\mathrm{m}\\times3\\ \\mathrm{m}\\times2\\ \\mathrm{m}\\) in size is cut into square tiles of 1 m side having thickness of 10 cm. Assuming there is no wastage in cutting, how many tiles will be made?",
+      "options": [
+        "120",
+        "240",
+        "360",
+        "480"
+      ]
+    },
+    {
+      "text": "A lady walks one-tenth of the total distance at 3 km/h, one-sixth she runs at 5 km/h, one-fifth at 6 km/h, and covers the remaining 16 km at 16 km/h by cycle. What is the total distance?",
+      "options": [
+        "14 km",
+        "16 km",
+        "24 km",
+        "30 km"
+      ]
+    },
+    {
+      "text": "An OTP is made of six digits using 0 to 9. If three digits and their positions are known, what is the probability (in percentage) of discovering the full pin within 100 trials?",
+      "options": [
+        "\\(10\\%\\)",
+        "\\(20\\%\\)",
+        "\\(30\\%\\)",
+        "\\(40\\%\\)"
+      ]
+    },
+    {
+      "text": "Ramesh is taller than Rajesh but not taller than Rupesh. Suresh’s height is the average of the heights of Naresh and Rajesh. If Rajesh is taller than Naresh then who is the shortest among them?",
+      "options": [
+        "Suresh",
+        "Naresh",
+        "Rupesh",
+        "Cannot be determined"
+      ]
+    },
+    {
+      "text": "The value of \\(\\left(1-\\frac{1}{2025}\\right)\\left(1-\\frac{1}{2024}\\right)\\left(1-\\frac{1}{2023}\\right)\\cdots\\left(1-\\frac{1}{2001}\\right)\\) is",
+      "options": [
+        "\\(\\left(1-\\frac{1}{79}\\right)\\)",
+        "\\(\\left(1-\\frac{1}{80}\\right)\\)",
+        "\\(\\left(1-\\frac{1}{81}\\right)\\)",
+        "\\(\\left(1-\\frac{1}{82}\\right)\\)"
+      ]
+    },
+    {
+      "text": "One side and one diagonal of a rhombus are 13 cm and 24 cm, respectively. Then the area of the rhombus is",
+      "options": [
+        "\\(90\\ \\mathrm{cm}^{2}\\)",
+        "\\(100\\ \\mathrm{cm}^{2}\\)",
+        "\\(110\\ \\mathrm{cm}^{2}\\)",
+        "\\(120\\ \\mathrm{cm}^{2}\\)"
+      ]
+    },
+    {
+      "text": "Two fair dice are thrown at random independently. What is the probability that the average of the values on their upper faces is 4?",
+      "options": [
+        "\\(5/36\\)",
+        "\\(1/6\\)",
+        "\\(7/36\\)",
+        "\\(2/9\\)"
+      ]
+    },
+    {
+      "text": "The square of the geometric mean of two positive integers is 30. The smallest possible sum of the two integers is",
+      "options": [
+        "10",
+        "11",
+        "13",
+        "17"
+      ]
+    },
+    {
+      "text": "An electric heater uses approximately 1 KWH for increasing temperature of 1 L water by 1°C. If the heating element has a rating of 10 KW, what is the time taken to raise the temperature of 1 L water by 1 °C?",
+      "options": [
+        "1 hour",
+        "15 mins",
+        "10 mins",
+        "6 mins"
+      ]
+    },
+    {
+      "text": "<p>An experiment has collected data in some units which is presented in the below X-Y graph.</p>\n<img src=\"data:image/webp;base64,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\" alt=\"Original figure for question 17\" style=\"display:block;max-width:100%;height:auto\" width=\"488\" />\n<p>What would be the best function to fit the data? (for some positive constant k)</p>",
+      "options": [
+        "\\(Y=\\cos[kX]\\)",
+        "\\(Y=\\sin[kX^2]\\)",
+        "\\(Y=\\tan[kX^3]\\)",
+        "\\(Y=e^{-\\frac{x}{k}}\\cos[kX]\\)"
+      ]
+    },
+    {
+      "text": "Ten litre (L) milk contains \\(10\\%\\) water. How much water should be added to increase its proportion to \\(20\\%\\)?",
+      "options": [
+        "1 L",
+        "1.25 L",
+        "2 L",
+        "2.25 L"
+      ]
+    },
+    {
+      "text": "If Asha’s mother is Tanisha’s daughter’s aunt and Tanisha has no nephew, then Asha is Tanisha’s",
+      "options": [
+        "mother",
+        "niece",
+        "grand mother",
+        "sister"
+      ]
+    },
+    {
+      "text": "A chocolate bar of 5 cm length and 4 cm width has to be cut into \\(1\\ \\mathrm{cm}\\times1\\ \\mathrm{cm}\\) pieces. How many minimum cuts would be required, if pieces are to be taken one-by-one? (One can start by cutting along either length or width, before removing 1 cm x 1 cm pieces one by one)",
+      "options": [
+        "20",
+        "19",
+        "18",
+        "10"
+      ]
+    },
+    {
+      "text": "Let \\(A,B\\) be two non-empty subsets of \\(\\mathbb{R}\\). Let\n\\[\n\\begin{aligned}\nS&=\\{f:A\\to\\mathbb{R}\\mid f\\text{ is continuous}\\},\\\\\nT&=\\{f:B\\to\\mathbb{R}\\mid f\\text{ is continuous}\\},\\\\\nU&=\\{f:A\\times A\\to\\mathbb{R}\\mid f\\text{ is continuous}\\}.\n\\end{aligned}\n\\]\nWhich of the following statements is true?",
+      "options": [
+        "If \\(A\\) is finite, then there exists a bijection between \\(S\\) and \\(U\\).",
+        "If \\(A\\) is finite and \\(B=[0,1]\\), then there is no bijection between \\(S\\) and \\(T\\).",
+        "There is no bijection between \\(S\\) and \\(U\\) for any choice of \\(A\\).",
+        "If \\(A\\ne B\\), then there is no bijection between \\(T\\) and \\(U\\)."
+      ]
+    },
+    {
+      "text": "Let \\((x_n)_{n\\ge1}\\) be a sequence of real numbers that has a decreasing subsequence \\((x_{n_k})_{k\\ge1}\\). Assume that\n\\[\\lim_{k\\to\\infty}x_{n_k}=2025.\\]\nWhich of the following statements is necessarily true?",
+      "options": [
+        "\\(\\displaystyle\\liminf_{n\\to\\infty}x_n\\ge2025\\)",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}x_n\\le2025\\)",
+        "\\(\\displaystyle\\liminf_{n\\to\\infty}x_n\\le2025\\)",
+        "\\(\\displaystyle\\liminf_{k\\to\\infty}x_{n_k}\\gt 2025\\)"
+      ]
+    },
+    {
+      "text": "Consider the sequences \\((a_n)_{n\\ge1}\\) and \\((b_n)_{n\\ge1}\\), defined by\n\\[a_n=-2\\sqrt{n}+\\sum_{k=1}^{n}\\frac{1}{\\sqrt{k}}\\quad\\text{and}\\quad b_n=-2\\sqrt{n+1}+\\sum_{k=1}^{n}\\frac{1}{\\sqrt{k}}.\\]\nWhich of the following statements is true?",
+      "options": [
+        "\\((a_n)_{n\\ge1}\\) converges but \\((b_n)_{n\\ge1}\\) does not converge.",
+        "\\((b_n)_{n\\ge1}\\) converges but \\((a_n)_{n\\ge1}\\) does not converge.",
+        "Both \\((a_n)_{n\\ge1}\\) and \\((b_n)_{n\\ge1}\\) converge.",
+        "Neither \\((a_n)_{n\\ge1}\\) nor \\((b_n)_{n\\ge1}\\) converges."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be a non-constant continuous function. Which of the following statements is necessarily true?",
+      "options": [
+        "For every bounded subset \\(A\\subseteq\\mathbb{R}\\), \\(f^{-1}(A)\\) is a bounded subset of \\(\\mathbb{R}\\).",
+        "For every Cauchy sequence \\((x_n)_{n\\ge1}\\) in \\(\\mathbb{R}\\), \\((f(x_n))_{n\\ge1}\\) is a Cauchy sequence in \\(\\mathbb{R}\\).",
+        "There exists \\(x\\in\\mathbb{R}\\) such that \\(f(x)=x\\).",
+        "There exists \\(x\\in\\mathbb{R}\\) such that \\(f(x)=0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to[0,\\infty)\\) be a bijective function. Which of the following statements is true?",
+      "options": [
+        "\\(f\\) is monotone.",
+        "\\(f\\) is continuous but not strictly monotone.",
+        "\\(f\\) is not continuous.",
+        "\\(f\\) is continuous but not uniformly continuous."
+      ]
+    },
+    {
+      "text": "Consider the sequences \\((f_n)_{n\\ge1}\\) and \\((g_n)_{n\\ge1}\\) of functions defined on the interval \\([-1,1]\\) by\n\\[f_n(x)=(-1)^n\\frac{x^2+n}{n^2}\\quad\\text{and}\\quad g_n(x)=(-1)^n\\frac{x^2+n^2}{n^3}.\\]\nWhich of the following statements is true?",
+      "options": [
+        "\\(\\displaystyle\\sum_{n\\ge1}f_n\\) and \\(\\displaystyle\\sum_{n\\ge1}g_n\\) are uniformly convergent on the interval \\([-1,1]\\).",
+        "\\(\\displaystyle\\sum_{n\\ge1}f_n\\) is uniformly convergent on the interval \\([-1,1]\\), but \\(\\displaystyle\\sum_{n\\ge1}g_n\\) is not.",
+        "\\(\\displaystyle\\sum_{n\\ge1}g_n\\) is uniformly convergent on the interval \\([-1,1]\\), but \\(\\displaystyle\\sum_{n\\ge1}f_n\\) is not.",
+        "Neither \\(\\displaystyle\\sum_{n\\ge1}f_n\\) nor \\(\\displaystyle\\sum_{n\\ge1}g_n\\) is uniformly convergent on the interval \\([-1,1]\\)."
+      ]
+    },
+    {
+      "text": "<p>Let \\(V\\) be a vector space over \\(\\mathbb{R}\\). Let \\(T_1,T_2:V\\to V\\) be two \\(\\mathbb{R}\\)-linear transformations such that \\(T_1+T_2\\) and \\(T_1-T_2\\) are linearly independent over \\(\\mathbb{R}\\). Consider the following statements:</p>\n<p>(A) The transformations \\(T_1\\) and \\(T_2\\) are linearly independent over \\(\\mathbb{R}\\).</p>\n<p>(B) There exist \\(\\mathbb{R}\\)-linear transformations \\(T_3,T_4:V\\to V\\) such that</p>\n\\[\\{T_1+T_2,\\ T_1-T_2,\\ T_3,\\ T_4\\}\\]\n<p>is linearly independent over \\(\\mathbb{R}\\).</p>\n<p>Which of the following statements is true?</p>",
+      "options": [
+        "(A) is true but (B) is false.",
+        "(B) is true but (A) is false.",
+        "Both (A) and (B) are true.",
+        "Both (A) and (B) are false."
+      ]
+    },
+    {
+      "text": "Let \\(T:\\mathbb{R}^4\\to\\mathbb{R}^4\\) be an \\(\\mathbb{R}\\)-linear transformation such that\n\\[(T^2+T+I)(T-2I)=0\\quad\\text{and}\\quad(T^2+T+2I)(T^2-4I)=0.\\]\nWhich of the following statements is <strong>FALSE</strong>?",
+      "options": [
+        "\\(T\\) is diagonalizable over \\(\\mathbb{R}\\).",
+        "The characteristic polynomial of \\(T\\) is \\((x-2)^4\\).",
+        "The characteristic polynomial of \\(T\\) is \\((x^2+x+2)(x^2-4)\\).",
+        "For every \\(\\mathbb{R}\\)-linear transformation \\(S:\\mathbb{R}^4\\to\\mathbb{R}^4\\), we have \\(ST=TS\\)."
+      ]
+    },
+    {
+      "text": "Let \\(A\\) be a \\(3\\times3\\) complex matrix such that \\(A^3\\) is the identity matrix. Which of the following statements is true?",
+      "options": [
+        "\\(A\\) is diagonalizable.",
+        "\\(A\\) has at least two distinct eigenvalues.",
+        "The characteristic polynomial of \\(A\\) is \\(x^3-1\\).",
+        "The minimal polynomial of \\(A\\) cannot have degree 2."
+      ]
+    },
+    {
+      "text": "For any matrix \\(P\\), the transpose of \\(P\\) is denoted by \\(P^t\\). Consider the real matrix\n\\[A=\\begin{bmatrix}1&1&0\\\\1&2&1\\\\1&1&2\\end{bmatrix}.\\]\nWhich of the following statements is true?",
+      "options": [
+        "There exists a real invertible matrix \\(P\\) such that \\(PAP^{-1}\\) is a diagonal matrix and \\(P^tP=I_3\\).",
+        "There exists a real invertible matrix \\(P\\) such that \\(PAP^{-1}\\) is a diagonal matrix and \\(P^tP\\ne I_3\\).",
+        "One of the eigenvalues of \\(A\\) is not real.",
+        "\\(A\\) has only real eigenvalues and it is not diagonalizable over \\(\\mathbb{R}\\)."
+      ]
+    },
+    {
+      "text": "Consider \\(\\mathbb{R}^4\\) with the standard inner product. Let \\(V\\) be the subspace of \\(\\mathbb{R}^4\\) spanned by the vectors \\((1,0,0,1)\\), \\((0,1,0,1)\\), and \\((0,0,1,0)\\). Which of the following is <strong>NOT</strong> an orthonormal basis of \\(V\\)?",
+      "options": [
+        "\\(\\displaystyle \\left\\{\\left(\\frac{-1}{\\sqrt{2}},0,0,\\frac{-1}{\\sqrt{2}}\\right),\\left(\\frac{-1}{\\sqrt{6}},\\frac{\\sqrt{2}}{\\sqrt{3}},0,\\frac{1}{\\sqrt{6}}\\right),(0,0,1,0)\\right\\}\\)",
+        "\\(\\displaystyle \\left\\{\\left(\\frac{1}{\\sqrt{2}},0,0,\\frac{1}{\\sqrt{2}}\\right),\\left(\\frac{-1}{\\sqrt{6}},\\frac{\\sqrt{2}}{\\sqrt{3}},0,\\frac{1}{\\sqrt{6}}\\right),(0,0,1,0)\\right\\}\\)",
+        "\\(\\displaystyle \\left\\{\\left(\\frac{1}{\\sqrt{2}},0,0,\\frac{1}{\\sqrt{2}}\\right),\\left(\\frac{-1}{\\sqrt{6}},\\frac{\\sqrt{2}}{\\sqrt{3}},0,\\frac{-1}{\\sqrt{6}}\\right),(0,0,1,0)\\right\\}\\)",
+        "\\(\\displaystyle \\left\\{\\left(\\frac{1}{\\sqrt{2}},0,0,\\frac{1}{\\sqrt{2}}\\right),\\left(\\frac{1}{\\sqrt{6}},\\frac{-\\sqrt{2}}{\\sqrt{3}},0,\\frac{-1}{\\sqrt{6}}\\right),(0,0,1,0)\\right\\}\\)"
+      ]
+    },
+    {
+      "text": "Consider the real matrix\n\\[A=\\begin{bmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{bmatrix}.\\]\nDefine \\(B:\\mathbb{R}^3\\times\\mathbb{R}^3\\to\\mathbb{R}\\) by \\(B(v,w)=v^tAw\\). Which of the following statements is true?",
+      "options": [
+        "\\(B(v,v)=0\\) if and only if \\(v=0\\).",
+        "For every \\(\\lambda\\in\\mathbb{R}\\), there exists \\(v\\) such that \\(B(v,v)=\\lambda\\).",
+        "There exists \\(v\\ne0\\) such that \\(B(v,w)=0\\) for all \\(w\\in\\mathbb{R}^3\\).",
+        "If \\(B(v,w)=0\\) then either \\(v=0\\) or \\(w=0\\)."
+      ]
+    },
+    {
+      "text": "For \\(z=x+iy\\in\\mathbb{C}\\), let \\(f(z)=u(x,y)+iv(x,y)\\) define an entire function. Consider the function\n\\[g(z)=u(x,-y)-iv(x,-y),\\text{ for }z=x+iy\\in\\mathbb{C}.\\]\nSuppose that \\(v(x,0)=0\\) for all \\(x\\in\\mathbb{R}\\). Define \\(E=\\{z\\in\\mathbb{C}\\mid f(z)=g(z)\\}\\). Which of the following statements is true?",
+      "options": [
+        "\\(E\\) is the real axis.",
+        "\\(E\\) is the imaginary axis.",
+        "\\(E\\) contains an open subset of \\(\\mathbb{C}\\), but \\(E\\ne\\mathbb{C}\\).",
+        "\\(E=\\mathbb{C}\\)"
+      ]
+    },
+    {
+      "text": "Consider the half planes\n\\[R_+=\\{z=x+iy\\in\\mathbb{C}:x\\gt0\\}\\quad\\text{and}\\quad R_-=\\{z=x+iy\\in\\mathbb{C}:x\\lt0\\},\\]\nand the fractional linear transformations\n\\[T_1(z)=\\frac{z-1}{z+1}\\quad\\text{and}\\quad T_2(z)=\\frac{z+1}{z-1}.\\]\nLet disc \\(\\mathbb{D}=\\{z\\in\\mathbb{C}:|z|\\lt1\\}\\). Which of the following statements is true?",
+      "options": [
+        "\\(T_1\\) and \\(T_2\\) conformally map \\(R_+\\) and \\(R_-\\) respectively, onto the disc \\(\\mathbb{D}\\)",
+        "\\(T_1\\) and \\(T_2\\) conformally map \\(R_-\\) and \\(R_+\\) respectively, onto the disc \\(\\mathbb{D}\\)",
+        "\\(T_1\\) and \\(T_2\\) conformally map the disc \\(\\mathbb{D}\\) onto, respectively \\(R_+\\) and \\(R_-\\)",
+        "\\(T_1\\) and \\(T_2\\) conformally map the disc \\(\\mathbb{D}\\) onto, respectively \\(R_-\\) and \\(R_+\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\gamma\\) be the circle \\(\\{z\\in\\mathbb{C}:|z|=3\\}\\) oriented counterclockwise. Let \\(f\\) be an entire function. What is the value of \\(A\\) for which\n\\[\\int_\\gamma\\left(\\frac{A}{z-1}-\\frac{f(z)}{(z-2)^2}\\right)\\,dz=0\\]\nholds?",
+      "options": [
+        "\\(f(1)\\)",
+        "\\(f(2)\\)",
+        "\\(f'(1)\\)",
+        "\\(f'(2)\\)"
+      ]
+    },
+    {
+      "text": "Consider the entire function\n\\[f(z)=z^2(e^z-e^{-z})\\]\nand the meromorphic function\n\\[g(z)=\\frac{z^2}{e^z-e^{-z}}\\]\non \\(\\mathbb{C}\\). Which of the following statements is true?",
+      "options": [
+        "\\(z=0\\) is a zero of \\(f\\) of order 3 and a pole of \\(g\\) of order 1.",
+        "\\(z=0\\) is a zero of \\(f\\) of order 2 and a pole of \\(g\\) of order 1.",
+        "\\(z=0\\) is a zero of \\(f\\) of order 3 and a zero of \\(g\\) of order 1.",
+        "\\(z=0\\) is a zero of \\(f\\) of order 2 and a zero of \\(g\\) of order 1."
+      ]
+    },
+    {
+      "text": "Let \\(p\\) be a prime number. An element \\(a\\) of the multiplicative group \\((\\mathbb{Z}/p\\mathbb{Z})^\\times\\) is said to be a primitive root in \\((\\mathbb{Z}/p\\mathbb{Z})^\\times\\) if the order of \\(a\\) in \\((\\mathbb{Z}/p\\mathbb{Z})^\\times\\) is \\(p-1\\). Let \\(S_p\\) be the number of primitive roots in \\((\\mathbb{Z}/p\\mathbb{Z})^\\times\\) and \\(\\varphi\\) denote the Euler \\(\\varphi\\)-function. Which of the following statements is true?",
+      "options": [
+        "For each \\(p\\lt100\\),\n\\[\\sum_{n=1}^{\\infty}\\left(\\frac{S_p}{\\varphi(p)}\\right)^n\\]\nconverges.",
+        "For each \\(100\\le p\\le200\\),\n\\[\\sum_{n=1}^{\\infty}\\left(\\frac{S_p}{\\varphi(p)}\\right)^n\\]\ndiverges.",
+        "For each \\(p\\gt200\\),\n\\[\\sum_{n=1}^{\\infty}\\left(\\frac{S_p}{\\varphi(p)}\\right)^n\\]\nconverges.",
+        "The element \\(4\\bmod101\\) in \\((\\mathbb{Z}/101\\mathbb{Z})^\\times\\) is a primitive root."
+      ]
+    },
+    {
+      "text": "Let \\(G\\) be a group of order \\(n\\gt3\\) and \\(H\\) be a subgroup with \\(1\\lt|H|\\lt n\\). Consider the set\n\\[X=\\bigcup_{g\\in G}gHg^{-1}.\\]\nWhich of the following statements is true?",
+      "options": [
+        "If \\(G\\) is abelian, then \\(|X|=n\\).",
+        "If \\(|X|\\) divides \\(n\\), then \\(G\\) is abelian.",
+        "\\(|X|\\lt n\\)",
+        "\\(|X|\\) divides \\(n\\)."
+      ]
+    },
+    {
+      "text": "Consider the ring homomorphism \\(\\psi:\\mathbb{C}[x,y]\\to\\mathbb{C}[t]\\) defined by\n\\[\\psi(f(x,y))=f(t^2,t^3).\\]\nWhich of the following statements is true?",
+      "options": [
+        "\\(\\psi\\) is surjective.",
+        "If \\(p_1(x)y+p_2(x)\\in\\ker\\psi\\) for polynomials \\(p_1(x),p_2(x)\\in\\mathbb{C}[x]\\), then both \\(p_1\\) and \\(p_2\\) are the zero polynomial.",
+        "There exist non-zero polynomials \\(p_1(x),p_2(x)\\in\\mathbb{C}[x]\\) such that \\(\\psi(p_1(x)y+p_2(x))=0\\).",
+        "There exists \\(f\\in\\mathbb{C}[x,y]\\) such that \\(\\psi(f(x,y))=0\\) and \\(\\psi(f^2(x,y))\\ne0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(\\mathbb{N}\\) be the set of positive integers. Consider \\(\\mathbb{R}^2\\) with the Euclidean topology and the subsets\n\\[A=\\left\\{\\left(n,\\frac{1}{n}\\right):n\\in\\mathbb{N}\\right\\},\\quad B=\\left\\{\\left(n,\\frac{1}{m}\\right):n,m\\in\\mathbb{N}\\right\\}.\\]\nWhich of the following statements is true?",
+      "options": [
+        "\\(A\\) is a closed subset of \\(\\mathbb{R}^2\\) but \\(B\\) is not a closed subset of \\(\\mathbb{R}^2\\).",
+        "\\(B\\) is a closed subset of \\(\\mathbb{R}^2\\) but \\(A\\) is not a closed subset of \\(\\mathbb{R}^2\\).",
+        "Both \\(A\\) and \\(B\\) are closed subsets of \\(\\mathbb{R}^2\\).",
+        "Neither \\(A\\) nor \\(B\\) is a closed subset of \\(\\mathbb{R}^2\\)."
+      ]
+    },
+    {
+      "text": "For any non-zero solution \\(y=y(x)\\) of the differential equation\n\\[(2x+3)^2\\frac{d^2y}{dx^2}+6(2x+3)\\frac{dy}{dx}+8y=0,\\ x\\gt0,\\]\ndenote \\(S:=\\{x\\in(0,\\infty):y(x)=0\\}\\). Then",
+      "options": [
+        "\\(S\\) is an empty set.",
+        "\\(S\\) is a non-empty finite set.",
+        "\\(S\\) is a countably infinite set.",
+        "\\(S\\) is an uncountable set."
+      ]
+    },
+    {
+      "text": "The initial value problem\n\\[\\frac{dy}{dx}=\\sqrt{|x-1|}\\sin y,\\ y(0)=1\\]\nhas",
+      "options": [
+        "a unique solution on \\(\\mathbb{R}\\)",
+        "infinitely many solutions on the interval \\((-2,2)\\)",
+        "a unique solution and its maximal interval of existence is \\((-\\infty,1)\\)",
+        "no solution on the interval \\((-2,2)\\)"
+      ]
+    },
+    {
+      "text": "The problem\n\\[\\begin{aligned}\n\\frac{\\partial^2u}{\\partial x^2}+\\frac{\\partial^2u}{\\partial y^2}&=0\\ \\text{in }\\{(x,y)\\in\\mathbb{R}^2:x^2+y^2\\gt1\\},\\\\\nu(x,y)&=1\\ \\text{on }\\{(x,y)\\in\\mathbb{R}^2:x^2+y^2=1\\}\n\\end{aligned}\\]\nhas",
+      "options": [
+        "no solution",
+        "exactly one solution",
+        "exactly two solutions",
+        "infinitely many solutions"
+      ]
+    },
+    {
+      "text": "The problem\n\\[\\begin{aligned}\n\\frac{\\partial u}{\\partial x}+\\frac{\\partial u}{\\partial y}&=u^2,\\\\\nu(x,0)&=x^2,\\ \\forall x\\in\\mathbb{R}\n\\end{aligned}\\]\nhas a solution on an open set containing the line \\(\\{(x,y)\\in\\mathbb{R}^2:ax+by=0\\}\\) if",
+      "options": [
+        "\\(a=1\\) and \\(b=0\\)",
+        "\\(a=1\\) and \\(b=-1\\)",
+        "\\(a=2\\) and \\(b=1\\)",
+        "\\(a=1\\) and \\(b=2\\)"
+      ]
+    },
+    {
+      "text": "Consider the quadrature formula\n\\[\\int_{-1}^{1}|x|f(x)\\,dx\\approx\\frac{1}{2}(f(-1)+f(1)).\\]\nThen the degree of precision (also known as order of exactness) of the quadrature formula is",
+      "options": [
+        "\\(0\\)",
+        "\\(1\\)",
+        "\\(2\\)",
+        "\\(3\\)"
+      ]
+    },
+    {
+      "text": "If \\(\\varphi\\in C^4[0,1]\\) is the extremal of the variational problem\n\\[\\begin{aligned}\n\\text{minimize }J[y]&=\\int_0^1\\left(yy'+(y'')^2\\right)\\,dx,\\\\\n\\text{subject to }y(0)&=0,\\ y'(0)=1,\\ y(1)=2,\\ y'(1)=4,\n\\end{aligned}\\]\nthen \\(\\varphi\\left(\\frac{1}{2}\\right)\\) is equal to",
+      "options": [
+        "\\(\\frac{5}{8}\\)",
+        "\\(\\frac{3}{4}\\)",
+        "\\(\\frac{3}{8}\\)",
+        "\\(\\frac{5}{4}\\)"
+      ]
+    },
+    {
+      "text": "If \\(u\\) is a solution of the integral equation\n\\[u(x)=\\lambda\\int_0^1K(x,t)u(t)\\,dt,\\]\nwhere\n\\[K(x,t):=\\begin{cases}x(1-t),&0\\le x\\le t\\le1,\\\\t(1-x),&0\\le t\\le x\\le1,\\end{cases}\\]\nthen",
+      "options": [
+        "\\(\\displaystyle \\frac{d^2u}{dx^2}+\\lambda u=0,\\quad u(0)=0=u(1)\\)",
+        "\\(\\displaystyle \\frac{d^2u}{dx^2}-\\lambda u=0,\\quad u(0)=0=u(1)\\)",
+        "\\(\\displaystyle \\frac{du}{dx}+\\lambda u=0,\\quad u(0)=0=u(1)\\)",
+        "\\(\\displaystyle \\frac{du}{dx}-\\lambda u=0,\\quad u(0)=0=u(1)\\)"
+      ]
+    },
+    {
+      "text": "Consider a particle of mass \\(m_1\\) moving along a horizontal line \\(L\\) that is perpendicular to a vertical wall. Let \\(x\\) denote the distance of the particle from the wall. Suppose a simple pendulum of length \\(l\\) having mass \\(m_2\\), \\(m_2\\ne m_1\\), is attached to the particle as shown in the figure.\n<div style=\"text-align:center\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"275 110 260 215\" width=\"300\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Pendulum attached to a particle on a horizontal line beside a vertical wall\">\n<title>Pendulum diagram</title>\n<defs><pattern id=\"p2024marq048-wall\" width=\"5\" height=\"5\" patternUnits=\"userSpaceOnUse\"><path d=\"M-1 1L1-1M0 5L5 0M4 6L6 4\" fill=\"none\" stroke=\"black\" stroke-width=\"0.6\"/></pattern></defs>\n<rect x=\"285\" y=\"118\" width=\"20\" height=\"100\" fill=\"url(#p2024marq048-wall)\"/>\n<path d=\"M305 168H500M402 168L475 295\" fill=\"none\" stroke=\"black\" stroke-width=\"1.3\"/>\n<path d=\"M402 173V309\" fill=\"none\" stroke=\"black\" stroke-width=\"0.8\" stroke-dasharray=\"5 5\"/>\n<path d=\"M399 308L402 315L405 308Z\" fill=\"black\"/>\n<path d=\"M402 193A25 25 0 0 0 414.5 189.65\" fill=\"none\" stroke=\"black\" stroke-width=\"0.8\"/>\n<path d=\"M411 189L415 189L413 193Z\" fill=\"black\"/>\n<circle cx=\"402\" cy=\"168\" r=\"4.7\" fill=\"black\"/><circle cx=\"475\" cy=\"295\" r=\"4.7\" fill=\"black\"/>\n<g font-family=\"serif\" font-style=\"italic\" font-size=\"20\" fill=\"black\">\n<text x=\"347\" y=\"159\">x</text><text x=\"414\" y=\"157\">m<tspan baseline-shift=\"sub\" font-size=\"13\">1</tspan></text>\n<text x=\"509\" y=\"175\">L</text><text x=\"406\" y=\"210\">θ</text><text x=\"437\" y=\"223\">l</text>\n<text x=\"483\" y=\"299\">m<tspan baseline-shift=\"sub\" font-size=\"13\">2</tspan></text>\n</g></svg></div>\nIf the pendulum oscillates in a plane containing \\(L\\), then the equations of motion in terms of the generalized coordinates \\(x\\) and \\(\\theta\\) are (\\(g\\) denotes the acceleration due to gravity)",
+      "options": [
+        "\\(\\displaystyle \\begin{cases}(m_1+m_2)\\ddot{x}+lm_2\\frac{d}{dt}\\left(\\dot{\\theta}\\cos\\theta\\right)=0,\\\\l\\ddot{\\theta}+\\frac{d}{dt}\\left(\\dot{x}\\cos\\theta\\right)+\\dot{x}\\dot{\\theta}\\sin\\theta+g\\sin\\theta=0\\end{cases}\\)",
+        "\\(\\displaystyle \\begin{cases}(m_1+m_2)\\ddot{x}+lm_2\\ddot{\\theta}\\cos\\theta=0,\\\\l\\ddot{\\theta}+\\ddot{x}\\cos\\theta+\\dot{x}\\dot{\\theta}\\sin\\theta+g\\sin\\theta=0\\end{cases}\\)",
+        "\\(\\displaystyle \\begin{cases}(m_1+m_2)\\ddot{x}+lm_1\\frac{d}{dt}\\left(\\dot{\\theta}\\cos\\theta\\right)=0,\\\\l\\ddot{\\theta}+m_2\\frac{d}{dt}\\left(\\dot{x}\\cos\\theta\\right)+\\dot{x}\\dot{\\theta}\\sin\\theta+g\\sin\\theta=0\\end{cases}\\)",
+        "\\(\\displaystyle \\begin{cases}(m_1+m_2)\\ddot{x}+l\\frac{d}{dt}\\left(\\dot{\\theta}\\cos\\theta\\right)+\\dot{x}\\dot{\\theta}\\sin\\theta+g\\sin\\theta=0,\\\\l\\ddot{\\theta}+\\frac{d}{dt}\\left(\\dot{x}\\cos\\theta\\right)+\\dot{\\theta}\\cos\\theta=0\\end{cases}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that \\(\\{X_n\\}_{n\\in\\mathbb{N}}\\) is a sequence of independent and identically distributed (i.i.d.) random variables with the common probability density function\n\\[f(x)=\\frac{1}{\\pi(1+x^2)},\\ x\\in\\mathbb{R}.\\]\nThen which of the following statements is true?",
+      "options": [
+        "\\(X_1\\) and \\(\\frac{X_1+X_2}{\\sqrt{2}}\\) have the same distribution.",
+        "\\(\\displaystyle \\frac{1}{n}\\sum_{i=1}^nX_i\\) converges to 0 in probability, as \\(n\\to\\infty\\).",
+        "Median of \\(\\{X_1,X_2,\\ldots,X_{2n+1}\\}\\) converges to 0 in probability, as \\(n\\to\\infty\\).",
+        "\\(E\\left(|X_1|^{\\frac{3}{4}}\\right)=\\infty\\)"
+      ]
+    },
+    {
+      "text": "Let \\(U_1,U_2,\\ldots,U_6\\) be 6 urns such that urn \\(U_k\\) contains \\(3k+k^2\\) balls, out of which \\(3k\\) are white balls and \\(k^2\\) are black balls, \\(k=1,2,\\ldots,6\\). An urn is selected with the probability of selecting urn \\(U_k\\) being proportional to \\((k+3)\\). A ball is chosen randomly from the selected urn. Then the probability that urn \\(U_6\\) was selected, given that the ball drawn is white, is equal to",
+      "options": [
+        "\\(\\frac{7}{13}\\)",
+        "\\(\\frac{6}{13}\\)",
+        "\\(\\frac{1}{6}\\)",
+        "\\(\\frac{7}{9}\\)"
+      ]
+    },
+    {
+      "text": "Planes take off in a busy airport in accordance with the Poisson process with rate 60 planes per hour. 10% of these planes are cargo planes and 90% are passenger planes. Given that 10 cargo planes have taken off during one hour, what is the expected total number of planes that have taken off in that hour?",
+      "options": [
+        "\\(90\\)",
+        "\\(54\\)",
+        "\\(64\\)",
+        "\\(50\\)"
+      ]
+    },
+    {
+      "text": "Suppose \\(X\\sim\\operatorname{Uniform}(5,10)\\). Define\n\\[Z=\\begin{cases}X+3,&\\text{if }X\\le7\\\\X-3,&\\text{otherwise}.\\end{cases}\\]\nThen \\(E(Z)\\) is",
+      "options": [
+        "\\(4.5\\)",
+        "\\(6.9\\)",
+        "\\(7.5\\)",
+        "\\(34.5\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent random variables such that \\(X\\) follows \\(U(0,1)\\) distribution and \\(Y\\) follows Bernoulli distribution with success probability \\(p\\in(0,1)\\). Define \\(Z=X+Y\\). Let \\(z_1=0.5,z_2=1.2,z_3=1.3,z_4=0.9,z_5=0.1,z_6=0.7\\) be the observed values from the distribution of \\(Z\\). Then the maximum likelihood estimate of \\(p\\) equals",
+      "options": [
+        "\\(\\frac{1}{4}\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{1}{3}\\)",
+        "\\(\\frac{1}{6}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X\\) be a random variable with the probability density function\n\\[f(x)=\\begin{cases}2\\theta x+2(1-\\theta)(1-x)&\\text{if }0\\lt x\\lt1\\\\0&\\text{otherwise},\\end{cases}\\]\nwhere \\(\\theta\\in[0,1]\\). Based on single observation \\(x\\), the critical region of the most powerful test for testing null hypothesis \\(H_0:\\theta=\\frac{1}{2}\\) against alternative hypothesis \\(H_1:\\theta=1\\), at level of significance \\(\\alpha=0.25\\), is",
+      "options": [
+        "\\(x\\lt\\frac{1}{4}\\)",
+        "\\(x\\gt\\frac{3}{4}\\)",
+        "\\(\\frac{1}{2}\\lt x\\lt\\frac{3}{4}\\)",
+        "\\(\\frac{1}{4}\\lt x\\lt\\frac{1}{2}\\)"
+      ]
+    },
+    {
+      "text": "Suppose that the probability density function of the random variable \\(X\\) is\n\\[f(x)=\\begin{cases}\\frac{2(\\theta-x)}{\\theta^2},&\\text{if }0\\le x\\le\\theta\\\\0,&\\text{otherwise},\\end{cases}\\]\nwhere \\(\\theta\\gt0\\) is an unknown parameter. Based on a single observation \\(X\\), the confidence coefficient of the confidence interval \\(\\left[\\frac{2}{5}X,\\frac{5}{2}X\\right]\\) for \\(\\theta\\) is",
+      "options": [
+        "\\(0.36\\)",
+        "\\(0.55\\)",
+        "\\(0.76\\)",
+        "\\(0.95\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample from distribution \\(\\operatorname{Poisson}(\\theta)\\), \\(\\theta\\gt0\\). Let\n\\[\\pi(\\theta)=e^{-\\theta},\\ \\theta\\gt0,\\]\nbe the prior distribution of \\(\\theta\\). Under the squared error loss function, which of the following is the Bayes estimator of \\(e^{-2\\theta}\\)?",
+      "options": [
+        "\\(\\left(\\frac{n+1}{n+3}\\right)^{\\sum_{i=1}^nX_i+1}\\)",
+        "\\(\\left(\\frac{n+1}{n+3}\\right)e^{-\\frac{2}{n}\\sum_{i=1}^nX_i}\\)",
+        "\\(\\left(\\frac{n+1}{n+3}\\right)^{\\sum_{i=1}^nX_i}\\)",
+        "\\(\\left(\\frac{n+1}{n+3}\\right)e^{-\\frac{2}{n}\\left(\\sum_{i=1}^nX_i+1\\right)}\\)"
+      ]
+    },
+    {
+      "text": "Consider a multiple linear regression model\n\\[Y_i=\\beta_0+\\beta_1x_{i1}+\\cdots+\\beta_px_{ip}+\\epsilon_i,\\ 1\\le i\\le n,\\quad n\\gt(p+1),\\]\nwhere errors \\(\\epsilon_i\\)'s are uncorrelated with zero mean and finite variance \\(\\sigma^2\\gt0\\). Here, \\(Y_i\\) is the \\(i\\)-th response. Let \\(\\hat{Y}_i\\) be the \\(i\\)-th predicted response by the least squares estimation method, and let \\(\\hat{\\epsilon}_i=Y_i-\\hat{Y}_i,\\ 1\\le i\\le n\\). Then, which of the following statements is true?",
+      "options": [
+        "\\(\\operatorname{Var}(\\hat{Y}_i)\\le\\operatorname{Var}(Y_i),\\ 1\\le i\\le n\\)",
+        "\\(\\operatorname{Cov}(\\hat{Y}_i,\\hat{Y}_k)=\\operatorname{Cov}(Y_i,Y_k),\\ 1\\le i\\lt k\\le n\\)",
+        "\\(\\operatorname{Var}(\\hat{\\epsilon}_i)=\\operatorname{Var}(\\epsilon_i),\\ 1\\le i\\le n\\)",
+        "\\(E(\\hat{\\epsilon}_i)\\lt E(\\epsilon_i),\\ 1\\le i\\le n\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X,Y\\) and \\(Z\\) be independent and identically distributed (i.i.d.) random variables with distribution \\(N(0,1)\\). Define \\(U=2X,V=3X+Y,W=X+4Z\\). Then the partial correlation coefficient of \\(V\\) and \\(W\\), given \\(U\\) is",
+      "options": [
+        "\\(0\\)",
+        "\\(0.5\\)",
+        "\\(-1\\)",
+        "\\(1\\)"
+      ]
+    },
+    {
+      "text": "Consider the following design where the columns represent blocks and the letters represent treatments:\n<table style=\"border-collapse:collapse;margin:0.6em auto;text-align:center\"><tbody>\n<tr><td style=\"padding:0.1em 0.6em\">A</td><td style=\"padding:0.1em 0.6em\">C</td><td style=\"padding:0.1em 0.6em\">A</td><td style=\"padding:0.1em 0.6em\">B</td><td style=\"padding:0.1em 0.6em\">A</td><td style=\"padding:0.1em 0.6em\">B</td><td style=\"padding:0.1em 0.6em\">A</td><td style=\"padding:0.1em 0.6em\">B</td><td style=\"padding:0.1em 0.6em\">C</td><td style=\"padding:0.1em 0.6em\">D</td></tr>\n<tr><td style=\"padding:0.1em 0.6em\">B</td><td style=\"padding:0.1em 0.6em\">D</td><td style=\"padding:0.1em 0.6em\">C</td><td style=\"padding:0.1em 0.6em\">D</td><td style=\"padding:0.1em 0.6em\">D</td><td style=\"padding:0.1em 0.6em\">C</td><td style=\"padding:0.1em 0.6em\">E</td><td style=\"padding:0.1em 0.6em\">E</td><td style=\"padding:0.1em 0.6em\">E</td><td style=\"padding:0.1em 0.6em\">E</td></tr>\n</tbody></table>\nThen, which of the following statements is <strong>NOT</strong> true?",
+      "options": [
+        "The design is a balanced incomplete block design.",
+        "The design is connected.",
+        "The design is binary.",
+        "The design is symmetric."
+      ]
+    },
+    {
+      "text": "Consider an \\(M/M/3\\) queuing system with arrival rate \\(\\lambda=2\\) and service rate \\(\\mu=\\frac{3}{2}\\). Define, for \\(i=1,2,\\ldots\\),\n\\[I_i=\\begin{cases}1&\\text{if the first transition is from }i\\text{ to }i+1\\\\0&\\text{if the first transition is from }i\\text{ is }i-1.\\end{cases}\\]\nThen, \\(\\operatorname{Var}(I_4)\\) equals",
+      "options": [
+        "\\(\\frac{33}{169}\\)",
+        "\\(\\frac{34}{169}\\)",
+        "\\(\\frac{35}{169}\\)",
+        "\\(\\frac{36}{169}\\)"
+      ]
+    },
+    {
+      "text": "For a real number \\(x\\), let \\([x]\\) denote the largest integer \\(\\le x\\). Which of the following sets are uncountable?",
+      "options": [
+        "\\(\\{x\\in\\mathbb{R}\\mid [x]=1\\}\\)",
+        "\\(\\{x\\in\\mathbb{R}\\mid x-[x]=\\frac{1}{2}\\}\\)",
+        "\\(\\{x\\in\\mathbb{R}\\mid x\\ge 0,\\sqrt{x}\\in\\mathbb{Q}\\}\\)",
+        "\\(\\{x\\in\\mathbb{R}\\mid x^2\\in\\mathbb{Q}\\}\\)"
+      ]
+    },
+    {
+      "text": "Let\n\\[\nA=\\left\\{\\frac{1}{\\sqrt{n+\\sqrt{n}}-\\sqrt{n}}\\;\\middle|\\;n\\in\\mathbb{Z},n\\gt 0\\right\\}.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(\\sup A\\) is finite.",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}\\frac{1}{\\sqrt{n+\\sqrt{n}}-\\sqrt{n}}\\lt\\sup A\\)",
+        "\\(\\displaystyle\\liminf_{n\\to\\infty}\\frac{1}{\\sqrt{n+\\sqrt{n}}-\\sqrt{n}}=2\\)",
+        "\\(\\displaystyle\\limsup_{n\\to\\infty}\\frac{1}{\\sqrt{n+\\sqrt{n}}-\\sqrt{n}}=3\\)"
+      ]
+    },
+    {
+      "text": "Let \\(f:[0,\\infty)\\to[0,\\infty)\\) be a continuous function such that\n\\[\n\\lim_{x\\to\\infty}\\frac{f(x)}{x}=\\alpha\\lt 1.\n\\]\nLet \\(S=\\{c\\in[0,\\infty)\\mid f(c)=c\\}\\). Which of the following statements are true?",
+      "options": [
+        "\\(S\\) is empty.",
+        "\\(S\\) is non-empty.",
+        "\\(f\\) must be uniformly continuous.",
+        "\\(f\\) need not be uniformly continuous."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be a uniformly continuous function. For each positive integer \\(n\\) and \\(x\\in\\mathbb{R}\\), let \\(g_n\\) and \\(h_n\\) be defined by \\(g_n(x)=f(x+\\frac{1}{n})\\) and \\(h_n(x)=f(nx)\\). Which of the following statements are necessarily true?",
+      "options": [
+        "\\((g_n)_{n\\ge 1}\\) converges uniformly on any compact subset of \\(\\mathbb{R}\\) but not on \\(\\mathbb{R}\\).",
+        "\\((g_n)_{n\\ge 1}\\) converges uniformly on \\(\\mathbb{R}\\).",
+        "There exists a subsequence of \\((h_n)_{n\\ge 1}\\) that converges uniformly on \\(\\mathbb{R}\\).",
+        "For every compact subset \\(K\\subseteq\\mathbb{R}\\), there exists a subsequence of \\((h_n)_{n\\ge 1}\\) that converges uniformly on \\(K\\)."
+      ]
+    },
+    {
+      "text": "Consider the following functions on the interval \\([0,1]\\):\n\\[\ng(x)=\\sin(\\pi x),\\quad h(x)=\\cos(\\pi(x-1)).\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\((x^n g(x))_{n\\ge 1}\\) converges uniformly on \\([0,1]\\).",
+        "\\((x^n g(x))_{n\\ge 1}\\) does not converge uniformly on \\([0,1]\\).",
+        "\\((x^n h(x))_{n\\ge 1}\\) converges uniformly on \\([0,1]\\).",
+        "\\((x^n h(x))_{n\\ge 1}\\) does not converge uniformly on \\([0,1]\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:[0,1]\\to\\mathbb{R}\\) be a Riemann integrable function. Define\n\\[\nF(x)=\\int_0^x f(t)\\,dt,\\quad\\forall x\\in[0,1].\n\\]\nWhich of the following statements are necessarily true?",
+      "options": [
+        "\\(F\\) is Riemann integrable.",
+        "If \\(F(x)=0\\) for all \\(x\\in[0,1]\\), then \\(f(x)=0\\) for all \\(x\\in[0,1]\\).",
+        "\\(F\\) is uniformly continuous on \\([0,1]\\).",
+        "\\(F\\) is differentiable on \\((0,1)\\)."
+      ]
+    },
+    {
+      "text": "Let \\(\\mu\\) denote the Lebesgue measure on \\(\\mathbb{R}\\) and \\(f:\\mathbb{R}\\to[0,\\infty)\\) be a Lebesgue measurable function. For \\(n\\ge 1\\), let\n\\[\nE_n=\\{x\\in\\mathbb{R}:n-1\\le f(x)\\lt n\\}.\n\\]\nSuppose that\n\\[\n\\sum_{n\\ge 1}n^2\\mu(E_n)\\lt\\infty.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(f\\in L^1(\\mathbb{R})\\)",
+        "\\(f\\in L^2(\\mathbb{R})\\)",
+        "\\(f\\in L^4(\\mathbb{R})\\)",
+        "\\(f\\in L^\\infty(\\mathbb{R})\\)"
+      ]
+    },
+    {
+      "text": "Let \\(\\|\\cdot\\|\\) denote the Euclidean norm on \\(\\mathbb{R}^2\\) and \\(\\alpha\\ge 0\\). Let \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) be a function such that \\(|f(x)|\\le\\|x\\|^\\alpha\\). Which of the following statements are necessarily true?",
+      "options": [
+        "\\(f\\) is differentiable at \\(0\\) when \\(\\alpha\\gt 1\\).",
+        "\\(f\\) is differentiable at \\(0\\) when \\(\\alpha=\\frac{1}{2}\\).",
+        "\\(f\\) is continuous at \\(0\\) when \\(\\alpha=0\\).",
+        "\\(f\\) is continuous at \\(0\\) when \\(\\alpha\\gt 0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(g\\) be a real-valued continuous function on the set \\(\\{(x,y)\\in\\mathbb{R}^2\\mid x^2+y^2=1\\}\\) such that \\(g(0,1)=g(1,0)=0\\) and \\(g(-x,-y)=-g(x,y)\\). Define \\(f:\\mathbb{R}^2\\to\\mathbb{R}\\) by\n\\[\nf(x,y)=\\begin{cases}\n\\sqrt{x^2+y^2}\\,g\\left(\\dfrac{x}{\\sqrt{x^2+y^2}},\\dfrac{y}{\\sqrt{x^2+y^2}}\\right),&\\text{if }(x,y)\\ne(0,0),\\\\\n0,&\\text{if }(x,y)=(0,0).\n\\end{cases}\n\\]\nFor each \\((a,b)\\in\\mathbb{R}^2\\), define \\(h_{(a,b)}:\\mathbb{R}\\to\\mathbb{R}\\) by \\(h_{(a,b)}(t)=f(ta,tb)\\). Which of the following statements are necessarily true?",
+      "options": [
+        "The function \\(h_{(a,b)}\\) is differentiable on \\(\\mathbb{R}\\) for each \\((a,b)\\in\\mathbb{R}^2\\).",
+        "There exists \\((a,b)\\in\\mathbb{R}^2\\) such that \\(h_{(a,b)}\\) is not differentiable at \\(t=0\\).",
+        "The function \\(f\\) is differentiable at the point \\((0,0)\\).",
+        "If the function \\(f\\) is differentiable at \\((0,0)\\) then \\(g\\) is identically zero."
+      ]
+    },
+    {
+      "text": "Consider the real vector space \\(X=\\{f:[0,1]\\to\\mathbb{R}\\mid f\\text{ is continuous}\\}\\), along with the norms \\(\\|\\cdot\\|_1\\) and \\(\\|\\cdot\\|_2\\) defined by\n\\[\n\\|f\\|_1=\\int_0^1|f(x)|\\,dx\\quad\\text{and}\\quad\\|f\\|_2=\\left(\\int_0^1|f(x)|^2\\,dx\\right)^{1/2}.\n\\]\nFor \\(n\\ge 1\\) and \\(x\\in[0,1]\\), let \\(f_n(x)=nx^n\\). Which of the following statements are true?",
+      "options": [
+        "\\((\\|f_n\\|_1)\\) is a convergent sequence.",
+        "\\((\\|f_n\\|_2)\\) is a convergent sequence.",
+        "Both \\((\\|f_n\\|_1)\\) and \\((\\|f_n\\|_2)\\) are convergent sequences.",
+        "Neither \\((\\|f_n\\|_1)\\) nor \\((\\|f_n\\|_2)\\) is a convergent sequence."
+      ]
+    },
+    {
+      "text": "For each \\(n\\gt 1\\), let \\(V\\) denote the \\(\\mathbb{C}\\)-vector space of all \\(n\\times n\\) complex matrices and \\(A\\in V\\). Which of the following statements are necessarily true?",
+      "options": [
+        "The set \\(\\{I,A,\\ldots,A^n\\}\\) is linearly independent but the set \\(\\{I,A,\\ldots,A^{n^2}\\}\\) is not linearly independent.",
+        "If \\(A\\) is a singular matrix, then the set \\(\\{I,A,\\ldots,A^k\\}\\) spans a \\((k+1)\\)-dimensional subspace of \\(V\\) for all \\(k\\le\\operatorname{rank}(A)\\).",
+        "The sets \\(\\{I,A,\\ldots,A^n\\}\\) and \\(\\{I,A,\\ldots,A^{n^2}\\}\\) both span the same subspace of \\(V\\).",
+        "The set \\(\\{I,A,\\ldots,A^n\\}\\) is linearly dependent."
+      ]
+    },
+    {
+      "text": "For each \\(n\\gt 1\\), let \\(V\\) be the \\(\\mathbb{R}\\)-vector space of all \\(n\\times n\\) real matrices and \\(A\\in V\\) be invertible. Consider the \\(\\mathbb{R}\\)-linear transformation \\(\\phi:\\mathbb{R}[x]\\to V\\) such that \\(\\phi(x^k)=A^k\\) for all \\(k\\ge 1\\) and \\(\\phi(1)\\) is the identity matrix of order \\(n\\). Which of the following statements are necessarily true?",
+      "options": [
+        "\\(\\phi\\) is one-to-one but not onto.",
+        "\\(\\phi\\) is onto but not one-to-one.",
+        "There exists \\(f\\in\\mathbb{R}[x]\\) such that \\(\\deg f\\le n\\) and \\(\\ker\\phi=\\{fg\\mid g\\in\\mathbb{R}[x]\\}\\).",
+        "\\(\\deg h\\ge n\\) for every nonzero \\(h\\in\\ker\\phi\\)."
+      ]
+    },
+    {
+      "text": "Let \\(T:\\mathbb{C}^2\\to\\mathbb{C}^2\\) be a \\(\\mathbb{C}\\)-linear transformation. For any ordered basis \\(\\mathcal{B}\\) of \\(\\mathbb{C}^2\\), let \\([T]_{\\mathcal{B}}\\) denote the matrix of \\(T\\) with respect to \\(\\mathcal{B}\\). Suppose that \\(\\mathcal{B}_1\\) and \\(\\mathcal{B}_2\\) are two ordered bases of \\(\\mathbb{C}^2\\) such that the matrix \\([T]_{\\mathcal{B}_1}\\) is upper-triangular and \\([T]_{\\mathcal{B}_2}=([T]_{\\mathcal{B}_1})^2\\). Which of the following statements are <strong>FALSE</strong>?",
+      "options": [
+        "The characteristic polynomial of \\(T\\) can be \\(x^2+x+1\\).",
+        "The characteristic polynomial of \\(T\\) can be \\(x(x-1)\\).",
+        "The minimal polynomial of \\(T\\) can be \\(x^2\\).",
+        "The characteristic polynomial of \\(T\\) can be \\(x(x-e^{\\frac{2\\pi i}{3}})\\)."
+      ]
+    },
+    {
+      "text": "Let \\(T:\\mathbb{R}^4\\to\\mathbb{R}^4\\) be an \\(\\mathbb{R}\\)-linear transformation. Assume that the characteristic polynomial of \\(T\\) has two distinct monic irreducible quadratic factors \\(q_1(x)\\) and \\(q_2(x)\\). Which of the following statements are true?",
+      "options": [
+        "There exists a nonzero \\(v\\in\\mathbb{R}^4\\) such that \\(q_1(T)v=0\\).",
+        "There exists a nonzero \\(v\\in\\mathbb{R}^4\\) such that \\(q_1(T)v=0\\) and \\(q_2(T)v=0\\).",
+        "For all nonzero \\(v\\in\\mathbb{R}^4\\), \\(v\\) and \\(Tv\\) are linearly independent.",
+        "If \\(q_1(T)v=0\\) for some nonzero \\(v\\in\\mathbb{R}^4\\), then \\(\\{v,Tv,T^2v,T^3v\\}\\) is a basis of \\(\\mathbb{R}^4\\)."
+      ]
+    },
+    {
+      "text": "Which of the following statements are true?",
+      "options": [
+        "There exists a \\(5\\times 5\\) real matrix whose minimal polynomial is \\((x^2+x+1)x^3\\).",
+        "There exists a \\(5\\times 5\\) real matrix whose minimal polynomial is \\((x^2+x+1)^2\\).",
+        "There exists a \\(5\\times 5\\) complex matrix whose minimal polynomial is \\((x^2+x+1)^2x\\).",
+        "There exists a \\(5\\times 5\\) complex matrix whose minimal polynomial is \\((x^2+x+1)^2\\)."
+      ]
+    },
+    {
+      "text": "Let \\(n\\) be a positive integer and \\(A,B\\) be \\(n\\times n\\) complex matrices such that the minimal polynomials of \\(A\\) and \\(B\\) are the same. Which of the following conditions ensure that \\(A\\) is similar to \\(B\\)?",
+      "options": [
+        "\\(n=3\\) and the characteristic polynomials of \\(A\\) and \\(B\\) are the same.",
+        "\\(n=4\\) and \\(A\\) has two distinct eigenvalues.",
+        "\\(n=5\\) and \\(A\\) has some eigenvalue for which the dimensions of the eigenspaces of \\(A\\) and \\(B\\) are the same.",
+        "\\(n=6\\) and \\(A\\) has only one eigenvalue and for this eigenvalue the dimensions of the eigenspaces of \\(A\\) and \\(B\\) are the same."
+      ]
+    },
+    {
+      "text": "Let \\((V,\\langle\\cdot,\\cdot\\rangle)\\) be an inner product space over \\(\\mathbb{C}\\) and \\(T:V\\to V\\) be a \\(\\mathbb{C}\\)-linear transformation. Let \\(v_1\\) and \\(v_2\\) be non-zero vectors in \\(V\\) such that \\(Tv_1=c_1v_1\\) and \\(Tv_2=c_2v_2\\) for some \\(c_1,c_2\\in\\mathbb{C}\\). Let\n\\[\nv_3=v_2-\\frac{\\langle v_2,v_1\\rangle}{\\|v_1\\|^2}v_1.\n\\]\nSuppose that \\(v_3\\) is non-zero and \\(Tv_3=c_3v_3\\) for some \\(c_3\\in\\mathbb{C}\\). Which of the following statements are true?",
+      "options": [
+        "The set \\(\\{v_1,v_2\\}\\) is linearly independent.",
+        "If \\(c_1\\ne c_2\\), then \\(\\langle v_1,v_2\\rangle=0\\).",
+        "If \\(c_1=c_2\\), then \\(c_3=c_2\\).",
+        "If \\(c_1\\ne c_2\\), then \\(c_3=c_2\\)."
+      ]
+    },
+    {
+      "text": "Let \\(V\\) be a two-dimensional real vector space with a basis \\(\\{v_1,v_2\\}\\). Let \\(f:V\\times V\\to\\mathbb{R}\\) be a symmetric bilinear form. Let \\(r=f(v_1,v_1)\\), \\(s=f(v_1,v_2)\\), \\(t=f(v_2,v_2)\\). Which of the following statements are necessarily true?",
+      "options": [
+        "\\(f(v_2,v_1)=-s\\).",
+        "If \\(r=s=t\\), then either \\(f(v,v)\\ge 0\\) for all \\(v\\in V\\) or \\(f(v,v)\\le 0\\) for all \\(v\\in V\\).",
+        "If \\(f\\) is positive definite, then \\(r\\ne s\\), \\(s\\ne t\\) and \\(r\\ne t\\).",
+        "If \\(f\\) is positive definite, then \\(f(v_1,v_2)=0\\)."
+      ]
+    },
+    {
+      "text": "Let \\(f:\\mathbb{C}\\setminus\\{0\\}\\to\\mathbb{C}\\) be a non-zero holomorphic function such that\n\\[\n|f(z)|\\le |z|^{5/2}+\\frac{1}{|z|^{1/2}},\\quad z\\in\\mathbb{C}\\setminus\\{0\\}.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(f\\) has a pole at \\(z=0\\).",
+        "There is an entire function \\(g\\) such that \\(f=g\\) on \\(\\mathbb{C}\\setminus\\{0\\}\\).",
+        "\\(f\\) is a polynomial of degree at most \\(2\\).",
+        "\\(f\\) has an essential singularity at \\(z=0\\)."
+      ]
+    },
+    {
+      "text": "Consider the disc \\(\\mathbb{D}=\\{z\\in\\mathbb{C}:|z|\\lt 1\\}\\) and a non-constant holomorphic function \\(f:\\mathbb{D}\\to\\mathbb{D}\\). Suppose that \\(f(0)=0\\). For each \\(n\\ge 1\\) and \\(z\\in\\mathbb{D}\\), define \\(f_n(z)=f(z^n)\\). Which of the following statements are true?",
+      "options": [
+        "The series \\(\\displaystyle\\sum_{n\\ge 1}f_n\\) converges only at \\(z=0\\).",
+        "The series \\(\\displaystyle\\sum_{n\\ge 1}f_n\\) converges pointwise only on a countable set \\(E\\subseteq\\mathbb{D}\\) but not on \\(\\mathbb{D}\\setminus E\\).",
+        "The series \\(\\displaystyle\\sum_{n\\ge 1}f_n\\) converges pointwise at all points of \\(\\mathbb{D}\\) but not uniformly on some compact subsets of \\(\\mathbb{D}\\).",
+        "The series \\(\\displaystyle\\sum_{n\\ge 1}f_n\\) converges uniformly on all compact subsets of \\(\\mathbb{D}\\) to a holomorphic function on \\(\\mathbb{D}\\)."
+      ]
+    },
+    {
+      "text": "For \\(z=x+iy\\in\\mathbb{C}\\), let\n\\[\nf(z)=u(x,y)+iv(x,y)\n\\]\nbe an entire function such that\n\\[\nu(x,y)+v(x,y)=1\n\\]\nWhich of the following statements are <strong>FALSE</strong>?",
+      "options": [
+        "\\(f\\) is a constant function.",
+        "If \\(f(0)\\in\\mathbb{R}\\), then \\(f(0)+f(1)=1\\).",
+        "\\(f(\\mathbb{C})\\) is connected.",
+        "If \\(f(2)\\in\\mathbb{R}\\), then \\(f(i)+f(1)=2\\)."
+      ]
+    },
+    {
+      "text": "Let \\(p(z)=a_0+a_1z+\\cdots+a_nz^n\\) be a polynomial of degree \\(\\ge 3\\). Suppose that \\(p(0)=0\\) and \\(p'(0)\\ne 0\\). Let \\(f:\\mathbb{C}\\setminus\\{0\\}\\to\\mathbb{C}\\) be defined by\n\\[\nf(z)=\\frac{p(z)}{z^2}.\n\\]\nWhich of the following statements are true?",
+      "options": [
+        "\\(f\\) has a removable singularity at \\(z=0\\).",
+        "\\(f\\) has a simple pole at \\(z=0\\).",
+        "\\(\\displaystyle\\int_C\\frac{p(z)}{z}\\,dz=0\\), where \\(C\\) is any counterclockwise oriented smooth closed curve in \\(\\mathbb{C}\\).",
+        "\\(\\displaystyle\\int_\\gamma f(z)\\,dz=2\\pi i a_1\\), where \\(\\gamma=\\{z\\in\\mathbb{C}:|z|=2025\\}\\) is a counterclockwise oriented circle."
+      ]
+    },
+    {
+      "text": "Let \\(G\\) be a finite group. For any prime number \\(p\\), let \\(E(p)=\\{g\\in G\\mid g^p=1\\}\\). Which of the following statements are true?",
+      "options": [
+        "If \\(p\\) divides \\(|G|\\), then \\(E(p)\\) is a subgroup of \\(G\\).",
+        "For all \\(p\\), \\(E(p)\\) is a subgroup of \\(G\\).",
+        "If \\(E(p)\\) is a subgroup of \\(G\\), then \\(p\\) divides \\(|G|\\).",
+        "If \\(G\\) is abelian, then \\(E(p)\\) is a subgroup of \\(G\\)."
+      ]
+    },
+    {
+      "text": "An abelian group \\(G\\) is said to have property (P) if for any subgroup \\(N\\) of \\(G\\), there exists a subgroup \\(H\\) of \\(G\\) such that \\(G=N+H\\) and \\(N\\cap H=\\{0\\}\\). Which of the following statements are true?",
+      "options": [
+        "If an abelian group \\(G\\) has property (P), every subgroup of \\(G\\) has property (P).",
+        "If an abelian group \\(G\\) has property (P), then every element of \\(G\\) has finite order.",
+        "The group \\(\\mathbb{Z}\\) has property (P).",
+        "If an abelian group \\(G\\) has property (P), then no element has order \\(p^2\\), where \\(p\\) is a prime number."
+      ]
+    },
+    {
+      "text": "Which of the following rings are integral domains?",
+      "options": [
+        "The ring of polynomials in \\(3\\) variables over \\(\\mathbb{R}\\).",
+        "The ring of complex analytic functions on the open unit disc in \\(\\mathbb{C}\\).",
+        "The ring of \\(2\\times 2\\) real matrices.",
+        "The ring of continuous functions from \\([0,1]\\) to \\(\\mathbb{R}\\)."
+      ]
+    },
+    {
+      "text": "For a finite group \\(G\\), let \\(S(G)\\) denote the set of all its Sylow subgroups. A finite group \\(G\\) is said to have property (J) if \\(G\\) is isomorphic to the direct product \\(\\displaystyle\\prod_{H\\in S(G)}H\\). Which of the following statements are true?",
+      "options": [
+        "Any group with \\(p(p+2)\\) elements, where \\(p\\) and \\(p+2\\) are both prime numbers, has property (J).",
+        "Any finite abelian group has property (J).",
+        "The symmetric group \\(S_3\\) has property (J).",
+        "Any group with \\(77\\) elements has property (J)."
+      ]
+    },
+    {
+      "text": "Which of the following quotient rings are fields?",
+      "options": [
+        "\\(\\mathbb{Q}[x]/(x^6+x^5+x^4+x^3+x^2+x+1)\\)",
+        "\\(\\mathbb{Q}[x]/(x^5+x^4+x^3+x^2+x+1)\\)",
+        "\\(\\mathbb{Z}[x]/(x-101)\\)",
+        "\\(\\mathbb{Q}[x]/(x^{43}-41x+41)\\)"
+      ]
+    },
+    {
+      "text": "Which of the following statements are true?",
+      "options": [
+        "If \\(K\\) is the splitting field of a non-constant polynomial over \\(\\mathbb{Q}\\), then \\(K\\) is Galois over \\(\\mathbb{Q}\\).",
+        "If \\(K\\) is a normal extension of \\(\\mathbb{Q}\\), then \\(K\\) is Galois over \\(\\mathbb{Q}\\).",
+        "If \\(K\\) is the set of all the roots of the polynomial \\(x^{121}-x\\) in an algebraic closure of \\(\\mathbb{F}_{11}\\), then \\(K\\) is Galois over \\(\\mathbb{F}_{11}\\), where \\(\\mathbb{F}_{11}\\) is the field with \\(11\\) elements.",
+        "If \\(K=\\mathbb{Q}(2^{1/13},\\zeta_{13})\\), where \\(\\zeta_{13}\\) is a primitive \\(13^{\\text{th}}\\) root of unity in \\(\\mathbb{C}\\), then \\(K\\) is Galois over \\(\\mathbb{Q}\\)."
+      ]
+    },
+    {
+      "text": "Consider \\(\\mathbb{R}^2\\) with the Euclidean metric \\(d\\). Let \\(O=(0,0)\\), \\(P_0=(0,1)\\in\\mathbb{R}^2\\), and for any integer \\(n\\ge 1\\), \\(P_n=(1/n,1)\\in\\mathbb{R}^2\\). Let\n\\[\nX=\\bigcup_{n\\ge 0}L_n,\n\\]\nwhere \\(L_n\\) is the line segment joining \\(P_n\\) and \\(O\\). Define \\(d_X:X\\times X\\to\\mathbb{R}\\) as follows:\n\\[\nd_X(a,b)=\\begin{cases}\nd(a,b),&\\text{when }a,b\\in L_n\\text{ for some }n,\\\\\nd(a,O)+d(b,O),&\\text{otherwise.}\n\\end{cases}\n\\]\nLet \\(\\tau\\) be the smallest topology such that the sets\n\\[\nB_{a,\\epsilon}=\\{b\\in X:d_X(a,b)\\lt\\epsilon\\}\n\\]\nare open in \\(\\tau\\) for all \\(a\\in X\\) and \\(\\epsilon\\gt 0\\). Which of the following statements are true?",
+      "options": [
+        "\\(d_X\\) is a metric on \\(X\\) which induces the topology \\(\\tau\\).",
+        "The topological space \\((X,\\tau)\\) is connected.",
+        "\\((P_n)_{n\\ge 1}\\) converges to \\(P_0\\) in the topological space \\((X,\\tau)\\).",
+        "The topological space \\((X,\\tau)\\) is compact."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be topological spaces and \\(f:X\\to Y\\) be a continuous function. Which of the following statements are true?",
+      "options": [
+        "If \\(X\\) and \\(Y\\) are compact, \\(Y\\) is Hausdorff and \\(f\\) is onto, then \\(X\\) is also Hausdorff.",
+        "If \\(X\\) is an infinite compact set and \\(f\\) is a homeomorphism from \\(X\\) to \\(f(X)\\) (where \\(f(X)\\) is given the subspace topology), then \\(Y\\) is compact.",
+        "If \\(X\\) is Hausdorff and \\(f\\) is onto, then \\(Y\\) is Hausdorff.",
+        "If \\(f\\) is a homeomorphism, then \\(X\\) is second-countable if and only if \\(Y\\) is second-countable."
+      ]
+    },
+    {
+      "text": "Consider the ordinary differential equation (ODE)\n\\[\n\\frac{d^2y}{dx^2}+2\\left(e^{2x}-1\\right)\\frac{dy}{dx}+\\alpha e^{4x}y=0,\\quad x\\in\\mathbb{R},\n\\]\nwhere \\(\\alpha\\in\\mathbb{R}\\). Note that the ODE transforms into an equation with constant coefficients under the change of independent variable given by \\(t=\\frac{e^{2x}}{2}\\).<br>\nThen which of the following statements are true?",
+      "options": [
+        "For \\(\\alpha=1\\), all the solutions of the ODE tend to zero as \\(x\\to\\infty\\)",
+        "For \\(\\alpha=0\\), there exists a solution of the ODE which tends to \\(1\\) as \\(x\\to\\infty\\)",
+        "For \\(\\alpha=-1\\), there exists an unbounded solution of the ODE on \\(\\mathbb{R}\\)",
+        "For \\(\\alpha=2\\), there exists an unbounded solution of the ODE on \\(\\mathbb{R}\\)"
+      ]
+    },
+    {
+      "text": "If \\(x=x(t),\\ y=y(t)\\) is the solution of the initial value problem\n\\[\n\\begin{aligned}\n\\frac{dx}{dt}+\\frac{dy}{dt}&=2x-3y+e^t,\\\\\n\\frac{dx}{dt}+2\\frac{dy}{dt}&=3x-4y+2e^t,\\\\\nx(0)&=-1,\\quad y(0)=-\\frac{1}{2},\n\\end{aligned}\n\\]\nthen which of the following statements are true?",
+      "options": [
+        "\\(x(\\pi)=-e^\\pi,\\quad y(\\pi)=\\frac{1}{2}\\)",
+        "\\(x(-\\pi)=e^{-\\pi},\\quad y(-\\pi)=\\frac{1}{2}\\)",
+        "\\(x\\) has infinitely many zeros in \\(\\mathbb{R}\\)",
+        "\\(y\\) has infinitely many zeros in \\(\\mathbb{R}\\)"
+      ]
+    },
+    {
+      "text": "Consider the boundary value problem (BVP)\n\\[\n\\begin{aligned}\n\\frac{d^2y}{dx^2}+4\\frac{dy}{dx}+(\\lambda+2)y&=0,\\\\\ny(0)=y(\\pi)&=0.\n\\end{aligned}\n\\]\nThen which of the following statements are true?",
+      "options": [
+        "The BVP has a non-zero solution if \\(\\lambda=2\\)",
+        "The BVP has a non-zero solution if \\(\\lambda=3\\)",
+        "The BVP has a non-zero solution \\(y=y(x)\\) satisfying \\(y\\left(\\frac{k\\pi}{2}\\right)=0\\) for every integer \\(k\\) if \\(\\lambda=6\\)",
+        "The BVP has a non-zero solution \\(y=y(x)\\) satisfying \\(y\\left(\\frac{k\\pi}{3}\\right)=0\\) for every integer \\(k\\) if \\(\\lambda=6\\)"
+      ]
+    },
+    {
+      "text": "Let \\(u=u(x,t)\\) be the solution to the initial value problem\n\\[\n\\begin{aligned}\n\\frac{\\partial^2u}{\\partial t^2}-\\frac{\\partial^2u}{\\partial x^2}&=0,\\quad x\\in\\mathbb{R},\\ t\\gt 0,\\\\\nu(x,0)&=f(x),\\quad x\\in\\mathbb{R},\\\\\n\\frac{\\partial u}{\\partial t}(x,0)&=\\frac{1}{\\sqrt{1+x^2}},\\quad x\\in\\mathbb{R},\n\\end{aligned}\n\\]\nwhere \\(f\\) is a twice continuously differentiable function defined on \\(\\mathbb{R}\\) satisfying \\(f(x)\\to 0\\) as \\(|x|\\to\\infty\\). Then which of the following statements are true?",
+      "options": [
+        "For every \\(x\\in\\mathbb{R}\\), \\(\\displaystyle\\lim_{t\\to\\infty}u(x,t)=0\\)",
+        "For every \\(x\\in\\mathbb{R}\\), \\(\\displaystyle\\lim_{t\\to\\infty}u(x,t)=\\infty\\)",
+        "For every \\(t\\in(0,\\infty)\\), \\(\\displaystyle\\lim_{x\\to\\infty}u(x,t)=0\\)",
+        "For every \\(t\\in(0,\\infty)\\), \\(\\displaystyle\\lim_{x\\to-\\infty}u(x,t)=\\infty\\)"
+      ]
+    },
+    {
+      "text": "Consider the partial differential equation\n\\[\n4\\frac{\\partial^2u}{\\partial x^2}+6\\frac{\\partial^2u}{\\partial x\\partial y}+3\\frac{\\partial^2u}{\\partial y^2}=0.\n\\]\nWhich of the following partial differential equations can be obtained by a change of independent variables given by\n\\[\n\\begin{pmatrix}\\xi\\\\\\eta\\end{pmatrix}=A\\begin{pmatrix}x\\\\y\\end{pmatrix}\n\\]\nfor some \\(2\\times 2\\) invertible matrix \\(A\\) with real entries?",
+      "options": [
+        "\\(\\displaystyle\\frac{\\partial^2w}{\\partial\\xi^2}+\\frac{\\partial^2w}{\\partial\\xi\\partial\\eta}+\\frac{\\partial^2w}{\\partial\\eta^2}=0\\)",
+        "\\(\\displaystyle\\frac{\\partial^2w}{\\partial\\xi^2}+\\frac{\\partial^2w}{\\partial\\eta^2}=0\\)",
+        "\\(\\displaystyle\\frac{\\partial^2w}{\\partial\\xi^2}+4\\frac{\\partial^2w}{\\partial\\xi\\partial\\eta}+\\frac{\\partial^2w}{\\partial\\eta^2}=0\\)",
+        "\\(\\displaystyle 2\\frac{\\partial^2w}{\\partial\\xi^2}+2\\frac{\\partial^2w}{\\partial\\xi\\partial\\eta}+\\frac{\\partial^2w}{\\partial\\eta^2}=0\\)"
+      ]
+    },
+    {
+      "text": "Consider the following statements:\n<p>\\(S_1:\\) There exists an \\(\\varepsilon\\gt 0\\) such that \\(\\forall x_0\\in(2-\\varepsilon,2+\\varepsilon)\\), the iterative sequence defined by\n\\[\nx_{n+1}=\\frac{6}{5-x_n},\\quad n=0,1,2,3,\\ldots,\n\\]\nconverges to \\(2\\).</p>\n<p>\\(S_2:\\) There exists an \\(\\varepsilon\\gt 0\\) such that \\(\\forall x_0\\in(3-\\varepsilon,3+\\varepsilon)\\), the iterative sequence defined by\n\\[\nx_{n+1}=\\frac{x_n^2+6}{5},\\quad n=0,1,2,3,\\ldots,\n\\]\nconverges to \\(3\\).</p>\n<p>\\(S_3:\\) There exists an \\(\\varepsilon\\gt 0\\) such that \\(\\forall x_0\\in(3-\\varepsilon,3+\\varepsilon)\\), the iterative sequence defined by\n\\[\nx_{n+1}=\\frac{5x_n-6}{x_n},\\quad n=0,1,2,3,\\ldots,\n\\]\nconverges to \\(3\\).</p>\nThen which of the following statements are true?",
+      "options": [
+        "\\(S_1\\) and \\(S_2\\) are true but NOT \\(S_3\\)",
+        "\\(S_2\\) and \\(S_3\\) are true but NOT \\(S_1\\)",
+        "\\(S_1\\) and \\(S_3\\) are true but NOT \\(S_2\\)",
+        "Each of \\(S_1,S_2,\\) and \\(S_3\\) is true"
+      ]
+    },
+    {
+      "text": "Let \\(f:[0,1]\\times\\mathbb{R}\\to\\mathbb{R}\\) be a function such that \\(f\\) and its partial derivatives of orders less than or equal to \\(3\\) are continuous and bounded. Let \\(y:[0,1]\\to\\mathbb{R}\\) be the solution of\n\\[\n\\frac{dy}{dt}=f(t,y(t)),\\quad 0\\leq t\\leq 1,\\quad y(0)=y_0,\n\\]\nwhere \\(y_0\\in\\mathbb{R}\\). For \\(h\\gt 0\\), denote \\(t_j=jh\\). Let \\(Y_j\\) be an approximation of \\(y(t_j)\\), defined by\n\\[\n\\begin{cases}\nY_{j+1}=Y_j+ahf(t_j,Y_j)+bhf\\left(t_{j+1},Y_j+chf(t_j,Y_j)\\right),\\quad 0\\lt (j+1)h\\lt 1,\\\\\nY_0=y_0,\n\\end{cases}\n\\]\nwhere \\(a,b,c\\in\\mathbb{R}\\). If there exists an \\(M\\gt 0\\) such that\n\\[\n\\left|y(t_{j+1})-y(t_j)-ahf(t_j,y(t_j))-bhf\\left(t_{j+1},y(t_j)+chf(t_j,y(t_j))\\right)\\right|\\leq Mh^3,\n\\]\nfor every \\(h\\gt 0\\), and every \\(j\\) with \\(0\\leq(j+1)h\\lt 1\\), then",
+      "options": [
+        "\\(a+b=1\\)",
+        "\\(a+b=c\\)",
+        "\\(a+b+c=0\\)",
+        "\\(a^2+b^2=c^2\\)"
+      ]
+    },
+    {
+      "text": "Define \\(S:=\\{y\\in C^1[0,1]:y(0)=y(1)=0\\}\\), \\(\\lVert y\\rVert_\\infty:=\\max_{x\\in[0,1]}|y(x)|\\) for every \\(y\\in S\\),\n\\(B_0(0,\\varepsilon):=\\{y\\in S:\\lVert y\\rVert_\\infty\\lt\\varepsilon\\}\\), \\(B_1(0,\\varepsilon):=\\{y\\in S:\\lVert y\\rVert_\\infty+\\lVert y'\\rVert_\\infty\\lt\\varepsilon\\}\\). Consider the functional \\(J:S\\to\\mathbb{R}\\) given by\n\\[\nJ[y]=\\int_0^1\\left[(y')^2-2x(y')^4\\right]dx,\n\\]\nthen there exists an \\(\\varepsilon\\gt 0\\) such that",
+      "options": [
+        "\\(J[y]\\leq J[0]\\) for every \\(y\\in B_0(0,\\varepsilon)\\)",
+        "\\(J[y]\\leq J[0]\\) for every \\(y\\in B_1(0,\\varepsilon)\\)",
+        "\\(J[y]\\geq J[0]\\) for every \\(y\\in B_0(0,\\varepsilon)\\)",
+        "\\(J[y]\\geq J[0]\\) for every \\(y\\in B_1(0,\\varepsilon)\\)"
+      ]
+    },
+    {
+      "text": "Consider the variational problem\n\\[\n\\text{minimize }J[y]=\\int_0^1\\left[(y')^2+2025\\,yy'\\right]dx,\n\\]\nwhere \\(y(0)\\) and \\(y(1)\\) are free. Then which of the following statements are true?",
+      "options": [
+        "There are infinitely many extremals",
+        "There are more than one but only finitely many extremals",
+        "There is no extremal",
+        "There is a unique extremal"
+      ]
+    },
+    {
+      "text": "The integral equation\n\\[\nu(x)=f(x)+\\frac{2}{\\pi}\\int_0^\\pi\\cos(x+t)u(t)\\,dt\n\\]\nhas infinitely many solutions if",
+      "options": [
+        "\\(f(x)=\\cos x\\)",
+        "\\(f(x)=\\cos 5x\\)",
+        "\\(f(x)=\\sin x\\)",
+        "\\(f(x)=\\sin 5x\\)"
+      ]
+    },
+    {
+      "text": "Let \\(R(x,t)\\) and \\(u(x)\\) denote the resolvent kernel and the solution, respectively, of the Volterra integral equation\n\\[\nu(x)=e^x+2\\int_{\\ln 6}^x e^{2(t-x)}u(t)\\,dt.\n\\]\nThen which of the following statements are true?",
+      "options": [
+        "\\(R(x,t)=1\\)",
+        "\\(R(x,t)=e^{(t-x)}\\)",
+        "\\(u(\\ln 8)=10\\)",
+        "\\(u(\\ln 7)=9\\)"
+      ]
+    },
+    {
+      "text": "Consider a particle of mass \\(m\\) which is moving on a surface due to gravity. Suppose the Lagrangian of the particle in the cylindrical coordinates is given by\n\\[\nL=\\frac{m}{2}\\left[(1+4\\alpha^2r^2)\\dot{r}^{\\,2}+r^2\\dot{\\theta}^{\\,2}\\right]-m\\alpha gr^2,\n\\]\nwhere \\(\\alpha\\) is a positive constant, and \\(g\\) is the acceleration due to gravity. If the particle is in circular motion, then",
+      "options": [
+        "\\(\\displaystyle|\\dot{\\theta}|=\\sqrt{\\frac{2}{g\\alpha}}\\)",
+        "\\(\\displaystyle|\\dot{\\theta}|=\\sqrt{\\frac{1}{g\\alpha}}\\)",
+        "\\(|\\dot{\\theta}|=\\sqrt{2g\\alpha}\\)",
+        "\\(|\\dot{\\theta}|=\\sqrt{g\\alpha}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots\\) be a sequence of independent random variables with \\(X_i\\) following \\(N\\left(0,1+\\frac{1}{i}\\right)\\) distribution for all \\(i\\in\\mathbb{N}\\). Let \\(X\\) be \\(N(0,1)\\)-random variable independent of \\(\\{X_n:n\\geq 1\\}\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(X_n\\) converges to \\(X\\) in probability as \\(n\\to\\infty\\)",
+        "\\(X_n\\) converges to \\(X\\) in distribution as \\(n\\to\\infty\\)",
+        "\\(X_n-X\\) converges to \\(Z\\) in distribution as \\(n\\to\\infty\\), where \\(Z\\) follows the distribution \\(N(0,2)\\).",
+        "\\(\\frac{X}{|X_n|}\\) converges to \\(M\\) in distribution as \\(n\\to\\infty\\), where \\(M\\) follows standard Cauchy distribution."
+      ]
+    },
+    {
+      "text": "Let \\(U_1,U_2,\\ldots\\) be a sequence of independent and identically distributed (i.i.d.) \\(U(0,1)\\) random variables. Let \\(\\displaystyle G_n=\\left(\\prod_{i=1}^nU_i\\right)^{\\frac{1}{n}}\\) be the geometric mean of \\(U_1,U_2,\\ldots,U_n\\) for \\(n\\in\\mathbb{N}\\). Let \\(X_1\\) and \\(X_2\\) be degenerate random variables such that \\(P(X_1=0)=1\\) and \\(P\\left(X_2=\\frac{1}{e}\\right)=1\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(G_n\\) converges in \\(r\\)-th mean to \\(X_1\\) as \\(n\\to\\infty\\), for any \\(r\\gt 0\\)",
+        "\\(G_n\\) converges in probability to \\(X_1\\) as \\(n\\to\\infty\\)",
+        "\\(G_n\\) converges in distribution to \\(X_2\\) as \\(n\\to\\infty\\)",
+        "\\(G_n\\) converges in \\(r\\)-th mean to \\(X_2\\) as \\(n\\to\\infty\\), for any \\(r\\gt 0\\)"
+      ]
+    },
+    {
+      "text": "Consider the Markov chain with state space \\(\\{0,1,2,3,4\\}\\) and the transition probability matrix \\(P\\) given by\n\\[\nP=\\begin{pmatrix}\n0.4&0.3&0.3&0&0\\\\\n0&0.5&0&0.5&0\\\\\n0.5&0&0.5&0&0\\\\\n0&0.5&0&0.5&0\\\\\n0&0.3&0&0.3&0.4\n\\end{pmatrix}.\n\\]\nThen, which of the following statements are true?",
+      "options": [
+        "The state space can be partitioned into exactly two equivalence classes.",
+        "States \\(0\\) and \\(2\\) are recurrent.",
+        "States \\(1\\) and \\(3\\) are recurrent.",
+        "State \\(4\\) is transient."
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be independent and identically distributed (i.i.d.) random variables such that for \\(x=3,4,\\ldots,\\)\n\\[\nP(X_1=\\pm x)=\\frac{1}{2cx^2\\ln(x)},\n\\]\nwhere \\(\\displaystyle c=\\sum_{x=3}^\\infty\\frac{1}{x^2\\ln(x)}\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(E(|X_1|)=\\infty\\)",
+        "\\(\\displaystyle\\frac{1}{n}\\sum_{i=1}^nX_i\\xrightarrow{P}0\\) as \\(n\\to\\infty\\)",
+        "\\(\\displaystyle E\\left(\\frac{1}{|X_1|}\\right)\\lt\\infty\\)",
+        "\\(E(X_1^2)=\\infty\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\ (n\\geq 3)\\) be a random sample from a population with absolutely continuous cumulative distribution function \\(F(\\cdot)\\). The corresponding order statistics are \\(X_{1:n}\\lt X_{2:n}\\lt\\cdots\\lt X_{r:n}\\lt\\cdots\\lt X_{n:n}\\). Define, for \\(r=2,3\\), \\(Y_{r,n}=nF(X_{r:n})\\). Suppose that \\(Y_{r,n}\\) converges in distribution to a random variable \\(Y_r\\) as \\(n\\to\\infty,\\ r=2,3\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(Y_3\\) follows gamma distribution with \\(E(Y_3)=3\\).",
+        "\\(E(Y_{2,n})\\to 2\\) as \\(n\\to\\infty\\)",
+        "\\(Y_2\\) follows beta distribution with \\(E(Y_2)=\\frac{1}{2}\\).",
+        "\\(Y_{3,n}\\) follows beta distribution with parameters \\(3\\) and \\(n-1\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X\\) and \\(Y\\) be independent random variables with the moment generating functions\n\\[\nM_X(t)=\\frac{1}{9}(2+e^t)^2,\\quad t\\in\\mathbb{R}\\quad\\text{and}\\quad M_Y(t)=\\exp\\left[e^t-1\\right],\\quad t\\in\\mathbb{R},\n\\]\nrespectively. Then, which of the following statements are true?",
+      "options": [
+        "\\(P(XY=0)=\\frac{4+5e^{-1}}{9}\\)",
+        "\\(E\\left[(3X-Y)^2\\right]=6\\)",
+        "\\(\\operatorname{Var}(X+Y)=2\\)",
+        "\\(\\operatorname{Cov}(2X+Y,X-2Y)=-\\frac{10}{9}\\)"
+      ]
+    },
+    {
+      "text": "Let \\(X,Y,Z\\) be independent and identically distributed (i.i.d.) random variables, each following Bernoulli\\((\\theta)\\), \\(0\\lt\\theta\\lt 1\\). Then, which of the following statements are true?",
+      "options": [
+        "\\((79X+2024Y,23Z^2)\\) is a sufficient statistic for \\(\\theta\\).",
+        "\\(13(X+Y+Z)^3\\) is a minimal sufficient statistic for \\(\\theta\\).",
+        "\\(2(X+Y+Z)\\) is a complete sufficient statistic for \\(\\theta\\).",
+        "\\((X-2Y+Z)\\) is an ancillary statistic."
+      ]
+    },
+    {
+      "text": "The life (in hours) of an electrical component is exponentially distributed with mean \\(\\theta\\gt 0\\). For testing \\(H_0:\\theta=\\frac{5}{\\ln(10)-\\ln(9)}\\) against \\(H_1:\\theta=\\frac{5}{\\ln(2)}\\), three such components are chosen at random. Suppose that we reject the null hypothesis \\(H_0\\) if and only if two or more of these three components survive for less than five hours. Then, which of the following statements are true?",
+      "options": [
+        "The size of the test is \\(0.01\\).",
+        "The power of the test is \\(0.5\\).",
+        "The test is unbiased at level \\(\\alpha=0.05\\).",
+        "If all of these three components survive for less than five hours, then the \\(p\\)-value of the test is \\(0.001\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_{10}\\) be a random sample of size \\(10\\) from a Bernoulli distribution with success probability \\(\\frac{1}{1+e^\\theta}\\), where \\(\\theta\\in\\mathbb{R}\\) is an unknown parameter. If \\(\\displaystyle M=\\sum_{i=1}^{10}X_i\\), then which of the following statements are true?",
+      "options": [
+        "For \\(M=0\\), the maximum likelihood estimate of \\(\\theta\\) is equal to \\(0\\).",
+        "For \\(M=10\\), the maximum likelihood estimate of \\(\\theta\\) does not exist.",
+        "The maximum likelihood estimator of \\(\\theta\\) exists for \\(M\\in\\{1,2,\\ldots,9\\}\\) and is equal to \\(\\ln\\left(\\frac{10}{M}-1\\right)\\).",
+        "The method of moments estimator of \\(\\theta\\) exists and is equal to \\(\\frac{M}{10}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_n\\) be a random sample of size \\(n\\) from \\(U(\\theta,\\theta+1)\\) distribution, where \\(\\theta\\in\\mathbb{R}\\) is an unknown parameter. If \\(T_n=\\max\\{X_1,X_2,\\ldots,X_n\\},\\ n=1,2,\\ldots,\\) then which of the following statements are true?",
+      "options": [
+        "\\(T_n\\) is a consistent estimator of \\(\\theta\\).",
+        "\\(T_n\\) is an unbiased estimator of \\(\\theta\\).",
+        "\\(T_n-1\\) is a consistent estimator of \\(\\theta\\).",
+        "\\(\\displaystyle\\lim_{n\\to\\infty}E_\\theta(T_n)=\\theta+1,\\ \\forall\\theta\\in\\mathbb{R}\\)"
+      ]
+    },
+    {
+      "text": "Let \\((X_1,Y_1),(X_2,Y_2),\\ldots,(X_n,Y_n)\\) be a random sample of size \\(n\\) from a bivariate distribution \\(F_{X,Y}\\) with absolutely continuous marginal distribution functions \\(F_X\\) and \\(F_Y\\) of \\(X\\) and \\(Y\\), respectively. Let \\(r_S\\) be the Spearman's rank correlation coefficient defined with ranks of \\(X_i\\) and ranks of \\(Y_i,\\ i=1,2,\\ldots,n\\). Then, which of the following statements are true?",
+      "options": [
+        "If \\(F_{X,Y}(x,y)=F_X(x)F_Y(y),\\ \\forall(x,y)\\), then \\(E(r_S)=0,\\ \\forall n\\geq 2\\).",
+        "If \\(n=3\\), then \\(P(r_S=0)=0\\).",
+        "If \\(F_{X,Y}(x,y)=F_X(x)F_Y(y),\\ \\forall(x,y)\\), then \\(\\operatorname{Var}(r_S)=\\frac{1}{n},\\ \\forall n\\geq 2\\).",
+        "If \\(n=4\\) and \\(F_{X,Y}(x,y)=F_X(x)F_Y(y),\\ \\forall(x,y)\\), then \\(P(r_S=0)=\\frac{1}{24}\\)."
+      ]
+    },
+    {
+      "text": "Let \\(X_1,X_2,\\ldots,X_m\\) and \\(Y_1,Y_2,\\ldots,Y_n\\) be two mutually independent random samples from populations with absolutely continuous distribution functions \\(F_X\\) and \\(F_Y\\), respectively. For \\(N=m+n\\), define \\(\\displaystyle T_N=\\sum_{i=1}^N iZ_i\\) where \\(Z_i=1\\) if the \\(i\\)-th observation in the combined ordered arrangement of \\(N\\) observations is from \\(F_X\\); and \\(Z_i=0\\), otherwise. Then, which of the following statements are true?",
+      "options": [
+        "If \\(F_X(x)=F_Y(x)\\ \\forall x\\), then \\(E(T_N)=\\frac{m(N+1)}{2}\\).",
+        "If \\(F_X(x)=F_Y(x)\\ \\forall x\\), then \\(\\operatorname{Var}(T_N)=\\frac{mn(N+1)}{24}\\).",
+        "If \\(F_X(x)=F_Y(x)\\ \\forall x\\), then the distribution of \\(T_N\\) is symmetric about \\(\\frac{mn}{2}\\).",
+        "The minimum and maximum possible values of \\(T_N\\) are \\(\\frac{m(m+1)}{2}\\) and \\(\\frac{N(N+1)}{2}-\\frac{m(m+1)}{2}\\), respectively."
+      ]
+    },
+    {
+      "text": "Consider a linear model\n\\[\nY_i=\\beta_1+\\beta_2+\\cdots+\\beta_i+\\epsilon_i,\\quad 1\\leq i\\leq n,\n\\]\nwhere the errors \\(\\epsilon_i\\)'s are uncorrelated with zero mean and finite variance \\(\\sigma^2\\gt 0\\). Then, which of the following statements are true?",
+      "options": [
+        "Every linear function of \\(\\beta_i,\\ 1\\leq i\\leq n\\), is not estimable.",
+        "Every \\(\\beta_i,\\ 1\\leq i\\leq n\\), has infinitely many linear unbiased estimators, but a unique best linear unbiased estimator.",
+        "Each \\(\\beta_i,\\ 1\\leq i\\leq n\\), has only one linear unbiased estimator.",
+        "\\(Y_2-Y_1\\) is the best linear unbiased estimator of \\(\\beta_2\\)."
+      ]
+    },
+    {
+      "text": "Consider a linear regression model \\(Y=X\\beta+\\epsilon\\), with \\(r\\) regressors and an intercept. Random error \\(\\epsilon\\sim N_n(0,\\sigma^2I_n)\\) and \\(X\\) has full column rank. Here \\(I_n\\) denotes the identity matrix of order \\(n\\). Regression coefficients are estimated by the least squares estimation method. Let \\(\\hat{\\sigma}^2\\) and \\(\\hat{\\sigma}_{\\mathrm{MLE}}^2\\), respectively, be the mean squares residuals and the maximum likelihood estimator of \\(\\sigma^2\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(\\operatorname{MSE}(\\hat{\\sigma}_{\\mathrm{MLE}}^2)\\lt\\operatorname{MSE}(\\hat{\\sigma}^2)\\) if \\(r=3,n=12\\)",
+        "\\(\\operatorname{Var}(\\hat{\\sigma}_{\\mathrm{MLE}}^2)\\lt\\operatorname{Var}(\\hat{\\sigma}^2)\\) if \\(1\\leq r\\leq n-2,n\\geq 3\\)",
+        "\\(\\operatorname{Var}(\\hat{\\sigma}_{\\mathrm{MLE}}^2)\\gt\\operatorname{Var}(\\hat{\\sigma}^2)\\) if \\(1\\leq r\\leq 6,n\\geq 12\\)",
+        "\\(\\operatorname{MSE}(\\hat{\\sigma}_{\\mathrm{MLE}}^2)\\gt\\operatorname{MSE}(\\hat{\\sigma}^2)\\) if \\(r=6,n=12\\)"
+      ]
+    },
+    {
+      "text": "If \\(\\begin{pmatrix}X_1\\\\X_2\\end{pmatrix}\\sim N_2\\left(\\begin{pmatrix}0\\\\0\\end{pmatrix},\\begin{pmatrix}3&1\\\\1&3\\end{pmatrix}\\right)\\), then which of the following statements are true?",
+      "options": [
+        "The distribution of the second principal component is normal with mean \\(0\\) and variance \\(2\\).",
+        "The variance of the first principal component is \\(4\\).",
+        "The first principal component explains more than \\(70\\%\\) of the total variance.",
+        "The correlation coefficient between the first and the second principal components is \\(0\\)."
+      ]
+    },
+    {
+      "text": "Consider a probability proportional to size without replacement sample involving two draws from a population of \\(N\\ (\\gt 6)\\) units with normed size measures \\(p_i\\)'s \\(\\left(p_i\\gt 0,\\ i=1,2,\\ldots,N;\\ \\sum_{i=1}^N p_i=1\\right)\\). Then, which of the following statements are true?",
+      "options": [
+        "\\(P(\\text{Unit 1 is included in the sample})=p_1\\)",
+        "\\(\\displaystyle P(\\text{Unit 1 and Unit 3 are included in the sample})=p_1p_3\\left[\\frac{1}{1-p_1}+\\frac{1}{1-p_3}\\right]\\)",
+        "\\[\n\\begin{aligned}\n&P(\\text{Unit 1, Unit 3 and Unit 5 are included in the sample})\\\\\n&\\quad=p_1p_3p_5\\left[\\frac{1}{(1-p_1)(1-p_3)}+\\frac{1}{(1-p_3)(1-p_5)}+\\frac{1}{(1-p_5)(1-p_1)}\\right]\n\\end{aligned}\n\\]",
+        "Expected number of distinct units in the sample is \\(\\displaystyle 2\\left[1-\\sum_{i=1}^N(1-p_i)^2\\right]\\)"
+      ]
+    },
+    {
+      "text": "Consider a manufacturing unit producing three-component series systems, where component's lifetimes are independent and identically distributed random variables with hazard function\n\\[\nh(x)=\\begin{cases}\n\\lambda&\\text{if }x\\gt 0\\\\\n0&\\text{otherwise.}\n\\end{cases}\n\\]\nHere, \\(\\lambda\\gt 0\\) is an unknown parameter. Let \\(X_1,X_2,X_3\\) be a random sample of size \\(3\\) on lifetimes of systems produced by the manufacturing unit. Let \\(\\theta=P_\\lambda\\left(X_1\\gt\\frac{1}{2}\\right)\\). If \\(\\hat{\\theta}\\) is the maximum likelihood estimate of \\(\\theta\\) based on the realization \\(x_1=\\frac{1}{2},x_2=\\frac{1}{6},x_3=\\frac{1}{3}\\) of the random sample, then which of the following statements are true?",
+      "options": [
+        "\\(\\hat{\\theta}\\in(0.0,0.2)\\)",
+        "\\(\\hat{\\theta}\\in(0.1,0.3)\\)",
+        "\\(\\hat{\\theta}\\in(0.2,0.4)\\)",
+        "\\(\\hat{\\theta}\\in(0.3,0.5)\\)"
+      ]
+    },
+    {
+      "text": "Consider maximizing the objective function\n\\[\nP=x_1+2x_2+3x_3\n\\]\nsubject to\n\\[\n\\begin{aligned}\nx_1+x_2&\\leq 5\\\\\nx_2+x_3&\\leq 2\\\\\nx_1+x_2+x_3&\\leq 6\\\\\nx_1&\\geq 0,\\ x_2\\geq 0,\\ x_3\\geq 0.\n\\end{aligned}\n\\]\nThen, which of the following statements are true?",
+      "options": [
+        "\\((5,0,1)\\) is a corner point.",
+        "\\((4,1,1)\\) is an optimal point.",
+        "The optimal solution is \\(9\\).",
+        "The optimal solution is \\(10\\)."
+      ]
+    }
+  ],
+  "answers": [
+    "B",
+    "D",
+    "D",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "D",
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "D",
+    "A",
+    "A,B,C",
+    "B,D",
+    "B",
+    "A,D",
+    "A,C",
+    "A,B",
+    "A,D",
+    "A,D",
+    "A",
+    "C,D",
+    "C",
+    "C,D",
+    "A,C",
+    "A,C,D",
+    "A,D",
+    "A,B,C,D",
+    "B",
+    "B,C",
+    "D",
+    "B",
+    "B,C,D",
+    "D",
+    "A,B,D",
+    "A,B",
+    "A,B,D",
+    "A,D",
+    "A,B,C,D",
+    "A,B",
+    "D",
+    "A,B,C",
+    "A,C,D",
+    "B,C",
+    "B,C",
+    "A,B,D",
+    "C",
+    "A,B",
+    "D",
+    "D",
+    "B,C,D",
+    "A,D",
+    "C",
+    "B,C,D",
+    "C,D",
+    "C,D",
+    "A,B,C,D",
+    "A,B",
+    "A,B,D",
+    "A,B,C",
+    "B,C,D",
+    "B,C",
+    "C,D",
+    "A,B",
+    "A",
+    "C,D",
+    "A,B,D",
+    "A,B,D",
+    "B",
+    "B,C",
+    "A,D"
+  ]
+}
