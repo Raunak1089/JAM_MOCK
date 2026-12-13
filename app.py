@@ -22,6 +22,7 @@ import random
 
 import json
 
+from jam_analytics import build_score_trends, get_merit_lists
 
 
 
@@ -1994,7 +1995,7 @@ def jam_student_dashboard():
     with jam_database(dictionary=True) as (_, cursor):
         cursor.execute(
             '''
-            SELECT a.id, a.status, a.score, a.started_at, a.last_saved_at,
+            SELECT a.id, a.paper_id, p.test_type_id, a.status, a.score, a.started_at, a.last_saved_at,
                    a.submitted_at, a.created_at, p.paper_code,
                    p.title AS paper_title, t.name AS test_type_name
             FROM exam_attempts a
@@ -2019,6 +2020,8 @@ def jam_student_dashboard():
         student=student,
         attempts=attempts,
         attempt_groups=attempt_groups,
+        score_trends=build_score_trends(attempts),
+        merit_by_paper={item['paper_id']: item for item in get_merit_lists(jam_database, student['id'])},
         notice=notice,
     )
 
@@ -2203,6 +2206,7 @@ def jam_admin():
             papers=papers,
             paper_groups=paper_groups,
             test_types=test_types,
+            merit_lists=get_merit_lists(jam_database),
         )
     except Exception as error:
         return render_template(
