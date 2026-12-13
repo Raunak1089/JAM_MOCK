@@ -64,6 +64,20 @@
   .empty-state { padding: 42px 24px; background: var(--paper); border: 1px dashed #aebcb5; text-align: center; }
   .empty-state i { display: block; margin-bottom: 12px; color: var(--brand); font-size: 28px; }
   .empty-state p { margin: 0; color: var(--muted); }
+  .analytics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 14px; }
+  .analytics-card { padding: 18px; background: var(--paper); border: 1px solid var(--line); min-width: 0; }
+  .analytics-card h3 { margin: 0 0 6px; }
+  .analytics-card p, .merit-list p { color: var(--muted); font-size: 13px; }
+  .score-chart { width: 100%; max-width: 640px; height: auto; display: block; overflow: visible; }
+  .score-chart text { font-size: 11px; fill: #68677a; }
+  .score-chart polyline { fill: none; stroke: #6c5ce7; stroke-width: 3; }
+  .score-chart circle { fill: #6c5ce7; }
+  .score-chart line { stroke: #ded9f3; }
+  .merit-list { grid-column: 1 / -1; width: 100%; }
+  .merit-list summary { cursor: pointer; color: var(--brand-dark); font-weight: 700; }
+  .merit-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .merit-table th, .merit-table td { text-align: left; padding: 7px; border-bottom: 1px solid var(--line); }
+  .merit-table .own-result { font-weight: 700; color: var(--brand-dark); }
   @media (max-width: 720px) {
     .dashboard-head { align-items: start; flex-direction: column; }
     .profile-meta { text-align: left; }
@@ -96,6 +110,24 @@
     <div class="summary-item"><span>Submitted</span><strong>{{ attempt_groups.submitted|length }}</strong></div>
   </section>
 
+  {% if score_trends %}
+  <section class="attempt-section" aria-labelledby="score-trends-heading">
+    <div class="section-title-row"><h2 id="score-trends-heading">Score over time</h2></div>
+    <div class="analytics-grid">
+      {% for trend in score_trends %}
+      <article class="analytics-card">
+        <h3>{{ trend.exam }}</h3>
+        <p>Latest scored submission per paper. Dates use submission time when available.</p>
+        <svg class="score-chart" role="img" aria-label="Scores over time for {{ trend.exam }}" viewBox="0 0 460 180" data-points="{{ trend.points|tojson|forceescape }}"></svg>
+        <details><summary>View scores</summary><table class="merit-table"><thead><tr><th>Paper</th><th>Date</th><th>Score</th></tr></thead><tbody>
+          {% for point in trend.points %}<tr><td>{{ point.paper }}</td><td>{{ point.date[:10] }}</td><td>{{ point.score }}</td></tr>{% endfor %}
+        </tbody></table></details>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   {% set sections = [
     ('assigned', 'Yet to attempt', 'Attempt test', 'fa-play'),
     ('in_progress', 'In progress', 'Resume test', 'fa-play'),
@@ -124,6 +156,16 @@
                 <a class="attempt-action" href="{{ url_for('jam_student_attempt', attempt_id=attempt.id) }}"><i class="fa-solid {{ action_icon }}"></i> {{ action_label }}</a>
               {% endif %}
             </div>
+            {% if status == 'submitted' and merit_by_paper.get(attempt.paper_id) %}
+            {% set merit = merit_by_paper[attempt.paper_id] %}
+            <details class="merit-list">
+              <summary>Merit list · {{ merit.entries|length }} students</summary>
+              <p>Best scored submission per student; equal scores share a rank.</p>
+              <table class="merit-table"><thead><tr><th>Rank</th><th>Student</th><th>Score</th></tr></thead><tbody>
+                {% for entry in merit.entries %}<tr{% if entry.student_id == student.id %} class="own-result"{% endif %}><td>{{ entry.rank }}</td><td>{{ entry.name }}{% if entry.student_id == student.id %} (You){% endif %}</td><td>{{ entry.score }}</td></tr>{% endfor %}
+              </tbody></table>
+            </details>
+            {% endif %}
           </article>
         {% else %}
           <div class="empty-state"><i class="fa-regular fa-circle-check"></i><p>No tests in this category.</p></div>
@@ -131,4 +173,26 @@
       </div>
     </section>
   {% endfor %}
+{% endblock %}
+{% block scripts %}
+<script>
+document.querySelectorAll('.score-chart').forEach((chart) => {
+  const points = JSON.parse(chart.dataset.points);
+  const times = points.map((point) => Date.parse(point.date));
+  const scores = points.map((point) => Number(point.score));
+  const minTime = Math.min(...times), maxTime = Math.max(...times);
+  let minScore = Math.min(...scores), maxScore = Math.max(...scores);
+  if (minScore === maxScore) { minScore -= 1; maxScore += 1; }
+  const ns = 'http://www.w3.org/2000/svg';
+  const add = (tag, attrs, text) => { const el = document.createElementNS(ns, tag); Object.entries(attrs).forEach(([key, value]) => el.setAttribute(key, value)); if (text !== undefined) el.textContent = text; chart.appendChild(el); return el; };
+  const xy = points.map((point, index) => ({x: 48 + (maxTime === minTime ? index / (points.length - 1) : (times[index] - minTime) / (maxTime - minTime)) * 390, y: 145 - (scores[index] - minScore) / (maxScore - minScore) * 115}));
+  add('line', {x1: 48, y1: 145, x2: 438, y2: 145});
+  add('text', {x: 42, y: 34, 'text-anchor': 'end'}, String(maxScore));
+  add('text', {x: 42, y: 148, 'text-anchor': 'end'}, String(minScore));
+  add('text', {x: 48, y: 168}, points[0].date.slice(0, 10));
+  add('text', {x: 438, y: 168, 'text-anchor': 'end'}, points[points.length - 1].date.slice(0, 10));
+  add('polyline', {points: xy.map((point) => `${point.x},${point.y}`).join(' ')});
+  xy.forEach((point, index) => { const dot = add('circle', {cx: point.x, cy: point.y, r: 4}); const title = document.createElementNS(ns, 'title'); title.textContent = `${points[index].paper}: ${points[index].score} (${points[index].date.slice(0, 10)})`; dot.appendChild(title); });
+});
+</script>
 {% endblock %}

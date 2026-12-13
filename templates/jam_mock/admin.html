@@ -850,6 +850,17 @@
           min-width: 690px;
         }
       }
+      .student-sort {
+        border: 0;
+        padding: 0;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        text-align: left;
+        cursor: pointer;
+      }
+      .student-sort:hover { text-decoration: underline; }
+      .student-sort:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     </style>
   </head>
   <body>
@@ -972,18 +983,18 @@
                       aria-label="Select all students"
                     />
                   </th>
-                  <th>Student</th>
+                  <th id="studentNameSortHeader" scope="col" aria-sort="none"><button type="button" class="student-sort" onclick="sortStudents('name')">Student <span aria-hidden="true">↕</span></button></th>
                   <th>Account password</th>
                   <th>Mobile</th>
                   <th>Graduation</th>
                   <th>Attempts</th>
-                  <th>Latest assignment</th>
+                  <th id="studentDateSortHeader" scope="col" aria-sort="none"><button type="button" class="student-sort" onclick="sortStudents('date')">Latest assignment <span aria-hidden="true">↕</span></button></th>
                   <th>Actions</th>
                 </tr>
               </thead>
               <tbody>
                 {% for student in students %}
-                <tr>
+                <tr data-student-name="{{ student.full_name }}" data-latest-assignment="{% if student.latest_attempt_at %}{{ student.latest_attempt_at|jam_datetime('%Y-%m-%dT%H:%M:%S') }}{% endif %}">
                   <td>
                     <input
                       class="student-select"
@@ -1071,6 +1082,17 @@
               </p>
             </div>
           </div>
+          {% if merit_lists %}
+          <div class="section-heading"><div><h2>Merit lists</h2><p class="section-subtitle">Best scored submission per student; equal scores share a rank.</p></div></div>
+          {% for merit in merit_lists %}
+          <details style="margin-bottom: 14px;">
+            <summary style="cursor:pointer; font-weight:700;">{{ merit.paper_title }}{% if merit.paper_code %} · {{ merit.paper_code }}{% endif %} ({{ merit.entries|length }} students)</summary>
+            <div class="table-wrap"><table><thead><tr><th>Rank</th><th>Student</th><th>Score</th></tr></thead><tbody>
+              {% for entry in merit.entries %}<tr><td>{{ entry.rank }}</td><td>{{ entry.name }}</td><td>{{ entry.score }}</td></tr>{% endfor %}
+            </tbody></table></div>
+          </details>
+          {% endfor %}
+          {% endif %}
           <div class="toolbar">
             <div class="search-box">
               <i class="fa-solid fa-magnifying-glass"></i
@@ -1769,6 +1791,33 @@
         return { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
       }
 
+
+      let studentSortKey = null;
+      let studentSortDirection = null;
+
+      function sortStudents(key) {
+        const direction = studentSortKey === key
+          ? (studentSortDirection === 'ascending' ? 'descending' : 'ascending')
+          : (key === 'date' ? 'descending' : 'ascending');
+        const tbody = document.querySelector('#studentTable tbody');
+        const rows = Array.from(tbody.querySelectorAll('tr[data-student-name]'));
+        const nameOrder = (a, b) => a.dataset.studentName.localeCompare(b.dataset.studentName, undefined, { sensitivity: 'base', numeric: true });
+        rows.sort((a, b) => {
+          if (key === 'name') {
+            return (direction === 'ascending' ? 1 : -1) * nameOrder(a, b);
+          }
+          const first = a.dataset.latestAssignment;
+          const second = b.dataset.latestAssignment;
+          if (!first || !second) return first ? -1 : second ? 1 : nameOrder(a, b);
+          const comparison = first < second ? -1 : first > second ? 1 : 0;
+          return comparison ? (direction === 'ascending' ? comparison : -comparison) : nameOrder(a, b);
+        });
+        rows.forEach((row) => tbody.appendChild(row));
+        studentSortKey = key;
+        studentSortDirection = direction;
+        document.getElementById('studentNameSortHeader').setAttribute('aria-sort', key === 'name' ? direction : 'none');
+        document.getElementById('studentDateSortHeader').setAttribute('aria-sort', key === 'date' ? direction : 'none');
+      }
 
       function filterTable(inputId, tableId) {
         const query = document.getElementById(inputId).value.trim().toLowerCase();
