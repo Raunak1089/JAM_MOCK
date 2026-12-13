@@ -1605,6 +1605,7 @@
 
         currentQIndex = id;
         const q = questionDB[id - 1];
+      document.getElementById("q-type-label").textContent = q.type;
 
         // Update marks display
         document.querySelector(".marks-pos").innerText = rightMarkLabels[id] ?? "0";
